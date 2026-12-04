@@ -7,8 +7,8 @@ tools/.cache/kjva/ (git-ignored).
 
 Each book of the prepared sections of data/canons.json that the KJV Apocrypha has is written as
 data/further/{slug}.json. Two are put together from parts: the Additions to Daniel (the Song of the Three, Susanna,
-Bel and the Dragon, each a titled chapter) and Ezra Sutu'el, which is chapters 3 to 14 of 2 Esdras (4 Ezra), the
-book the Ethiopian church reads; its chapters keep their 2 Esdras numbers as titles. Footnotes and the KJV's
+Bel and the Dragon, each a titled chapter) and the three parts of 2 Esdras: 5 Ezra (chapters 1 and 2), Ezra Sutu'el, which is chapters 3 to 14 of 2 Esdras (4 Ezra), the
+book the Ethiopian church reads, and 6 Ezra (chapters 15 and 16); their chapters keep their 2 Esdras numbers as titles. Footnotes and the KJV's
 italics marks are left out; the words are the KJV's.
 
 The KJV lacks 2 Esdras 7:36-105, the passage cut from the main Latin manuscripts and found again by R. L. Bensly
@@ -40,6 +40,8 @@ BOOKS = {
     "1-esdras": ("1 Esdras", [("1ES", None, 1, 99)]),
     "prayer-of-manasseh": ("Prayer of Manasseh", [("MAN", None, 1, 99)]),
     "4-ezra": ("Ezra Sutu'el (4 Ezra)", [("2ES", "2 Esdras", 3, 14)]),
+    "5-ezra": ("5 Ezra", [("2ES", "2 Esdras", 1, 2)]),
+    "6-ezra": ("6 Ezra", [("2ES", "2 Esdras", 15, 16)]),
 }
 
 
@@ -139,10 +141,15 @@ def main():
             note = "Ezra Sutu'el is chapters 3 to 14 of 2 Esdras (4 Ezra); the KJV translates the Latin, while the Ethiopian church reads the Ge'ez. " + note + (
                 " The KJV lacks 2 Esdras 7:36-105, recovered by R. L. Bensly in 1875; those verses are the English Revised"
                 " Version Apocrypha (1895), public domain, from eBible.org, and the KJV's 7:36-70 are numbered 7:106-140.")
+        if slug == "5-ezra":
+            note = "5 Ezra is chapters 1 and 2 of 2 Esdras, a Christian writing of the second century put before 4 Ezra in the Latin Bible; it is not in the Ge'ez book. " + note
+        if slug == "6-ezra":
+            note = "6 Ezra is chapters 15 and 16 of 2 Esdras, a Christian writing of the third century put after 4 Ezra in the Latin Bible; it is not in the Ge'ez book. " + note
         data = {
             "slug": slug,
             "name": name,
-            "language": "Greek" if slug not in ("4-ezra",) else "Latin (translated); Ge'ez in the Ethiopian church",
+            "language": {"4-ezra": "Latin (translated); Ge'ez in the Ethiopian church", "5-ezra": "Latin",
+                         "6-ezra": "Latin (a few verses also in Greek)"}.get(slug, "Greek"),
             "translation": "King James Version",
             "source": {
                 "title": "King James Version with the Apocrypha (eBible.org)",
