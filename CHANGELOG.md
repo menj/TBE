@@ -2,14 +2,16 @@
 
 ## 0.10.36
 
-Ezra Sutu'el is complete, and the rest of 2 Esdras is on the site. Nothing removed; Ezra Sutu'el's displayed name now says which part of 2 Esdras it is, and its address stays `/bible/4-ezra/`.
+The Septuagint, Ezra Sutu'el complete, and the rest of 2 Esdras. Nothing removed; Ezra Sutu'el's displayed name now says which part of 2 Esdras it is, and its address stays `/bible/4-ezra/`.
 
 ### Added
+- The Septuagint at `/septuagint/` (`inc/septuagint.php`, `data/lxx/`, built by `tools/build_lxx.py`): Sir Lancelot Brenton's Greek text and English translation (1844), public domain, from eBible.org. 52 books in the Greek order and numbering, 28,301 verses, with a Greek and English / Greek / English switch on each chapter. Every ESV Old Testament chapter links to its Greek chapter, renumbered for the Psalms, Jeremiah, Joel, Malachi, Ezra and Nehemiah. Credited on the Sources page; given in structured data; linked from the book list. Test: `tools/test_lxx.php`.
 - 2 Esdras 7:36-105, the passage cut from the main Latin manuscripts and recovered by R. L. Bensly in 1875, which the King James Version lacks. The text is the English Revised Version Apocrypha (1895), public domain, from eBible.org; `tools/build_kjva.py` (`fragment()`) reads it and puts it in chapter 5 (2 Esdras 7), which now has 140 verses.
 - 5 Ezra (2 Esdras 1 and 2) and 6 Ezra (2 Esdras 15 and 16), the Christian opening and ending of the Latin book, in the King James Version, as two books in Further Orthodox books after 1 Esdras (`data/canons.json`; built by `tools/build_kjva.py`). Their chapters are titled with their 2 Esdras numbers. They are not in the Ge'ez Ezra Sutu'el, so they stay out of it.
 - An "Also called" box on a further book's page (`tbe_further_names()` in `inc/further.php`, styled in `assets/css/reader.css`), from the new `also_called` and `not_to_confuse` fields of `data/canons.json`, also given to search engines as `alternateName`. 1 Esdras, Ezra Sutu'el and 5 and 6 Ezra list their names in English, Latin, Slavonic, Greek and Ethiopian Bibles.
 
 ### Changed
+- The language switch in `assets/js/reader.js` remembers each page's choice under the key its text names (`data-tbe-view-store`), and accepts any view the page offers.
 - The three parts of 2 Esdras are named by their place in it: Ezra Sutu'el (4 Ezra, 2 Esdras 3–14), 5 Ezra (2 Esdras 1–2) and 6 Ezra (2 Esdras 15–16).
 - The KJV's 2 Esdras 7:36-70 are numbered 7:106-140, as in the Revised Version and modern editions. A link to Ezra Sutu'el 5:36 to 5:70 now reaches a verse of the recovered passage.
 

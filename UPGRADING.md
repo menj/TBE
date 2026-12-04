@@ -21,7 +21,7 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 Only the versions that need something done by hand are listed.
 
 ### To 0.10.36
-Nothing to do by hand. Verses 36 to 70 of Ezra Sutu'el chapter 5 (2 Esdras 7) are now 106 to 140; update any link you made by hand to one of them.
+Nothing to do by hand: the new `/septuagint/` addresses are added when the theme's rewrite rules refresh on the version change (`tbe_rewrite_version`). If a page or post already uses the slug `septuagint`, the reader takes the address; rename the page. Verses 36 to 70 of Ezra Sutu'el chapter 5 (2 Esdras 7) are now 106 to 140; update any link you made by hand to one of them.
 
 ### To 0.10.35
 Nothing to do by hand.

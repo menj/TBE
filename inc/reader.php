@@ -51,6 +51,12 @@ function tbe_render_reader(): string {
 			return tbe_view_further_book( $request['book'] );
 		case 'further-chapter':
 			return tbe_view_further_chapter( $request['book'], $request['chapter'] );
+		case 'lxx':
+			return tbe_view_lxx_index();
+		case 'lxx-book':
+			return tbe_view_lxx_book( $request['book'] );
+		case 'lxx-chapter':
+			return tbe_view_lxx_chapter( $request['book'], $request['chapter'] );
 		default:
 			return tbe_view_missing();
 	}
@@ -94,6 +100,8 @@ function tbe_view_credits(): string {
 	$out .= '<h1 class="tbe-title">' . esc_html__( 'Sources', 'tbe-child' ) . '</h1>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Scripture', 'tbe-child' ) . '</h2><p>' . esc_html( (string) tbe_setting( 'copyright' ) ) . '</p>';
+
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</h2><p>' . wp_kses_post( sprintf( /* translators: 1: link to the Septuagint on this site, 2: link to the Greek text, 3: link to the English translation */ __( 'The %1$s is the Greek text printed by Sir Lancelot Brenton and his English translation, The Septuagint Version of the Old Testament (1844), both in the public domain, from eBible.org (%2$s and %3$s).', 'tbe-child' ), '<a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a>', '<a href="https://ebible.org/details.php?id=grcbrent" rel="noopener">' . esc_html__( 'Greek', 'tbe-child' ) . '</a>', '<a href="https://ebible.org/details.php?id=eng-Brenton" rel="noopener">' . esc_html__( 'English', 'tbe-child' ) . '</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Canons', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The lists of which churches count which books as scripture were checked against the comparison tables in the %s (CC BY-SA 4.0) and the sources it cites. The lists differ between authorities, which each section says.', 'tbe-child' ), '<a href="https://en.wikipedia.org/wiki/Biblical_canon" rel="noopener">Wikipedia article “Biblical canon”</a>' ) ) . '</p>';
@@ -190,7 +198,7 @@ function tbe_view_interlinear_index(): string {
 function tbe_view_books(): string {
 	$out  = '<div class="tbe-reader tbe-books">';
 	$out .= '<h1 class="tbe-title">' . esc_html__( 'The Books of the Bible', 'tbe-child' ) . '</h1>';
-	$out .= '<p class="tbe-center"><a href="' . esc_url( home_url( '/bible/interlinear/' ) ) . '">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Manuscripts::url() ) . '">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( tbe_which_bible_url() ) . '">' . esc_html__( 'Which Bible?', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Lexicon::url() ) . '">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( home_url( '/bible/index/' ) ) . '">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</a></p>';
+	$out .= '<p class="tbe-center"><a href="' . esc_url( home_url( '/bible/interlinear/' ) ) . '">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Manuscripts::url() ) . '">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( tbe_which_bible_url() ) . '">' . esc_html__( 'Which Bible?', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Lexicon::url() ) . '">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( home_url( '/bible/index/' ) ) . '">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</a></p>';
 
 	$out .= tbe_canon_filter();
 
@@ -296,6 +304,7 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	}
 	$out .= tbe_manuscripts_chapter_note( $slug, $chapter );
 	$out .= tbe_polyglot_note( $slug, $chapter );
+	$out .= tbe_lxx_chapter_link( $slug, $chapter );
 	$out .= tbe_render_notes_contents( $starts, $slug, $chapter );
 	$out .= tbe_render_related_essays( $entries );
 
