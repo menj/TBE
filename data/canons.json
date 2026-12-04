@@ -168,27 +168,49 @@
      ],
      "language": "Greek",
      "status": "available",
-     "note": "Ezra Kali in the Ethiopian canon."
+     "note": "Ezra Kali in the Ethiopian canon.",
+     "also_called": [
+      "1 Esdras (English Bibles: KJV, RSV, NRSV)",
+      "Ezra Kali (the Ethiopian Bible)",
+      "3 Esdras (the Latin Vulgate's appendix)",
+      "2 Esdras (Slavonic and Russian Bibles)",
+      "Esdras A (the Greek Septuagint)"
+     ],
+     "not_to_confuse": "Not to be confused with 2 Esdras (4, 5 and 6 Ezra), or with the Hebrew book of Ezra."
     },
     {
      "slug": "5-ezra",
-     "name": "5 Ezra (2 Esdras 1 and 2)",
+     "name": "5 Ezra (2 Esdras 1–2)",
      "traditions": [
       "orthodox"
      ],
      "language": "Latin",
      "status": "available",
-     "note": "A Christian opening added to 4 Ezra in the Latin Bible; Slavonic Bibles print it in 3 Esdras. Not in the Ethiopian Ezra Sutu'el."
+     "note": "A Christian opening added to 4 Ezra in the Latin Bible; Slavonic Bibles print it in 3 Esdras. Not in the Ethiopian Ezra Sutu'el.",
+     "also_called": [
+      "2 Esdras 1–2 (English Bibles: KJV, RSV, NRSV)",
+      "4 Esdras 1–2 (the Latin Vulgate's appendix)",
+      "3 Esdras 1–2 (Slavonic and Russian Bibles)",
+      "5 Ezra (scholars)"
+     ],
+     "not_to_confuse": "Not to be confused with 4 Ezra (Ezra Sutu'el), which follows it in 2 Esdras, or with 1 Esdras."
     },
     {
      "slug": "6-ezra",
-     "name": "6 Ezra (2 Esdras 15 and 16)",
+     "name": "6 Ezra (2 Esdras 15–16)",
      "traditions": [
       "orthodox"
      ],
      "language": "Latin",
      "status": "available",
-     "note": "A Christian ending added to 4 Ezra in the Latin Bible; Slavonic Bibles print it in 3 Esdras. Not in the Ethiopian Ezra Sutu'el."
+     "note": "A Christian ending added to 4 Ezra in the Latin Bible; Slavonic Bibles print it in 3 Esdras. Not in the Ethiopian Ezra Sutu'el.",
+     "also_called": [
+      "2 Esdras 15–16 (English Bibles: KJV, RSV, NRSV)",
+      "4 Esdras 15–16 (the Latin Vulgate's appendix)",
+      "3 Esdras 15–16 (Slavonic and Russian Bibles)",
+      "6 Ezra (scholars)"
+     ],
+     "not_to_confuse": "Not to be confused with 4 Ezra (Ezra Sutu'el), which comes before it in 2 Esdras, or with 1 Esdras."
     },
     {
      "slug": "3-maccabees",
@@ -298,13 +320,22 @@
     },
     {
      "slug": "4-ezra",
-     "name": "Ezra Sutu'el (4 Ezra)",
+     "name": "Ezra Sutu'el (4 Ezra, 2 Esdras 3–14)",
      "traditions": [
       "ethiopian"
      ],
      "language": "Latin and other languages; Hebrew original lost",
      "status": "available",
-     "note": ""
+     "note": "",
+     "also_called": [
+      "Ezra Sutu'el (Ge'ez, the Ethiopian Bible)",
+      "4 Ezra (scholars)",
+      "2 Esdras 3–14 (English Bibles: KJV, RSV, NRSV)",
+      "4 Esdras 3–14 (the Latin Vulgate's appendix)",
+      "3 Esdras 3–14 (Slavonic and Russian Bibles)",
+      "The Apocalypse of Ezra"
+     ],
+     "not_to_confuse": "Not to be confused with 1 Esdras (the Greek Esdras, Ezra Kali), or with Ezra and Nehemiah, which the Vulgate calls 1 and 2 Esdras. The site numbers its chapters 1 to 12, as the Ethiopian Bible does; each chapter page also gives its 2 Esdras number."
     },
     {
      "slug": "4-baruch",

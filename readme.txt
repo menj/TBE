@@ -124,6 +124,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 = 0.10.36 =
 * Ezra Sutu'el (4 Ezra) now has the passage the King James Version lacks, 2 Esdras 7:36-105, from the English Revised Version (1895), and the verses after it carry the modern numbers 7:106-140.
 * 5 Ezra and 6 Ezra, the opening and closing chapters of 2 Esdras (1-2 and 15-16), can be read in the King James Version.
+* Each book of Esdras says which part of 2 Esdras it is, and lists the other names it goes by in other Bibles.
 
 = 0.10.35 =
 * The hourly clean-up is taken off the schedule on a site that keeps its development files, and its description now says it runs when WordPress's scheduler next runs after the hour (a visit, or the server's cron).

@@ -686,6 +686,11 @@ function tbe_ld_graph(): array {
 			),
 			'translationOfWork' => array( '@type' => 'Book', 'name' => (string) $book['name'], 'inLanguage' => tbe_ld_language_code( (string) ( $book['language'] ?? '' ) ) ),
 		);
+		$also = (array) ( TBE_Further::canon( $slug )['also_called'] ?? array() );
+		if ( $also ) {
+			// "2 Esdras 3–14 (English Bibles: KJV, RSV, NRSV)" is named "2 Esdras 3–14".
+			$work['alternateName'] = array_values( array_unique( array_map( static fn( $n ) => trim( preg_replace( '/\s*\(.*\)$/', '', (string) $n ) ), $also ) ) );
+		}
 		if ( 'further-chapter' === $request['view'] ) {
 			$chapter = (int) $request['chapter'];
 			$trail[] = array( TBE_Further::label( $slug, $chapter ), TBE_Bible::url( $slug, $chapter ) );

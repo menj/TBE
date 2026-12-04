@@ -149,6 +149,27 @@ function tbe_further_eyebrow( array $book ): string {
 	return '';
 }
 
+/**
+ * The other names a further book goes by ("also_called" in data/canons.json), and the books it is not to be
+ * confused with ("not_to_confuse"). The books of Esdras have different names and numbers in each Bible.
+ */
+function tbe_further_names( array $canon ): string {
+	$names = array_filter( array_map( 'strval', (array) ( $canon['also_called'] ?? array() ) ) );
+	$out   = '';
+	if ( $names ) {
+		$out .= '<div class="tbe-further__names"><h2 class="tbe-further__names-title">' . esc_html__( 'Also called', 'tbe-child' ) . '</h2><ul>';
+		foreach ( $names as $name ) {
+			$out .= '<li>' . esc_html( $name ) . '</li>';
+		}
+		$out .= '</ul>';
+		if ( ! empty( $canon['not_to_confuse'] ) ) {
+			$out .= '<p>' . esc_html( (string) $canon['not_to_confuse'] ) . '</p>';
+		}
+		$out .= '</div>';
+	}
+	return $out;
+}
+
 function tbe_view_further_book( array $book ): string {
 	$canon = TBE_Further::canon( (string) $book['slug'] );
 	$out   = '<div class="tbe-reader tbe-book tbe-further">';
@@ -161,6 +182,7 @@ function tbe_view_further_book( array $book ): string {
 	if ( ! empty( $canon['note'] ) ) {
 		$out .= '<p class="tbe-title-sub">' . esc_html( (string) $canon['note'] ) . '</p>';
 	}
+	$out .= tbe_further_names( $canon );
 	$chips = tbe_canon_chips( (array) ( $canon['traditions'] ?? array() ) );
 	if ( '' !== $chips ) {
 		$out .= '<div class="tbe-canon-line"><span class="tbe-canon-line__label">' . esc_html__( 'Counted as scripture by', 'tbe-child' ) . '</span>' . $chips . '</div>';

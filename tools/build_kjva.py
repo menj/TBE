@@ -39,9 +39,9 @@ BOOKS = {
     "daniel-additions": ("Additions to Daniel", [("S3Y", "The Song of the Three Holy Children", 1, 99), ("SUS", "Susanna", 1, 99), ("BEL", "Bel and the Dragon", 1, 99)]),
     "1-esdras": ("1 Esdras", [("1ES", None, 1, 99)]),
     "prayer-of-manasseh": ("Prayer of Manasseh", [("MAN", None, 1, 99)]),
-    "4-ezra": ("Ezra Sutu'el (4 Ezra)", [("2ES", "2 Esdras", 3, 14)]),
-    "5-ezra": ("5 Ezra", [("2ES", "2 Esdras", 1, 2)]),
-    "6-ezra": ("6 Ezra", [("2ES", "2 Esdras", 15, 16)]),
+    "4-ezra": ("Ezra Sutu'el (4 Ezra, 2 Esdras 3–14)", [("2ES", "2 Esdras", 3, 14)]),
+    "5-ezra": ("5 Ezra (2 Esdras 1–2)", [("2ES", "2 Esdras", 1, 2)]),
+    "6-ezra": ("6 Ezra (2 Esdras 15–16)", [("2ES", "2 Esdras", 15, 16)]),
 }
 
 
