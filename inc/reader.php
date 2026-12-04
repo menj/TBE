@@ -51,6 +51,12 @@ function tbe_render_reader(): string {
 			return tbe_view_further_book( $request['book'] );
 		case 'further-chapter':
 			return tbe_view_further_chapter( $request['book'], $request['chapter'] );
+		case 'lxx':
+			return tbe_view_lxx_index();
+		case 'lxx-book':
+			return tbe_view_lxx_book( $request['book'] );
+		case 'lxx-chapter':
+			return tbe_view_lxx_chapter( $request['book'], $request['chapter'] );
 		default:
 			return tbe_view_missing();
 	}
@@ -95,13 +101,15 @@ function tbe_view_credits(): string {
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Scripture', 'tbe-child' ) . '</h2><p>' . esc_html( (string) tbe_setting( 'copyright' ) ) . '</p>';
 
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</h2><p>' . wp_kses_post( sprintf( /* translators: 1: link to the Septuagint on this site, 2: link to the Greek text, 3: link to the English translation */ __( 'The %1$s is the Greek text printed by Sir Lancelot Brenton and his English translation, The Septuagint Version of the Old Testament (1844), both in the public domain, from eBible.org (%2$s and %3$s).', 'tbe-child' ), '<a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a>', '<a href="https://ebible.org/details.php?id=grcbrent" rel="noopener">' . esc_html__( 'Greek', 'tbe-child' ) . '</a>', '<a href="https://ebible.org/details.php?id=eng-Brenton" rel="noopener">' . esc_html__( 'English', 'tbe-child' ) . '</a>' ) ) . '</p>';
+
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Canons', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The lists of which churches count which books as scripture were checked against the comparison tables in the %s (CC BY-SA 4.0) and the sources it cites. The lists differ between authorities, which each section says.', 'tbe-child' ), '<a href="https://en.wikipedia.org/wiki/Biblical_canon" rel="noopener">Wikipedia article “Biblical canon”</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Ethiopian Orthodox books', 'tbe-child' ) . '</h2><p>'
 		. esc_html__( 'The names and the 81-book list of the Ethiopian Orthodox canon, and the short notes on its books, follow the Ethiopian Orthodox Tewahedo Church website, used with the church’s permission.', 'tbe-child' ) . '</p><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to Wikisource, 2: link to the licence */ __( 'The text of 1, 2 and 3 Meqabyan is the English translation from Ge’ez made by contributors to %1$s, shared under %2$s. It is a working translation, not one authorised by the church. The text is given as Wikisource has it, divided into chapters and verses.', 'tbe-child' ), '<a href="https://en.wikisource.org/wiki/Translation:1_Meqabyan" rel="noopener">Wikisource</a>', '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>' ) ) . '</p><p>'
-		. wp_kses_post( sprintf( /* translators: 1: link to Charles's Jubilees, 2: link to Lightfoot's Apostolic Fathers, 3: link to the Ante-Nicene Fathers */ __( 'The deuterocanonical books, 1 Esdras, the Prayer of Manasseh and Ezra Sutu’el (2 Esdras 3 to 14) are the King James Version with the Apocrypha (1769), in the public domain, from eBible.org. 1 Enoch is Richard Laurence’s translation, The Book of Enoch the Prophet (1883), read from the scan on the Internet Archive. Jubilees is R. H. Charles’s translation from Ge’ez, %1$s (1902), read from the scan on the Internet Archive without his notes. The Shepherd of Hermas is J. B. Lightfoot’s translation, in %2$s (1891), and the Greek Apocalypse of Peter is Andrew Rutherfurd’s, in %3$s (1896). All three are in the public domain. 1 and 2 Clement, the Didache and Barnabas are J. B. Lightfoot’s translations in the same book, as transcribed on earlychristianwritings.com; 3 Corinthians is M. R. James’s, in The Apocryphal New Testament (1924); 3 and 4 Maccabees and Psalm 151 are Sir Lancelot Brenton’s, in his English Septuagint (1844), from eBible.org. The Ethiopic Apocalypse of Peter is J. K. Elliott’s translation, as printed in Bart D. Ehrman, <cite>Lost Scriptures</cite> (Oxford University Press, 2003), used with permission.', 'tbe-child' ), '<a href="https://archive.org/details/bookofjubileesor00char" rel="noopener"><cite>The Book of Jubilees or the Little Genesis</cite></a>', '<a href="https://archive.org/details/apostolicfathers00ligh" rel="noopener"><cite>The Apostolic Fathers</cite></a>', '<a href="https://www.ccel.org/ccel/schaff/anf09.vii.ii.html" rel="noopener"><cite>The Ante-Nicene Fathers</cite>, Additional Volume</a>' ) ) . '</p>';
+		. wp_kses_post( sprintf( /* translators: 1: link to Charles's Jubilees, 2: link to Lightfoot's Apostolic Fathers, 3: link to the Ante-Nicene Fathers */ __( 'The deuterocanonical books, 1 Esdras, the Prayer of Manasseh, Ezra Sutu’el (2 Esdras 3 to 14) and 5 and 6 Ezra (2 Esdras 1 and 2, 15 and 16) are the King James Version with the Apocrypha (1769), in the public domain, from eBible.org; Ezra Sutu’el’s 2 Esdras 7:36–105, which the King James Version lacks, is the English Revised Version Apocrypha (1895), also in the public domain, from eBible.org. 1 Enoch is Richard Laurence’s translation, The Book of Enoch the Prophet (1883), read from the scan on the Internet Archive. Jubilees is R. H. Charles’s translation from Ge’ez, %1$s (1902), read from the scan on the Internet Archive without his notes. The Shepherd of Hermas is J. B. Lightfoot’s translation, in %2$s (1891), and the Greek Apocalypse of Peter is Andrew Rutherfurd’s, in %3$s (1896). All three are in the public domain. 1 and 2 Clement, the Didache and Barnabas are J. B. Lightfoot’s translations in the same book, as transcribed on earlychristianwritings.com; 3 Corinthians is M. R. James’s, in The Apocryphal New Testament (1924); 3 and 4 Maccabees and Psalm 151 are Sir Lancelot Brenton’s, in his English Septuagint (1844), from eBible.org. The Ethiopic Apocalypse of Peter is J. K. Elliott’s translation, as printed in Bart D. Ehrman, <cite>Lost Scriptures</cite> (Oxford University Press, 2003), used with permission.', 'tbe-child' ), '<a href="https://archive.org/details/bookofjubileesor00char" rel="noopener"><cite>The Book of Jubilees or the Little Genesis</cite></a>', '<a href="https://archive.org/details/apostolicfathers00ligh" rel="noopener"><cite>The Apostolic Fathers</cite></a>', '<a href="https://www.ccel.org/ccel/schaff/anf09.vii.ii.html" rel="noopener"><cite>The Ante-Nicene Fathers</cite>, Additional Volume</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Dead Sea Scrolls', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The readings of the scrolls are compared using the %s: Jarod Jacobs, Martijn Naaijer and Dirk Roorda, built on the data files of Martin Abegg, licensed CC BY-NC 4.0 (version 2.0, doi:10.5281/zenodo.23731063). The Great Isaiah Scroll (1QIsa-a) is compared with the whole of Isaiah. The scroll photographs belong to the Israel Antiquities Authority and are not reproduced here.', 'tbe-child' ), '<a href="https://github.com/ETCBC/dss" rel="noopener">CACCHT / ETCBC Dead Sea Scrolls dataset</a>' ) ) . '</p>';
@@ -190,7 +198,7 @@ function tbe_view_interlinear_index(): string {
 function tbe_view_books(): string {
 	$out  = '<div class="tbe-reader tbe-books">';
 	$out .= '<h1 class="tbe-title">' . esc_html__( 'The Books of the Bible', 'tbe-child' ) . '</h1>';
-	$out .= '<p class="tbe-center"><a href="' . esc_url( home_url( '/bible/interlinear/' ) ) . '">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Manuscripts::url() ) . '">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( tbe_which_bible_url() ) . '">' . esc_html__( 'Which Bible?', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Lexicon::url() ) . '">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( home_url( '/bible/index/' ) ) . '">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</a></p>';
+	$out .= '<p class="tbe-center"><a href="' . esc_url( home_url( '/bible/interlinear/' ) ) . '">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Manuscripts::url() ) . '">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( tbe_which_bible_url() ) . '">' . esc_html__( 'Which Bible?', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Lexicon::url() ) . '">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( home_url( '/bible/index/' ) ) . '">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</a></p>';
 
 	$out .= tbe_canon_filter();
 
@@ -296,6 +304,7 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	}
 	$out .= tbe_manuscripts_chapter_note( $slug, $chapter );
 	$out .= tbe_polyglot_note( $slug, $chapter );
+	$out .= tbe_lxx_chapter_link( $slug, $chapter );
 	$out .= tbe_render_notes_contents( $starts, $slug, $chapter );
 	$out .= tbe_render_related_essays( $entries );
 

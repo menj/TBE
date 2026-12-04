@@ -126,22 +126,24 @@
 			} );
 		} );
 
-		// Parallel view: Christian (ESV), Jewish (JPS 1917) or both; the choice is remembered.
+		// Parallel view: Christian (ESV), Jewish (JPS 1917) or both; in the Septuagint, Greek, English or both.
+		// The choice is remembered, under the key the text names (data-tbe-view-store) or the ESV/JPS one.
 		var viewButtons = document.querySelectorAll( '[data-tbe-view-set]' );
+		var viewText = document.querySelector( '.tbe-text[data-tbe-view]' );
+		var viewKey = viewText && viewText.getAttribute( 'data-tbe-view-store' ) || KEYS.view;
 		function setView( view ) {
-			var text = document.querySelector( '.tbe-text[data-tbe-view]' );
-			if ( ! text ) {
+			if ( ! viewText ) {
 				return;
 			}
-			text.setAttribute( 'data-tbe-view', view );
+			viewText.setAttribute( 'data-tbe-view', view );
 			viewButtons.forEach( function ( b ) {
 				b.setAttribute( 'aria-pressed', b.getAttribute( 'data-tbe-view-set' ) === view ? 'true' : 'false' );
 			} );
-			store( KEYS.view, view );
+			store( viewKey, view );
 		}
 		if ( viewButtons.length ) {
-			var savedView = load( KEYS.view );
-			if ( 'jps' === savedView || 'both' === savedView ) {
+			var savedView = load( viewKey );
+			if ( savedView && document.querySelector( '[data-tbe-view-set="' + savedView + '"]' ) ) {
 				setView( savedView );
 			}
 			viewButtons.forEach( function ( b ) {

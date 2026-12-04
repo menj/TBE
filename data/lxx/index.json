@@ -1,0 +1,807 @@
+{
+ "sections": [
+  {
+   "id": "law",
+   "title": "The Law"
+  },
+  {
+   "id": "history",
+   "title": "The Histories"
+  },
+  {
+   "id": "poetry",
+   "title": "The Poetic Books"
+  },
+  {
+   "id": "prophets",
+   "title": "The Prophets"
+  }
+ ],
+ "books": [
+  {
+   "slug": "genesis",
+   "section": "law",
+   "name": "Genesis",
+   "greek": "Γένεσις",
+   "chapters": 50,
+   "also_called": []
+  },
+  {
+   "slug": "exodus",
+   "section": "law",
+   "name": "Exodus",
+   "greek": "Ἔξοδος",
+   "chapters": 40,
+   "also_called": []
+  },
+  {
+   "slug": "leviticus",
+   "section": "law",
+   "name": "Leviticus",
+   "greek": "Λευϊτικόν",
+   "chapters": 27,
+   "also_called": []
+  },
+  {
+   "slug": "numbers",
+   "section": "law",
+   "name": "Numbers",
+   "greek": "Ἀριθμοί",
+   "chapters": 36,
+   "also_called": []
+  },
+  {
+   "slug": "deuteronomy",
+   "section": "law",
+   "name": "Deuteronomy",
+   "greek": "Δευτερονόμιον",
+   "chapters": 34,
+   "also_called": []
+  },
+  {
+   "slug": "joshua",
+   "section": "history",
+   "name": "Joshua",
+   "greek": "Ἰησοῦς Ναυῆ",
+   "chapters": 24,
+   "also_called": [
+    "Jesus Nave (Brenton's Greek title)"
+   ]
+  },
+  {
+   "slug": "judges",
+   "section": "history",
+   "name": "Judges",
+   "greek": "Κριταί",
+   "chapters": 21,
+   "also_called": []
+  },
+  {
+   "slug": "ruth",
+   "section": "history",
+   "name": "Ruth",
+   "greek": "Ῥούθ",
+   "chapters": 4,
+   "also_called": []
+  },
+  {
+   "slug": "1-kingdoms",
+   "section": "history",
+   "name": "1 Kingdoms (1 Samuel)",
+   "greek": "Βασιλειῶν Αʹ",
+   "chapters": 31,
+   "also_called": [
+    "1 Samuel (Hebrew and English Bibles)",
+    "1 Kings (the Latin Vulgate and the Douay-Rheims)",
+    "1 Reigns"
+   ]
+  },
+  {
+   "slug": "2-kingdoms",
+   "section": "history",
+   "name": "2 Kingdoms (2 Samuel)",
+   "greek": "Βασιλειῶν Βʹ",
+   "chapters": 24,
+   "also_called": [
+    "2 Samuel (Hebrew and English Bibles)",
+    "2 Kings (the Latin Vulgate and the Douay-Rheims)",
+    "2 Reigns"
+   ]
+  },
+  {
+   "slug": "3-kingdoms",
+   "section": "history",
+   "name": "3 Kingdoms (1 Kings)",
+   "greek": "Βασιλειῶν Γʹ",
+   "chapters": 22,
+   "also_called": [
+    "1 Kings (Hebrew and English Bibles)",
+    "3 Kings (the Latin Vulgate and the Douay-Rheims)",
+    "3 Reigns"
+   ]
+  },
+  {
+   "slug": "4-kingdoms",
+   "section": "history",
+   "name": "4 Kingdoms (2 Kings)",
+   "greek": "Βασιλειῶν Δʹ",
+   "chapters": 25,
+   "also_called": [
+    "2 Kings (Hebrew and English Bibles)",
+    "4 Kings (the Latin Vulgate and the Douay-Rheims)",
+    "4 Reigns"
+   ]
+  },
+  {
+   "slug": "1-chronicles",
+   "section": "history",
+   "name": "1 Chronicles",
+   "greek": "Παραλειπομένων Αʹ",
+   "chapters": 29,
+   "also_called": [
+    "1 Paralipomenon (the Greek title, and the Vulgate's)"
+   ]
+  },
+  {
+   "slug": "2-chronicles",
+   "section": "history",
+   "name": "2 Chronicles",
+   "greek": "Παραλειπομένων Βʹ",
+   "chapters": 36,
+   "also_called": [
+    "2 Paralipomenon (the Greek title, and the Vulgate's)"
+   ]
+  },
+  {
+   "slug": "1-esdras",
+   "section": "history",
+   "name": "1 Esdras",
+   "greek": "Ἔσδρας Αʹ",
+   "chapters": 9,
+   "also_called": [
+    "Esdras A (the Septuagint)",
+    "3 Esdras (the Latin Vulgate's appendix)",
+    "2 Esdras (Slavonic Bibles)",
+    "Ezra Kali (the Ethiopian Bible)"
+   ]
+  },
+  {
+   "slug": "2-esdras",
+   "section": "history",
+   "name": "2 Esdras (Ezra and Nehemiah)",
+   "greek": "Ἔσδρας Βʹ",
+   "chapters": 23,
+   "also_called": [
+    "Ezra and Nehemiah (Hebrew and English Bibles): chapters 1 to 10 are Ezra, 11 to 23 Nehemiah",
+    "1 and 2 Esdras (the Latin Vulgate)",
+    "Esdras B (the Septuagint)",
+    "Not the 2 Esdras of English Bibles, which is 4, 5 and 6 Ezra"
+   ]
+  },
+  {
+   "slug": "esther",
+   "section": "history",
+   "name": "Esther (with the Greek additions)",
+   "greek": "Ἐσθήρ",
+   "chapters": 10,
+   "also_called": []
+  },
+  {
+   "slug": "judith",
+   "section": "history",
+   "name": "Judith",
+   "greek": "Ἰουδίθ",
+   "chapters": 16,
+   "also_called": []
+  },
+  {
+   "slug": "tobit",
+   "section": "history",
+   "name": "Tobit",
+   "greek": "Τωβίτ",
+   "chapters": 14,
+   "also_called": [
+    "Tobias (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "1-maccabees",
+   "section": "history",
+   "name": "1 Maccabees",
+   "greek": "Μακκαβαίων Αʹ",
+   "chapters": 16,
+   "also_called": []
+  },
+  {
+   "slug": "2-maccabees",
+   "section": "history",
+   "name": "2 Maccabees",
+   "greek": "Μακκαβαίων Βʹ",
+   "chapters": 15,
+   "also_called": []
+  },
+  {
+   "slug": "3-maccabees",
+   "section": "history",
+   "name": "3 Maccabees",
+   "greek": "Μακκαβαίων Γʹ",
+   "chapters": 7,
+   "also_called": []
+  },
+  {
+   "slug": "4-maccabees",
+   "section": "history",
+   "name": "4 Maccabees",
+   "greek": "Μακκαβαίων Δʹ",
+   "chapters": 18,
+   "also_called": []
+  },
+  {
+   "slug": "psalms",
+   "section": "poetry",
+   "name": "Psalms",
+   "greek": "Ψαλμοί",
+   "chapters": 151,
+   "also_called": [
+    "The Greek numbering, which the Latin Vulgate follows: Psalms 10 to 147 run one behind the Hebrew and English"
+   ]
+  },
+  {
+   "slug": "prayer-of-manasseh",
+   "section": "poetry",
+   "name": "Prayer of Manasseh",
+   "greek": "Προσευχὴ Μανασσῆ",
+   "chapters": 1,
+   "also_called": [
+    "One of the Odes printed after the Psalms in Greek Bibles"
+   ]
+  },
+  {
+   "slug": "proverbs",
+   "section": "poetry",
+   "name": "Proverbs",
+   "greek": "Παροιμίαι",
+   "chapters": 31,
+   "also_called": []
+  },
+  {
+   "slug": "ecclesiastes",
+   "section": "poetry",
+   "name": "Ecclesiastes",
+   "greek": "Ἐκκλησιαστής",
+   "chapters": 12,
+   "also_called": [
+    "Qoheleth (the Hebrew title)"
+   ]
+  },
+  {
+   "slug": "song-of-songs",
+   "section": "poetry",
+   "name": "Song of Songs",
+   "greek": "Ἆισμα ᾈσμάτων",
+   "chapters": 8,
+   "also_called": [
+    "Song of Solomon (the King James Version)",
+    "Canticle of Canticles (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "job",
+   "section": "poetry",
+   "name": "Job",
+   "greek": "Ἰώβ",
+   "chapters": 42,
+   "also_called": []
+  },
+  {
+   "slug": "wisdom",
+   "section": "poetry",
+   "name": "Wisdom of Solomon",
+   "greek": "Σοφία Σαλωμῶνος",
+   "chapters": 19,
+   "also_called": []
+  },
+  {
+   "slug": "sirach",
+   "section": "poetry",
+   "name": "Sirach",
+   "greek": "Σοφία Σειράχ",
+   "chapters": 51,
+   "also_called": [
+    "Ecclesiasticus (the Latin Vulgate)",
+    "Ben Sira"
+   ]
+  },
+  {
+   "slug": "hosea",
+   "section": "prophets",
+   "name": "Hosea",
+   "greek": "Ὡσηέ",
+   "chapters": 14,
+   "also_called": [
+    "Osee (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "amos",
+   "section": "prophets",
+   "name": "Amos",
+   "greek": "Ἀμώς",
+   "chapters": 9,
+   "also_called": []
+  },
+  {
+   "slug": "micah",
+   "section": "prophets",
+   "name": "Micah",
+   "greek": "Μιχαίας",
+   "chapters": 7,
+   "also_called": [
+    "Michaeas (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "joel",
+   "section": "prophets",
+   "name": "Joel",
+   "greek": "Ἰωήλ",
+   "chapters": 4,
+   "also_called": []
+  },
+  {
+   "slug": "obadiah",
+   "section": "prophets",
+   "name": "Obadiah",
+   "greek": "Ἀβδιού",
+   "chapters": 1,
+   "also_called": [
+    "Abdias (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "jonah",
+   "section": "prophets",
+   "name": "Jonah",
+   "greek": "Ἰωνᾶς",
+   "chapters": 4,
+   "also_called": [
+    "Jonas (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "nahum",
+   "section": "prophets",
+   "name": "Nahum",
+   "greek": "Ναούμ",
+   "chapters": 3,
+   "also_called": []
+  },
+  {
+   "slug": "habakkuk",
+   "section": "prophets",
+   "name": "Habakkuk",
+   "greek": "Ἀμβακούμ",
+   "chapters": 3,
+   "also_called": [
+    "Habacuc (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "zephaniah",
+   "section": "prophets",
+   "name": "Zephaniah",
+   "greek": "Σοφονίας",
+   "chapters": 3,
+   "also_called": [
+    "Sophonias (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "haggai",
+   "section": "prophets",
+   "name": "Haggai",
+   "greek": "Ἀγγαῖος",
+   "chapters": 2,
+   "also_called": [
+    "Aggeus (the Douay-Rheims)"
+   ]
+  },
+  {
+   "slug": "zechariah",
+   "section": "prophets",
+   "name": "Zechariah",
+   "greek": "Ζαχαρίας",
+   "chapters": 14,
+   "also_called": []
+  },
+  {
+   "slug": "malachi",
+   "section": "prophets",
+   "name": "Malachi",
+   "greek": "Μαλαχίας",
+   "chapters": 3,
+   "also_called": []
+  },
+  {
+   "slug": "isaiah",
+   "section": "prophets",
+   "name": "Isaiah",
+   "greek": "Ἠσαΐας",
+   "chapters": 66,
+   "also_called": [
+    "Esaias (Brenton and the King James New Testament)"
+   ]
+  },
+  {
+   "slug": "jeremiah",
+   "section": "prophets",
+   "name": "Jeremiah",
+   "greek": "Ἱερεμίας",
+   "chapters": 52,
+   "also_called": [
+    "The Greek order of chapters: the oracles on the nations (Hebrew 46 to 51) are chapters 26 to 31, and Hebrew 26 to 45 are 33 to 51"
+   ]
+  },
+  {
+   "slug": "baruch",
+   "section": "prophets",
+   "name": "Baruch",
+   "greek": "Βαρούχ",
+   "chapters": 5,
+   "also_called": []
+  },
+  {
+   "slug": "lamentations",
+   "section": "prophets",
+   "name": "Lamentations",
+   "greek": "Θρῆνοι",
+   "chapters": 5,
+   "also_called": []
+  },
+  {
+   "slug": "letter-of-jeremiah",
+   "section": "prophets",
+   "name": "Letter of Jeremiah",
+   "greek": "Ἐπιστολὴ Ἰερεμίου",
+   "chapters": 1,
+   "also_called": [
+    "Baruch 6 (the Latin Vulgate and the King James Version)"
+   ]
+  },
+  {
+   "slug": "ezekiel",
+   "section": "prophets",
+   "name": "Ezekiel",
+   "greek": "Ἰεζεκιήλ",
+   "chapters": 48,
+   "also_called": []
+  },
+  {
+   "slug": "susanna",
+   "section": "prophets",
+   "name": "Susanna",
+   "greek": "Σουσάννα",
+   "chapters": 1,
+   "also_called": [
+    "Daniel 13 (the Latin Vulgate)"
+   ]
+  },
+  {
+   "slug": "daniel",
+   "section": "prophets",
+   "name": "Daniel (with the Song of the Three)",
+   "greek": "Δανιήλ",
+   "chapters": 12,
+   "also_called": []
+  },
+  {
+   "slug": "bel-and-the-dragon",
+   "section": "prophets",
+   "name": "Bel and the Dragon",
+   "greek": "Βὴλ καὶ Δράκων",
+   "chapters": 1,
+   "also_called": [
+    "Daniel 14 (the Latin Vulgate)"
+   ]
+  }
+ ],
+ "esv": {
+  "psalms": [
+   "psalms",
+   {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 9,
+    "11": 10,
+    "12": 11,
+    "13": 12,
+    "14": 13,
+    "15": 14,
+    "16": 15,
+    "17": 16,
+    "18": 17,
+    "19": 18,
+    "20": 19,
+    "21": 20,
+    "22": 21,
+    "23": 22,
+    "24": 23,
+    "25": 24,
+    "26": 25,
+    "27": 26,
+    "28": 27,
+    "29": 28,
+    "30": 29,
+    "31": 30,
+    "32": 31,
+    "33": 32,
+    "34": 33,
+    "35": 34,
+    "36": 35,
+    "37": 36,
+    "38": 37,
+    "39": 38,
+    "40": 39,
+    "41": 40,
+    "42": 41,
+    "43": 42,
+    "44": 43,
+    "45": 44,
+    "46": 45,
+    "47": 46,
+    "48": 47,
+    "49": 48,
+    "50": 49,
+    "51": 50,
+    "52": 51,
+    "53": 52,
+    "54": 53,
+    "55": 54,
+    "56": 55,
+    "57": 56,
+    "58": 57,
+    "59": 58,
+    "60": 59,
+    "61": 60,
+    "62": 61,
+    "63": 62,
+    "64": 63,
+    "65": 64,
+    "66": 65,
+    "67": 66,
+    "68": 67,
+    "69": 68,
+    "70": 69,
+    "71": 70,
+    "72": 71,
+    "73": 72,
+    "74": 73,
+    "75": 74,
+    "76": 75,
+    "77": 76,
+    "78": 77,
+    "79": 78,
+    "80": 79,
+    "81": 80,
+    "82": 81,
+    "83": 82,
+    "84": 83,
+    "85": 84,
+    "86": 85,
+    "87": 86,
+    "88": 87,
+    "89": 88,
+    "90": 89,
+    "91": 90,
+    "92": 91,
+    "93": 92,
+    "94": 93,
+    "95": 94,
+    "96": 95,
+    "97": 96,
+    "98": 97,
+    "99": 98,
+    "100": 99,
+    "101": 100,
+    "102": 101,
+    "103": 102,
+    "104": 103,
+    "105": 104,
+    "106": 105,
+    "107": 106,
+    "108": 107,
+    "109": 108,
+    "110": 109,
+    "111": 110,
+    "112": 111,
+    "113": 112,
+    "114": 113,
+    "115": 113,
+    "116": 114,
+    "117": 116,
+    "118": 117,
+    "119": 118,
+    "120": 119,
+    "121": 120,
+    "122": 121,
+    "123": 122,
+    "124": 123,
+    "125": 124,
+    "126": 125,
+    "127": 126,
+    "128": 127,
+    "129": 128,
+    "130": 129,
+    "131": 130,
+    "132": 131,
+    "133": 132,
+    "134": 133,
+    "135": 134,
+    "136": 135,
+    "137": 136,
+    "138": 137,
+    "139": 138,
+    "140": 139,
+    "141": 140,
+    "142": 141,
+    "143": 142,
+    "144": 143,
+    "145": 144,
+    "146": 145,
+    "147": 146,
+    "148": 148,
+    "149": 149,
+    "150": 150
+   }
+  ],
+  "jeremiah": [
+   "jeremiah",
+   {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "14": 14,
+    "15": 15,
+    "16": 16,
+    "17": 17,
+    "18": 18,
+    "19": 19,
+    "20": 20,
+    "21": 21,
+    "22": 22,
+    "23": 23,
+    "24": 24,
+    "25": 25,
+    "26": 33,
+    "27": 34,
+    "28": 35,
+    "29": 36,
+    "30": 37,
+    "31": 38,
+    "32": 39,
+    "33": 40,
+    "34": 41,
+    "35": 42,
+    "36": 43,
+    "37": 44,
+    "38": 45,
+    "39": 46,
+    "40": 47,
+    "41": 48,
+    "42": 49,
+    "43": 50,
+    "44": 51,
+    "45": 51,
+    "46": 26,
+    "47": 29,
+    "48": 31,
+    "49": 30,
+    "50": 27,
+    "51": 28,
+    "52": 52
+   }
+  ],
+  "joel": [
+   "joel",
+   {
+    "1": 1,
+    "2": 2,
+    "3": 4
+   }
+  ],
+  "malachi": [
+   "malachi",
+   {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 3
+   }
+  ],
+  "ezra": [
+   "2-esdras",
+   {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10
+   }
+  ],
+  "nehemiah": [
+   "2-esdras",
+   {
+    "1": 11,
+    "2": 12,
+    "3": 13,
+    "4": 14,
+    "5": 15,
+    "6": 16,
+    "7": 17,
+    "8": 18,
+    "9": 19,
+    "10": 20,
+    "11": 21,
+    "12": 22,
+    "13": 23
+   }
+  ]
+ },
+ "esv_same": {
+  "genesis": "genesis",
+  "exodus": "exodus",
+  "leviticus": "leviticus",
+  "numbers": "numbers",
+  "deuteronomy": "deuteronomy",
+  "joshua": "joshua",
+  "judges": "judges",
+  "ruth": "ruth",
+  "1-samuel": "1-kingdoms",
+  "2-samuel": "2-kingdoms",
+  "1-kings": "3-kingdoms",
+  "2-kings": "4-kingdoms",
+  "1-chronicles": "1-chronicles",
+  "2-chronicles": "2-chronicles",
+  "esther": "esther",
+  "proverbs": "proverbs",
+  "ecclesiastes": "ecclesiastes",
+  "song-of-solomon": "song-of-songs",
+  "job": "job",
+  "hosea": "hosea",
+  "amos": "amos",
+  "micah": "micah",
+  "obadiah": "obadiah",
+  "jonah": "jonah",
+  "nahum": "nahum",
+  "habakkuk": "habakkuk",
+  "zephaniah": "zephaniah",
+  "haggai": "haggai",
+  "zechariah": "zechariah",
+  "isaiah": "isaiah",
+  "lamentations": "lamentations",
+  "ezekiel": "ezekiel",
+  "daniel": "daniel"
+ }
+}

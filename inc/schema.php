@@ -686,6 +686,11 @@ function tbe_ld_graph(): array {
 			),
 			'translationOfWork' => array( '@type' => 'Book', 'name' => (string) $book['name'], 'inLanguage' => tbe_ld_language_code( (string) ( $book['language'] ?? '' ) ) ),
 		);
+		$also = (array) ( TBE_Further::canon( $slug )['also_called'] ?? array() );
+		if ( $also ) {
+			// "2 Esdras 3–14 (English Bibles: KJV, RSV, NRSV)" is named "2 Esdras 3–14".
+			$work['alternateName'] = array_values( array_unique( array_map( static fn( $n ) => trim( preg_replace( '/\s*\(.*\)$/', '', (string) $n ) ), $also ) ) );
+		}
 		if ( 'further-chapter' === $request['view'] ) {
 			$chapter = (int) $request['chapter'];
 			$trail[] = array( TBE_Further::label( $slug, $chapter ), TBE_Bible::url( $slug, $chapter ) );
@@ -704,6 +709,41 @@ function tbe_ld_graph(): array {
 			$page['mainEntity'] = tbe_ld_ref( $work['@id'] );
 		}
 		$page['license'] = $work['license'];
+
+	} elseif ( $request && in_array( $request['view'], array( 'lxx', 'lxx-book', 'lxx-chapter' ), true ) ) {
+		// The Septuagint: Brenton's Greek and his English translation, both public domain (inc/septuagint.php).
+		$trail[]  = array( __( 'Books', 'tbe-child' ), home_url( '/bible/' ) );
+		$trail[]  = array( __( 'Septuagint', 'tbe-child' ), TBE_Septuagint::url() );
+		$brenton  = array( '@type' => 'Person', 'name' => 'Lancelot Charles Lee Brenton' );
+		if ( 'lxx' === $request['view'] ) {
+			$page['@type']      = 'CollectionPage';
+			$page['mainEntity'] = tbe_ld_ref( TBE_Septuagint::url() . '#book' );
+			$extra[]            = array( '@type' => 'Book', '@id' => TBE_Septuagint::url() . '#book', 'name' => 'The Septuagint', 'alternateName' => array( 'LXX', 'Ἡ μετάφρασις τῶν Ἑβδομήκοντα' ), 'url' => TBE_Septuagint::url(), 'inLanguage' => array( 'grc', 'en' ), 'translator' => $brenton, 'isBasedOn' => 'https://ebible.org/details.php?id=grcbrent' );
+		} else {
+			$book    = $request['book'];
+			$slug    = (string) $book['slug'];
+			$trail[] = array( (string) $book['name'], TBE_Septuagint::url( $slug ) );
+			$work    = array(
+				'@type'         => 'Book',
+				'@id'           => TBE_Septuagint::url( $slug ) . '#book',
+				'name'          => (string) $book['name'],
+				'alternateName' => array_values( array_filter( array_merge( array( (string) $book['greek'] ), array_map( static fn( $n ) => trim( (string) preg_replace( '/\s*\(.*\)$/', '', (string) $n ) ), array_filter( (array) ( $book['also_called'] ?? array() ), static fn( $n ) => ! str_contains( (string) $n, ':' ) && ! str_starts_with( (string) $n, 'Not ' ) && ! str_starts_with( (string) $n, 'The ' ) && ! str_starts_with( (string) $n, 'One ' ) ) ) ) ) ),
+				'url'           => TBE_Septuagint::url( $slug ),
+				'inLanguage'    => array( 'grc', 'en' ),
+				'translator'    => $brenton,
+				'isPartOf'      => tbe_ld_ref( TBE_Septuagint::url() . '#book' ),
+			);
+			if ( 'lxx-chapter' === $request['view'] ) {
+				$chapter            = (int) $request['chapter'];
+				$trail[]            = array( TBE_Septuagint::label( $slug, $chapter ), TBE_Septuagint::url( $slug, $chapter ) );
+				$extra[]            = $work;
+				$extra[]            = array( '@type' => 'Chapter', '@id' => TBE_Septuagint::url( $slug, $chapter ) . '#chapter', 'name' => TBE_Septuagint::label( $slug, $chapter ), 'position' => $chapter, 'isPartOf' => tbe_ld_ref( $work['@id'] ) );
+				$page['mainEntity'] = tbe_ld_ref( TBE_Septuagint::url( $slug, $chapter ) . '#chapter' );
+			} else {
+				$extra[]            = $work;
+				$page['mainEntity'] = tbe_ld_ref( $work['@id'] );
+			}
+		}
 
 	} elseif ( $request && 'manuscripts' === $request['view'] ) {
 		$page['@type'] = 'CollectionPage';

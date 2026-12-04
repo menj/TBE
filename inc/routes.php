@@ -1,7 +1,7 @@
 <?php
 /**
  * Pretty URLs for the reader: /bible/, /bible/john/, /bible/john/3/, and the manuscripts: /manuscripts/,
- * /manuscripts/mark-16-9-20/
+ * /manuscripts/mark-16-9-20/, and the Septuagint: /septuagint/, /septuagint/psalms/, /septuagint/psalms/22/
  *
  * @package tbe-child
  */
@@ -23,6 +23,9 @@ add_action(
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
 		add_rewrite_rule( '^credits/?$', 'index.php?tbe_view=credits-old', 'top' );
+		add_rewrite_rule( '^septuagint/?$', 'index.php?tbe_view=lxx', 'top' );
+		add_rewrite_rule( '^septuagint/([a-z0-9-]+)/?$', 'index.php?tbe_view=lxx-book&tbe_book=$matches[1]', 'top' );
+		add_rewrite_rule( '^septuagint/([a-z0-9-]+)/([0-9]+)/?$', 'index.php?tbe_view=lxx-chapter&tbe_book=$matches[1]&tbe_chapter=$matches[2]', 'top' );
 		add_rewrite_rule( '^bible/index/?$', 'index.php?tbe_view=index', 'top' );
 		add_rewrite_rule( '^bible/interlinear/?$', 'index.php?tbe_view=interlinear-index', 'top' );
 		add_rewrite_rule( '^bible/([a-z0-9-]+)/?$', 'index.php?tbe_view=book&tbe_book=$matches[1]', 'top' );
@@ -63,6 +66,20 @@ function tbe_request(): ?array {
 	if ( 'manuscript' === $view ) {
 		$passage = TBE_Manuscripts::passage( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
 		return $request = $passage ? array( 'view' => 'manuscript', 'passage' => $passage ) : array( 'view' => 'missing' );
+	}
+	if ( 'lxx' === $view ) {
+		return $request = array( 'view' => 'lxx' );
+	}
+	if ( 'lxx-book' === $view || 'lxx-chapter' === $view ) {
+		$lxx = TBE_Septuagint::book( sanitize_key( (string) get_query_var( 'tbe_book' ) ) );
+		if ( ! $lxx ) {
+			return $request = array( 'view' => 'missing' );
+		}
+		if ( 'lxx-book' === $view ) {
+			return $request = array( 'view' => 'lxx-book', 'book' => $lxx );
+		}
+		$chapter = (int) get_query_var( 'tbe_chapter' );
+		return $request = $chapter >= 1 && $chapter <= (int) $lxx['chapters'] ? array( 'view' => 'lxx-chapter', 'book' => $lxx, 'chapter' => $chapter ) : array( 'view' => 'missing' );
 	}
 	if ( 'search' === $view ) {
 		return $request = array(
@@ -256,6 +273,15 @@ add_filter(
 			case 'book':
 			case 'further-book':
 				$parts['title'] = $request['book']['name'];
+				break;
+			case 'lxx':
+				$parts['title'] = __( 'The Septuagint', 'tbe-child' );
+				break;
+			case 'lxx-book':
+				$parts['title'] = TBE_Septuagint::label( (string) $request['book']['slug'] );
+				break;
+			case 'lxx-chapter':
+				$parts['title'] = TBE_Septuagint::label( (string) $request['book']['slug'], (int) $request['chapter'] );
 				break;
 			case 'further-chapter':
 				$parts['title'] = TBE_Further::label( (string) $request['book']['slug'], (int) $request['chapter'] );
