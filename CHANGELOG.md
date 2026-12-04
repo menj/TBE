@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.36
+
+Ezra Sutu'el is complete. Nothing removed, nothing renamed.
+
+### Added
+- 2 Esdras 7:36-105, the passage cut from the main Latin manuscripts and recovered by R. L. Bensly in 1875, which the King James Version lacks. The text is the English Revised Version Apocrypha (1895), public domain, from eBible.org; `tools/build_kjva.py` (`fragment()`) reads it and puts it in chapter 5 (2 Esdras 7), which now has 140 verses.
+
+### Changed
+- The KJV's 2 Esdras 7:36-70 are numbered 7:106-140, as in the Revised Version and modern editions. A link to Ezra Sutu'el 5:36 to 5:70 now reaches a verse of the recovered passage.
+
 ## 0.10.35
 
 Two fixes to 0.10.34's hourly clean-up, from a review after the merge. Nothing removed, nothing renamed.

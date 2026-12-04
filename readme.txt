@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.35
+Stable tag: 0.10.36
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -112,7 +112,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * The Dead Sea Scroll comparison is built from the CACCHT project's data (ETCBC, after Martin Abegg), CC BY-NC 4.0.
 * The Manuscripts pages are built from the transcriptions of the early Greek manuscripts by Alan Bunning and the Center for New Testament Restoration, CC BY-SA 4.0, and share that licence. Their English wording is from the public-domain KJV, World English Bible and Berean Standard Bible. The lexicon's definitions are from STEP Bible's brief lexicons (CC BY 4.0), and its Greek frequency list from Bruce M. Metzger's Lexical Aids for Students of New Testament Greek. The manuscript photographs come from Wikimedia Commons, each credited under the picture. The evidence of later manuscripts comes from the United Bible Societies Greek New Testament and from Reuben J. Swanson's New Testament Greek Manuscripts: Matthew, used by the owner's permission. 1 and 2 Clement, the Didache and Barnabas (J. B. Lightfoot), 3 Corinthians (M. R. James) and 3 and 4 Maccabees and Psalm 151 (Brenton, 1844) are public-domain translations.
 * The text of 1, 2 and 3 Meqabyan is the English translation from Ge'ez made by Wikisource contributors, CC BY-SA 4.0, and shares that licence. 1 Enoch (Richard Laurence, 1883), Jubilees (R. H. Charles, 1902), the Shepherd of Hermas (J. B. Lightfoot, 1891) and the Greek Apocalypse of Peter (Andrew Rutherfurd, 1896) are public-domain translations. The Ethiopic Apocalypse of Peter is J. K. Elliott's translation as printed in Bart D. Ehrman's Lost Scriptures (Oxford University Press, 2003), used by the owner's permission.
-* The deuterocanonical books and Ezra Sutu'el are the King James Version with the Apocrypha (1769), public domain, from eBible.org.
+* The deuterocanonical books and Ezra Sutu'el are the King James Version with the Apocrypha (1769), public domain, from eBible.org. The passage the KJV lacks in Ezra Sutu'el, 2 Esdras 7:36-105, is the English Revised Version Apocrypha (1895), public domain, from eBible.org.
 * The Brown-Driver-Briggs articles are the 1906 Clarendon Press lexicon (public domain), as set out in the Enhanced Brown-Driver-Briggs pages at ericlevy.com.
 * The Samaritan Pentateuch comparison is built from the CACCHT dataset of Stefan Schorch's edition (Christian Canu Højgaard, Martijn Naaijer and Stefan Schorch), CC BY-NC 4.0, and shares that licence.
 * Fonts: SBL BibLit, SBL Hebrew and SBL Greek under the SBL and Tiro Typeworks licence; Angel, freeware by JuliaL; Noto Naskh Arabic, Abyssinica SIL and Montserrat under the SIL Open Font License.
@@ -120,6 +120,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 
 == Changelog ==
+
+= 0.10.36 =
+* Ezra Sutu'el (4 Ezra) now has the passage the King James Version lacks, 2 Esdras 7:36-105, from the English Revised Version (1895), and the verses after it carry the modern numbers 7:106-140.
 
 = 0.10.35 =
 * The hourly clean-up is taken off the schedule on a site that keeps its development files, and its description now says it runs when WordPress's scheduler next runs after the hour (a visit, or the server's cron).
