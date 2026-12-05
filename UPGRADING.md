@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.37
+Nothing to do by hand. After the upload, the admin shows "The theme has update steps to run"; open it, or leave it: the progress page can be closed and the run finishes on the server. Coming from 0.10.35 or earlier, links you wrote to Ezra Sutu'el 5:36-70 are moved to 5:106-140; Appearance, TBE, Updates lists each post changed and can undo it.
+
 ### To 0.10.36
 Nothing to do by hand: the new `/septuagint/` addresses are added when the theme's rewrite rules refresh on the version change (`tbe_rewrite_version`). If a page or post already uses the slug `septuagint`, the reader takes the address; rename the page. Verses 36 to 70 of Ezra Sutu'el chapter 5 (2 Esdras 7) are now 106 to 140; update any link you made by hand to one of them.
 

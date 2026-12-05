@@ -57,6 +57,14 @@
 		sync();
 	}
 
+	// A link that needs a yes first, such as "Undo the changes" on the Updates tab (data-tbe-confirm holds the question).
+	document.addEventListener( 'click', function ( e ) {
+		var link = e.target.closest && e.target.closest( '[data-tbe-confirm]' );
+		if ( link && ! window.confirm( link.getAttribute( 'data-tbe-confirm' ) ) ) {
+			e.preventDefault();
+		}
+	} );
+
 	if ( 'loading' === document.readyState ) {
 		document.addEventListener( 'DOMContentLoaded', init );
 	} else {
