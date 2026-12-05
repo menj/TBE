@@ -65,6 +65,7 @@ The fixed facts and the rules of the TBE theme. When README.md, readme.txt, CHAN
 ## Addresses
 
 - Which Bible?: `/which-bible/` (0.10.28).
+- Update progress: `wp-admin/admin.php?page=tbe-update`, with `admin-ajax.php` actions `tbe_update_run` and `tbe_update_status` (administrators, `tbe_update` nonce), and `admin-post.php` actions `tbe_update_again` and `tbe_update_undo` (0.10.37).
 - Reader: `/bible/`, `/bible/{book}/`, `/bible/{book}/{chapter}/`, `/bible/{book}/{chapter}/interlinear/`, `/bible/interlinear/`, `/bible/index/`, `/bible/search/`, the further books at `/bible/{slug}/` and `/bible/{slug}/{chapter}/` (0.10.26) and `/sources/` (the old `/credits/` answers 301), and `/manuscripts/` with `/manuscripts/{passage}/`, and `/septuagint/` with `/septuagint/{book}/` and `/septuagint/{book}/{chapter}/` (0.10.36), and `/lexicon/` with `/lexicon/{number}/`, `/lexicon/{greek|hebrew}/{letter}/` and `/lexicon/greek/frequency/` (`inc/routes.php`).
 - Commentary: post type `tbe_commentary` at `/commentary/`, its sections at `/section/`. Glossary: post type `tbe_term` at `/glossary/`.
 - Front-end editing: only a signed-in user who may edit a note (or create notes) gets the drawer, which saves through the core REST API (`/wp/v2/tbe_commentary`); new notes are drafts until Publish, and a passage that is not a real reference is refused (0.10.15).
@@ -74,7 +75,7 @@ The fixed facts and the rules of the TBE theme. When README.md, readme.txt, CHAN
 
 ## Names that must not change
 
-- Options: `tbe_settings` (every setting on Appearance, TBE), `tbe_search_base`, `tbe_search_rules_base`, `tbe_unlisted`, `tbe_rewrite_version`, `tbe_dropins`, `tbe_dev_files_version`, `tbe_dev_files_lock`, `tbe_glossary_seeded`, `tbe_sections_seeded`, `tbe_themes_to_tags`, `tbe_unlisted_src`, and the `tbe_pack_sync_*` family.
+- Options: `tbe_settings` (every setting on Appearance, TBE), `tbe_search_base`, `tbe_search_rules_base`, `tbe_unlisted`, `tbe_rewrite_version`, `tbe_dropins`, `tbe_dev_files_version`, `tbe_dev_files_lock`, `tbe_glossary_seeded`, `tbe_update_version`, `tbe_update_lock`, `tbe_update_state`, `tbe_update_progress`, `tbe_update_report`, `tbe_update_journal`, `tbe_update_force`, `tbe_sections_seeded`, `tbe_themes_to_tags`, `tbe_unlisted_src`, and the `tbe_pack_sync_*` family.
 - Post meta: `_tbe_unlisted`, `tbe_takeaways`, `tbe_reviewed`.
 - Post types and taxonomy: `tbe_commentary`, `tbe_term`, the `section` rewrite slug.
 - Constants a site sets in `wp-config.php`: `TBE_ESV_API_TOKEN`, `TBE_KEEP_DOTFILES`, `TBE_ALLOW_XMLRPC`.

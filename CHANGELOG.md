@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.37
+
+An update runner with a live progress page. Nothing removed, nothing renamed.
+
+### Added
+- `inc/updater.php`: after an upgrade, the steps the new version needs run in the background (`tbe_update_run()`). The steps and the version that added each are in `inc/update-steps.php` (`tbe_update_steps()`, `tbe_update_versions()`), so an upgrade runs only the steps of the versions it passes. The version reached is `tbe_update_version`; on the first load of 0.10.37 it is seeded from `tbe_rewrite_version`, the version the site ran before.
+- One run at a time: the lease `tbe_update_lock` (taken over once five minutes stale with `tbe_swap_lock()`, renewed while the run reports progress, released on shutdown even after a fatal error or timeout).
+- Resumable: `tbe_update_state` records the steps done and how often each was started. A restarted run skips finished steps; a step started twice without finishing is recorded as an error and passed over. Each step's exceptions are caught and recorded.
+- Progress (`tbe_update_progress`): step index, total, name and label, the labels of this run's steps, sub-progress inside long loops (saved at most every two seconds), start time and report row count.
+- The progress page (`admin.php?page=tbe-update`, `assets/js/updater.js`, `assets/css/updater.css`): full screen, colours from the site's scheme, dark mode and reduced motion; percentage, "Step X of Y", a bar, one cell per step, elapsed time and time left, and "Finish in the background". It starts the run with one request without a timeout, polls `wp_ajax_tbe_update_status` every 4 seconds (each poll aborted after 20), restarts a run that died (pending, nothing running for three polls; at most three times), and copes with going offline. Both endpoints need `manage_options` and the `tbe_update` nonce.
+- The report (`tbe_update_report`, rows of step, item, result and kind) on a new **Updates** tab of Appearance, TBE, with "Run again" (the repeatable steps; `tbe_update_force`) and "Undo" from the journal `tbe_update_journal`, which keeps the earliest copy of each changed item only.
+- Admin notices: steps waiting, an update finishing in the background, or one that stopped part-way, each linking to the progress page.
+- Three steps: check the data files (0.10.37); renumber hand-made links to Ezra Sutu'el 5:36-70 in posts, pages and notes to 5:106-140 (0.10.36, journalled, not repeatable); clear search caches of earlier versions (0.10.37).
+- Test: `tools/test_updater.php`.
+
 ## 0.10.36
 
 The Septuagint, Ezra Sutu'el complete, and the rest of 2 Esdras. Nothing removed; Ezra Sutu'el's displayed name now says which part of 2 Esdras it is, and its address stays `/bible/4-ezra/`.

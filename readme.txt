@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.36
+Stable tag: 0.10.37
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -121,6 +121,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 
 == Changelog ==
+
+= 0.10.37 =
+* After an upgrade the theme runs its update steps in the background, with a progress page (percentage, steps, time left) that can be left at any time. Appearance, TBE, Updates shows the report, with Run again and Undo.
 
 = 0.10.36 =
 * The Septuagint: the Greek Old Testament with Brenton's English, at /septuagint/, with a Greek, English or both switch. Every Old Testament chapter links to its Greek chapter, renumbered where the Greek differs (the Psalms, Jeremiah).

@@ -1,0 +1,126 @@
+/*
+ * The update progress page (inc/updater.php). Full screen, minimal. Colours come from the site's colour scheme
+ * (--tbe-paper, --tbe-ink, --tbe-accent, --tbe-gold ..., written inline by tbe_scheme_css()); dark mode mixes them
+ * towards black, and reduced motion stops the pulse and the bar's easing.
+ */
+.tbe-update {
+	--u-bg: var(--tbe-paper, #f4eedc);
+	--u-card: var(--tbe-surface, #fbf7ea);
+	--u-ink: var(--tbe-ink, #231d14);
+	--u-muted: var(--tbe-muted, #6b604f);
+	--u-accent: var(--tbe-accent, #6e1f2e);
+	--u-done: var(--tbe-gold, #a67c2e);
+	--u-line: var(--tbe-line, #d9cdb0);
+	--u-track: color-mix(in srgb, var(--u-line) 60%, transparent);
+	--u-font: var(--tbe-ui, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+	margin: 0;
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	padding: 1.5rem;
+	box-sizing: border-box;
+	background: var(--u-bg);
+	color: var(--u-ink);
+	font: 400 1rem/1.5 var(--u-font);
+	-webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+	.tbe-update {
+		--u-bg: color-mix(in srgb, var(--tbe-ink, #231d14) 88%, #000);
+		--u-card: color-mix(in srgb, var(--tbe-ink, #231d14) 75%, #000);
+		--u-ink: var(--tbe-paper, #f4eedc);
+		--u-muted: color-mix(in srgb, var(--tbe-paper, #f4eedc) 65%, transparent);
+		--u-accent: color-mix(in srgb, var(--tbe-accent, #6e1f2e) 45%, #fff);
+		--u-done: var(--tbe-gold, #a67c2e);
+		--u-line: color-mix(in srgb, var(--tbe-paper, #f4eedc) 18%, transparent);
+	}
+}
+
+.tbe-update__card {
+	width: min(34rem, 100%);
+	padding: clamp(1.75rem, 5vw, 3rem);
+	background: var(--u-card);
+	border: 1px solid var(--u-line);
+	border-radius: 1rem;
+	text-align: center;
+}
+
+.tbe-update__product {
+	margin: 0 0 0.25rem;
+	font-size: 0.75rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--u-muted);
+}
+.tbe-update__title { margin: 0; font-size: 1.15rem; font-weight: 600; }
+.tbe-update__percent {
+	margin: 1.25rem 0 0.25rem;
+	font-size: clamp(3.5rem, 14vw, 5.5rem);
+	font-weight: 300;
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+	color: var(--u-accent);
+}
+.tbe-update__unit { font-size: 0.4em; margin-inline-start: 0.1em; color: var(--u-muted); }
+.tbe-update__step { margin: 0 0 1.25rem; min-height: 1.5em; color: var(--u-muted); }
+
+.tbe-update__bar { height: 6px; border-radius: 99px; background: var(--u-track); overflow: hidden; }
+.tbe-update__fill {
+	display: block;
+	height: 100%;
+	width: 0;
+	border-radius: inherit;
+	background: var(--u-accent);
+	transition: width 0.6s ease;
+}
+
+/* One cell per step of this run: done, current (pulsing), waiting. */
+.tbe-update__grid {
+	display: grid;
+	grid-template-columns: repeat(var(--tbe-cells, 1), minmax(0, 1fr));
+	gap: 0.35rem;
+	list-style: none;
+	margin: 1rem 0 0;
+	padding: 0;
+}
+.tbe-update__cell { height: 0.6rem; border-radius: 3px; background: var(--u-track); }
+.tbe-update__cell[data-state="done"] { background: var(--u-done); }
+.tbe-update__cell[data-state="now"] { background: var(--u-accent); animation: tbe-update-pulse 1.4s ease-in-out infinite; }
+@keyframes tbe-update-pulse { 50% { opacity: 0.35; } }
+
+.tbe-update__times {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	margin: 0.9rem 0 0;
+	min-height: 1.5em;
+	font-size: 0.85rem;
+	font-variant-numeric: tabular-nums;
+	color: var(--u-muted);
+}
+.tbe-update__message { margin: 1.25rem 0 0; min-height: 1.5em; }
+.tbe-update__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 1.5rem 0 0; }
+.tbe-update__actions[hidden] { display: none; }
+
+.tbe-update__button {
+	display: inline-block;
+	padding: 0.6rem 1.2rem;
+	border: 1px solid var(--u-accent);
+	border-radius: 99px;
+	background: var(--u-accent);
+	color: var(--u-card);
+	text-decoration: none;
+	font-size: 0.9rem;
+}
+.tbe-update__button--quiet { background: transparent; color: var(--u-accent); }
+.tbe-update__button:hover { filter: brightness(1.1); }
+.tbe-update__button:focus-visible { outline: 2px solid var(--u-accent); outline-offset: 3px; }
+
+.tbe-update.is-done .tbe-update__title { color: var(--u-done); }
+.tbe-update.is-done .tbe-update__fill { background: var(--u-done); }
+
+@media (prefers-reduced-motion: reduce) {
+	.tbe-update__fill { transition: none; }
+	.tbe-update__cell[data-state="now"] { animation: none; outline: 2px solid var(--u-accent); outline-offset: 1px; }
+}

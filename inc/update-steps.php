@@ -1,0 +1,139 @@
+<?php
+/**
+ * The update steps the runner in inc/updater.php works through (0.10.37).
+ *
+ * tbe_update_steps() lists every step in the order they run: name => label, callback and whether "Run again" may
+ * repeat it. tbe_update_versions() says which steps each version added, so an upgrade runs only the steps of the
+ * versions it passes. A callback takes a TBE_Update_Context: it reports rows (item, result), its progress inside
+ * long loops, and, before it changes stored data, the original value of each item for the undo journal.
+ *
+ * @package tbe-child
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/**
+ * Every step, in the order they run.
+ *
+ * @return array<string,array{label:string,run:callable,repeatable:bool}>
+ */
+function tbe_update_steps(): array {
+	return array(
+		'check_data'          => array(
+			'label'      => __( 'Check the scripture data files', 'tbe-child' ),
+			'run'        => 'tbe_update_step_check_data',
+			'repeatable' => true,
+		),
+		'renumber_ezra_links' => array(
+			'label'      => __( 'Renumber links to Ezra Sutu’el 5:36–70', 'tbe-child' ),
+			'run'        => 'tbe_update_step_renumber_ezra_links',
+			// A link written after the upgrade to the restored passage (5:36 to 5:105) is already right.
+			'repeatable' => false,
+		),
+		'clear_old_caches'    => array(
+			'label'      => __( 'Clear search caches from earlier versions', 'tbe-child' ),
+			'run'        => 'tbe_update_step_clear_old_caches',
+			'repeatable' => true,
+		),
+	);
+}
+
+/**
+ * The steps each version added. An upgrade from version A runs the steps of every version after A, up to and
+ * including the theme's own, in the order of tbe_update_steps().
+ *
+ * @return array<string,string[]>
+ */
+function tbe_update_versions(): array {
+	return array(
+		'0.10.36' => array( 'renumber_ezra_links' ),
+		'0.10.37' => array( 'check_data', 'clear_old_caches' ),
+	);
+}
+
+/** Step: every JSON file the reader depends on decodes, and each Septuagint and further book has chapters. */
+function tbe_update_step_check_data( TBE_Update_Context $ctx ): void {
+	$files = array_merge(
+		array( 'books.json', 'canons.json', 'link-map.json', 'lxx/index.json' ),
+		array_map( static fn( $f ) => 'further/' . basename( $f ), (array) glob( TBE_DIR . '/data/further/*.json' ) ),
+		array_map( static fn( $f ) => 'lxx/' . basename( $f ), array_filter( (array) glob( TBE_DIR . '/data/lxx/*.json' ), static fn( $f ) => 'index.json' !== basename( $f ) ) )
+	);
+	$total = count( $files );
+	$bad   = 0;
+	foreach ( $files as $i => $rel ) {
+		$path = TBE_DIR . '/data/' . $rel;
+		$data = is_readable( $path ) ? json_decode( (string) file_get_contents( $path ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
+		$book = str_starts_with( $rel, 'further/' ) || ( str_starts_with( $rel, 'lxx/' ) && 'lxx/index.json' !== $rel );
+		if ( ! is_array( $data ) ) {
+			++$bad;
+			$ctx->row( $rel, is_readable( $path ) ? __( 'Not valid JSON.', 'tbe-child' ) : __( 'Missing.', 'tbe-child' ), 'error' );
+		} elseif ( $book && empty( $data['chapters'] ) ) {
+			++$bad;
+			$ctx->row( $rel, __( 'No chapters.', 'tbe-child' ), 'error' );
+		}
+		$ctx->progress( $i + 1, $total );
+	}
+	/* translators: %d: number of files */
+	$ctx->row( 'data/', $bad ? sprintf( _n( '%d file has a problem; upload the theme again', '%d files have a problem; upload the theme again', $bad, 'tbe-child' ), $bad ) : sprintf( _n( '%d file checked, all readable', '%d files checked, all readable', $total, 'tbe-child' ), $total ) );
+}
+
+/**
+ * Step: since 0.10.36, Ezra Sutu'el 5:36-70 in the King James numbering are 5:106-140, and 5:36-105 is the restored
+ * passage. Links written by hand in posts, pages and notes to /bible/4-ezra/5/#v36 to #v70 move up by 70. Each post
+ * changed is journalled first; a post already in the journal was done by an earlier run and is left alone, so a run
+ * cut short and restarted does not move a link twice.
+ */
+function tbe_update_step_renumber_ezra_links( TBE_Update_Context $ctx ): void {
+	global $wpdb;
+	$ids   = array_map( 'intval', (array) $wpdb->get_col( $wpdb->prepare( "SELECT ID FROM {$wpdb->posts} WHERE post_type IN ('post','page','tbe_commentary') AND post_content LIKE %s", '%' . $wpdb->esc_like( '/bible/4-ezra/5/' ) . '%' ) ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	$total = count( $ids );
+	foreach ( $ids as $i => $id ) {
+		$key = 'post:' . $id . ':post_content';
+		if ( ! $ctx->journalled( $key ) ) {
+			$old = (string) $wpdb->get_var( $wpdb->prepare( "SELECT post_content FROM {$wpdb->posts} WHERE ID = %d", $id ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+			$new = tbe_update_renumber_ezra( $old );
+			if ( $new !== $old ) {
+				$ctx->journal( $key, $old );
+				$wpdb->update( $wpdb->posts, array( 'post_content' => $new ), array( 'ID' => $id ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+				clean_post_cache( $id );
+				/* translators: 1: post ID, 2: post title */
+				$ctx->row( sprintf( __( 'Post %1$d: %2$s', 'tbe-child' ), $id, get_the_title( $id ) ), __( 'links renumbered', 'tbe-child' ), 'change' );
+			}
+		}
+		$ctx->progress( $i + 1, $total );
+	}
+	if ( ! $total ) {
+		$ctx->row( '/bible/4-ezra/5/', __( 'no links to renumber', 'tbe-child' ) );
+	}
+}
+
+/** The text with each link to Ezra Sutu'el 5:36-70 moved to 5:106-140. */
+function tbe_update_renumber_ezra( string $html ): string {
+	return (string) preg_replace_callback(
+		'~(/bible/4-ezra/5/?#v)(\d+)\b~',
+		static fn( $m ) => (int) $m[2] >= 36 && (int) $m[2] <= 70 ? $m[1] . ( (int) $m[2] + 70 ) : $m[0],
+		$html
+	);
+}
+
+/**
+ * Step: the search and Samaritan count caches carry the theme version in their names (inc/search.php,
+ * inc/which-bible.php), so those of earlier versions are never read again. They expire on their own; this
+ * removes them now. Caches only: nothing to journal.
+ */
+function tbe_update_step_clear_old_caches( TBE_Update_Context $ctx ): void {
+	global $wpdb;
+	$names = (array) $wpdb->get_col( $wpdb->prepare( "SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s OR option_name LIKE %s", $wpdb->esc_like( '_transient_tbe_s_' ) . '%', $wpdb->esc_like( '_transient_tbe_sp_counts_' ) . '%' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	$total = count( $names );
+	$gone  = 0;
+	foreach ( $names as $i => $name ) {
+		$transient = substr( (string) $name, strlen( '_transient_' ) );
+		// The current version's Samaritan counts are kept; the search keys hash the version in, so all of them go.
+		if ( 'tbe_sp_counts_' . TBE_VERSION !== $transient && delete_transient( $transient ) ) {
+			++$gone;
+		}
+		$ctx->progress( $i + 1, $total );
+	}
+	/* translators: %d: number of caches removed */
+	$ctx->row( __( 'Search caches', 'tbe-child' ), sprintf( _n( '%d removed', '%d removed', $gone, 'tbe-child' ), $gone ) );
+}

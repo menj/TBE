@@ -136,3 +136,7 @@
 	.tbe-range { max-width: none; }
 }
 @media (prefers-reduced-motion: reduce) { .tbe-toggle__track, .tbe-toggle__track::after { transition: none; } }
+
+/* Updates tab (inc/updater.php): the last run's report. */
+.tbe-update-error td { color: #b32d2e; }
+.tbe-update-actions { margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }

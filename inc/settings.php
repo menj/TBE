@@ -211,6 +211,7 @@ function tbe_settings_tabs(): array {
 		'login'      => __( 'Login screen', 'tbe-child' ),
 		'starter'    => __( 'Starter commentary', 'tbe-child' ),
 		'errors'     => __( 'Error pages', 'tbe-child' ),
+		'updates'    => __( 'Updates', 'tbe-child' ),
 	);
 }
 
@@ -346,6 +347,8 @@ function tbe_render_settings_page(): void {
 			<div class="tbe-panel tbe-card"><?php tbe_render_starter_tab(); ?></div>
 		<?php elseif ( 'errors' === $tab ) : ?>
 			<div class="tbe-panel tbe-card"><?php tbe_render_errors_tab(); ?></div>
+		<?php elseif ( 'updates' === $tab ) : ?>
+			<div class="tbe-panel tbe-card"><?php tbe_render_updates_tab(); ?></div>
 		<?php else : ?>
 		<form method="post" action="options.php" class="tbe-panel tbe-card">
 			<?php settings_fields( 'tbe_settings_group' ); ?>
@@ -434,6 +437,7 @@ function tbe_settings_tab_icon( string $slug ): string {
 		'login'      => 'dashicons-admin-users',
 		'starter'    => 'dashicons-download',
 		'errors'     => 'dashicons-warning',
+		'updates'    => 'dashicons-update',
 	);
 	return $icons[ $slug ] ?? 'dashicons-admin-generic';
 }
