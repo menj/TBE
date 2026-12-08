@@ -58,7 +58,7 @@ final class TBE_Update_Context {
 		$this->saved = $now;
 		$progress    = (array) get_option( 'tbe_update_progress', array() );
 		if ( $progress ) {
-			$progress['sub']     = $total > 0 ? max( 0.0, min( 1.0, $done / $total ) ) : 1.0;
+			$progress['sub']     = $total > 0 ? max( 0.0, min( 1.0, (float) $done / $total ) ) : 1.0;
 			$progress['updated'] = time();
 			update_option( 'tbe_update_progress', $progress, false );
 		}

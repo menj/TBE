@@ -19,6 +19,7 @@ Development tooling, security headers and a tidy-up from a review of the code ag
 - `inc/settings.php`: a slider's minimum and maximum are printed as whole numbers.
 - `inc/starter-commentary.php`: the "take or keep" choice is unslashed and sanitised before it is compared, like every other posted value.
 - `assets/js/reader.js`, `assets/js/interlinear.js`: unused error variables removed.
+- `inc/updater.php`: a step's progress at 100 per cent is stored as the decimal 1.0 on every PHP version, not sometimes as the whole number 1. The new CI run on PHP 8.4 found it.
 
 ## 0.10.37
 
