@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.37
+Stable tag: 0.10.38
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -121,6 +121,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 
 == Changelog ==
+
+= 0.10.38 =
+* Development: coding standards, a PHPUnit run of every self-test, JavaScript and CSS linting, and a GitHub Actions check on every pull request. Security headers on every page. No change to what visitors see.
 
 = 0.10.37 =
 * After an upgrade the theme runs its update steps in the background, with a progress page (percentage, steps, time left) that can be left at any time. Appearance, TBE, Updates shows the report, with Run again and Undo.

@@ -18,7 +18,11 @@ function tbe_frontend_edit_context(): ?array {
 	if ( is_singular( 'tbe_commentary' ) ) {
 		$id = (int) get_queried_object_id();
 		if ( $id && current_user_can( 'edit_post', $id ) ) {
-			return array( 'mode' => 'edit', 'id' => $id, 'canPublish' => current_user_can( 'publish_post', $id ) );
+			return array(
+				'mode'       => 'edit',
+				'id'         => $id,
+				'canPublish' => current_user_can( 'publish_post', $id ),
+			);
 		}
 		return null;
 	}

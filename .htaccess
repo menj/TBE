@@ -42,6 +42,20 @@
 # Markdown, in any letter case: README.md, SSOT.md, CHANGELOG.md and
 # UPGRADING.md are for whoever works on the theme. readme.txt stays open, in
 # WordPress's own readme format for site owners.
+# The Composer and npm tool files (0.10.38) and their package folders.
+<IfModule mod_alias.c>
+	RedirectMatch 403 /themes/[^/]+/(vendor|node_modules)(/|$)
+	RedirectMatch 403 /themes/[^/]+/(composer\.(json|lock)|package(-lock)?\.json|php(cs|unit)\.xml\.dist|eslint\.config\.mjs)$
+</IfModule>
+<FilesMatch "^(composer\.(json|lock)|package(-lock)?\.json|php(cs|unit)\.xml\.dist|eslint\.config\.mjs)$">
+	<IfModule mod_authz_core.c>
+		Require all denied
+	</IfModule>
+	<IfModule !mod_authz_core.c>
+		Order allow,deny
+		Deny from all
+	</IfModule>
+</FilesMatch>
 <FilesMatch "(?i)\.md$">
 	<IfModule mod_authz_core.c>
 		Require all denied

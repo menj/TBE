@@ -55,17 +55,27 @@ function tbe_request(): ?array {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'lexicon-entry' === $view ) {
-		$entry = TBE_Lexicon::entry( (string) get_query_var( 'tbe_ms' ) );
-		return $request = $entry ? array( 'view' => 'lexicon-entry', 'entry' => $entry ) : array( 'view' => 'missing' );
+		$entry          = TBE_Lexicon::entry( (string) get_query_var( 'tbe_ms' ) );
+		return $request = $entry ? array(
+			'view'  => 'lexicon-entry',
+			'entry' => $entry,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'lexicon-letter' === $view ) {
-		$lang = 'hebrew' === get_query_var( 'tbe_lang' ) ? 'hebrew' : 'greek';
-		$slug = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
-		return $request = isset( TBE_Lexicon::letters( $lang )[ $slug ] ) ? array( 'view' => 'lexicon-letter', 'lang' => $lang, 'letter' => $slug ) : array( 'view' => 'missing' );
+		$lang           = 'hebrew' === get_query_var( 'tbe_lang' ) ? 'hebrew' : 'greek';
+		$slug           = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
+		return $request = isset( TBE_Lexicon::letters( $lang )[ $slug ] ) ? array(
+			'view'   => 'lexicon-letter',
+			'lang'   => $lang,
+			'letter' => $slug,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'manuscript' === $view ) {
-		$passage = TBE_Manuscripts::passage( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
-		return $request = $passage ? array( 'view' => 'manuscript', 'passage' => $passage ) : array( 'view' => 'missing' );
+		$passage        = TBE_Manuscripts::passage( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $passage ? array(
+			'view'    => 'manuscript',
+			'passage' => $passage,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'lxx' === $view ) {
 		return $request = array( 'view' => 'lxx' );
@@ -76,10 +86,17 @@ function tbe_request(): ?array {
 			return $request = array( 'view' => 'missing' );
 		}
 		if ( 'lxx-book' === $view ) {
-			return $request = array( 'view' => 'lxx-book', 'book' => $lxx );
+			return $request = array(
+				'view' => 'lxx-book',
+				'book' => $lxx,
+			);
 		}
-		$chapter = (int) get_query_var( 'tbe_chapter' );
-		return $request = $chapter >= 1 && $chapter <= (int) $lxx['chapters'] ? array( 'view' => 'lxx-chapter', 'book' => $lxx, 'chapter' => $chapter ) : array( 'view' => 'missing' );
+		$chapter        = (int) get_query_var( 'tbe_chapter' );
+		return $request = $chapter >= 1 && $chapter <= (int) $lxx['chapters'] ? array(
+			'view'    => 'lxx-chapter',
+			'book'    => $lxx,
+			'chapter' => $chapter,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'search' === $view ) {
 		return $request = array(
@@ -97,19 +114,33 @@ function tbe_request(): ?array {
 			return $request = array( 'view' => 'missing' );
 		}
 		if ( 'book' === $view ) {
-			return $request = array( 'view' => 'further-book', 'book' => $further );
+			return $request = array(
+				'view' => 'further-book',
+				'book' => $further,
+			);
 		}
-		$chapter = (int) get_query_var( 'tbe_chapter' );
-		return $request = $chapter >= 1 && $chapter <= $further['count'] ? array( 'view' => 'further-chapter', 'book' => $further, 'chapter' => $chapter ) : array( 'view' => 'missing' );
+		$chapter        = (int) get_query_var( 'tbe_chapter' );
+		return $request = $chapter >= 1 && $chapter <= $further['count'] ? array(
+			'view'    => 'further-chapter',
+			'book'    => $further,
+			'chapter' => $chapter,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'book' === $view ) {
-		return $request = array( 'view' => 'book', 'book' => $book );
+		return $request = array(
+			'view' => 'book',
+			'book' => $book,
+		);
 	}
 	$chapter = (int) get_query_var( 'tbe_chapter' );
 	if ( $chapter < 1 || $chapter > $book['chapters'] ) {
 		return $request = array( 'view' => 'missing' );
 	}
-	return $request = array( 'view' => 'interlinear' === $view ? 'interlinear' : 'chapter', 'book' => $book, 'chapter' => $chapter );
+	return $request = array(
+		'view'    => 'interlinear' === $view ? 'interlinear' : 'chapter',
+		'book'    => $book,
+		'chapter' => $chapter,
+	);
 }
 
 /** The "go to passage or search" box: a reference jumps to the reader, anything else searches. */
@@ -149,7 +180,12 @@ function tbe_register_rank_math_redirects(): void {
 			\RankMath\Redirections\Redirection::from(
 				array(
 					'url_to'      => home_url( '/sources/' ),
-					'sources'     => array( array( 'pattern' => 'credits', 'comparison' => 'exact' ) ),
+					'sources'     => array(
+						array(
+							'pattern'    => 'credits',
+							'comparison' => 'exact',
+						),
+					),
 					'header_code' => '301',
 				)
 			)->save();

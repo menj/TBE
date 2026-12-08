@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.10.38
+
+Development tooling, security headers and a tidy-up from a review of the code against standard practice. Nothing removed, nothing renamed, and no change to what visitors see.
+
+### Added
+- GitHub Actions (`.github/workflows/ci.yml`): on every pull request and every push to `main`, PHP 8.4 runs the syntax check, the coding standards and the tests, and Node 22 lints the JavaScript and CSS.
+- `composer.json` (development tools only), `phpcs.xml.dist` (WordPress-Extra, the WordPress security sniffs, PHP 8.4 compatibility) and `phpunit.xml.dist` with `tools/phpunit/ThemeScriptsTest.php`, which runs every `tools/test_*.php` as one PHPUnit case.
+- `package.json`, `eslint.config.mjs` and `.stylelintrc.json` for linting `assets/js/` and `assets/css/`.
+- Security headers on every page, admin screen and the login screen (`tbe_security_headers()`, filter `tbe_security_headers`): nosniff, SAMEORIGIN framing, a referrer policy, a permissions policy, HSTS over HTTPS, and a Content Security Policy in report-only mode. Test: `tools/test_security_headers.php`.
+- The theme's `.htaccess` refuses, and `inc/dev-files.php` removes from a live site, the new tool files and the `vendor/` and `node_modules/` folders (`tbe_dev_top_names()`).
+
+### Changed
+- `inc/schema.php` is split: the node builders and `tbe_ld_language_code()` move to `inc/schema-nodes.php`, which `inc/schema.php` loads and `functions.php` checks before loading (`tbe_theme_support_files()`). `tbe_ld_graph()` and its output are unchanged.
+- The PHP in `functions.php` and `inc/` is formatted to the WordPress Coding Standards (spacing and alignment only).
+
+### Fixed
+- `inc/settings.php`: a slider's minimum and maximum are printed as whole numbers.
+- `inc/starter-commentary.php`: the "take or keep" choice is unslashed and sanitised before it is compared, like every other posted value.
+- `assets/js/reader.js`, `assets/js/interlinear.js`: unused error variables removed.
+
 ## 0.10.37
 
 An update runner with a live progress page. Nothing removed, nothing renamed.

@@ -122,7 +122,7 @@ function tbe_font_face_css( array $keys, string $q = '"' ): string {
 			continue;
 		}
 		list( $family, $rel, $range ) = $faces[ $key ];
-		$url = tbe_asset_url( $rel );
+		$url                          = tbe_asset_url( $rel );
 		if ( '' === $url ) {
 			continue;
 		}
@@ -147,7 +147,7 @@ function tbe_attach_font_faces( string $handle ): void {
 	}
 	$done[ $handle ] = true;
 	$keys            = tbe_font_face_handles()[ $handle ] ?? array();
-	$css  = $keys ? tbe_font_face_css( $keys ) : '';
+	$css             = $keys ? tbe_font_face_css( $keys ) : '';
 	if ( '' !== $css ) {
 		wp_add_inline_style( $handle, $css );
 	}
@@ -237,12 +237,28 @@ add_action(
 		tbe_enqueue_theme_style( 'tbe-components', 'assets/css/components.css', array( 'tbe-reader' ) );
 		wp_add_inline_style( 'tbe-base', tbe_scheme_css() );
 
-		tbe_enqueue_theme_script( 'tbe-tooltips', 'assets/js/tooltips.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+		tbe_enqueue_theme_script(
+			'tbe-tooltips',
+			'assets/js/tooltips.js',
+			array(),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
 
 		$request = tbe_request();
 		if ( $request && 'interlinear' === $request['view'] ) {
 			tbe_enqueue_theme_style( 'tbe-interlinear', 'assets/css/interlinear.css', array( 'tbe-components', 'tbe-scripture' ) );
-			tbe_enqueue_theme_script( 'tbe-interlinear', 'assets/js/interlinear.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+			tbe_enqueue_theme_script(
+				'tbe-interlinear',
+				'assets/js/interlinear.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
 		}
 
 		// Shape and motion go last so they refine everything above.
@@ -253,11 +269,27 @@ add_action(
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 
 		if ( $request && in_array( $request['view'], array( 'chapter', 'interlinear' ), true ) ) {
-			tbe_enqueue_theme_script( 'tbe-audio', 'assets/js/audio.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+			tbe_enqueue_theme_script(
+				'tbe-audio',
+				'assets/js/audio.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
 		}
 
 		if ( tbe_request() || is_singular( 'tbe_commentary' ) ) {
-			tbe_enqueue_theme_script( 'tbe-reader', 'assets/js/reader.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+			tbe_enqueue_theme_script(
+				'tbe-reader',
+				'assets/js/reader.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
 		}
 	}
 );
@@ -280,7 +312,13 @@ add_action(
 add_action(
 	'init',
 	static function () {
-		register_block_style( 'core/quote', array( 'name' => 'scripture', 'label' => __( 'Scripture', 'tbe-child' ) ) );
+		register_block_style(
+			'core/quote',
+			array(
+				'name'  => 'scripture',
+				'label' => __( 'Scripture', 'tbe-child' ),
+			)
+		);
 	}
 );
 

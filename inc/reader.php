@@ -161,7 +161,7 @@ function tbe_view_credits(): string {
 		array( 'https://www.ethiopianorthodox.org/english/', 'Ethiopian Orthodox Tewahedo Church', __( 'The church’s own pages on its canon and history.', 'tbe-child' ) ),
 		array( 'https://en.wikipedia.org/wiki/Biblical_canon', 'Biblical canon (Wikipedia)', __( 'Comparison tables of which churches count which books.', 'tbe-child' ) ),
 	);
-	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Resources', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Where to read further, and to check the texts for yourself.', 'tbe-child' ) . '</p><ul class="tbe-credits__list">';
+	$out  .= '<h2 class="tbe-ornament">' . esc_html__( 'Resources', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Where to read further, and to check the texts for yourself.', 'tbe-child' ) . '</p><ul class="tbe-credits__list">';
 	foreach ( $links as $link ) {
 		$out .= '<li><a href="' . esc_url( $link[0] ) . '" rel="noopener">' . esc_html( $link[1] ) . '</a> <span class="tbe-muted">' . esc_html( $link[2] ) . '</span></li>';
 	}
@@ -170,9 +170,9 @@ function tbe_view_credits(): string {
 
 /** Every chapter that has a Hebrew interlinear, by book; a note marks the ones with a recorded reading. */
 function tbe_view_interlinear_index(): string {
-	$out  = '<div class="tbe-reader tbe-books tbe-il-index">';
-	$out .= '<h1 class="tbe-title">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</h1>';
-	$out .= '<p class="tbe-center tbe-muted">' . esc_html__( 'The Old Testament in Hebrew and the New Testament in Greek, word by word, with transliteration, gloss, Strong\'s numbers and grammar. Chapters marked with ♪ also have a recorded reading that follows along word by word.', 'tbe-child' ) . '</p>';
+	$out   = '<div class="tbe-reader tbe-books tbe-il-index">';
+	$out  .= '<h1 class="tbe-title">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</h1>';
+	$out  .= '<p class="tbe-center tbe-muted">' . esc_html__( 'The Old Testament in Hebrew and the New Testament in Greek, word by word, with transliteration, gloss, Strong\'s numbers and grammar. Chapters marked with ♪ also have a recorded reading that follows along word by word.', 'tbe-child' ) . '</p>';
 	$found = false;
 	foreach ( TBE_Bible::books() as $book ) {
 		$items = '';
@@ -271,7 +271,7 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	$out .= tbe_book_subtitle( $book );
 	$out .= tbe_reader_toolbar();
 	if ( TBE_Interlinear::available( $slug, $chapter ) ) {
-		$out .= '<p class="tbe-center tbe-il-link"><a class="tbe-btn tbe-btn--solid" href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html( 'OT' === $book['testament'] ? __( 'Hebrew interlinear', 'tbe-child' ) : __( 'Greek interlinear', 'tbe-child' ) ) . ' <span aria-hidden="true">→</span></a></p>';
+		$out  .= '<p class="tbe-center tbe-il-link"><a class="tbe-btn tbe-btn--solid" href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html( 'OT' === $book['testament'] ? __( 'Hebrew interlinear', 'tbe-child' ) : __( 'Greek interlinear', 'tbe-child' ) ) . ' <span aria-hidden="true">→</span></a></p>';
 		$audio = TBE_Audio::chapter( $slug, $chapter );
 		if ( $audio ) {
 			$out .= '<figure class="tbe-il__audio tbe-il__audio--inline"><figcaption>' . esc_html( 'OT' === $book['testament'] ? __( 'Listen to the Hebrew reading', 'tbe-child' ) : __( 'Listen to the Greek reading', 'tbe-child' ) ) . ' <a href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html__( 'Follow it word by word', 'tbe-child' ) . '</a></figcaption><audio data-tbe-audio controls preload="metadata" src="' . esc_url( $audio['url'] ) . '"></audio>';
@@ -338,7 +338,7 @@ function tbe_parallel_toolbar(): string {
 		'jps'  => __( 'Jewish · JPS 1917', 'tbe-child' ),
 		'both' => __( 'Side by side', 'tbe-child' ),
 	);
-	$out = '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Translation', 'tbe-child' ) . '">';
+	$out   = '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Translation', 'tbe-child' ) . '">';
 	foreach ( $views as $key => $label ) {
 		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( 'esv' === $key ? 'true' : 'false' ) . '">' . esc_html( $label ) . '</button>';
 	}
@@ -408,8 +408,8 @@ function tbe_render_verses( array $verses, array $starts, array $covered, string
 		$jewish = isset( $jps[ $n ] ) ? '<span class="tbe-jps' . ( $is_poem ? ' tbe-jps--n' : '' ) . '" lang="en" data-n="' . $n . '">' . esc_html( $jps[ $n ] ) . '</span>' : '';
 		// The original-language text under a translated verse, such as the Greek of 4 Baruch.
 		$jewish .= isset( $verse['o'] ) ? '<span class="tbe-orig" lang="grc">' . esc_html( (string) $verse['o'] ) . '</span>' : '';
-		$shown  = isset( $verse['l'] ) ? esc_html( (string) $verse['l'] ) : (string) $n; // a printed reference, such as Hermas's "3[11]:2"
-		$number = '<a class="tbe-vn" href="#v' . $n . '"><span class="screen-reader-text">' . esc_html__( 'Verse', 'tbe-child' ) . ' </span>' . $shown . '</a>';
+		$shown   = isset( $verse['l'] ) ? esc_html( (string) $verse['l'] ) : (string) $n; // a printed reference, such as Hermas's "3[11]:2"
+		$number  = '<a class="tbe-vn" href="#v' . $n . '"><span class="screen-reader-text">' . esc_html__( 'Verse', 'tbe-child' ) . ' </span>' . $shown . '</a>';
 
 		if ( $is_poem ) {
 			if ( ! $in_poem ) {
@@ -447,11 +447,11 @@ function tbe_render_verses( array $verses, array $starts, array $covered, string
 
 function tbe_render_chapter_nav( string $slug, int $chapter ): string {
 	[ $prev, $next ] = TBE_Bible::neighbours( $slug, $chapter );
-	$out  = '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Chapter navigation', 'tbe-child' ) . '">';
-	$out .= $prev
+	$out             = '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Chapter navigation', 'tbe-child' ) . '">';
+	$out            .= $prev
 		? '<a class="tbe-pager__prev" rel="prev" href="' . esc_url( TBE_Bible::url( $prev[0], $prev[1] ) ) . '"><span aria-hidden="true">←</span> ' . esc_html( TBE_Bible::label( $prev[0], $prev[1] ) ) . '</a>'
 		: '<span></span>';
-	$out .= $next
+	$out            .= $next
 		? '<a class="tbe-pager__next" rel="next" href="' . esc_url( TBE_Bible::url( $next[0], $next[1] ) ) . '">' . esc_html( TBE_Bible::label( $next[0], $next[1] ) ) . ' <span aria-hidden="true">→</span></a>'
 		: '<span></span>';
 	return $out . '</nav>' . tbe_copyright_html();
@@ -543,13 +543,13 @@ function tbe_render_box( WP_Post $entry, string $slug, int $chapter, bool $is_in
 function tbe_view_index(): string {
 	$posts = get_posts(
 		array(
-			'post_type'   => 'tbe_commentary',
-			'post_status' => 'publish',
-			'numberposts' => 1000,
+			'post_type'     => 'tbe_commentary',
+			'post_status'   => 'publish',
+			'numberposts'   => 1000,
 			'no_found_rows' => true,
 		)
 	);
-	$out = '<div class="tbe-reader tbe-index"><h1 class="tbe-title">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</h1>' . tbe_search_form();
+	$out   = '<div class="tbe-reader tbe-index"><h1 class="tbe-title">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</h1>' . tbe_search_form();
 
 	if ( ! $posts ) {
 		return $out . '<p class="tbe-muted">' . esc_html__( 'No commentary has been published yet.', 'tbe-child' ) . '</p></div>';
@@ -584,8 +584,16 @@ function tbe_view_index(): string {
 	$out .= '</section>';
 
 	// By theme and by section.
-	foreach ( array( 'post_tag' => __( 'By tag', 'tbe-child' ), 'tbe_section' => __( 'By section', 'tbe-child' ) ) as $taxonomy => $heading ) {
-		$terms = get_terms( array( 'taxonomy' => $taxonomy, 'hide_empty' => true ) );
+	foreach ( array(
+		'post_tag'    => __( 'By tag', 'tbe-child' ),
+		'tbe_section' => __( 'By section', 'tbe-child' ),
+	) as $taxonomy => $heading ) {
+		$terms = get_terms(
+			array(
+				'taxonomy'   => $taxonomy,
+				'hide_empty' => true,
+			)
+		);
 		if ( is_wp_error( $terms ) || ! $terms ) {
 			continue;
 		}

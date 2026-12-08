@@ -99,6 +99,46 @@ add_filter(
 	}
 );
 
+/**
+ * Security headers (0.10.38) for the public pages, the admin and the login screen. A header the host or another
+ * plugin already set is left alone. The Content Security Policy is sent as Report-Only, so it never blocks
+ * anything: the browser console shows what a strict policy would refuse. Filter: tbe_security_headers.
+ *
+ * @return array<string,string>
+ */
+function tbe_security_headers(): array {
+	$headers = array(
+		'X-Content-Type-Options'              => 'nosniff',
+		'X-Frame-Options'                     => 'SAMEORIGIN',
+		'Referrer-Policy'                     => 'strict-origin-when-cross-origin',
+		'Permissions-Policy'                  => 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+		'Content-Security-Policy-Report-Only' => "default-src 'self'; img-src 'self' data: https:; media-src 'self' https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'",
+	);
+	if ( is_ssl() ) {
+		$headers['Strict-Transport-Security'] = 'max-age=31536000';
+	}
+	return (array) apply_filters( 'tbe_security_headers', $headers );
+}
+
+/** Sends tbe_security_headers() that are not already in the response. */
+function tbe_send_security_headers(): void {
+	if ( headers_sent() ) {
+		return;
+	}
+	$sent = array();
+	foreach ( headers_list() as $line ) {
+		$sent[ strtolower( trim( strtok( $line, ':' ) ) ) ] = true;
+	}
+	foreach ( tbe_security_headers() as $name => $value ) {
+		if ( '' !== $value && ! isset( $sent[ strtolower( $name ) ] ) ) {
+			header( $name . ': ' . $value );
+		}
+	}
+}
+add_action( 'send_headers', 'tbe_send_security_headers' );
+add_action( 'admin_init', 'tbe_send_security_headers' );
+add_action( 'login_init', 'tbe_send_security_headers' );
+
 add_action(
 	'wp',
 	static function () {

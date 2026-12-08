@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.38
+Nothing to do by hand. The browser console may now list "Content Security Policy (report only)" messages: they block nothing, and README.md, Hardening, says how to act on them.
+
 ### To 0.10.37
 Nothing to do by hand. After the upload, the admin shows "The theme has update steps to run"; open it, or leave it: the progress page can be closed and the run finishes on the server. Coming from 0.10.35 or earlier, links you wrote to Ezra Sutu'el 5:36-70 are moved to 5:106-140; Appearance, TBE, Updates lists each post changed and can undo it.
 
@@ -163,6 +166,9 @@ These are plans, not promises. An item leaves this list when it ships, and CHANG
 
 ### Next
 - Untick "Discourage search engines" on the live site. Why: thebible.exposed serves `noindex, nofollow` on its home page and a 67-byte `robots.txt` (checked 5 November 2026), so nothing is indexed. This is the owner's step; the theme only reminds.
+- Decide where the large data and media live. Why: `data/` is 89 MB in about 3,200 JSON files and `assets/` holds 24 MB of recordings, PDFs and scans, so every upload and every clone carries them. Git LFS would break a theme downloaded as a GitHub zip, so the choices are the uploads folder or a separate data plugin; either needs a one-time move on the live site. The owner chooses.
+- Turn on `declare( strict_types = 1 );` file by file. Why: PHP then refuses a wrong type instead of converting it. Every self-test passes with it on in every file of `inc/`, but the tests stub WordPress, and a value from the database of the wrong type would stop a page with a fatal error, so each file needs a check on a staging site first.
+- Enforce the Content Security Policy. Why: it is sent as report-only since 0.10.38; once a week of browsing shows no report, rename the header in the `tbe_security_headers` filter.
 - Test the Nginx lines in README.md on a real Nginx. Why: they are written from the Apache rules and marked untested.
 - Settle the Qur'an cross-references. Why: the owner's rule that nothing Islamic goes on the site for now (restated 7 November 2026) meets references still shown on entry pages, in the reader, in the structured data and in link tips, and SSOT.md still calls the position "Islamic-leaning". The owner decides whether the public pages hide them; the admin field keeps what is saved.
 - More passages in the manuscripts section, and a per-book table of every place the editions differ. Why: 0.10.18 has twenty-two passages; the interlinear data records about 4,100 Greek words outside NA28 and about 3,850 variant readings, and `tools/build_manuscripts.py` takes a new passage in one line.

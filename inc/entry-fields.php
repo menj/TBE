@@ -57,7 +57,15 @@ function tbe_variants_box( WP_Post $post ): void {
 }
 
 function tbe_variant_row( string $i, array $row ): void {
-	$row = wp_parse_args( $row, array( 'unit' => '', 'reading' => '', 'witnesses' => '', 'note' => '' ) );
+	$row = wp_parse_args(
+		$row,
+		array(
+			'unit'      => '',
+			'reading'   => '',
+			'witnesses' => '',
+			'note'      => '',
+		)
+	);
 	?>
 	<div class="tbe-row">
 		<input type="text" name="tbe_variants[<?php echo esc_attr( $i ); ?>][unit]" value="<?php echo esc_attr( $row['unit'] ); ?>" placeholder="<?php esc_attr_e( 'Variation unit, e.g. John 1:18', 'tbe-child' ); ?>">
@@ -84,7 +92,13 @@ function tbe_quran_box( WP_Post $post ): void {
 }
 
 function tbe_quran_row( string $i, array $row ): void {
-	$row = wp_parse_args( $row, array( 'ref' => '', 'note' => '' ) );
+	$row = wp_parse_args(
+		$row,
+		array(
+			'ref'  => '',
+			'note' => '',
+		)
+	);
 	?>
 	<div class="tbe-row tbe-row--quran">
 		<input type="text" name="tbe_quran[<?php echo esc_attr( $i ); ?>][ref]" value="<?php echo esc_attr( $row['ref'] ); ?>" placeholder="<?php esc_attr_e( '112:1-4', 'tbe-child' ); ?>">
@@ -183,7 +197,7 @@ function tbe_render_variants( int $post_id, int $level = 4 ): string {
 	if ( ! $rows ) {
 		return '';
 	}
-	$level = max( 2, min( 6, $level ) );
+	$level  = max( 2, min( 6, $level ) );
 	$groups = array();
 	foreach ( $rows as $row ) {
 		$groups[ $row['unit'] ][] = $row;

@@ -54,25 +54,80 @@ function tbe_hebrew_morph_segment( string $s ): string {
 	if ( '' === $s ) {
 		return '';
 	}
-	$pos = array(
-		'A' => 'adjective', 'C' => 'conjunction', 'D' => 'adverb', 'N' => 'noun', 'P' => 'pronoun',
-		'R' => 'preposition', 'S' => 'suffix', 'T' => 'particle', 'V' => 'verb',
+	$pos     = array(
+		'A' => 'adjective',
+		'C' => 'conjunction',
+		'D' => 'adverb',
+		'N' => 'noun',
+		'P' => 'pronoun',
+		'R' => 'preposition',
+		'S' => 'suffix',
+		'T' => 'particle',
+		'V' => 'verb',
 	);
-	$gender = array( 'm' => 'masculine', 'f' => 'feminine', 'b' => 'masculine or feminine', 'c' => 'common' );
-	$number = array( 's' => 'singular', 'p' => 'plural', 'd' => 'dual' );
-	$state  = array( 'a' => 'absolute', 'c' => 'construct', 'd' => 'determined' );
-	$stems  = array(
-		'q' => 'Qal', 'N' => 'Niphal', 'p' => 'Piel', 'P' => 'Pual', 'h' => 'Hiphil', 'H' => 'Hophal', 't' => 'Hithpael',
-		'o' => 'Polel', 'O' => 'Polal', 'r' => 'Hithpolel', 'm' => 'Poel', 'M' => 'Poal', 'k' => 'Palel', 'K' => 'Pulal',
-		'Q' => 'Qal passive', 'l' => 'Pilpel', 'L' => 'Polpal', 'f' => 'Hithpalpel', 'D' => 'Nithpael', 'j' => 'Pealal',
-		'i' => 'Pilel', 'u' => 'Hothpaal', 'c' => 'Tiphil', 'v' => 'Hishtaphel', 'w' => 'Nithpalel', 'y' => 'Nithpoel', 'z' => 'Hithpoel',
+	$gender  = array(
+		'm' => 'masculine',
+		'f' => 'feminine',
+		'b' => 'masculine or feminine',
+		'c' => 'common',
 	);
-	$forms  = array(
-		'p' => 'perfect', 'q' => 'sequential perfect', 'i' => 'imperfect', 'w' => 'sequential imperfect', 'h' => 'cohortative',
-		'j' => 'jussive', 'v' => 'imperative', 'r' => 'active participle', 's' => 'passive participle',
-		'a' => 'infinitive absolute', 'c' => 'infinitive construct',
+	$number  = array(
+		's' => 'singular',
+		'p' => 'plural',
+		'd' => 'dual',
 	);
-	$persons = array( '1' => 'first person', '2' => 'second person', '3' => 'third person' );
+	$state   = array(
+		'a' => 'absolute',
+		'c' => 'construct',
+		'd' => 'determined',
+	);
+	$stems   = array(
+		'q' => 'Qal',
+		'N' => 'Niphal',
+		'p' => 'Piel',
+		'P' => 'Pual',
+		'h' => 'Hiphil',
+		'H' => 'Hophal',
+		't' => 'Hithpael',
+		'o' => 'Polel',
+		'O' => 'Polal',
+		'r' => 'Hithpolel',
+		'm' => 'Poel',
+		'M' => 'Poal',
+		'k' => 'Palel',
+		'K' => 'Pulal',
+		'Q' => 'Qal passive',
+		'l' => 'Pilpel',
+		'L' => 'Polpal',
+		'f' => 'Hithpalpel',
+		'D' => 'Nithpael',
+		'j' => 'Pealal',
+		'i' => 'Pilel',
+		'u' => 'Hothpaal',
+		'c' => 'Tiphil',
+		'v' => 'Hishtaphel',
+		'w' => 'Nithpalel',
+		'y' => 'Nithpoel',
+		'z' => 'Hithpoel',
+	);
+	$forms   = array(
+		'p' => 'perfect',
+		'q' => 'sequential perfect',
+		'i' => 'imperfect',
+		'w' => 'sequential imperfect',
+		'h' => 'cohortative',
+		'j' => 'jussive',
+		'v' => 'imperative',
+		'r' => 'active participle',
+		's' => 'passive participle',
+		'a' => 'infinitive absolute',
+		'c' => 'infinitive construct',
+	);
+	$persons = array(
+		'1' => 'first person',
+		'2' => 'second person',
+		'3' => 'third person',
+	);
 
 	$tail = static function ( string $rest ) use ( $gender, $number, $state, $persons ): array {
 		$out = array();
@@ -99,7 +154,13 @@ function tbe_hebrew_morph_segment( string $s ): string {
 	$rest  = substr( $s, 1 );
 	// Lowercase one-letter segments are prefixes (conjunction, article, preposition...).
 	if ( 1 === strlen( $s ) ) {
-		$prefix = array( 'c' => 'conjunction', 'd' => 'article', 'r' => 'preposition', 'i' => 'interrogative', 'm' => 'preposition (min)' );
+		$prefix = array(
+			'c' => 'conjunction',
+			'd' => 'article',
+			'r' => 'preposition',
+			'i' => 'interrogative',
+			'm' => 'preposition (min)',
+		);
 		return $pos[ strtoupper( $s ) ] ?? ( $prefix[ $s ] ?? '' );
 	}
 	if ( ! isset( $pos[ $first ] ) ) {
@@ -108,7 +169,11 @@ function tbe_hebrew_morph_segment( string $s ): string {
 	$out = array( $pos[ $first ] );
 	switch ( $first ) {
 		case 'N':
-			$types = array( 'c' => 'common', 'g' => 'gentilic', 'p' => 'proper name' );
+			$types = array(
+				'c' => 'common',
+				'g' => 'gentilic',
+				'p' => 'proper name',
+			);
 			if ( isset( $types[ $rest[0] ?? '' ] ) ) {
 				$out[] = $types[ $rest[0] ];
 				$rest  = substr( $rest, 1 );
@@ -127,7 +192,12 @@ function tbe_hebrew_morph_segment( string $s ): string {
 			$out = array_merge( $out, $tail( $rest ) );
 			break;
 		case 'A':
-			$types = array( 'a' => 'adjective', 'c' => 'cardinal number', 'g' => 'gentilic', 'o' => 'ordinal number' );
+			$types = array(
+				'a' => 'adjective',
+				'c' => 'cardinal number',
+				'g' => 'gentilic',
+				'o' => 'ordinal number',
+			);
 			if ( isset( $types[ $rest[0] ?? '' ] ) ) {
 				$out[0] = $types[ $rest[0] ];
 				$rest   = substr( $rest, 1 );
@@ -135,7 +205,13 @@ function tbe_hebrew_morph_segment( string $s ): string {
 			$out = array_merge( $out, $tail( $rest ) );
 			break;
 		case 'P':
-			$types = array( 'd' => 'demonstrative', 'f' => 'indefinite', 'i' => 'interrogative', 'p' => 'personal', 'r' => 'relative' );
+			$types = array(
+				'd' => 'demonstrative',
+				'f' => 'indefinite',
+				'i' => 'interrogative',
+				'p' => 'personal',
+				'r' => 'relative',
+			);
 			if ( isset( $types[ $rest[0] ?? '' ] ) ) {
 				array_unshift( $out, $types[ $rest[0] ] );
 				$rest = substr( $rest, 1 );
@@ -144,8 +220,15 @@ function tbe_hebrew_morph_segment( string $s ): string {
 			break;
 		case 'T':
 			$types = array(
-				'a' => 'affirmation', 'd' => 'definite article', 'e' => 'exhortation', 'i' => 'interrogative', 'j' => 'interjection',
-				'm' => 'demonstrative', 'n' => 'negative', 'o' => 'direct object marker', 'r' => 'relative',
+				'a' => 'affirmation',
+				'd' => 'definite article',
+				'e' => 'exhortation',
+				'i' => 'interrogative',
+				'j' => 'interjection',
+				'm' => 'demonstrative',
+				'n' => 'negative',
+				'o' => 'direct object marker',
+				'r' => 'relative',
 			);
 			if ( isset( $types[ $rest[0] ?? '' ] ) ) {
 				$out = array( $types[ $rest[0] ] );
@@ -157,9 +240,14 @@ function tbe_hebrew_morph_segment( string $s ): string {
 			}
 			break;
 		case 'S':
-			$types = array( 'd' => 'directional he', 'h' => 'paragogic he', 'n' => 'paragogic nun', 'p' => 'pronominal suffix' );
+			$types = array(
+				'd' => 'directional he',
+				'h' => 'paragogic he',
+				'n' => 'paragogic nun',
+				'p' => 'pronominal suffix',
+			);
 			if ( isset( $types[ $rest[0] ?? '' ] ) ) {
-				$out = array( $types[ $rest[0] ] );
+				$out  = array( $types[ $rest[0] ] );
 				$rest = substr( $rest, 1 );
 			}
 			$out = array_merge( $out, $tail( $rest ) );
@@ -174,28 +262,90 @@ function tbe_greek_morph_text( string $code ): string {
 		return '';
 	}
 	$words = array(
-		'ADV' => 'adverb', 'CONJ' => 'conjunction', 'COND' => 'conditional', 'PRT' => 'particle', 'PREP' => 'preposition',
-		'INJ' => 'interjection', 'ARAM' => 'Aramaic word', 'HEB' => 'Hebrew word',
+		'ADV'  => 'adverb',
+		'CONJ' => 'conjunction',
+		'COND' => 'conditional',
+		'PRT'  => 'particle',
+		'PREP' => 'preposition',
+		'INJ'  => 'interjection',
+		'ARAM' => 'Aramaic word',
+		'HEB'  => 'Hebrew word',
 	);
 	if ( isset( $words[ $code ] ) ) {
 		return $words[ $code ];
 	}
-	$pos = array(
-		'N' => 'noun', 'V' => 'verb', 'A' => 'adjective', 'T' => 'article', 'P' => 'personal pronoun', 'R' => 'relative pronoun',
-		'C' => 'reciprocal pronoun', 'D' => 'demonstrative pronoun', 'K' => 'correlative pronoun', 'I' => 'interrogative pronoun',
-		'X' => 'indefinite pronoun', 'Q' => 'correlative or interrogative pronoun', 'F' => 'reflexive pronoun', 'S' => 'possessive adjective',
+	$pos    = array(
+		'N' => 'noun',
+		'V' => 'verb',
+		'A' => 'adjective',
+		'T' => 'article',
+		'P' => 'personal pronoun',
+		'R' => 'relative pronoun',
+		'C' => 'reciprocal pronoun',
+		'D' => 'demonstrative pronoun',
+		'K' => 'correlative pronoun',
+		'I' => 'interrogative pronoun',
+		'X' => 'indefinite pronoun',
+		'Q' => 'correlative or interrogative pronoun',
+		'F' => 'reflexive pronoun',
+		'S' => 'possessive adjective',
 	);
-	$case   = array( 'N' => 'nominative', 'G' => 'genitive', 'D' => 'dative', 'A' => 'accusative', 'V' => 'vocative' );
-	$num    = array( 'S' => 'singular', 'P' => 'plural' );
-	$gen    = array( 'M' => 'masculine', 'F' => 'feminine', 'N' => 'neuter' );
-	$tense  = array( 'P' => 'present', 'I' => 'imperfect', 'F' => 'future', 'A' => 'aorist', 'R' => 'perfect', 'L' => 'pluperfect' );
+	$case   = array(
+		'N' => 'nominative',
+		'G' => 'genitive',
+		'D' => 'dative',
+		'A' => 'accusative',
+		'V' => 'vocative',
+	);
+	$num    = array(
+		'S' => 'singular',
+		'P' => 'plural',
+	);
+	$gen    = array(
+		'M' => 'masculine',
+		'F' => 'feminine',
+		'N' => 'neuter',
+	);
+	$tense  = array(
+		'P' => 'present',
+		'I' => 'imperfect',
+		'F' => 'future',
+		'A' => 'aorist',
+		'R' => 'perfect',
+		'L' => 'pluperfect',
+	);
 	$voice  = array(
-		'A' => 'active', 'M' => 'middle', 'P' => 'passive', 'E' => 'middle or passive', 'D' => 'middle deponent', 'O' => 'passive deponent',
-		'N' => 'middle or passive deponent', 'Q' => 'impersonal active', 'X' => 'no voice',
+		'A' => 'active',
+		'M' => 'middle',
+		'P' => 'passive',
+		'E' => 'middle or passive',
+		'D' => 'middle deponent',
+		'O' => 'passive deponent',
+		'N' => 'middle or passive deponent',
+		'Q' => 'impersonal active',
+		'X' => 'no voice',
 	);
-	$mood   = array( 'I' => 'indicative', 'S' => 'subjunctive', 'O' => 'optative', 'M' => 'imperative', 'N' => 'infinitive', 'P' => 'participle', 'R' => 'imperative participle' );
-	$person = array( '1' => 'first person', '2' => 'second person', '3' => 'third person' );
-	$extra  = array( 'P' => 'person', 'L' => 'place', 'T' => 'title', 'C' => 'comparative', 'S' => 'superlative' );
+	$mood   = array(
+		'I' => 'indicative',
+		'S' => 'subjunctive',
+		'O' => 'optative',
+		'M' => 'imperative',
+		'N' => 'infinitive',
+		'P' => 'participle',
+		'R' => 'imperative participle',
+	);
+	$person = array(
+		'1' => 'first person',
+		'2' => 'second person',
+		'3' => 'third person',
+	);
+	$extra  = array(
+		'P' => 'person',
+		'L' => 'place',
+		'T' => 'title',
+		'C' => 'comparative',
+		'S' => 'superlative',
+	);
 
 	$parts = explode( '-', $code );
 	$first = $parts[0];
@@ -210,15 +360,15 @@ function tbe_greek_morph_text( string $code ): string {
 		if ( 3 === strlen( $t ) && isset( $case[ $t[0] ] ) ) {
 			$o = array( $case[ $t[0] ], $num[ $t[1] ] ?? '', $gen[ $t[2] ] ?? '' );
 		} elseif ( 3 === strlen( $t ) && isset( $person[ $t[0] ] ) ) {
-			$o = array( $person[ $t[0] ], $num[ $t[2] ] ?? '', '' );
+			$o   = array( $person[ $t[0] ], $num[ $t[2] ] ?? '', '' );
 			$o[] = isset( $case[ $t[1] ] ) ? $case[ $t[1] ] : '';
 		}
 		return array_values( array_filter( $o ) );
 	};
 
 	if ( 'V' === $first ) {
-		$tvm = $parts[1] ?? '';
-		$tvm = ltrim( $tvm, '2' ) !== $tvm ? 'second ' . substr( $tvm, 1 ) : $tvm;
+		$tvm    = $parts[1] ?? '';
+		$tvm    = ltrim( $tvm, '2' ) !== $tvm ? 'second ' . substr( $tvm, 1 ) : $tvm;
 		$second = '' !== $tvm && 0 === strpos( $tvm, 'second ' );
 		$core   = $second ? substr( $tvm, 7 ) : $tvm;
 		if ( 3 === strlen( $core ) ) {
@@ -318,13 +468,16 @@ function tbe_view_interlinear( array $book, int $chapter ): string {
 
 	if ( $dss ) {
 		[ $meaning, $spelling ] = tbe_dss_counts( $dss );
-		$out .= '<p class="tbe-dss-summary"><strong>' . esc_html( sprintf( /* translators: %s: scroll name */ __( 'Compared with the %s', 'tbe-child' ), (string) $dss['scroll'] ) ) . '.</strong> ' . esc_html( sprintf( /* translators: 1: meaning differences, 2: spelling differences */ _n( '%1$d difference of meaning in this chapter, and %2$d of spelling.', '%1$d differences of meaning in this chapter, and %2$d of spelling.', $meaning, 'tbe-child' ), $meaning, $spelling ) ) . '</p>';
+		$out                   .= '<p class="tbe-dss-summary"><strong>' . esc_html( sprintf( /* translators: %s: scroll name */ __( 'Compared with the %s', 'tbe-child' ), (string) $dss['scroll'] ) ) . '.</strong> ' . esc_html( sprintf( /* translators: 1: meaning differences, 2: spelling differences */ _n( '%1$d difference of meaning in this chapter, and %2$d of spelling.', '%1$d differences of meaning in this chapter, and %2$d of spelling.', $meaning, 'tbe-child' ), $meaning, $spelling ) ) . '</p>';
 	}
 	$counts = array( 'variant' => 0 );
 	foreach ( $data['v'] as $verse => $words ) {
 		$n    = (int) $verse;
 		$line = '';
-		$show = $dss ? tbe_dss_verse( (array) ( $dss['v'][ (string) $verse ] ?? array() ), $words, (string) $dss['scroll'], tbe_dss_is_sp( $dss ) ) : array( 'words' => array(), 'notes' => '' );
+		$show = $dss ? tbe_dss_verse( (array) ( $dss['v'][ (string) $verse ] ?? array() ), $words, (string) $dss['scroll'], tbe_dss_is_sp( $dss ) ) : array(
+			'words' => array(),
+			'notes' => '',
+		);
 		foreach ( $words as $idx => $w ) {
 			$line .= tbe_render_il_word( $w, $hebrew, $counts, $audio['words'][ $verse ][ $idx ] ?? null, $show['words'][ $idx ] ?? null );
 		}
@@ -345,7 +498,7 @@ function tbe_view_interlinear( array $book, int $chapter ): string {
 	if ( tbe_dss_is_sp( $dss ) ) {
 		$source .= ' ' . __( 'Samaritan Pentateuch: Stefan Schorch’s edition (MS Dublin, Chester Beatty Library 751, and MS Garizim 1), from the CACCHT dataset of Christian Canu Højgaard, Martijn Naaijer and Stefan Schorch, CC BY-NC 4.0.', 'tbe-child' );
 	}
-	$out   .= '<p class="tbe-copyright">' . esc_html( $source ) . ' ' . wp_kses_post(
+	$out .= '<p class="tbe-copyright">' . esc_html( $source ) . ' ' . wp_kses_post(
 		sprintf(
 			/* translators: %s: link to STEP Bible */
 			__( 'Interlinear data from %s, licensed CC BY 4.0.', 'tbe-child' ),
@@ -370,11 +523,11 @@ function tbe_il_strongs_links( string $strongs ): string {
 /** One word: gloss, original, transliteration, Strong's number, root word, grammar. */
 function tbe_render_il_word( array $w, bool $hebrew, array &$counts, ?array $timing = null, ?array $dss = null ): string {
 	[ $text, $translit, $gloss, $strongs, $morph, $lemma ] = array_pad( $w, 6, '' );
-	$extra  = isset( $w[6] ) && is_array( $w[6] ) ? $w[6] : array();
-	$parse  = $hebrew ? tbe_hebrew_morph_text( (string) $morph ) : tbe_greek_morph_text( (string) $morph );
-	$class  = 'tbe-il__w';
-	$notes  = array();
-	$tip    = array();
+	$extra = isset( $w[6] ) && is_array( $w[6] ) ? $w[6] : array();
+	$parse = $hebrew ? tbe_hebrew_morph_text( (string) $morph ) : tbe_greek_morph_text( (string) $morph );
+	$class = 'tbe-il__w';
+	$notes = array();
+	$tip   = array();
 	if ( '' !== $parse ) {
 		$tip[] = $parse;
 	}
@@ -387,8 +540,8 @@ function tbe_render_il_word( array $w, bool $hebrew, array &$counts, ?array $tim
 		$tip[]  = sprintf( /* translators: %s: manuscript editions */ __( 'Not in the NA28 critical text. Found in: %s', 'tbe-child' ), str_replace( '+', ', ', (string) ( $extra['e'] ?? '' ) ) );
 	}
 	if ( ! empty( $extra['v'] ) ) {
-		$class .= ' tbe-il__w--variant';
-		$tip[]  = sprintf( /* translators: %s: description of the variant */ __( 'Variant: %s', 'tbe-child' ), (string) $extra['v'] );
+		$class  .= ' tbe-il__w--variant';
+		$tip[]   = sprintf( /* translators: %s: description of the variant */ __( 'Variant: %s', 'tbe-child' ), (string) $extra['v'] );
 		$notes[] = '<span class="tbe-il__flag" aria-hidden="true">⚑</span>';
 		++$counts['variant'];
 	} elseif ( ! $hebrew && ! empty( $extra['e'] ) && empty( $extra['n'] ) ) {
@@ -401,8 +554,8 @@ function tbe_render_il_word( array $w, bool $hebrew, array &$counts, ?array $tim
 			'X' => __( 'Added from the Greek tradition (as in the BHS apparatus)', 'tbe-child' ),
 		);
 		if ( isset( $labels[ $extra['t'] ] ) ) {
-			$class .= ' tbe-il__w--variant';
-			$tip[]  = $labels[ $extra['t'] ];
+			$class  .= ' tbe-il__w--variant';
+			$tip[]   = $labels[ $extra['t'] ];
 			$notes[] = '<span class="tbe-il__flag" aria-hidden="true">⚑</span>';
 			++$counts['variant'];
 		}

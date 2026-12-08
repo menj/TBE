@@ -42,7 +42,12 @@ add_action(
 		register_block_type(
 			'tbe/brandmark',
 			array(
-				'attributes'      => array( 'variant' => array( 'type' => 'string', 'default' => 'mark' ) ),
+				'attributes'      => array(
+					'variant' => array(
+						'type'    => 'string',
+						'default' => 'mark',
+					),
+				),
 				'render_callback' => static function ( array $attrs ): string {
 					if ( 'hero' === ( $attrs['variant'] ?? '' ) ) {
 						// The hand-worn mark, coloured by the active scheme through a CSS mask.
@@ -70,7 +75,12 @@ add_action(
 		register_block_type(
 			'tbe/error-message',
 			array(
-				'attributes'      => array( 'code' => array( 'type' => 'string', 'default' => '404' ) ),
+				'attributes'      => array(
+					'code' => array(
+						'type'    => 'string',
+						'default' => '404',
+					),
+				),
 				'render_callback' => static function ( array $attrs ): string {
 					$variant = tbe_error_variant( (string) ( $attrs['code'] ?? '404' ) );
 					$out     = '<h1 class="wp-block-heading has-text-align-center">' . esc_html( $variant['title'] ) . '</h1>';

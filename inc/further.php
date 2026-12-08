@@ -32,9 +32,9 @@ final class TBE_Further {
 		if ( ! is_array( $data ) || empty( $data['chapters'] ) ) {
 			return null;
 		}
-		$data['slug']     = $slug;
-		$data['chapters'] = array_values( (array) $data['chapters'] );
-		$data['count']    = count( $data['chapters'] );
+		$data['slug']          = $slug;
+		$data['chapters']      = array_values( (array) $data['chapters'] );
+		$data['count']         = count( $data['chapters'] );
 		return $cache[ $slug ] = $data;
 	}
 
@@ -70,7 +70,7 @@ final class TBE_Further {
 	public static function canon( string $slug ): array {
 		foreach ( TBE_Canon::data()['sections'] as $section ) {
 			foreach ( (array) $section['books'] as $book ) {
-				if ( $slug === ( $book['slug'] ?? '' ) ) {
+				if ( ( $book['slug'] ?? '' ) === $slug ) {
 					return $book + array( 'section' => (string) $section['id'] );
 				}
 			}
@@ -82,10 +82,10 @@ final class TBE_Further {
 	public static function neighbours( string $slug, int $chapter ): array {
 		$section = self::canon( $slug )['section'] ?? '';
 		$books   = array_filter( self::books(), static fn( $b ) => ( self::canon( (string) $b['slug'] )['section'] ?? '' ) === $section );
-		$slugs = array_keys( $books );
-		$i     = (int) array_search( $slug, $slugs, true );
-		$prev  = $chapter > 1 ? array( $slug, $chapter - 1 ) : ( $i > 0 ? array( $slugs[ $i - 1 ], $books[ $slugs[ $i - 1 ] ]['count'] ) : null );
-		$next  = $chapter < $books[ $slug ]['count'] ? array( $slug, $chapter + 1 ) : ( isset( $slugs[ $i + 1 ] ) ? array( $slugs[ $i + 1 ], 1 ) : null );
+		$slugs   = array_keys( $books );
+		$i       = (int) array_search( $slug, $slugs, true );
+		$prev    = $chapter > 1 ? array( $slug, $chapter - 1 ) : ( $i > 0 ? array( $slugs[ $i - 1 ], $books[ $slugs[ $i - 1 ] ]['count'] ) : null );
+		$next    = $chapter < $books[ $slug ]['count'] ? array( $slug, $chapter + 1 ) : ( isset( $slugs[ $i + 1 ] ) ? array( $slugs[ $i + 1 ], 1 ) : null );
 		return array( $prev, $next );
 	}
 
@@ -103,8 +103,8 @@ final class TBE_Further {
 
 /** Where the translation comes from and under which licence, shown on the book page and its first chapter. */
 function tbe_further_credit( array $book ): string {
-	$src     = (array) ( $book['source'] ?? array() );
-	$link    = '<a href="' . esc_url( (string) ( $src['url'] ?? '' ) ) . '" rel="noopener">' . esc_html( (string) ( $src['title'] ?? '' ) ) . '</a>';
+	$src  = (array) ( $book['source'] ?? array() );
+	$link = '<a href="' . esc_url( (string) ( $src['url'] ?? '' ) ) . '" rel="noopener">' . esc_html( (string) ( $src['title'] ?? '' ) ) . '</a>';
 	if ( '' !== (string) ( $src['licence_url'] ?? '' ) ) {
 		$licence = sprintf( /* translators: %s: link to the licence */ __( 'It is shared under %s.', 'tbe-child' ), '<a href="' . esc_url( (string) $src['licence_url'] ) . '" rel="noopener">' . esc_html( (string) ( $src['licence'] ?? '' ) ) . '</a>' );
 	} elseif ( 'public domain' === strtolower( (string) ( $src['licence'] ?? '' ) ) ) {
@@ -182,12 +182,12 @@ function tbe_view_further_book( array $book ): string {
 	if ( ! empty( $canon['note'] ) ) {
 		$out .= '<p class="tbe-title-sub">' . esc_html( (string) $canon['note'] ) . '</p>';
 	}
-	$out .= tbe_further_names( $canon );
+	$out  .= tbe_further_names( $canon );
 	$chips = tbe_canon_chips( (array) ( $canon['traditions'] ?? array() ) );
 	if ( '' !== $chips ) {
 		$out .= '<div class="tbe-canon-line"><span class="tbe-canon-line__label">' . esc_html__( 'Counted as scripture by', 'tbe-child' ) . '</span>' . $chips . '</div>';
 	}
-	$out .= tbe_further_credit( $book );
+	$out   .= tbe_further_credit( $book );
 	$titled = '' !== (string) ( $book['chapters'][0]['title'] ?? '' );
 	$out   .= '<h2 class="tbe-ornament">' . esc_html__( 'Chapters', 'tbe-child' ) . '</h2><ol class="' . ( $titled ? 'tbe-further__parts' : 'tbe-chapters' ) . '">';
 	for ( $i = 1; $i <= $book['count']; $i++ ) {
@@ -229,10 +229,10 @@ function tbe_view_further_chapter( array $book, int $chapter ): string {
 	$out .= '' !== $twin ? $twin . '</div>' : '';
 
 	[ $prev, $next ] = TBE_Further::neighbours( $slug, $chapter );
-	$out .= '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Chapter navigation', 'tbe-child' ) . '">';
-	$out .= $prev ? '<a class="tbe-pager__prev" rel="prev" href="' . esc_url( TBE_Bible::url( $prev[0], $prev[1] ) ) . '"><span aria-hidden="true">←</span> ' . esc_html( TBE_Further::label( $prev[0], $prev[1] ) ) . '</a>' : '<span></span>';
-	$out .= $next ? '<a class="tbe-pager__next" rel="next" href="' . esc_url( TBE_Bible::url( $next[0], $next[1] ) ) . '">' . esc_html( TBE_Further::label( $next[0], $next[1] ) ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>';
-	$out .= '</nav>';
+	$out            .= '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Chapter navigation', 'tbe-child' ) . '">';
+	$out            .= $prev ? '<a class="tbe-pager__prev" rel="prev" href="' . esc_url( TBE_Bible::url( $prev[0], $prev[1] ) ) . '"><span aria-hidden="true">←</span> ' . esc_html( TBE_Further::label( $prev[0], $prev[1] ) ) . '</a>' : '<span></span>';
+	$out            .= $next ? '<a class="tbe-pager__next" rel="next" href="' . esc_url( TBE_Bible::url( $next[0], $next[1] ) ) . '">' . esc_html( TBE_Further::label( $next[0], $next[1] ) ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>';
+	$out            .= '</nav>';
 	if ( 1 !== $chapter ) {
 		$out .= tbe_further_credit_line( $book );
 	}

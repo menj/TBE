@@ -189,7 +189,7 @@ unlink( "$t_dir/fav.php" );
 $brand = (string) file_get_contents( __DIR__ . '/../inc/branding.php' );
 check( false !== strpos( $brand, "tbe_font_preload( 'assets/fonts/Angel.woff2' )" ) && false === strpos( $brand, 'esc_url( tbe_brand_url(' ), 'the Angel preload waits for its file, and every brand tag goes through tbe_brand_tag()' );
 
-$schema = (string) file_get_contents( __DIR__ . '/../inc/schema.php' );
+$schema = (string) file_get_contents( __DIR__ . '/../inc/schema.php' ) . file_get_contents( __DIR__ . '/../inc/schema-nodes.php' );
 check( false === strpos( $schema, "TBE_URI . '/assets/img/brand/" ) && false !== strpos( $schema, "tbe_brand_url( 'icon-512.png' )" ), 'the JSON-LD logo and image use the versioned brand addresses too' );
 
 // Sitemaps.

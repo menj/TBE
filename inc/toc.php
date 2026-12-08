@@ -154,7 +154,10 @@ function tbe_toc_atts( array $atts ): array {
  * @return array<int,array{id:string,text:string,children:array}>
  */
 function tbe_toc_tree( array $items, int $depth = 0 ): array {
-	$root  = array( 'level' => 0, 'children' => array() );
+	$root  = array(
+		'level'    => 0,
+		'children' => array(),
+	);
 	$stack = array( &$root );
 	foreach ( $items as $item ) {
 		while ( count( $stack ) > 1 && end( $stack )['level'] >= $item['level'] ) {
@@ -164,7 +167,12 @@ function tbe_toc_tree( array $items, int $depth = 0 ): array {
 			continue;
 		}
 		$parent               = &$stack[ count( $stack ) - 1 ];
-		$parent['children'][] = array( 'level' => $item['level'], 'id' => $item['id'], 'text' => $item['text'], 'children' => array() );
+		$parent['children'][] = array(
+			'level'    => $item['level'],
+			'id'       => $item['id'],
+			'text'     => $item['text'],
+			'children' => array(),
+		);
 		$stack[]              = &$parent['children'][ count( $parent['children'] ) - 1 ];
 		unset( $parent );
 	}

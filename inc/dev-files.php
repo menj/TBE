@@ -45,12 +45,22 @@ function tbe_dev_entries( $dir = '' ) {
 			$list[] = $dir . '/' . $name;
 		}
 	}
-	foreach ( array( 'tests', 'tools' ) as $name ) {
+	foreach ( tbe_dev_top_names() as $name ) {
 		if ( file_exists( $dir . '/' . $name ) || is_link( $dir . '/' . $name ) ) {
 			$list[] = $dir . '/' . $name;
 		}
 	}
 	return $list;
+}
+
+/**
+ * The development folders and files at the top of the theme folder that are not hidden: the tools and tests,
+ * and (0.10.38) the Composer and npm tool files and their package folders.
+ *
+ * @return string[]
+ */
+function tbe_dev_top_names(): array {
+	return array( 'tests', 'tools', 'vendor', 'node_modules', 'composer.json', 'composer.lock', 'package.json', 'package-lock.json', 'phpcs.xml.dist', 'phpunit.xml.dist', 'eslint.config.mjs' );
 }
 
 /**

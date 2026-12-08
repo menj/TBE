@@ -122,6 +122,7 @@ The fixed facts and the rules of the TBE theme. When README.md, readme.txt, CHAN
 - The theme writes no `.htaccess` outside its own folder. Lines for the site's `.htaccess` are shown on Appearance, TBE, Error pages.
 - Error pages come from `inc/error-page-html.php`. After a change, run `php tools/build_error_pages.php` and commit `errors/`.
 - Every PHP script in `tools/` exits at once unless PHP runs it from the command line.
+- A pull request passes `vendor/bin/phpcs -q`, `vendor/bin/phpunit` and `npm run lint` before it is merged; GitHub Actions runs them (0.10.38). A sniff is left out in `phpcs.xml.dist` only with its reason written there; a single line is excused with a `phpcs:ignore` comment that names the sniff and the reason.
 - A local or development site keeps `.git`, `.claude` and `tools/`. A live site loses them on the first request after an update, and again at the first WP-Cron run after an hour has passed if an upload puts them back (`inc/dev-files.php`, WP-Cron event `tbe_dev_files_sweep`), unless `TBE_KEEP_DOTFILES` is set.
 
 ## Release checklist
@@ -132,6 +133,7 @@ The fixed facts and the rules of the TBE theme. When README.md, readme.txt, CHAN
 4. `README.md` covers any new hook, filter, constant, setting, file or rule; this file covers any new fixed fact or owner decision.
 5. Every path named in a document exists.
 6. Every `tools/test_*.php` passes, `php -l` passes on each changed PHP file, and `php tools/build_error_pages.php --check` passes.
+7. `vendor/bin/phpcs -q`, `vendor/bin/phpunit` and `npm run lint` pass, and the GitHub Actions check is green.
 
 ## Documents
 

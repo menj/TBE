@@ -199,9 +199,9 @@ if ( tbe_search_permalinks_on() ) {
 			if ( isset( $_POST['tbe_search_base'] ) && current_user_can( 'manage_options' ) ) {
 				check_admin_referer( 'update-permalink' );
 				// A posted array (tbe_search_base[]=x) would make sanitize_key() throw on PHP 8.
-				$posted = wp_unslash( $_POST['tbe_search_base'] );
+				$posted = wp_unslash( $_POST['tbe_search_base'] ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- sanitized on the next line, once known to be a string.
 				$raw    = is_string( $posted ) ? sanitize_key( $posted ) : '';
-				$base = tbe_search_clean_base( $raw );
+				$base   = tbe_search_clean_base( $raw );
 				if ( '' !== $raw && '' === $base ) {
 					add_settings_error(
 						'tbe_search_base',
