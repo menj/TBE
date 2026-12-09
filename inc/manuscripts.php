@@ -49,8 +49,8 @@ final class TBE_Manuscripts {
 	/** "Mark 16:9–20", "John 7:53–8:11", "Mark 9:44, 46". */
 	public static function label( array $p ): string {
 		[ $c1, $v1, $c2, $v2 ] = array_map( 'intval', $p['ref'] );
-		$book = TBE_Bible::book( (string) $p['book'] );
-		$name = $book ? $book['name'] : (string) $p['book'];
+		$book                  = TBE_Bible::book( (string) $p['book'] );
+		$name                  = $book ? $book['name'] : (string) $p['book'];
 		if ( ! empty( $p['only'] ) ) {
 			return $name . ' ' . $c1 . ':' . implode( ', ', array_map( 'intval', $p['only'] ) );
 		}
@@ -199,7 +199,12 @@ final class TBE_Manuscripts {
 
 	/** How many early manuscripts have the passage, lack it, have part of it. @return array{p:int,a:int,s:int,l:int} */
 	public static function counts( array $p ): array {
-		$c = array( 'p' => 0, 'a' => 0, 's' => 0, 'l' => 0 );
+		$c = array(
+			'p' => 0,
+			'a' => 0,
+			's' => 0,
+			'l' => 0,
+		);
 		foreach ( (array) $p['mss'] as $m ) {
 			++$c[ $m['s'] ];
 		}
@@ -271,9 +276,9 @@ function tbe_manuscripts_gallery( string $id ): string {
 
 /** One printed apparatus's evidence: its readings, its page image and a link to the whole book. */
 function tbe_manuscripts_book( array $entry, array $source, string $intro ): string {
-	$uri  = defined( 'TBE_URI' ) ? TBE_URI : '';
-	$pdf  = (string) ( $source['pdf'] ?? '' );
-	$out  = '<div class="tbe-ms__book"><p>' . $intro . '</p><dl class="tbe-ms__readings">';
+	$uri = defined( 'TBE_URI' ) ? TBE_URI : '';
+	$pdf = (string) ( $source['pdf'] ?? '' );
+	$out = '<div class="tbe-ms__book"><p>' . $intro . '</p><dl class="tbe-ms__readings">';
 	foreach ( (array) $entry['readings'] as $r ) {
 		$out .= '<dt>' . esc_html( (string) $r[0] ) . '</dt><dd>' . esc_html( (string) $r[1] ) . '</dd>';
 	}
@@ -292,7 +297,7 @@ function tbe_manuscripts_apparatus( string $id ): string {
 	if ( ! $app['ubs'] && ! $app['swanson'] ) {
 		return '';
 	}
-	$out = '<h2 class="tbe-ornament">' . esc_html__( 'Later manuscripts too', 'tbe-child' ) . '</h2>';
+	$out  = '<h2 class="tbe-ornament">' . esc_html__( 'Later manuscripts too', 'tbe-child' ) . '</h2>';
 	$out .= '<p class="tbe-muted">' . esc_html__( 'The table above stops at about AD 400. The printed apparatuses below cite the later Greek manuscripts as well, by their standard numbers.', 'tbe-child' ) . '</p>';
 	if ( $app['ubs'] ) {
 		$src    = (array) ( $app['sources']['ubs'] ?? array() );
@@ -329,10 +334,10 @@ function tbe_manuscripts_apparatus( string $id ): string {
 
 /** /manuscripts/: every passage, with how many early manuscripts have it. */
 function tbe_view_manuscripts(): string {
-	$out  = '<div class="tbe-reader tbe-ms">';
-	$out .= '<h1 class="tbe-title">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</h1>';
-	$out .= '<p class="tbe-center tbe-muted">' . esc_html__( 'Places where the Greek manuscripts of the New Testament disagree: mostly verses and words that the King James Version prints and the earliest surviving copies leave out, and a few readings that scribes changed. Each page sets the manuscripts side by side, in their own words, line by line.', 'tbe-child' ) . '</p>';
-	$out .= '<p class="tbe-center"><a class="tbe-btn" href="' . esc_url( home_url( '/manuscripts/hebrew/' ) ) . '">' . esc_html__( 'The Hebrew Bible: written one way, read another', 'tbe-child' ) . ' <span aria-hidden="true">→</span></a></p>';
+	$out      = '<div class="tbe-reader tbe-ms">';
+	$out     .= '<h1 class="tbe-title">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</h1>';
+	$out     .= '<p class="tbe-center tbe-muted">' . esc_html__( 'Places where the Greek manuscripts of the New Testament disagree: mostly verses and words that the King James Version prints and the earliest surviving copies leave out, and a few readings that scribes changed. Each page sets the manuscripts side by side, in their own words, line by line.', 'tbe-child' ) . '</p>';
+	$out     .= '<p class="tbe-center"><a class="tbe-btn" href="' . esc_url( home_url( '/manuscripts/hebrew/' ) ) . '">' . esc_html__( 'The Hebrew Bible: written one way, read another', 'tbe-child' ) . ' <span aria-hidden="true">→</span></a></p>';
 	$passages = TBE_Manuscripts::passages();
 	if ( ! $passages ) {
 		return $out . '<p class="tbe-notice">' . esc_html__( 'The manuscript data has not been built yet.', 'tbe-child' ) . '</p></div>';
@@ -382,13 +387,16 @@ function tbe_view_manuscript_passage( array $p ): string {
 			}
 			$out .= '<p><span class="tbe-vn">' . esc_html( TBE_Manuscripts::key_label( (string) $key ) ) . '</span> ' . esc_html( $kjv ) . '</p>';
 		}
-		$long = count( $en ) > 2;
+		$long  = count( $en ) > 2;
 		$notes = array(
 			'luke-3-22' => __( 'King James Version, which here follows nearly every Greek manuscript. Codex Bezae, several Latin manuscripts and early writers from Justin onward read the words of Psalm 2:7 in its place: “You are my Son; today I have begotten you.”', 'tbe-child' ),
 		);
-		$out .= '<p class="tbe-muted">' . esc_html( $notes[ $id ] ?? __( 'King James Version. Modern translations made from the early manuscripts print these words in brackets, move them to a footnote, or leave them out.', 'tbe-child' ) ) . '</p>';
-		$out .= ( $long ? '<details class="tbe-ms__more"><summary>' . esc_html__( 'Two modern translations', 'tbe-child' ) . '</summary>' : '' ) . '<ul class="tbe-ms__modern">';
-		foreach ( array( 'WEB' => __( 'World English Bible', 'tbe-child' ), 'BSB' => __( 'Berean Standard Bible', 'tbe-child' ) ) as $code => $name ) {
+		$out  .= '<p class="tbe-muted">' . esc_html( $notes[ $id ] ?? __( 'King James Version. Modern translations made from the early manuscripts print these words in brackets, move them to a footnote, or leave them out.', 'tbe-child' ) ) . '</p>';
+		$out  .= ( $long ? '<details class="tbe-ms__more"><summary>' . esc_html__( 'Two modern translations', 'tbe-child' ) . '</summary>' : '' ) . '<ul class="tbe-ms__modern">';
+		foreach ( array(
+			'WEB' => __( 'World English Bible', 'tbe-child' ),
+			'BSB' => __( 'Berean Standard Bible', 'tbe-child' ),
+		) as $code => $name ) {
 			$texts = array();
 			foreach ( $en as $key => $tr ) {
 				$texts[] = (string) ( $tr[ $code ] ?? '' );
@@ -406,8 +414,8 @@ function tbe_view_manuscript_passage( array $p ): string {
 	$out .= '<div class="tbe-tablewrap" role="region" tabindex="0" aria-label="' . esc_attr__( 'Early manuscripts', 'tbe-child' ) . '"><table class="tbe-table tbe-ms__table"><thead><tr><th scope="col">' . esc_html__( 'Manuscript', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Date', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'This passage', 'tbe-child' ) . '</th></tr></thead><tbody>';
 	foreach ( TBE_Manuscripts::order( (array) $p['mss'] ) as $sig => $m ) {
 		[ $name, $date ] = TBE_Manuscripts::witness( (string) $sig );
-		$note = ! empty( $m['c'] ) ? ' <span class="tbe-muted">' . esc_html__( '(a later hand corrected it)', 'tbe-child' ) . '</span>' : '';
-		$out .= '<tr class="tbe-ms__row tbe-ms__row--' . esc_attr( (string) $m['s'] ) . '"><th scope="row"><a href="#ms-' . esc_attr( (string) $sig ) . '">' . esc_html( $name ) . '</a> <span class="tbe-muted">' . esc_html( (string) $sig ) . '</span></th><td>' . esc_html( $date ) . '</td><td><span class="tbe-ms__state">' . esc_html( TBE_Manuscripts::state_label( (string) $m['s'] ) ) . '</span>' . $note . '</td></tr>';
+		$note            = ! empty( $m['c'] ) ? ' <span class="tbe-muted">' . esc_html__( '(a later hand corrected it)', 'tbe-child' ) . '</span>' : '';
+		$out            .= '<tr class="tbe-ms__row tbe-ms__row--' . esc_attr( (string) $m['s'] ) . '"><th scope="row"><a href="#ms-' . esc_attr( (string) $sig ) . '">' . esc_html( $name ) . '</a> <span class="tbe-muted">' . esc_html( (string) $sig ) . '</span></th><td>' . esc_html( $date ) . '</td><td><span class="tbe-ms__state">' . esc_html( TBE_Manuscripts::state_label( (string) $m['s'] ) ) . '</span>' . $note . '</td></tr>';
 	}
 	$out .= '</tbody></table></div>';
 
@@ -432,7 +440,7 @@ function tbe_view_manuscript_passage( array $p ): string {
 			continue;
 		}
 		[ $name, $date ] = TBE_Manuscripts::witness( (string) $sig );
-		$out .= '<details class="tbe-ms__text" id="ms-' . esc_attr( (string) $sig ) . '"><summary><strong>' . esc_html( $name ) . '</strong> <span class="tbe-muted">' . esc_html( trim( $sig . ( '' !== $date ? ', ' . $date : '' ) ) ) . '</span> · ' . esc_html( TBE_Manuscripts::state_label( (string) $m['s'] ) ) . '</summary>';
+		$out            .= '<details class="tbe-ms__text" id="ms-' . esc_attr( (string) $sig ) . '"><summary><strong>' . esc_html( $name ) . '</strong> <span class="tbe-muted">' . esc_html( trim( $sig . ( '' !== $date ? ', ' . $date : '' ) ) ) . '</span> · ' . esc_html( TBE_Manuscripts::state_label( (string) $m['s'] ) ) . '</summary>';
 		foreach ( (array) $m['t'] as $key => $lines ) {
 			$inside = isset( $m['v'][ preg_replace( '/^[a-z0-9-]+ /', '', (string) $key ) ] ) && 0 === strpos( (string) $key, (string) $p['book'] . ' ' );
 			$out   .= '<div class="tbe-ms__verse' . ( $inside ? ' tbe-ms__verse--in' : '' ) . '"><p class="tbe-ms__ref">' . esc_html( TBE_Manuscripts::key_label( (string) $key ) ) . '</p><p class="tbe-ms__greek" lang="grc">' . implode( '<br>', array_map( 'esc_html', (array) $lines ) ) . '</p></div>';
@@ -477,8 +485,8 @@ function tbe_hebrew_variants(): array {
 
 /** The page /manuscripts/hebrew/: every place, book by book, the differences of meaning first in each book. */
 function tbe_view_manuscripts_hebrew(): string {
-	$items = tbe_hebrew_variants();
-	$kinds = array(
+	$items   = tbe_hebrew_variants();
+	$kinds   = array(
 		'Q' => __( 'Written and read differ', 'tbe-child' ),
 		'X' => __( 'A word only some copies have', 'tbe-child' ),
 		'R' => __( 'Restored from other manuscripts', 'tbe-child' ),
@@ -523,13 +531,13 @@ function tbe_view_manuscripts_hebrew(): string {
 	}
 	foreach ( $by_book as $slug => $list ) {
 		usort( $list, static fn( $a, $b ) => ( $b['m'] <=> $a['m'] ) ?: ( array( $a['c'], $a['v'] ) <=> array( $b['c'], $b['v'] ) ) );
-		$book  = TBE_Bible::book( (string) $slug );
-		$m     = count( array_filter( $list, static fn( $i ) => ! empty( $i['m'] ) ) );
-		$out  .= '<details class="tbe-box tbe-ms-he__book" id="' . esc_attr( (string) $slug ) . '"><summary>' . esc_html( $book ? (string) $book['name'] : (string) $slug ) . ' <span class="tbe-muted">' . esc_html( sprintf( /* translators: 1: places, 2: of meaning */ __( '%1$d places, %2$d of meaning', 'tbe-child' ), count( $list ), $m ) ) . '</span></summary>';
-		$out  .= '<div class="tbe-tablewrap"><table class="tbe-table"><thead><tr><th scope="col">' . esc_html__( 'Verse', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Printed (read)', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'The other form', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Kind', 'tbe-child' ) . '</th></tr></thead><tbody>';
+		$book = TBE_Bible::book( (string) $slug );
+		$m    = count( array_filter( $list, static fn( $i ) => ! empty( $i['m'] ) ) );
+		$out .= '<details class="tbe-box tbe-ms-he__book" id="' . esc_attr( (string) $slug ) . '"><summary>' . esc_html( $book ? (string) $book['name'] : (string) $slug ) . ' <span class="tbe-muted">' . esc_html( sprintf( /* translators: 1: places, 2: of meaning */ __( '%1$d places, %2$d of meaning', 'tbe-child' ), count( $list ), $m ) ) . '</span></summary>';
+		$out .= '<div class="tbe-tablewrap"><table class="tbe-table"><thead><tr><th scope="col">' . esc_html__( 'Verse', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Printed (read)', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'The other form', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Kind', 'tbe-child' ) . '</th></tr></thead><tbody>';
 		foreach ( $list as $i ) {
-			$ref   = TBE_Bible::label( (string) $slug, (int) $i['c'], (int) $i['v'] );
-			$out  .= '<tr' . ( ! empty( $i['m'] ) ? ' class="is-meaning"' : '' ) . '><th scope="row"><a href="' . esc_url( TBE_Interlinear::url( (string) $slug, (int) $i['c'] ) . '#v' . (int) $i['v'] ) . '">' . esc_html( $ref ) . '</a></th>'
+			$ref  = TBE_Bible::label( (string) $slug, (int) $i['c'], (int) $i['v'] );
+			$out .= '<tr' . ( ! empty( $i['m'] ) ? ' class="is-meaning"' : '' ) . '><th scope="row"><a href="' . esc_url( TBE_Interlinear::url( (string) $slug, (int) $i['c'] ) . '#v' . (int) $i['v'] ) . '">' . esc_html( $ref ) . '</a></th>'
 				. '<td>' . $he( (string) $i['he'] ) . ' <span class="tbe-muted">' . esc_html( (string) $i['g'] ) . '</span></td>'
 				. '<td>' . ( '' !== (string) $i['ohe'] ? $he( (string) $i['ohe'] ) . ' <span class="tbe-muted">' . esc_html( (string) $i['og'] ) . '</span>' : '<span class="tbe-muted">' . esc_html__( 'not given', 'tbe-child' ) . '</span>' ) . '</td>'
 				. '<td>' . esc_html( (string) ( $kinds[ $i['k'] ] ?? $i['k'] ) ) . '</td></tr>';

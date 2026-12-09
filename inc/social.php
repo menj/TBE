@@ -70,9 +70,9 @@ function tbe_social_networks(): array {
 function tbe_social_svg( string $key ): string {
 	static $cache = array();
 	if ( ! isset( $cache[ $key ] ) ) {
-		$file = TBE_DIR . '/assets/img/social/' . sanitize_key( $key ) . '.svg';
-		$svg  = is_readable( $file ) ? (string) file_get_contents( $file ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a bundled file.
-		$svg  = (string) preg_replace( array( '#<title>.*?</title>#s', '#\s(?:role|fill|width|height)="[^"]*"#' ), '', $svg );
+		$file          = TBE_DIR . '/assets/img/social/' . sanitize_key( $key ) . '.svg';
+		$svg           = is_readable( $file ) ? (string) file_get_contents( $file ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a bundled file.
+		$svg           = (string) preg_replace( array( '#<title>.*?</title>#s', '#\s(?:role|fill|width|height)="[^"]*"#' ), '', $svg );
 		$cache[ $key ] = (string) preg_replace( '#^<svg\b#', '<svg class="tbe-social__icon" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"', trim( $svg ) );
 	}
 	return $cache[ $key ];

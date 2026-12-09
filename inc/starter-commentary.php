@@ -113,12 +113,17 @@ function tbe_import_pack( array $pack, string $status, float $deadline = 0.0 ): 
 			$failed[] = $key;
 		}
 	}
-	return array( 'created' => $created, 'skipped' => $skipped, 'failed' => $failed, 'complete' => $complete );
+	return array(
+		'created'  => $created,
+		'skipped'  => $skipped,
+		'failed'   => $failed,
+		'complete' => $complete,
+	);
 }
 
 /** Every post that came from a pack, keyed by its pack key (trash excluded). @return array<string,WP_Post> */
 function tbe_pack_posts( string $pack_id ): array {
-	$posts = get_posts(
+	$posts  = get_posts(
 		array(
 			'post_type'    => 'tbe_commentary',
 			'post_status'  => 'any',
@@ -202,7 +207,12 @@ function tbe_pack_plan( array $pack ): array {
 			$post ? (bool) get_post_meta( $post->ID, 'tbe_pack_locked', true ) : false,
 			$post ? (string) get_post_meta( $post->ID, 'tbe_pack_ack', true ) : ''
 		);
-		$plan[] = array( 'key' => $key, 'title' => (string) $entry['title'], 'post_id' => $post ? (int) $post->ID : 0, 'action' => $action );
+		$plan[]         = array(
+			'key'     => $key,
+			'title'   => (string) $entry['title'],
+			'post_id' => $post ? (int) $post->ID : 0,
+			'action'  => $action,
+		);
 	}
 	foreach ( $have as $key => $post ) {
 		if ( isset( $wanted[ $key ] ) ) {
@@ -221,7 +231,12 @@ function tbe_pack_plan( array $pack ): array {
 /** Append to the change log (the last 100 lines). */
 function tbe_pack_log( string $pack_id, string $key, string $action ): void {
 	$log   = (array) get_option( 'tbe_pack_log', array() );
-	$log[] = array( 't' => time(), 'pack' => $pack_id, 'key' => $key, 'action' => $action );
+	$log[] = array(
+		't'      => time(),
+		'pack'   => $pack_id,
+		'key'    => $key,
+		'action' => $action,
+	);
 	update_option( 'tbe_pack_log', array_slice( $log, -100 ), false );
 }
 
@@ -231,7 +246,10 @@ function tbe_pack_set_pending( string $pack_id, array $plan ): void {
 	unset( $pending[ $pack_id ] );
 	foreach ( $plan as $item ) {
 		if ( in_array( $item['action'], array( 'newer', 'removed' ), true ) ) {
-			$pending[ $pack_id ][ $item['key'] ] = array( 'action' => $item['action'], 'title' => $item['title'] );
+			$pending[ $pack_id ][ $item['key'] ] = array(
+				'action' => $item['action'],
+				'title'  => $item['title'],
+			);
 		}
 	}
 	update_option( 'tbe_pack_pending', array_filter( $pending ), false );
@@ -255,7 +273,13 @@ function tbe_sync_pack( array $pack ): ?array {
 	foreach ( $pack['entries'] as $entry ) {
 		$entries[ (string) $entry['key'] ] = $entry;
 	}
-	$result = array( 'updated' => 0, 'created' => 0, 'removed' => 0, 'newer' => 0, 'dropped' => 0 );
+	$result = array(
+		'updated' => 0,
+		'created' => 0,
+		'removed' => 0,
+		'newer'   => 0,
+		'dropped' => 0,
+	);
 	foreach ( $plan as $item ) {
 		switch ( $item['action'] ) {
 			case 'create':
@@ -314,7 +338,13 @@ function tbe_autosync_packs(): void {
 		if ( $first_import ) {
 			// First import: published, in batches of about fifteen seconds; 'partial' marks one still under way.
 			$done   = tbe_import_pack( $pack, 'publish', microtime( true ) + 15 );
-			$result = array( 'updated' => 0, 'created' => $done['created'], 'removed' => 0, 'newer' => 0, 'dropped' => 0 );
+			$result = array(
+				'updated' => 0,
+				'created' => $done['created'],
+				'removed' => 0,
+				'newer'   => 0,
+				'dropped' => 0,
+			);
 			if ( ! $done['complete'] ) {
 				update_option( $option, 'partial', false );
 				continue;
@@ -418,7 +448,15 @@ add_action(
 		}
 		printf(
 			'<p><a href="%s">%s</a></p></div>',
-			esc_url( add_query_arg( array( 'page' => 'tbe-settings', 'tab' => 'starter' ), admin_url( 'themes.php' ) ) ),
+			esc_url(
+				add_query_arg(
+					array(
+						'page' => 'tbe-settings',
+						'tab'  => 'starter',
+					),
+					admin_url( 'themes.php' )
+				)
+			),
 			esc_html__( 'Review them under Starter commentary', 'tbe-child' )
 		);
 	}
@@ -435,7 +473,7 @@ add_action(
 		$packs  = tbe_packs();
 		$id     = sanitize_key( wp_unslash( $_POST['pack'] ?? '' ) );
 		$key    = sanitize_text_field( wp_unslash( $_POST['key'] ?? '' ) );
-		$choice = 'take' === ( $_POST['choice'] ?? '' ) ? 'take' : 'keep';
+		$choice = 'take' === sanitize_key( wp_unslash( $_POST['choice'] ?? '' ) ) ? 'take' : 'keep';
 		if ( ! isset( $packs[ $id ] ) ) {
 			wp_die( esc_html__( 'Unknown pack.', 'tbe-child' ), 400 );
 		}
@@ -462,7 +500,15 @@ add_action(
 			tbe_pack_log( $id, $key, 'take' === $choice ? 'took the bundled text' : 'kept the owner text' );
 			tbe_pack_set_pending( $id, tbe_pack_plan( $packs[ $id ] ) );
 		}
-		wp_safe_redirect( add_query_arg( array( 'page' => 'tbe-settings', 'tab' => 'starter' ), admin_url( 'themes.php' ) ) );
+		wp_safe_redirect(
+			add_query_arg(
+				array(
+					'page' => 'tbe-settings',
+					'tab'  => 'starter',
+				),
+				admin_url( 'themes.php' )
+			)
+		);
 		exit;
 	}
 );
@@ -481,7 +527,15 @@ add_action(
 				update_option( 'tbe_pack_sync_' . $pack['id'], md5( (string) wp_json_encode( $pack ) ), false );
 			}
 		}
-		wp_safe_redirect( add_query_arg( array( 'page' => 'tbe-settings', 'tab' => 'starter' ), admin_url( 'themes.php' ) ) );
+		wp_safe_redirect(
+			add_query_arg(
+				array(
+					'page' => 'tbe-settings',
+					'tab'  => 'starter',
+				),
+				admin_url( 'themes.php' )
+			)
+		);
 		exit;
 	}
 );
@@ -548,14 +602,14 @@ function tbe_render_starter_tab(): void {
 		return;
 	}
 	foreach ( $packs as $pack ) {
-		$existing = get_posts(
+		$existing  = get_posts(
 			array(
-				'post_type'   => 'tbe_commentary',
-				'post_status' => 'any',
-				'meta_key'    => 'tbe_pack_key', // phpcs:ignore WordPress.DB.SlowDBQuery
-				'meta_value'  => $pack['id'] . ':', // phpcs:ignore WordPress.DB.SlowDBQuery
+				'post_type'    => 'tbe_commentary',
+				'post_status'  => 'any',
+				'meta_key'     => 'tbe_pack_key', // phpcs:ignore WordPress.DB.SlowDBQuery
+				'meta_value'   => $pack['id'] . ':', // phpcs:ignore WordPress.DB.SlowDBQuery
 				'meta_compare' => 'LIKE',
-				'numberposts' => -1,
+				'numberposts'  => -1,
 			)
 		);
 		$published = count( array_filter( $existing, static fn( $p ) => 'publish' === $p->post_status ) );
@@ -614,14 +668,17 @@ function tbe_render_pack_dry_run( array $packs ): void {
 		foreach ( $rows as $row ) {
 			echo '<tr><td>' . esc_html( $row['title'] ) . '</td><td>' . esc_html( $labels[ $row['action'] ] ?? $row['action'] ) . '</td><td>';
 			if ( in_array( $row['action'], array( 'newer', 'removed', 'kept' ), true ) && $row['post_id'] ) {
-				foreach ( array( 'take' => ( in_array( $row['key'], $in_pack, true ) ? __( 'Take the bundled text', 'tbe-child' ) : __( 'Move to the Trash', 'tbe-child' ) ), 'keep' => __( 'Keep mine', 'tbe-child' ) ) as $choice => $text ) {
+				foreach ( array(
+					'take' => ( in_array( $row['key'], $in_pack, true ) ? __( 'Take the bundled text', 'tbe-child' ) : __( 'Move to the Trash', 'tbe-child' ) ),
+					'keep' => __( 'Keep mine', 'tbe-child' ),
+				) as $choice => $text ) {
 					printf(
 						'<form method="post" action="%1$s" style="display:inline"><input type="hidden" name="action" value="tbe_pack_item"><input type="hidden" name="pack" value="%2$s"><input type="hidden" name="key" value="%3$s"><input type="hidden" name="choice" value="%4$s">%5$s<button type="submit" class="button button-small">%6$s</button></form> ',
 						esc_url( admin_url( 'admin-post.php' ) ),
 						esc_attr( (string) $pack['id'] ),
 						esc_attr( $row['key'] ),
 						esc_attr( $choice ),
-						wp_nonce_field( 'tbe_pack_item', '_wpnonce', true, false ),
+						wp_nonce_field( 'tbe_pack_item', '_wpnonce', true, false ), // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- WordPress's own escaped nonce markup.
 						esc_html( $text )
 					);
 				}
@@ -636,7 +693,7 @@ function tbe_render_pack_dry_run( array $packs ): void {
 		printf(
 			'<form method="post" action="%s"><input type="hidden" name="action" value="tbe_pack_sync_now">%s<button type="submit" class="button">%s</button></form>',
 			esc_url( admin_url( 'admin-post.php' ) ),
-			wp_nonce_field( 'tbe_pack_sync_now', '_wpnonce', true, false ),
+			wp_nonce_field( 'tbe_pack_sync_now', '_wpnonce', true, false ), // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- WordPress's own escaped nonce markup.
 			esc_html__( 'Run the sync now', 'tbe-child' )
 		);
 	}

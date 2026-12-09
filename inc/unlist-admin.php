@@ -152,7 +152,7 @@ add_action(
 	function ( $query ) {
 		global $pagenow;
 		if ( is_admin() && 'edit.php' === $pagenow && $query->is_main_query() && tbe_unlist_view_on() ) {
-			$ids = tbe_unlisted_ids();
+			$ids                              = tbe_unlisted_ids();
 			$query->query_vars['post__in']    = $ids ? $ids : array( 0 );
 			$query->query_vars['post_status'] = 'any';
 		}

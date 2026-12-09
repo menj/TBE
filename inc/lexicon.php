@@ -31,10 +31,10 @@ final class TBE_Lexicon {
 			return null;
 		}
 		static $shards = array();
-		$key = strtolower( $num[0] ) . '/' . intdiv( (int) substr( $num, 1 ), 100 );
+		$key           = strtolower( $num[0] ) . '/' . intdiv( (int) substr( $num, 1 ), 100 );
 		if ( ! isset( $shards[ $key ] ) ) {
-			$file            = TBE_DIR . '/data/lexicon/' . $key . '.json';
-			$read            = is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
+			$file           = TBE_DIR . '/data/lexicon/' . $key . '.json';
+			$read           = is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
 			$shards[ $key ] = is_array( $read ) ? $read : array();
 		}
 		$entry = $shards[ $key ][ $num ] ?? null;
@@ -55,8 +55,8 @@ final class TBE_Lexicon {
 	public static function index( string $lang ): array {
 		static $cache = array();
 		if ( ! isset( $cache[ $lang ] ) ) {
-			$file            = TBE_DIR . '/data/lexicon/' . ( 'hebrew' === $lang ? 'h' : 'g' ) . '-index.json';
-			$read            = is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
+			$file           = TBE_DIR . '/data/lexicon/' . ( 'hebrew' === $lang ? 'h' : 'g' ) . '-index.json';
+			$read           = is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
 			$cache[ $lang ] = is_array( $read ) ? $read : array();
 		}
 		return $cache[ $lang ];
@@ -65,9 +65,57 @@ final class TBE_Lexicon {
 	/** The letters of each alphabet, with the name used in the address. @return array<string,string> name => letter */
 	public static function letters( string $lang ): array {
 		if ( 'hebrew' === $lang ) {
-			return array( 'aleph' => 'א', 'bet' => 'ב', 'gimel' => 'ג', 'dalet' => 'ד', 'he' => 'ה', 'vav' => 'ו', 'zayin' => 'ז', 'chet' => 'ח', 'tet' => 'ט', 'yod' => 'י', 'kaf' => 'כ', 'lamed' => 'ל', 'mem' => 'מ', 'nun' => 'נ', 'samekh' => 'ס', 'ayin' => 'ע', 'pe' => 'פ', 'tsadi' => 'צ', 'qof' => 'ק', 'resh' => 'ר', 'shin' => 'ש', 'tav' => 'ת' );
+			return array(
+				'aleph'  => 'א',
+				'bet'    => 'ב',
+				'gimel'  => 'ג',
+				'dalet'  => 'ד',
+				'he'     => 'ה',
+				'vav'    => 'ו',
+				'zayin'  => 'ז',
+				'chet'   => 'ח',
+				'tet'    => 'ט',
+				'yod'    => 'י',
+				'kaf'    => 'כ',
+				'lamed'  => 'ל',
+				'mem'    => 'מ',
+				'nun'    => 'נ',
+				'samekh' => 'ס',
+				'ayin'   => 'ע',
+				'pe'     => 'פ',
+				'tsadi'  => 'צ',
+				'qof'    => 'ק',
+				'resh'   => 'ר',
+				'shin'   => 'ש',
+				'tav'    => 'ת',
+			);
 		}
-		return array( 'alpha' => 'α', 'beta' => 'β', 'gamma' => 'γ', 'delta' => 'δ', 'epsilon' => 'ε', 'zeta' => 'ζ', 'eta' => 'η', 'theta' => 'θ', 'iota' => 'ι', 'kappa' => 'κ', 'lambda' => 'λ', 'mu' => 'μ', 'nu' => 'ν', 'xi' => 'ξ', 'omicron' => 'ο', 'pi' => 'π', 'rho' => 'ρ', 'sigma' => 'σ', 'tau' => 'τ', 'upsilon' => 'υ', 'phi' => 'φ', 'chi' => 'χ', 'psi' => 'ψ', 'omega' => 'ω' );
+		return array(
+			'alpha'   => 'α',
+			'beta'    => 'β',
+			'gamma'   => 'γ',
+			'delta'   => 'δ',
+			'epsilon' => 'ε',
+			'zeta'    => 'ζ',
+			'eta'     => 'η',
+			'theta'   => 'θ',
+			'iota'    => 'ι',
+			'kappa'   => 'κ',
+			'lambda'  => 'λ',
+			'mu'      => 'μ',
+			'nu'      => 'ν',
+			'xi'      => 'ξ',
+			'omicron' => 'ο',
+			'pi'      => 'π',
+			'rho'     => 'ρ',
+			'sigma'   => 'σ',
+			'tau'     => 'τ',
+			'upsilon' => 'υ',
+			'phi'     => 'φ',
+			'chi'     => 'χ',
+			'psi'     => 'ψ',
+			'omega'   => 'ω',
+		);
 	}
 
 	/** The first letter of a word, accents, breathings and points removed, final forms folded. */
@@ -75,7 +123,17 @@ final class TBE_Lexicon {
 		$plain = class_exists( 'Normalizer' ) ? (string) Normalizer::normalize( $word, Normalizer::FORM_D ) : $word;
 		$plain = (string) preg_replace( '/[\p{Mn}\x{0591}-\x{05C7}\s\-ʼ\'’,]+/u', '', $plain );
 		$first = mb_strtolower( mb_substr( $plain, 0, 1 ) );
-		return strtr( $first, array( 'ς' => 'σ', 'ך' => 'כ', 'ם' => 'מ', 'ן' => 'נ', 'ף' => 'פ', 'ץ' => 'צ' ) );
+		return strtr(
+			$first,
+			array(
+				'ς' => 'σ',
+				'ך' => 'כ',
+				'ם' => 'מ',
+				'ן' => 'נ',
+				'ף' => 'פ',
+				'ץ' => 'צ',
+			)
+		);
 	}
 
 	/** The rows of the index that start with a letter. */
@@ -85,9 +143,9 @@ final class TBE_Lexicon {
 
 	/** A part-of-speech code from the lexicon ("G:N-M", "H:V") in words. */
 	public static function part( string $code ): string {
-		$code  = preg_replace( '/^[GH]:/', '', $code );
-		$parts = explode( '-', (string) $code );
-		$names = array(
+		$code    = preg_replace( '/^[GH]:/', '', $code );
+		$parts   = explode( '-', (string) $code );
+		$names   = array(
 			'N'    => __( 'noun', 'tbe-child' ),
 			'V'    => __( 'verb', 'tbe-child' ),
 			'A'    => __( 'adjective', 'tbe-child' ),
@@ -106,7 +164,11 @@ final class TBE_Lexicon {
 			'ARAM' => __( 'Aramaic', 'tbe-child' ),
 			'HEB'  => __( 'Hebrew', 'tbe-child' ),
 		);
-		$genders = array( 'M' => __( 'masculine', 'tbe-child' ), 'F' => __( 'feminine', 'tbe-child' ), 'N' => __( 'neuter', 'tbe-child' ) );
+		$genders = array(
+			'M' => __( 'masculine', 'tbe-child' ),
+			'F' => __( 'feminine', 'tbe-child' ),
+			'N' => __( 'neuter', 'tbe-child' ),
+		);
 		$words   = array();
 		if ( isset( $names[ $parts[0] ?? '' ] ) ) {
 			$words[] = $names[ $parts[0] ];
@@ -122,7 +184,13 @@ final class TBE_Lexicon {
 
 	/** A definition as safe HTML: its <b>, <i> and line breaks, and [[slug c v|label]] as links to the reader. */
 	public static function definition( string $text ): string {
-		$html = wp_kses( $text, array( 'b' => array(), 'i' => array() ) );
+		$html = wp_kses(
+			$text,
+			array(
+				'b' => array(),
+				'i' => array(),
+			)
+		);
 		$html = (string) preg_replace_callback(
 			'/\[\[([a-z0-9-]+) (\d+) (\d+)\|([^\]]*)\]\]/',
 			static fn( $m ) => TBE_Bible::book( $m[1] ) ? '<a class="tbe-ref" href="' . esc_url( TBE_Bible::url( $m[1], (int) $m[2], (int) $m[3] ) ) . '">' . $m[4] . '</a>' : $m[4],
@@ -143,7 +211,7 @@ final class TBE_Lexicon {
 			return array();
 		}
 		static $shards = array();
-		$key = intdiv( (int) substr( $num, 1 ), 100 );
+		$key           = intdiv( (int) substr( $num, 1 ), 100 );
 		if ( ! isset( $shards[ $key ] ) ) {
 			$file           = TBE_DIR . '/data/lexicon/bdb/' . $key . '.json';
 			$read           = is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
@@ -194,7 +262,10 @@ function tbe_view_lexicon(): string {
 	$out .= '<h1 class="tbe-title">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</h1>';
 	$out .= '<p class="tbe-center tbe-muted">' . esc_html__( 'Every Hebrew and Greek word of the Bible by its Strong’s number: what it means, how often it is used, and where.', 'tbe-child' ) . '</p>';
 	$out .= tbe_lexicon_lookup();
-	foreach ( array( 'hebrew' => __( 'Hebrew and Aramaic', 'tbe-child' ), 'greek' => __( 'Greek', 'tbe-child' ) ) as $lang => $name ) {
+	foreach ( array(
+		'hebrew' => __( 'Hebrew and Aramaic', 'tbe-child' ),
+		'greek'  => __( 'Greek', 'tbe-child' ),
+	) as $lang => $name ) {
 		$out .= '<section class="tbe-testament"><h2 class="tbe-ornament">' . esc_html( $name ) . '</h2><ol class="tbe-lex__letters" lang="' . ( 'hebrew' === $lang ? 'he' : 'grc' ) . '"' . ( 'hebrew' === $lang ? ' dir="rtl"' : '' ) . '>';
 		foreach ( TBE_Lexicon::letters( $lang ) as $slug => $letter ) {
 			$out .= '<li><a href="' . esc_url( home_url( '/lexicon/' . $lang . '/' . $slug . '/' ) ) . '" title="' . esc_attr( $slug ) . '">' . esc_html( $letter ) . '</a></li>';
@@ -283,12 +354,15 @@ function tbe_view_lexicon_entry( array $e ): string {
 	$bdb = $he ? TBE_Lexicon::bdb( $num ) : array();
 	if ( $bdb ) {
 		$allowed = array(
-			'span'  => array( 'lang' => true, 'dir' => true ),
+			'span'  => array(
+				'lang' => true,
+				'dir'  => true,
+			),
 			'i'     => array(),
 			'b'     => array(),
 			'small' => array(),
 		);
-		$out .= '<section class="tbe-lex__bdb"><h2 class="tbe-ornament">' . esc_html__( 'Brown-Driver-Briggs', 'tbe-child' ) . '</h2>';
+		$out    .= '<section class="tbe-lex__bdb"><h2 class="tbe-ornament">' . esc_html__( 'Brown-Driver-Briggs', 'tbe-child' ) . '</h2>';
 		foreach ( $bdb as $para ) {
 			$out .= '<p>' . wp_kses( $para, $allowed ) . '</p>';
 		}
@@ -296,14 +370,14 @@ function tbe_view_lexicon_entry( array $e ): string {
 	}
 
 	if ( ! empty( $e['r'] ) ) {
-		$out   .= '<h2 class="tbe-ornament">' . esc_html__( 'Where it is used', 'tbe-child' ) . '</h2><p class="tbe-lex__refs">';
-		$links  = array();
-		$last   = '';
+		$out  .= '<h2 class="tbe-ornament">' . esc_html__( 'Where it is used', 'tbe-child' ) . '</h2><p class="tbe-lex__refs">';
+		$links = array();
+		$last  = '';
 		foreach ( $e['r'] as $r ) {
 			[ $slug, $c, $v ] = $r;
-			$label   = $slug === $last ? $c . ':' . $v : TBE_Bible::label( (string) $slug, (int) $c, (int) $v );
-			$last    = (string) $slug;
-			$links[] = '<a href="' . esc_url( TBE_Interlinear::url( (string) $slug, (int) $c ) . '#v' . (int) $v ) . '">' . esc_html( $label ) . '</a>';
+			$label            = $slug === $last ? $c . ':' . $v : TBE_Bible::label( (string) $slug, (int) $c, (int) $v );
+			$last             = (string) $slug;
+			$links[]          = '<a href="' . esc_url( TBE_Interlinear::url( (string) $slug, (int) $c ) . '#v' . (int) $v ) . '">' . esc_html( $label ) . '</a>';
 		}
 		$out .= implode( ', ', $links );
 		$more = $count - count( $e['r'] );

@@ -38,7 +38,10 @@ function tbe_term_pattern( string $term ): string {
 function tbe_search_bible( string $query ): array {
 	$terms = tbe_search_terms( $query );
 	if ( ! $terms ) {
-		return array( 'hits' => array(), 'capped' => false );
+		return array(
+			'hits'   => array(),
+			'capped' => false,
+		);
 	}
 	$key    = 'tbe_s_' . md5( mb_strtolower( implode( '|', $terms ), 'UTF-8' ) . TBE_VERSION . TBE_Bible::local_chapter_count() );
 	$cached = get_transient( $key );
@@ -73,7 +76,12 @@ function tbe_search_bible( string $query ): array {
 						continue 2;
 					}
 				}
-				$hits[] = array( 'book' => $slug, 'chapter' => $chapter, 'verse' => (int) $verse['n'], 'text' => $text );
+				$hits[] = array(
+					'book'    => $slug,
+					'chapter' => $chapter,
+					'verse'   => (int) $verse['n'],
+					'text'    => $text,
+				);
 				if ( count( $hits ) >= TBE_SEARCH_MAX_HITS ) {
 					$capped = true;
 					break 3;
@@ -81,7 +89,10 @@ function tbe_search_bible( string $query ): array {
 			}
 		}
 	}
-	$result = array( 'hits' => $hits, 'capped' => $capped );
+	$result = array(
+		'hits'   => $hits,
+		'capped' => $capped,
+	);
 	set_transient( $key, $result, 6 * HOUR_IN_SECONDS );
 	return $result;
 }
@@ -137,11 +148,11 @@ function tbe_view_search( array $request ): string {
 	}
 
 	// Verses.
-	$found  = tbe_search_bible( $query );
-	$total  = count( $found['hits'] );
-	$slice  = array_slice( $found['hits'], ( $page - 1 ) * TBE_SEARCH_PER_PAGE, TBE_SEARCH_PER_PAGE );
-	$count  = $found['capped'] ? sprintf( /* translators: %d: number of verses */ __( '%d+ verses', 'tbe-child' ), $total ) : sprintf( _n( '%d verse', '%d verses', $total, 'tbe-child' ), $total );
-	$out   .= '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the text', 'tbe-child' ) . '</h2><p class="tbe-muted">' . esc_html( $count ) . '</p>';
+	$found = tbe_search_bible( $query );
+	$total = count( $found['hits'] );
+	$slice = array_slice( $found['hits'], ( $page - 1 ) * TBE_SEARCH_PER_PAGE, TBE_SEARCH_PER_PAGE );
+	$count = $found['capped'] ? sprintf( /* translators: %d: number of verses */ __( '%d+ verses', 'tbe-child' ), $total ) : sprintf( _n( '%d verse', '%d verses', $total, 'tbe-child' ), $total );
+	$out  .= '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the text', 'tbe-child' ) . '</h2><p class="tbe-muted">' . esc_html( $count ) . '</p>';
 	if ( $slice ) {
 		$out .= '<ol class="tbe-hits">';
 		foreach ( $slice as $hit ) {
@@ -152,13 +163,29 @@ function tbe_view_search( array $request ): string {
 				tbe_highlight( $hit['text'], $terms ) // Escaped inside.
 			);
 		}
-		$out .= '</ol>';
+		$out  .= '</ol>';
 		$pages = (int) ceil( $total / TBE_SEARCH_PER_PAGE );
 		if ( $pages > 1 ) {
 			$out .= '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Result pages', 'tbe-child' ) . '">';
-			$out .= $page > 1 ? '<a rel="prev" href="' . esc_url( add_query_arg( array( 'q' => $query, 'pg' => $page - 1 ), home_url( '/bible/search/' ) ) ) . '"><span aria-hidden="true">←</span> ' . esc_html__( 'Previous', 'tbe-child' ) . '</a>' : '<span></span>';
+			$out .= $page > 1 ? '<a rel="prev" href="' . esc_url(
+				add_query_arg(
+					array(
+						'q'  => $query,
+						'pg' => $page - 1,
+					),
+					home_url( '/bible/search/' )
+				)
+			) . '"><span aria-hidden="true">←</span> ' . esc_html__( 'Previous', 'tbe-child' ) . '</a>' : '<span></span>';
 			$out .= '<span class="tbe-muted">' . esc_html( sprintf( /* translators: 1: page, 2: pages */ __( 'Page %1$d of %2$d', 'tbe-child' ), $page, $pages ) ) . '</span>';
-			$out .= $page < $pages ? '<a rel="next" href="' . esc_url( add_query_arg( array( 'q' => $query, 'pg' => $page + 1 ), home_url( '/bible/search/' ) ) ) . '">' . esc_html__( 'Next', 'tbe-child' ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>';
+			$out .= $page < $pages ? '<a rel="next" href="' . esc_url(
+				add_query_arg(
+					array(
+						'q'  => $query,
+						'pg' => $page + 1,
+					),
+					home_url( '/bible/search/' )
+				)
+			) . '">' . esc_html__( 'Next', 'tbe-child' ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>';
 			$out .= '</nav>';
 		}
 	} else {
@@ -176,7 +203,7 @@ function tbe_view_search( array $request ): string {
 			'no_found_rows'  => true,
 		)
 	);
-	$out .= '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the commentary', 'tbe-child' ) . '</h2>';
+	$out  .= '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the commentary', 'tbe-child' ) . '</h2>';
 	if ( $posts->posts ) {
 		$out .= '<ul class="tbe-hits tbe-hits--notes">';
 		foreach ( $posts->posts as $post ) {

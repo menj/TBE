@@ -25,9 +25,21 @@ require_once __DIR__ . '/error-page-html.php';
 
 function tbe_dropin_specs(): array {
 	return array(
-		'maintenance.php' => array( 'key' => 'maintenance', 'status' => 503, 'retry' => 300 ),
-		'db-error.php'    => array( 'key' => 'db-error', 'status' => 503, 'retry' => 600 ),
-		'php-error.php'   => array( 'key' => 'php-error', 'status' => 500, 'retry' => 0 ),
+		'maintenance.php' => array(
+			'key'    => 'maintenance',
+			'status' => 503,
+			'retry'  => 300,
+		),
+		'db-error.php'    => array(
+			'key'    => 'db-error',
+			'status' => 503,
+			'retry'  => 600,
+		),
+		'php-error.php'   => array(
+			'key'    => 'php-error',
+			'status' => 500,
+			'retry'  => 0,
+		),
 	);
 }
 
@@ -179,7 +191,7 @@ function tbe_dropin_source( string $file ): string {
 		return '<!-- TBE error page ' . TBE_DROPIN_VERSION . '. Written by the TBE theme; safe to delete. -->' . "\n" . tbe_error_page_html( basename( $file, '.html' ), (string) $font, tbe_error_home_path() ) . "\n";
 	}
 	$spec    = tbe_dropin_specs()[ $file ];
-	$headers = "\tif ( ! headers_sent() ) {\n\t\theader( 'HTTP/1.1 " . $spec['status'] . " ' . " . ( 503 === $spec['status'] ? "'Service Unavailable'" : "'Internal Server Error'" ) . ", true, " . $spec['status'] . " );\n\t\theader( 'Content-Type: text/html; charset=utf-8' );\n"
+	$headers = "\tif ( ! headers_sent() ) {\n\t\theader( 'HTTP/1.1 " . $spec['status'] . " ' . " . ( 503 === $spec['status'] ? "'Service Unavailable'" : "'Internal Server Error'" ) . ', true, ' . $spec['status'] . " );\n\t\theader( 'Content-Type: text/html; charset=utf-8' );\n"
 		. ( $spec['retry'] ? "\t\theader( 'Retry-After: " . $spec['retry'] . "' );\n" : '' )
 		. "\t\theader( 'X-Robots-Tag: noindex' );\n\t\theader( 'Cache-Control: no-store, max-age=0' );\n\t}\n";
 	return "<?php\n// TBE error-page drop-in " . TBE_DROPIN_VERSION . '. Written by the TBE theme; safe to delete.' . "\n" . $headers . "?>\n" . tbe_error_page_html( $spec['key'], (string) $font, tbe_error_home_path() ) . "\n";
@@ -228,8 +240,8 @@ function tbe_install_dropins(): array {
 			wp_mkdir_p( dirname( $path ) );
 		}
 		// A temporary name, then a rename, so WordPress never reads half a file.
-		$tmp             = $path . '.' . uniqid( 'tbe-', true ) . '.tmp';
-		$source          = tbe_dropin_source( $file );
+		$tmp    = $path . '.' . uniqid( 'tbe-', true ) . '.tmp';
+		$source = tbe_dropin_source( $file );
 		// The whole text or nothing: a short write never replaces the live file.
 		$result[ $file ] = ( is_writable( dirname( $path ) ) && strlen( $source ) === @file_put_contents( $tmp, $source ) && @rename( $tmp, $path ) ) ? 'written' : 'failed'; // phpcs:ignore WordPress.WP.AlternativeFunctions, WordPress.PHP.NoSilencedErrors
 		if ( file_exists( $tmp ) ) {
@@ -324,7 +336,16 @@ add_action(
 		}
 		check_admin_referer( 'tbe_install_dropins' );
 		$result = tbe_install_dropins();
-		wp_safe_redirect( add_query_arg( array( 'page' => 'tbe-settings', 'tab' => 'errors', 'tbe_dropins' => implode( ',', array_map( static fn( $f, $s ) => $f . ':' . $s, array_keys( $result ), $result ) ) ), admin_url( 'themes.php' ) ) );
+		wp_safe_redirect(
+			add_query_arg(
+				array(
+					'page'        => 'tbe-settings',
+					'tab'         => 'errors',
+					'tbe_dropins' => implode( ',', array_map( static fn( $f, $s ) => $f . ':' . $s, array_keys( $result ), $result ) ),
+				),
+				admin_url( 'themes.php' )
+			)
+		);
 		exit;
 	}
 );
@@ -336,11 +357,11 @@ function tbe_render_errors_tab(): void {
 	}
 	// phpcs:enable
 	$words = array(
-		'missing' => __( 'not installed', 'tbe-child' ),
+		'missing'  => __( 'not installed', 'tbe-child' ),
 		'ours'     => __( 'installed (this theme), current', 'tbe-child' ),
 		'outdated' => __( 'installed (this theme), outdated: press the button to refresh it', 'tbe-child' ),
 		'theme'    => __( 'written by another theme: press the button to replace it', 'tbe-child' ),
-		'foreign' => __( 'your own file; left alone', 'tbe-child' ),
+		'foreign'  => __( 'your own file; left alone', 'tbe-child' ),
 	);
 	echo '<h2>' . esc_html__( 'Errors WordPress answers', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Three pages are written into wp-content so they can show even when WordPress itself is down: maintenance, database error and fatal error. With them come this site’s copies of the static pages for the web server. They are installed on activation and after every update, and removed if another theme is activated. A copy another theme left behind is replaced; a file of your own, with no theme’s mark, is never overwritten.', 'tbe-child' ) . '</p><table class="widefat striped tbe-table-admin"><thead><tr><th>' . esc_html__( 'File', 'tbe-child' ) . '</th><th>' . esc_html__( 'Shown when', 'tbe-child' ) . '</th><th>' . esc_html__( 'Status', 'tbe-child' ) . '</th></tr></thead><tbody>';
 	$when = array(

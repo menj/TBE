@@ -210,7 +210,10 @@ function tbe_ctx_apply( string $content, string $here ): string {
 			$done[ tbe_ctx_norm_url( $href ) ] = true;
 		}
 	}
-	$made   = array( 0 => 0, 1 => 0 );
+	$made   = array(
+		0 => 0,
+		1 => 0,
+	);
 	$stack  = array();
 	$blocks = array();
 	$void   = array( 'br', 'img', 'hr', 'wbr', 'input', 'source', 'meta', 'link', 'col', 'area', 'embed', 'track' );
@@ -263,16 +266,16 @@ function tbe_ctx_apply( string $content, string $here ): string {
 				break;
 			}
 			list( $match, $at ) = $best;
-			$pos = $at + strlen( $match );
-			$hit = tbe_ctx_lookup( $map['phrases'], $match );
+			$pos                = $at + strlen( $match );
+			$hit                = tbe_ctx_lookup( $map['phrases'], $match );
 			// A phrase with a chapter and verse ("John 3:16") is a scripture reference: it stays the reader's
 			// card, even where the cards are switched off or PHP has no DOM extension to make them.
 			if ( ! $hit || preg_match( '/\d\s*:\s*\d/', $match ) ) {
 				continue;
 			}
 			list( $url, $own ) = $hit;
-			$kind = $own ? 1 : 0;
-			$norm = tbe_ctx_norm_url( $url );
+			$kind              = $own ? 1 : 0;
+			$norm              = tbe_ctx_norm_url( $url );
 			if ( $made[ $kind ] >= $caps[ $kind ] || isset( $done[ $norm ] ) ) {
 				continue;
 			}

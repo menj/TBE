@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<ruleset name="TBE">
+	<description>Coding standards for The Bible Exposed theme.</description>
+	<file>functions.php</file>
+	<file>inc</file>
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+	<config name="testVersion" value="8.4-"/>
+	<config name="minimum_wp_version" value="6.7"/>
+	<rule ref="PHPCompatibilityWP"/>
+	<rule ref="WordPress-Extra">
+		<!-- House style choices, kept on purpose: compact assignments and ?: in data loaders, one feature per file
+		     (a file may hold a small class beside its functions), bundled data files read with file_get_contents(),
+		     JSON for the theme's own data files, and plain parameter names. -->
+		<exclude name="Squiz.PHP.DisallowMultipleAssignments"/>
+		<exclude name="Universal.Operators.DisallowShortTernary"/>
+		<exclude name="WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents"/>
+		<exclude name="WordPress.WP.AlternativeFunctions.json_encode_json_encode"/>
+		<exclude name="WordPress.Files.FileName"/>
+		<exclude name="Universal.Files.SeparateFunctionsFromOO"/>
+		<exclude name="WordPress.NamingConventions.ValidVariableName.UsedPropertyNotSnakeCase"/>
+		<exclude name="Universal.NamingConventions.NoReservedKeywordParameterNames"/>
+		<exclude name="Generic.CodeAnalysis.UnusedFunctionParameter"/>
+		<exclude name="WordPress.WP.PostsPerPage"/>
+		<exclude name="Squiz.PHP.DisallowSizeFunctionsInLoops"/>
+		<exclude name="Generic.CodeAnalysis.ForLoopWithTestFunctionCall"/>
+	</rule>
+	<rule ref="WordPress.Security"/>
+	<rule ref="WordPress.WP.I18n">
+		<properties><property name="text_domain" type="array"><element value="tbe-child"/></property></properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties><property name="prefixes" type="array"><element value="tbe"/><element value="TBE"/></property></properties>
+		<exclude name="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed"/>
+	</rule>
+</ruleset>

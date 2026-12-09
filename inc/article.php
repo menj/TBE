@@ -179,7 +179,10 @@ function tbe_article_footnotes( int $post_id ): array {
 			continue;
 		}
 		$url   = preg_match( '#href=["\'](https?://[^"\']+)["\']#i', $html, $m ) ? $m[1] : '';
-		$out[] = array( 'text' => $text, 'url' => $url );
+		$out[] = array(
+			'text' => $text,
+			'url'  => $url,
+		);
 	}
 	return $out;
 }
@@ -396,7 +399,12 @@ function tbe_article_book_entries( string $book ): array {
 					'numberposts'            => -1,
 					'no_found_rows'          => true,
 					'update_post_term_cache' => true,
-					'meta_query'             => array( array( 'key' => 'tbe_book', 'value' => $book ) ), // phpcs:ignore WordPress.DB.SlowDBQuery
+					'meta_query'             => array(
+						array(
+							'key'   => 'tbe_book',
+							'value' => $book,
+						),
+					), // phpcs:ignore WordPress.DB.SlowDBQuery
 				)
 			)
 		);
@@ -430,11 +438,11 @@ function tbe_render_next_step( array $attrs = array() ): string {
 		$read_text = __( 'Browse the commentary', 'tbe-child' );
 		$lead      = __( 'Every note is filed under the verses it discusses.', 'tbe-child' );
 	} else {
-		$read_url  = $chapter ? TBE_Bible::url( $book, $chapter, $vstart ?: null ) : TBE_Bible::url( $book );
+		$read_url = $chapter ? TBE_Bible::url( $book, $chapter, $vstart ?: null ) : TBE_Bible::url( $book );
 		/* translators: %s: passage, such as John 1:1–18. */
 		$read_text = sprintf( __( 'Read %s', 'tbe-child' ), $label );
 		/* translators: %s: passage. */
-		$lead      = sprintf( __( 'Read %s in the ESV, with every note filed under its verse.', 'tbe-child' ), $label );
+		$lead = sprintf( __( 'Read %s in the ESV, with every note filed under its verse.', 'tbe-child' ), $label );
 	}
 	if ( $mid ) {
 		return '<aside class="tbe-next tbe-next--mid" aria-label="' . esc_attr__( 'Next step', 'tbe-child' ) . '"><p>' . sprintf(
@@ -499,12 +507,12 @@ function tbe_article_related( WP_Post $post, int $limit ): array {
 		if ( $entry->ID === $post->ID ) {
 			continue;
 		}
-		$ch         = (int) get_post_meta( $entry->ID, 'tbe_chapter', true );
-		$score      = ( $ch === $chapter ? 3 : 0 )
+		$ch       = (int) get_post_meta( $entry->ID, 'tbe_chapter', true );
+		$score    = ( $ch === $chapter ? 3 : 0 )
 			+ 2 * count( array_intersect( $tags, tbe_article_term_ids( $entry, 'post_tag' ) ) )
 			+ count( array_intersect( $sections, tbe_article_term_ids( $entry, 'tbe_section' ) ) );
-		$vs         = (int) get_post_meta( $entry->ID, 'tbe_vstart', true );
-		$scored[]   = array( $score, -abs( $ch - $chapter ), -abs( $vs - $verse ), -$entry->ID, $entry );
+		$vs       = (int) get_post_meta( $entry->ID, 'tbe_vstart', true );
+		$scored[] = array( $score, -abs( $ch - $chapter ), -abs( $vs - $verse ), -$entry->ID, $entry );
 	}
 	// Highest score, then the nearer chapter, then the nearer verse, then the older entry: always one order.
 	usort( $scored, static fn( $a, $b ) => array( $b[0], $b[1], $b[2], $b[3] ) <=> array( $a[0], $a[1], $a[2], $a[3] ) );
@@ -523,7 +531,7 @@ function tbe_render_related(): string {
 	}
 	$book = TBE_Bible::book( (string) get_post_meta( $post->ID, 'tbe_book', true ) );
 	/* translators: %s: book name. */
-	$out  = '<section class="tbe-related" aria-labelledby="tbe-related-title"><h2 id="tbe-related-title" class="tbe-related__title">' . esc_html( sprintf( __( 'More on %s', 'tbe-child' ), $book ? $book['name'] : '' ) ) . '</h2><ul class="tbe-related__list">';
+	$out = '<section class="tbe-related" aria-labelledby="tbe-related-title"><h2 id="tbe-related-title" class="tbe-related__title">' . esc_html( sprintf( __( 'More on %s', 'tbe-child' ), $book ? $book['name'] : '' ) ) . '</h2><ul class="tbe-related__list">';
 	foreach ( $related as $entry ) {
 		$excerpt = trim( (string) $entry->post_excerpt );
 		$out    .= '<li class="tbe-related__card"><p class="tbe-related__ref">' . esc_html( (string) get_post_meta( $entry->ID, 'tbe_passage', true ) ) . '</p>';
@@ -545,15 +553,26 @@ add_action(
 			'tbe/article-meta' => array( 'render_callback' => 'tbe_render_article_meta' ),
 			'tbe/answer-box'   => array(
 				'attributes'      => array(
-					'summary' => array( 'type' => 'string', 'default' => '' ),
-					'points'  => array( 'type' => 'string', 'default' => '' ),
+					'summary' => array(
+						'type'    => 'string',
+						'default' => '',
+					),
+					'points'  => array(
+						'type'    => 'string',
+						'default' => '',
+					),
 				),
 				'render_callback' => 'tbe_render_answer_box',
 			),
 			'tbe/contents'     => array( 'render_callback' => 'tbe_render_contents' ),
 			'tbe/sources'      => array( 'render_callback' => 'tbe_render_sources' ),
 			'tbe/next-step'    => array(
-				'attributes'      => array( 'variant' => array( 'type' => 'string', 'default' => 'end' ) ),
+				'attributes'      => array(
+					'variant' => array(
+						'type'    => 'string',
+						'default' => 'end',
+					),
+				),
 				'render_callback' => 'tbe_render_next_step',
 			),
 			'tbe/related'      => array( 'render_callback' => 'tbe_render_related' ),
@@ -563,7 +582,13 @@ add_action(
 		}
 
 		// The FAQ: a Details block in the "FAQ" style. Only those on the page feed the FAQPage data.
-		register_block_style( 'core/details', array( 'name' => 'faq', 'label' => __( 'FAQ', 'tbe-child' ) ) );
+		register_block_style(
+			'core/details',
+			array(
+				'name'  => 'faq',
+				'label' => __( 'FAQ', 'tbe-child' ),
+			)
+		);
 		register_block_pattern_category( 'tbe', array( 'label' => __( 'The Bible Exposed', 'tbe-child' ) ) );
 		register_block_pattern(
 			'tbe/faq',
@@ -629,7 +654,10 @@ add_action(
 		}
 		$points = implode( "\n", tbe_article_points( sanitize_textarea_field( wp_unslash( $_POST['tbe_takeaways'] ?? '' ) ) ) );
 		$date   = sanitize_text_field( wp_unslash( $_POST['tbe_reviewed'] ?? '' ) );
-		foreach ( array( 'tbe_takeaways' => $points, 'tbe_reviewed' => tbe_article_valid_date( $date ) ? $date : '' ) as $key => $value ) {
+		foreach ( array(
+			'tbe_takeaways' => $points,
+			'tbe_reviewed'  => tbe_article_valid_date( $date ) ? $date : '',
+		) as $key => $value ) {
 			if ( '' !== $value ) {
 				update_post_meta( $post_id, $key, $value );
 			} else {
@@ -707,7 +735,10 @@ function tbe_article_ld( WP_Post $post, string $url, string $page_id ): array {
 			$questions[] = array(
 				'@type'          => 'Question',
 				'name'           => $item[0],
-				'acceptedAnswer' => array( '@type' => 'Answer', 'text' => $item[1] ),
+				'acceptedAnswer' => array(
+					'@type' => 'Answer',
+					'text'  => $item[1],
+				),
 			);
 		}
 		$nodes[] = array(
@@ -726,7 +757,10 @@ function tbe_article_ld( WP_Post $post, string $url, string $page_id ): array {
 	if ( tbe_setting( 'answer_box' ) && ( '' !== trim( (string) get_post_meta( $post->ID, 'tbe_takeaways', true ) ) || tbe_article_has_answer_block( parse_blocks( (string) $post->post_content ) ) ) ) {
 		$speakable[] = '.tbe-answer';
 	}
-	return array( 'nodes' => $nodes, 'speakable' => $speakable );
+	return array(
+		'nodes'     => $nodes,
+		'speakable' => $speakable,
+	);
 }
 
 /* Assets ------------------------------------------------------------------- */
@@ -744,7 +778,15 @@ add_action(
 		}
 		tbe_enqueue_theme_style( 'tbe-article', 'assets/css/article.css', array( 'tbe-polish' ) );
 		if ( tbe_setting( 'toc' ) && 'sticky' === tbe_setting( 'toc_style' ) ) {
-			tbe_enqueue_theme_script( 'tbe-article', 'assets/js/article.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+			tbe_enqueue_theme_script(
+				'tbe-article',
+				'assets/js/article.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
 		}
 	},
 	20

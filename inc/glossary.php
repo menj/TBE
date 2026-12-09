@@ -23,14 +23,25 @@ add_action(
 				),
 				'public'       => true,
 				'has_archive'  => 'glossary',
-				'rewrite'      => array( 'slug' => 'glossary', 'with_front' => false ),
+				'rewrite'      => array(
+					'slug'       => 'glossary',
+					'with_front' => false,
+				),
 				'menu_icon'    => 'dashicons-editor-spellcheck',
 				'show_in_rest' => true,
 				'supports'     => array( 'title', 'editor', 'excerpt', 'revisions' ),
 			)
 		);
 		foreach ( array( 'tbe_aliases' ) as $key ) {
-			register_post_meta( 'tbe_term', $key, array( 'type' => 'string', 'single' => true, 'show_in_rest' => true ) );
+			register_post_meta(
+				'tbe_term',
+				$key,
+				array(
+					'type'         => 'string',
+					'single'       => true,
+					'show_in_rest' => true,
+				)
+			);
 		}
 	}
 );
@@ -165,11 +176,11 @@ function tbe_glossary_terms(): array {
 		}
 		$tip   = '' !== trim( $post->post_excerpt ) ? $post->post_excerpt : $post->post_content;
 		$out[] = array(
-			'id'     => $post->ID,
-			'title'  => $post->post_title,
-			'names'  => array_values( array_unique( $names ) ),
-			'tip'    => wp_trim_words( wp_strip_all_tags( strip_shortcodes( $tip ) ), 45 ),
-			'url'    => get_permalink( $post ),
+			'id'    => $post->ID,
+			'title' => $post->post_title,
+			'names' => array_values( array_unique( $names ) ),
+			'tip'   => wp_trim_words( wp_strip_all_tags( strip_shortcodes( $tip ) ), 45 ),
+			'url'   => get_permalink( $post ),
 		);
 	}
 	set_transient( 'tbe_glossary_v1', $out, DAY_IN_SECONDS );

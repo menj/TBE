@@ -22,7 +22,10 @@ add_action(
 				),
 				'public'       => true,
 				'has_archive'  => 'commentary',
-				'rewrite'      => array( 'slug' => 'commentary', 'with_front' => false ),
+				'rewrite'      => array(
+					'slug'       => 'commentary',
+					'with_front' => false,
+				),
 				'menu_icon'    => 'dashicons-book-alt',
 				'show_in_rest' => true,
 				'supports'     => array( 'title', 'editor', 'excerpt', 'author', 'revisions', 'thumbnail', 'footnotes' ),
@@ -40,7 +43,10 @@ add_action(
 				'public'       => true,
 				'hierarchical' => true,
 				'show_in_rest' => true,
-				'rewrite'      => array( 'slug' => 'section', 'with_front' => false ),
+				'rewrite'      => array(
+					'slug'       => 'section',
+					'with_front' => false,
+				),
 			)
 		);
 
@@ -72,10 +78,10 @@ add_action(
 /** Section terms are created once; display names come from the settings screen. */
 function tbe_section_defaults(): array {
 	return array(
-		'textual-criticism'  => 'label_textual',
+		'textual-criticism'   => 'label_textual',
 		'critical-commentary' => 'label_critical',
 		'islamic-perspective' => 'label_islamic',
-		'reflection'         => 'label_reflection',
+		'reflection'          => 'label_reflection',
 	);
 }
 
@@ -217,11 +223,11 @@ add_filter(
 /** Commentary entries for a chapter, ordered by starting verse. @return WP_Post[] */
 function tbe_commentary_for_chapter( string $book, int $chapter ): array {
 	static $cache = array();
-	$key = $book . ':' . $chapter;
+	$key          = $book . ':' . $chapter;
 	if ( isset( $cache[ $key ] ) ) {
 		return $cache[ $key ];
 	}
-	$query = new WP_Query(
+	$query         = new WP_Query(
 		array(
 			'post_type'              => 'tbe_commentary',
 			'post_status'            => 'publish',
@@ -230,11 +236,21 @@ function tbe_commentary_for_chapter( string $book, int $chapter ): array {
 			'update_post_term_cache' => true,
 			'meta_query'             => array(
 				'relation' => 'AND',
-				array( 'key' => 'tbe_book', 'value' => $book ),
-				array( 'key' => 'tbe_chapter', 'value' => $chapter, 'type' => 'NUMERIC' ),
+				array(
+					'key'   => 'tbe_book',
+					'value' => $book,
+				),
+				array(
+					'key'   => 'tbe_chapter',
+					'value' => $chapter,
+					'type'  => 'NUMERIC',
+				),
 			),
 			'meta_key'               => 'tbe_vstart',
-			'orderby'                => array( 'meta_value_num' => 'ASC', 'date' => 'ASC' ),
+			'orderby'                => array(
+				'meta_value_num' => 'ASC',
+				'date'           => 'ASC',
+			),
 		)
 	);
 	$cache[ $key ] = $query->posts;
@@ -262,8 +278,15 @@ function tbe_commentary_for_book( string $book ): array {
 			'order'          => 'ASC',
 			'meta_query'     => array(
 				'relation' => 'AND',
-				array( 'key' => 'tbe_book', 'value' => $book ),
-				array( 'key' => 'tbe_chapter', 'value' => 0, 'type' => 'NUMERIC' ),
+				array(
+					'key'   => 'tbe_book',
+					'value' => $book,
+				),
+				array(
+					'key'   => 'tbe_chapter',
+					'value' => 0,
+					'type'  => 'NUMERIC',
+				),
 			),
 		)
 	);
@@ -296,7 +319,12 @@ function tbe_essays_for_entries( array $entries, int $limit = 4 ): array {
 			'posts_per_page' => max( 1, $limit ),
 			'no_found_rows'  => true,
 			'tag__in'        => array_keys( $tags ),
-			'meta_query'     => array( array( 'key' => 'tbe_book', 'compare' => 'NOT EXISTS' ) ), // phpcs:ignore WordPress.DB.SlowDBQuery
+			'meta_query'     => array(
+				array(
+					'key'     => 'tbe_book',
+					'compare' => 'NOT EXISTS',
+				),
+			), // phpcs:ignore WordPress.DB.SlowDBQuery
 		)
 	);
 	return $query->posts;
@@ -357,11 +385,18 @@ add_action(
  * still appears under its own verse and in the index.
  */
 function tbe_hide_mirror_notes( array $query ): array {
-	$meta   = (array) ( $query['meta_query'] ?? array() );
-	$meta[] = array(
+	$meta                = (array) ( $query['meta_query'] ?? array() );
+	$meta[]              = array(
 		'relation' => 'OR',
-		array( 'key' => 'tbe_pack_key', 'compare' => 'NOT EXISTS' ),
-		array( 'key' => 'tbe_pack_key', 'value' => ':ot', 'compare' => 'NOT LIKE' ),
+		array(
+			'key'     => 'tbe_pack_key',
+			'compare' => 'NOT EXISTS',
+		),
+		array(
+			'key'     => 'tbe_pack_key',
+			'value'   => ':ot',
+			'compare' => 'NOT LIKE',
+		),
 	);
 	$query['meta_query'] = $meta; // phpcs:ignore WordPress.DB.SlowDBQuery
 	return $query;

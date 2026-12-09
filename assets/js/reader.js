@@ -12,13 +12,13 @@
 	function store( key, value ) {
 		try {
 			window.localStorage.setItem( key, value );
-		} catch ( e ) { /* storage unavailable */ }
+		} catch { /* storage unavailable */ }
 	}
 
 	function load( key ) {
 		try {
 			return window.localStorage.getItem( key );
-		} catch ( e ) {
+		} catch {
 			return null;
 		}
 	}

@@ -49,7 +49,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/commentary.php`, `inc/entry-fields.php`, `inc/starter-commentary.php` | The commentary post type, its boxes, and the starter packs |
 | `inc/glossary.php`, `inc/enrich.php` | The glossary, tooltips and scripture hover cards |
 | `inc/search.php`, `inc/search-permalinks.php` | The Bible search and the `/search/term/` addresses |
-| `inc/schema.php` | The JSON-LD graph |
+| `inc/schema.php`, `inc/schema-nodes.php` | The JSON-LD graph (`tbe_ld_graph()`), and the node builders it uses |
 | `inc/blocks.php`, `inc/site-links.php` | The theme's blocks and the template links under `home_url()` |
 | `inc/article.php` | The single commentary page: breadcrumb, dek, meta row, answer box, contents, notes and sources, next step, related entries, the FAQ style and pattern, and the Key points and review box |
 | `inc/contextual-links.php`, `data/link-map.json` | Contextual links in an entry, from the shared link map and the settings |
@@ -79,7 +79,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.37. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.38. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -92,7 +92,26 @@ for f in functions.php inc/*.php tools/*.php; do php -l "$f" >/dev/null; done
 php tools/build_error_pages.php --check
 python3 tools/check_packs.py
 ```
-With `set -e` the first failure stops the run with a non-zero exit code. A release bumps `Version:` in `style.css`, `TBE_VERSION` in `functions.php` and `Stable tag:` in `readme.txt`, adds the entry to `CHANGELOG.md` and its short form to `readme.txt`, and adds a note to `UPGRADING.md` when the owner must act. `SSOT.md` holds the full checklist.
+With `set -e` the first failure stops the run with a non-zero exit code.
+
+Since 0.10.38 the same checks run with standard tools, and GitHub Actions runs them on PHP 8.4 for every pull request and every push to `main` (`.github/workflows/ci.yml`):
+
+```bash
+composer install
+vendor/bin/phpcs -q
+vendor/bin/phpunit
+```
+
+```bash
+npm ci
+npm run lint
+```
+
+- `composer.json` holds the development tools only: the WordPress Coding Standards, PHPCompatibilityWP and PHPUnit. The theme needs no Composer package to run.
+- `phpcs.xml.dist` is the coding standard: WordPress-Extra and the WordPress security sniffs, PHP 8.4 compatibility and the `tbe-child` text domain. The few house-style sniffs it leaves out are listed in the file with the reason.
+- `phpunit.xml.dist` runs `tools/phpunit/ThemeScriptsTest.php`, which runs every `tools/test_*.php` in its own PHP process, one test case each. New checks can be ordinary PHPUnit tests in `tools/phpunit/`.
+- `package.json`, `eslint.config.mjs` and `.stylelintrc.json` lint `assets/js/` and `assets/css/`. The theme has no build step.
+- `vendor/` and `node_modules/` are not committed. These files and folders are refused by the theme's `.htaccess` and removed from a live site with the other development files (`tbe_dev_top_names()` in `inc/dev-files.php`). A release bumps `Version:` in `style.css`, `TBE_VERSION` in `functions.php` and `Stable tag:` in `readme.txt`, adds the entry to `CHANGELOG.md` and its short form to `readme.txt`, and adds a note to `UPGRADING.md` when the owner must act. `SSOT.md` holds the full checklist.
 
 ## The home page as a story
 `templates/front-page.html` reads top to bottom as one argument, the way the site works: make the claim, open the text, show what the notes find, then hand the reader the whole text.
@@ -270,6 +289,7 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 
 | Name | Kind | What it does |
 |---|---|---|
+| `tbe_security_headers` | filter | The security headers sent with every page (`inc/hardening.php`), as name => value. An empty value sends nothing. |
 | `TBE_ESV_API_TOKEN` | constant | The ESV API token for the live fallback. Set it in `wp-config.php` only. |
 | `TBE_KEEP_DOTFILES` | constant | Keeps `.git`, `.claude`, `tools/` and the other dev files on a live site. A local or development site keeps them anyway. |
 | `TBE_ALLOW_XMLRPC` | constant | Keeps XML-RPC on. Jetpack keeps it on without this. |
@@ -306,6 +326,7 @@ Fixes from the live logs, where an FTP upload of a working copy, password guessi
 - **A theme caught half uploaded.** `functions.php` checks every file in `inc/` before it loads any (`tbe_theme_files()`, `tbe_theme_support_files()`), and loads them inside a `try`. A missing or half-written file gives the static 503 page with `Retry-After: 300` and one line in the error log every ten minutes (`tbe_incomplete_theme()`). A missing file leaves the admin alone; the login screen, AJAX, cron and the command line never get the page.
 - **Accounts.** `/wp/v2/users` and `/wp/v2/users/<id>` are refused to visitors who are not logged in (`tbe_hide_rest_users()`), `?author=N` and `?author_name=` go to the home page with a 301 (`tbe_block_author_query()`), and the users sitemap goes.
 - **Scanner probes** (0.10.6) get a short plain 404, `Not found.`, from `tbe_short_circuit_probe()` on `parse_request` at priority 0, before the REST API, the query and the 74 KB theme 404. A probe (`tbe_is_probe()`) is a path with a dot file or folder in it (`/.env`, `/.env.local`, `/sitemaps/.env`, `/.git/config`, `/.aws/credentials`); a PHP file, or a backup of one (`x.php~`, `x.php.bak`), that is not one of WordPress's entry points or in `wp-admin/`; or `wp-config`, `phpinfo` or `_environment`, bare or with an extension (`/phpinfo`, `/_profiler/phpinfo`, `/webroot/index.php/_environment`). `.well-known`, the admin, AJAX, cron, the login screen, REST routes and any path with a real file behind it, such as a plugin's own PHP endpoint, are never caught.
+- **Security headers** (0.10.38). Every public page, admin screen and the login screen sends `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`, a `Permissions-Policy` that turns off the camera, microphone, location, payment and USB, and over HTTPS `Strict-Transport-Security: max-age=31536000`. The Content Security Policy is sent as `Content-Security-Policy-Report-Only`: it blocks nothing, and the browser console lists what a strict policy would refuse. A header the host or a plugin already sent is left alone. The list comes from `tbe_security_headers()` in `inc/hardening.php`, and the filter `tbe_security_headers` changes it; to enforce the policy, rename the key to `Content-Security-Policy` once the console shows nothing it would refuse.
 - **XML-RPC** is off: no methods, no pingback header, and `xmlrpc.php` answers 403. It stays on while Jetpack is active, or with `define( 'TBE_ALLOW_XMLRPC', true );` in `wp-config.php`.
 - **At the web server.** The theme does not write the site's `.htaccess`. The Error pages tab shows the lines to paste after the WordPress section (`tbe_security_htaccess_snippet()`): a "Block xmlrpc.php" section, left out while XML-RPC is allowed, and "TBE: deny direct core files", which answers 403 for the PHP files in `wp-includes` (TinyMCE's loader and `ms-files.php` excepted), `wp-settings.php`, `wp-config-sample.php`, `readme.html` and `wp-admin/install.php`. With WordPress in its own subfolder the lines carry it. At the domain root they read:
 

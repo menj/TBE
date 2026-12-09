@@ -58,7 +58,7 @@ final class TBE_Update_Context {
 		$this->saved = $now;
 		$progress    = (array) get_option( 'tbe_update_progress', array() );
 		if ( $progress ) {
-			$progress['sub']     = $total > 0 ? max( 0.0, min( 1.0, $done / $total ) ) : 1.0;
+			$progress['sub']     = $total > 0 ? max( 0.0, min( 1.0, (float) $done / $total ) ) : 1.0;
 			$progress['updated'] = time();
 			update_option( 'tbe_update_progress', $progress, false );
 		}
@@ -382,7 +382,16 @@ add_action(
 		}
 		check_admin_referer( 'tbe_update_undo' );
 		$restored = tbe_update_undo();
-		wp_safe_redirect( add_query_arg( array( 'page' => 'tbe-settings', 'tab' => 'updates', 'tbe_undone' => $restored ), admin_url( 'themes.php' ) ) );
+		wp_safe_redirect(
+			add_query_arg(
+				array(
+					'page'       => 'tbe-settings',
+					'tab'        => 'updates',
+					'tbe_undone' => $restored,
+				),
+				admin_url( 'themes.php' )
+			)
+		);
 		exit;
 	}
 );
@@ -429,7 +438,13 @@ function tbe_update_render_page(): void {
 	$config = array(
 		'ajax'      => admin_url( 'admin-ajax.php' ),
 		'nonce'     => wp_create_nonce( 'tbe_update' ),
-		'report'    => add_query_arg( array( 'page' => 'tbe-settings', 'tab' => 'updates' ), admin_url( 'themes.php' ) ),
+		'report'    => add_query_arg(
+			array(
+				'page' => 'tbe-settings',
+				'tab'  => 'updates',
+			),
+			admin_url( 'themes.php' )
+		),
 		'dashboard' => admin_url(),
 		'status'    => tbe_update_status(),
 		'text'      => array(
@@ -459,8 +474,8 @@ function tbe_update_render_page(): void {
 			'stateWait'  => __( 'waiting', 'tbe-child' ),
 		),
 	);
-	$css = tbe_asset_url( 'assets/css/updater.css' );
-	$js  = tbe_asset_url( 'assets/js/updater.js' );
+	$css    = tbe_asset_url( 'assets/css/updater.css' );
+	$js     = tbe_asset_url( 'assets/js/updater.js' );
 	nocache_headers();
 	header( 'Content-Type: text/html; charset=' . get_option( 'blog_charset' ) );
 	?><!DOCTYPE html>
@@ -470,7 +485,10 @@ function tbe_update_render_page(): void {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title><?php echo esc_html( sprintf( /* translators: %s: site name */ __( 'Updating · %s', 'tbe-child' ), get_bloginfo( 'name' ) ) ); ?></title>
-<?php if ( '' !== $css ) : ?><link rel="stylesheet" href="<?php echo esc_url( $css ); ?>"><?php endif; ?>
+	<?php
+	if ( '' !== $css ) :
+		?>
+		<link rel="stylesheet" href="<?php echo esc_url( $css ); /* phpcs:ignore WordPress.WP.EnqueuedResources -- a standalone page with no wp_head(). */ ?>"><?php endif; ?>
 <style><?php echo tbe_scheme_css(); // phpcs:ignore WordPress.Security.EscapeOutput -- colours from the sanitised settings ?></style>
 </head>
 <body class="tbe-update">
@@ -493,7 +511,10 @@ function tbe_update_render_page(): void {
 	<noscript><p class="tbe-update__message"><?php esc_html_e( 'This page needs JavaScript to run the update.', 'tbe-child' ); ?></p></noscript>
 </main>
 <script type="application/json" id="tbe-update-config"><?php echo wp_json_encode( $config, JSON_HEX_TAG | JSON_HEX_AMP ); ?></script>
-<?php if ( '' !== $js ) : ?><script src="<?php echo esc_url( $js ); ?>"></script><?php endif; ?>
+	<?php
+	if ( '' !== $js ) :
+		?>
+		<script src="<?php echo esc_url( $js ); /* phpcs:ignore WordPress.WP.EnqueuedResources -- a standalone page with no wp_footer(). */ ?>"></script><?php endif; ?>
 </body>
 </html>
 	<?php

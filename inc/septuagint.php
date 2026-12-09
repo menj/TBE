@@ -124,7 +124,7 @@ function tbe_lxx_chapter_link( string $slug, int $chapter ): string {
 
 /** Breadcrumb: Septuagint › Book. */
 function tbe_lxx_breadcrumb( ?array $book = null ): string {
-	$out = '<nav class="tbe-breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'tbe-child' ) . '"><a href="' . esc_url( TBE_Bible::url() ) . '">' . esc_html__( 'Books', 'tbe-child' ) . '</a>';
+	$out  = '<nav class="tbe-breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'tbe-child' ) . '"><a href="' . esc_url( TBE_Bible::url() ) . '">' . esc_html__( 'Books', 'tbe-child' ) . '</a>';
 	$out .= ' <span aria-hidden="true">›</span> <a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a>';
 	if ( $book ) {
 		$out .= ' <span aria-hidden="true">›</span> <a href="' . esc_url( TBE_Septuagint::url( (string) $book['slug'] ) ) . '">' . esc_html( (string) $book['name'] ) . '</a>';
@@ -146,13 +146,13 @@ function tbe_lxx_credit(): string {
 
 /** /septuagint/: the books in their sections. */
 function tbe_view_lxx_index(): string {
-	$out  = '<div class="tbe-reader tbe-books tbe-lxx">';
-	$out .= '<nav class="tbe-breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'tbe-child' ) . '"><a href="' . esc_url( TBE_Bible::url() ) . '">' . esc_html__( 'Books', 'tbe-child' ) . '</a></nav>';
-	$out .= '<p class="tbe-eyebrow">' . esc_html__( 'The Greek Old Testament', 'tbe-child' ) . '</p>';
-	$out .= '<h1 class="tbe-title">' . esc_html__( 'The Septuagint', 'tbe-child' ) . '</h1>';
-	$out .= '<p class="tbe-title-sub"><span lang="grc">Ἡ μετάφρασις τῶν Ἑβδομήκοντα</span> <i>' . esc_html__( 'the translation of the Seventy, LXX', 'tbe-child' ) . '</i></p>';
-	$out .= '<p class="tbe-center">' . esc_html__( 'The Greek translation of the Hebrew scriptures, begun in Alexandria in the third century BCE, with the books the Greek Bible adds. It is the Old Testament the New Testament writers quote most, and the Old Testament of the Orthodox churches today.', 'tbe-child' ) . '</p>';
-	$out .= tbe_lxx_credit();
+	$out   = '<div class="tbe-reader tbe-books tbe-lxx">';
+	$out  .= '<nav class="tbe-breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'tbe-child' ) . '"><a href="' . esc_url( TBE_Bible::url() ) . '">' . esc_html__( 'Books', 'tbe-child' ) . '</a></nav>';
+	$out  .= '<p class="tbe-eyebrow">' . esc_html__( 'The Greek Old Testament', 'tbe-child' ) . '</p>';
+	$out  .= '<h1 class="tbe-title">' . esc_html__( 'The Septuagint', 'tbe-child' ) . '</h1>';
+	$out  .= '<p class="tbe-title-sub"><span lang="grc">Ἡ μετάφρασις τῶν Ἑβδομήκοντα</span> <i>' . esc_html__( 'the translation of the Seventy, LXX', 'tbe-child' ) . '</i></p>';
+	$out  .= '<p class="tbe-center">' . esc_html__( 'The Greek translation of the Hebrew scriptures, begun in Alexandria in the third century BCE, with the books the Greek Bible adds. It is the Old Testament the New Testament writers quote most, and the Old Testament of the Orthodox churches today.', 'tbe-child' ) . '</p>';
+	$out  .= tbe_lxx_credit();
 	$books = TBE_Septuagint::books();
 	foreach ( TBE_Septuagint::index()['sections'] as $section ) {
 		$out .= '<section class="tbe-testament"><h2 class="tbe-ornament">' . esc_html( (string) $section['title'] ) . '</h2><ul class="tbe-booklist">';
@@ -197,7 +197,7 @@ function tbe_view_lxx_chapter( array $book, int $chapter ): string {
 		'grc'  => __( 'Greek', 'tbe-child' ),
 		'en'   => __( 'English', 'tbe-child' ),
 	);
-	$out .= '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Language', 'tbe-child' ) . '">';
+	$out   .= '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Language', 'tbe-child' ) . '">';
 	foreach ( $views as $key => $label ) {
 		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( 'both' === $key ? 'true' : 'false' ) . '">' . esc_html( $label ) . '</button>';
 	}

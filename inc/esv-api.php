@@ -40,7 +40,7 @@ final class TBE_ESV_API {
 		if ( is_array( $cached ) ) {
 			return $cached;
 		}
-		$url = add_query_arg(
+		$url      = add_query_arg(
 			array(
 				'q'                                => $book_name . ' ' . $chapter,
 				'include-passage-references'       => 'false',

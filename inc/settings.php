@@ -69,24 +69,24 @@ function tbe_schemes(): array {
 function tbe_defaults(): array {
 	return array(
 		// General.
-		'tagline'          => __( 'Textual criticism, critical commentary and reflection on the Bible.', 'tbe-child' ),
-		'schema'           => 1,
-		'pack_sync'        => 1,
-		'error_pages'      => 1,
+		'tagline'           => __( 'Textual criticism, critical commentary and reflection on the Bible.', 'tbe-child' ),
+		'schema'            => 1,
+		'pack_sync'         => 1,
+		'error_pages'       => 1,
 		// Appearance.
-		'scheme'           => 'manuscript',
-		'colors'           => array(),
+		'scheme'            => 'manuscript',
+		'colors'            => array(),
 		// Reader and commentary.
-		'font_scale'       => 100,
-		'verse_numbers'    => 1,
-		'layout'           => 'verse',
-		'boxes_open'       => 1,
+		'font_scale'        => 100,
+		'verse_numbers'     => 1,
+		'layout'            => 'verse',
+		'boxes_open'        => 1,
 		'glossary_tooltips' => 1,
-		'ref_cards'        => 1,
-		'label_textual'    => __( 'Textual Criticism', 'tbe-child' ),
-		'label_critical'   => __( 'Critical Commentary', 'tbe-child' ),
-		'label_islamic'    => __( 'Islamic Perspective (Tafsir)', 'tbe-child' ),
-		'label_reflection' => __( 'Reflection (Tadabbur)', 'tbe-child' ),
+		'ref_cards'         => 1,
+		'label_textual'     => __( 'Textual Criticism', 'tbe-child' ),
+		'label_critical'    => __( 'Critical Commentary', 'tbe-child' ),
+		'label_islamic'     => __( 'Islamic Perspective (Tafsir)', 'tbe-child' ),
+		'label_reflection'  => __( 'Reflection (Tadabbur)', 'tbe-child' ),
 		// Commentary pages (0.10.8).
 		'toc'               => 1,
 		'toc_style'         => 'inline',
@@ -114,7 +114,7 @@ function tbe_defaults(): array {
 		'login_message'     => '',
 		// ESV and licence.
 		'esv_live_fallback' => 1,
-		'copyright'        => 'Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated into any other language.',
+		'copyright'         => 'Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated into any other language.',
 	);
 }
 
@@ -231,10 +231,10 @@ function tbe_sanitize_settings( $input ): array {
 
 	switch ( $tab ) {
 		case 'general':
-			$new['tagline']        = sanitize_text_field( $input['tagline'] ?? '' );
-			$new['schema']         = $flag( 'schema' );
-			$new['pack_sync']      = $flag( 'pack_sync' );
-			$new['error_pages']    = $flag( 'error_pages' );
+			$new['tagline']     = sanitize_text_field( $input['tagline'] ?? '' );
+			$new['schema']      = $flag( 'schema' );
+			$new['pack_sync']   = $flag( 'pack_sync' );
+			$new['error_pages'] = $flag( 'error_pages' );
 			break;
 
 		case 'appearance':
@@ -251,14 +251,14 @@ function tbe_sanitize_settings( $input ): array {
 			break;
 
 		case 'reader':
-			$new['font_scale']       = max( 80, min( 140, (int) ( $input['font_scale'] ?? 100 ) ) );
-			$new['verse_numbers']    = $flag( 'verse_numbers' );
-			$new['layout']           = 'flow' === ( $input['layout'] ?? '' ) ? 'flow' : 'verse';
-			$new['boxes_open']       = $flag( 'boxes_open' );
+			$new['font_scale']        = max( 80, min( 140, (int) ( $input['font_scale'] ?? 100 ) ) );
+			$new['verse_numbers']     = $flag( 'verse_numbers' );
+			$new['layout']            = 'flow' === ( $input['layout'] ?? '' ) ? 'flow' : 'verse';
+			$new['boxes_open']        = $flag( 'boxes_open' );
 			$new['glossary_tooltips'] = $flag( 'glossary_tooltips' );
-			$new['ref_cards']        = $flag( 'ref_cards' );
+			$new['ref_cards']         = $flag( 'ref_cards' );
 			foreach ( array( 'label_textual', 'label_critical', 'label_islamic', 'label_reflection' ) as $key ) {
-				$label        = sanitize_text_field( $input[ $key ] ?? '' );
+				$label       = sanitize_text_field( $input[ $key ] ?? '' );
 				$new[ $key ] = '' !== $label ? $label : tbe_defaults()[ $key ];
 			}
 			break;
@@ -336,7 +336,19 @@ function tbe_render_settings_page(): void {
 		<nav class="tbe-tabs" aria-label="<?php esc_attr_e( 'Settings sections', 'tbe-child' ); ?>">
 			<?php foreach ( $tabs as $slug => $label ) : ?>
 				<a class="tbe-tab<?php echo $slug === $tab ? ' is-active' : ''; ?>"
-					href="<?php echo esc_url( add_query_arg( array( 'page' => 'tbe-settings', 'tab' => $slug ), admin_url( 'themes.php' ) ) ); ?>"
+					href="
+					<?php
+					echo esc_url(
+						add_query_arg(
+							array(
+								'page' => 'tbe-settings',
+								'tab'  => $slug,
+							),
+							admin_url( 'themes.php' )
+						)
+					);
+					?>
+							"
 					<?php echo $slug === $tab ? 'aria-current="page"' : ''; ?>><span class="dashicons <?php echo esc_attr( tbe_settings_tab_icon( $slug ) ); ?>" aria-hidden="true"></span><?php echo esc_html( $label ); ?></a>
 			<?php endforeach; ?>
 		</nav>
@@ -449,12 +461,19 @@ function tbe_render_appearance_tab( array $s ): void {
 	?>
 	<fieldset class="tbe-schemes">
 		<legend class="screen-reader-text"><?php esc_html_e( 'Colour scheme', 'tbe-child' ); ?></legend>
-		<?php foreach ( $schemes + array( 'custom' => array( 'label' => __( 'Custom', 'tbe-child' ), 'colors' => $active ) ) as $slug => $scheme ) : ?>
+		<?php
+		foreach ( $schemes + array(
+			'custom' => array(
+				'label'  => __( 'Custom', 'tbe-child' ),
+				'colors' => $active,
+			),
+		) as $slug => $scheme ) :
+			?>
 			<label class="tbe-scheme">
 				<input type="radio" name="tbe_settings[scheme]" value="<?php echo esc_attr( $slug ); ?>" <?php checked( $current, $slug ); ?>>
 				<span class="tbe-scheme__name"><?php echo esc_html( $scheme['label'] ); ?></span>
 				<span class="tbe-scheme__swatches" data-scheme="<?php echo esc_attr( $slug ); ?>">
-					<?php foreach ( array( 'paper', 'surface', 'ink', 'accent', 'rubric', 'gold' ) as $role ) : ?>
+												<?php foreach ( array( 'paper', 'surface', 'ink', 'accent', 'rubric', 'gold' ) as $role ) : ?>
 						<i data-role="<?php echo esc_attr( $role ); ?>" style="background:<?php echo esc_attr( $scheme['colors'][ $role ] ); ?>"></i>
 					<?php endforeach; ?>
 				</span>
@@ -554,7 +573,12 @@ function tbe_render_reading_tab( array $s ): void {
 	?>
 	<h2><?php esc_html_e( 'Colours', 'tbe-child' ); ?></h2>
 	<div class="tbe-grid">
-		<?php foreach ( array( 'progress_color' => array( __( 'Bar', 'tbe-child' ), $active['accent'] ), 'progress_track' => array( __( 'Track behind the bar', 'tbe-child' ), $active['line'] ) ) as $key => $c ) : ?>
+		<?php
+		foreach ( array(
+			'progress_color' => array( __( 'Bar', 'tbe-child' ), $active['accent'] ),
+			'progress_track' => array( __( 'Track behind the bar', 'tbe-child' ), $active['line'] ),
+		) as $key => $c ) :
+			?>
 			<div class="tbe-color tbe-color--optional">
 				<label for="tbe-<?php echo esc_attr( $key ); ?>"><?php echo esc_html( $c[0] ); ?></label>
 				<input type="color" id="tbe-<?php echo esc_attr( $key ); ?>" name="tbe_settings[<?php echo esc_attr( $key ); ?>]" value="<?php echo esc_attr( '' !== $s[ $key ] ? $s[ $key ] : $c[1] ); ?>">
@@ -647,8 +671,8 @@ function tbe_field_number( string $key, string $label, $value, int $min, int $ma
 		esc_attr( $key ),
 		esc_html( $label ),
 		(int) $value,
-		$min,
-		$max,
+		(int) $min,
+		(int) $max,
 		$help ? '<p class="description">' . esc_html( $help ) . '</p>' : ''
 	);
 }

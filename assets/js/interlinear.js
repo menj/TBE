@@ -14,7 +14,7 @@
 	function load() {
 		try {
 			return Object.assign( {}, defaults, JSON.parse( window.localStorage.getItem( KEY ) || '{}' ) );
-		} catch ( e ) {
+		} catch {
 			return Object.assign( {}, defaults );
 		}
 	}
@@ -22,7 +22,7 @@
 	function save( state ) {
 		try {
 			window.localStorage.setItem( KEY, JSON.stringify( state ) );
-		} catch ( e ) { /* storage unavailable */ }
+		} catch { /* storage unavailable */ }
 	}
 
 	function apply( root, state ) {

@@ -50,7 +50,7 @@ function tbe_transform_text_nodes( string $html, callable $transform ): string {
 /** Short ESV snippet for a hover card, read from the bundled text. */
 function tbe_verse_snippet( array $parsed ): string {
 	static $cache = array();
-	$key = $parsed['book'] . ':' . $parsed['chapter'];
+	$key          = $parsed['book'] . ':' . $parsed['chapter'];
 	if ( ! isset( $cache[ $key ] ) ) {
 		$cache[ $key ] = TBE_Bible::chapter( $parsed['book'], $parsed['chapter'] ) ?: array();
 	}

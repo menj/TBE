@@ -65,7 +65,7 @@ function tbe_dss_verse( array $variants, array $words, string $scroll, bool $sp 
 	$marks = array();
 	$notes = '';
 	foreach ( $variants as $v ) {
-		$kind = 'm' === $v['k'] ? 'm' : 's';
+		$kind      = 'm' === $v['k'] ? 'm' : 's';
 		[ $a, $b ] = $v['mt'];
 		$is_add    = $a === $b;
 		$covered   = array();
@@ -111,11 +111,17 @@ function tbe_dss_verse( array $variants, array $words, string $scroll, bool $sp 
 		foreach ( array_keys( $covered ) as $idx ) {
 			// A meaning difference outranks a spelling difference on the same word.
 			if ( ! isset( $marks[ $idx ] ) || ( 'm' === $kind && 's' === $marks[ $idx ]['kind'] ) ) {
-				$marks[ $idx ] = array( 'kind' => $kind, 'tip' => sprintf( /* translators: 1: scroll name, 2: what differs */ __( '%1$s: %2$s', 'tbe-child' ), $scroll, $tip ) );
+				$marks[ $idx ] = array(
+					'kind' => $kind,
+					'tip'  => sprintf( /* translators: 1: scroll name, 2: what differs */ __( '%1$s: %2$s', 'tbe-child' ), $scroll, $tip ),
+				);
 			}
 		}
 	}
-	return array( 'words' => $marks, 'notes' => '' === $notes ? '' : '<ul class="tbe-dss">' . $notes . '</ul>' );
+	return array(
+		'words' => $marks,
+		'notes' => '' === $notes ? '' : '<ul class="tbe-dss">' . $notes . '</ul>',
+	);
 }
 
 /** How many meaning and spelling differences a chapter has. @return array{0:int,1:int} */

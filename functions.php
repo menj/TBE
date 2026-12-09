@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TBE_VERSION', '0.10.37' );
+define( 'TBE_VERSION', '0.10.38' );
 define( 'TBE_DIR', get_stylesheet_directory() );
 define( 'TBE_MIN_PHP', '8.4' );
 
@@ -37,7 +37,7 @@ function tbe_theme_files(): array {
  * Files in inc/ that other files load, checked with the rest before anything loads.
  */
 function tbe_theme_support_files(): array {
-	return array( 'error-page-html', 'unlist-admin' );
+	return array( 'error-page-html', 'unlist-admin', 'schema-nodes' );
 }
 
 /**
@@ -54,8 +54,8 @@ function tbe_incomplete_is_login(): bool {
 		return true;
 	}
 	$slugs = array( (string) get_option( 'whl_page', '' ) );
-	$path = trim( (string) parse_url( $uri, PHP_URL_PATH ), '/' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
-	$home = function_exists( 'home_url' ) ? trim( (string) parse_url( home_url( '/' ), PHP_URL_PATH ), '/' ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions
+	$path  = trim( (string) parse_url( $uri, PHP_URL_PATH ), '/' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+	$home  = function_exists( 'home_url' ) ? trim( (string) parse_url( home_url( '/' ), PHP_URL_PATH ), '/' ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions
 	if ( '' !== $home && 0 === strpos( $path . '/', $home . '/' ) ) {
 		$path = trim( substr( $path, strlen( $home ) ), '/' );
 	}

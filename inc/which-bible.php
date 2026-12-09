@@ -54,7 +54,7 @@ function tbe_which_bible_canons(): array {
 		array( 'orthodox', '76+', __( 'The Catholic books and more from the Septuagint; the lists differ between Orthodox churches.', 'tbe-child' ) ),
 		array( 'ethiopian', '81', __( 'The widest canon, with 1 Enoch, Jubilees and 1 to 3 Meqabyan; a narrower and a broader list are distinguished.', 'tbe-child' ) ),
 	);
-	$out = array();
+	$out   = array();
 	foreach ( $rows as [ $key, $count, $note ] ) {
 		$out[] = array(
 			'key'   => $key,
@@ -69,8 +69,8 @@ function tbe_which_bible_canons(): array {
 /** The page. */
 function tbe_view_which_bible(): string {
 	[ $meaning, $spelling ] = tbe_which_bible_sp_counts();
-	$passages = TBE_Manuscripts::passages();
-	$link     = static fn( string $url, string $text ): string => '<a href="' . esc_url( $url ) . '">' . esc_html( $text ) . '</a>';
+	$passages               = TBE_Manuscripts::passages();
+	$link                   = static fn( string $url, string $text ): string => '<a href="' . esc_url( $url ) . '">' . esc_html( $text ) . '</a>';
 
 	$out  = '<div class="tbe-reader tbe-which">';
 	$out .= '<p class="tbe-eyebrow">' . esc_html__( 'One book?', 'tbe-child' ) . '</p>';
@@ -103,8 +103,8 @@ function tbe_view_which_bible(): string {
 	$out .= '<p>' . wp_kses_post( sprintf( /* translators: %s: link to Isaiah 1 interlinear */ __( 'The Dead Sea Scrolls add a third witness: the Great Isaiah Scroll, a thousand years older than the oldest complete Masoretic manuscript, differs from it again (%s). The Greek Septuagint, the Old Testament the New Testament writers quote most, differs once more.', 'tbe-child' ), $link( TBE_Interlinear::url( 'isaiah', 1 ), __( 'Isaiah 1, compared', 'tbe-child' ) ) ) ) . '</p>';
 
 	// 3. Which verses?
-	$out .= '<h2 class="tbe-ornament" id="verses">' . esc_html__( 'Which verses?', 'tbe-child' ) . '</h2>';
-	$out .= '<p>' . wp_kses_post( sprintf( /* translators: 1: number of passages, 2: link to the manuscripts section */ __( 'The New Testament the churches read contains passages the earliest Greek manuscripts do not have. The %2$s follows %1$s of them, manuscript by manuscript. Among them:', 'tbe-child' ), esc_html( number_format_i18n( count( $passages ) ) ), $link( TBE_Manuscripts::url(), __( 'manuscripts section', 'tbe-child' ) ) ) ) . '</p><ul>';
+	$out  .= '<h2 class="tbe-ornament" id="verses">' . esc_html__( 'Which verses?', 'tbe-child' ) . '</h2>';
+	$out  .= '<p>' . wp_kses_post( sprintf( /* translators: 1: number of passages, 2: link to the manuscripts section */ __( 'The New Testament the churches read contains passages the earliest Greek manuscripts do not have. The %2$s follows %1$s of them, manuscript by manuscript. Among them:', 'tbe-child' ), esc_html( number_format_i18n( count( $passages ) ) ), $link( TBE_Manuscripts::url(), __( 'manuscripts section', 'tbe-child' ) ) ) ) . '</p><ul>';
 	$picks = array(
 		'mark-16-9-20'   => __( 'The ending of Mark: Codex Sinaiticus and Codex Vaticanus, the two oldest nearly complete Bibles, end the gospel at 16:8, with the women afraid and no risen Jesus seen.', 'tbe-child' ),
 		'john-7-53-8-11' => __( 'The woman caught in adultery: absent from the earliest papyri and from Sinaiticus and Vaticanus.', 'tbe-child' ),
@@ -119,7 +119,7 @@ function tbe_view_which_bible(): string {
 	$out .= '</ul>';
 
 	// 4. Which books were scripture?
-	$out .= '<h2 class="tbe-ornament" id="dropped">' . esc_html__( 'Which books were once scripture?', 'tbe-child' ) . '</h2>';
+	$out    .= '<h2 class="tbe-ornament" id="dropped">' . esc_html__( 'Which books were once scripture?', 'tbe-child' ) . '</h2>';
 	$dropped = array();
 	foreach ( array( 'hermas', 'apocalypse-of-peter', 'laodiceans' ) as $slug ) {
 		$book = class_exists( 'TBE_Further' ) ? TBE_Further::book( $slug ) : null;

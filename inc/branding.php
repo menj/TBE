@@ -82,7 +82,7 @@ function tbe_serve_favicon(): void {
 function tbe_serve_favicon_png( $wp = null ): void {
 	$uri  = (string) wp_unslash( $_SERVER['REQUEST_URI'] ?? '' ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 	$home = rtrim( (string) parse_url( home_url( '/' ), PHP_URL_PATH ), '/' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
-	if ( $home . '/favicon.png' !== (string) parse_url( $uri, PHP_URL_PATH ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions
+	if ( (string) parse_url( $uri, PHP_URL_PATH ) !== $home . '/favicon.png' ) { // phpcs:ignore WordPress.PHP.YodaConditions.NotYoda, WordPress.WP.AlternativeFunctions -- both sides are expressions; runs before WordPress loads. // phpcs:ignore WordPress.WP.AlternativeFunctions
 		return;
 	}
 	tbe_send_brand_file( 'assets/img/brand/icon-192.png', 'image/png' );

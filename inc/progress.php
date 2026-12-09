@@ -39,7 +39,10 @@ function tbe_progress_wanted(): bool {
 /** The settings as custom properties on the bar. */
 function tbe_progress_css(): string {
 	$rules = '--tbe-progress-h:' . max( 1, min( 12, (int) tbe_setting( 'progress_height' ) ) ) . 'px;';
-	foreach ( array( 'progress_color' => '--tbe-progress-fill', 'progress_track' => '--tbe-progress-track' ) as $key => $var ) {
+	foreach ( array(
+		'progress_color' => '--tbe-progress-fill',
+		'progress_track' => '--tbe-progress-track',
+	) as $key => $var ) {
 		$hex = sanitize_hex_color( (string) tbe_setting( $key ) );
 		if ( $hex ) {
 			$rules .= $var . ':' . $hex . ';';
@@ -56,7 +59,15 @@ add_action(
 		}
 		tbe_enqueue_theme_style( 'tbe-progress', 'assets/css/progress.css', array( 'tbe-base' ) );
 		wp_add_inline_style( 'tbe-progress', tbe_progress_css() );
-		tbe_enqueue_theme_script( 'tbe-progress', 'assets/js/progress.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+		tbe_enqueue_theme_script(
+			'tbe-progress',
+			'assets/js/progress.js',
+			array(),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
 	}
 );
 
