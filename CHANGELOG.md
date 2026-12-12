@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.39
+
+Search engine basics on every page, after Google's "Search Engine Optimization Starter Guide". Nothing removed, nothing renamed.
+
+### Added
+- `inc/seo.php`: a unique title, a description of at most 155 characters, one canonical address, robots rules and Open Graph and Twitter tags on every page (`tbe_seo_meta()`, filter `tbe_seo_meta`). Descriptions come from the page itself: a chapter's opening words, a lexicon entry's definition, a post's excerpt or text, a topic's description, the tagline on the front page.
+- The theme's search page, WordPress search, missing pages, and date and author lists are `noindex, follow`.
+- With Rank Math or Yoast SEO active, the plugin decides: the theme writes no tags of its own and keeps the plugin's values, filling only those left empty. On the theme's reader pages, which the plugin takes for the home page, the theme's title, description, canonical, sharing address, type and robots replace the plugin's, and the plugin's structured data is left out.
+- Test: `tools/test_seo.php`.
+
+### Fixed
+- The reader pages were titled without the site name ("Genesis 1"), because WordPress takes them for the front page; they now read "Genesis 1 | The Bible Exposed".
+- With no SEO plugin, the reader pages had no description, no canonical and no sharing title, and the other pages no description; WordPress titles used an en dash where the theme's own use "|".
+
 ## 0.10.38
 
 Development tooling, security headers and a tidy-up from a review of the code against standard practice. Nothing removed, nothing renamed, and no change to what visitors see.
