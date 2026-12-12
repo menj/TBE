@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.39
+Nothing to do by hand. With Rank Math active, the descriptions and titles you wrote there stay; to see what the theme fills in, open a post that has none and view the page source. Search Console may list the reader pages again under their new titles and canonicals over the following weeks.
+
 ### To 0.10.38
 Nothing to do by hand. The browser console may now list "Content Security Policy (report only)" messages: they block nothing, and README.md, Hardening, says how to act on them.
 
