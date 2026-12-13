@@ -30,6 +30,12 @@ function tbe_update_steps(): array {
 			// A link written after the upgrade to the restored passage (5:36 to 5:105) is already right.
 			'repeatable' => false,
 		),
+		'site_content'        => array(
+			'label'      => __( 'Draft the About, guide, contact and privacy pages and the site update posts', 'tbe-child' ),
+			'run'        => 'tbe_update_step_site_content',
+			// Each item is made once: one you trash or delete is not made again.
+			'repeatable' => true,
+		),
 		'clear_old_caches'    => array(
 			'label'      => __( 'Clear search caches from earlier versions', 'tbe-child' ),
 			'run'        => 'tbe_update_step_clear_old_caches',
@@ -48,6 +54,7 @@ function tbe_update_versions(): array {
 	return array(
 		'0.10.36' => array( 'renumber_ezra_links' ),
 		'0.10.37' => array( 'check_data', 'clear_old_caches' ),
+		'0.10.43' => array( 'site_content' ),
 	);
 }
 
@@ -136,4 +143,68 @@ function tbe_update_step_clear_old_caches( TBE_Update_Context $ctx ): void {
 	}
 	/* translators: %d: number of caches removed */
 	$ctx->row( __( 'Search caches', 'tbe-child' ), sprintf( _n( '%d removed', '%d removed', $gone, 'tbe-child' ), $gone ) );
+}
+
+/**
+ * Step (0.10.43): the pages and posts in data/site/content.json, as drafts for the owner to read, complete and
+ * publish. Nothing that exists is changed: an item is made only if its slug is free, and the keys made are kept in
+ * tbe_site_content_made, so one the owner trashes or deletes is never made again. The privacy page becomes
+ * WordPress's privacy policy page when none is set. "{home}" in the text is the site's address.
+ */
+function tbe_update_step_site_content( TBE_Update_Context $ctx ): void {
+	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/site/content.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+	if ( ! is_array( $data ) ) {
+		$ctx->row( 'data/site/content.json', __( 'Missing or not valid JSON.', 'tbe-child' ), 'error' );
+		return;
+	}
+	$made  = (array) get_option( 'tbe_site_content_made', array() );
+	$home  = untrailingslashit( home_url() );
+	$items = array();
+	foreach ( (array) ( $data['pages'] ?? array() ) as $item ) {
+		$items[] = array( 'page', $item );
+	}
+	foreach ( (array) ( $data['posts'] ?? array() ) as $item ) {
+		$items[] = array( 'post', $item );
+	}
+	$cat = 0;
+	foreach ( $items as $i => list( $type, $item ) ) {
+		$key = $type . ':' . $item['key'];
+		$ctx->progress( $i + 1, count( $items ) );
+		if ( in_array( $key, $made, true ) ) {
+			continue;
+		}
+		$slug = (string) ( $item['slug'] ?? sanitize_title( $item['title'] ) );
+		if ( get_page_by_path( $slug, OBJECT, $type ) ) {
+			$made[] = $key;
+			$ctx->row( $item['title'], __( 'already there, left as it is', 'tbe-child' ) );
+			continue;
+		}
+		$post = array(
+			'post_type'    => $type,
+			'post_status'  => 'draft',
+			'post_title'   => wp_slash( (string) $item['title'] ),
+			'post_name'    => $slug,
+			'post_content' => wp_slash( str_replace( '{home}', $home, (string) $item['content'] ) ),
+			'menu_order'   => (int) ( $item['order'] ?? 0 ),
+		);
+		if ( 'post' === $type && ! empty( $data['category'] ) ) {
+			if ( ! $cat ) {
+				$term = term_exists( (string) $data['category'], 'category' );
+				$term = $term ? $term : wp_insert_term( (string) $data['category'], 'category' );
+				$cat  = is_array( $term ) ? (int) $term['term_id'] : 0;
+			}
+			$post['post_category'] = $cat ? array( $cat ) : array();
+		}
+		$id = wp_insert_post( $post, true );
+		if ( is_wp_error( $id ) ) {
+			$ctx->row( $item['title'], $id->get_error_message(), 'error' );
+			continue;
+		}
+		$made[] = $key;
+		if ( ! empty( $item['privacy'] ) && ! (int) get_option( 'wp_page_for_privacy_policy' ) ) {
+			update_option( 'wp_page_for_privacy_policy', (int) $id );
+		}
+		$ctx->row( $item['title'], 'page' === $type ? __( 'page drafted', 'tbe-child' ) : __( 'post drafted', 'tbe-child' ), 'change' );
+	}
+	update_option( 'tbe_site_content_made', array_values( array_unique( $made ) ), false );
 }

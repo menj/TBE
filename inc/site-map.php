@@ -429,6 +429,21 @@ function tbe_view_site_map(): string {
 		}
 	}
 
+	// Site updates: the published posts (0.10.43).
+	$news = array();
+	foreach ( get_posts(
+		array(
+			'post_type'   => 'post',
+			'post_status' => 'publish',
+			'numberposts' => 50,
+		)
+	) as $post ) {
+		$news[] = array( get_permalink( $post ), get_the_title( $post ), get_the_date( '', $post ) );
+	}
+	if ( $news ) {
+		$sections[] = array( 'updates', __( 'Site updates', 'tbe-child' ), __( 'What is new on the site.', 'tbe-child' ), tbe_site_map_links( $news ) );
+	}
+
 	// Pages and sources.
 	$pages = array();
 	foreach ( get_pages(

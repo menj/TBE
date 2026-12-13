@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.43
+After the update runs, Pages has four drafts and Posts six. Read each one, fill in the parts in square brackets (the contact address on Contact and corrections, anything else your site collects on Privacy Policy), and publish. Add the pages to the footer menu if you want them there. An item you do not want can be deleted; it will not come back.
+
 ### To 0.10.42
 Nothing to do by hand. The theme writes its joined stylesheet to `wp-content/uploads/tbe-css/` on the first page view; that folder must be writable, as uploads already are. If a caching plugin also combines stylesheets, turn one of them off. After updating, clear any page cache so pages ask for the new file.
 

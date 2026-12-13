@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.43
+
+Pages and Posts put to use without changing the site's structure. Nothing removed, nothing renamed.
+
+### Added
+- `data/site/content.json` and the update step `site_content`: drafts of About, How to use this site, Contact and corrections, and Privacy Policy, and six Site updates posts (the Septuagint, Which Bible?, nine more books, the manuscripts, printing, the site map). The privacy page becomes WordPress's privacy page when none is set. Existing items are never changed and deleted ones are not made again (option `tbe_site_content_made`).
+- The site map lists published posts under Site updates.
+- Test: `tools/test_site_content.php`.
+
 ## 0.10.42
 
 One stylesheet in place of six, for the "render-blocking requests" item in PageSpeed Insights. Nothing removed, nothing renamed.
