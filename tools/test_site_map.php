@@ -74,7 +74,7 @@ function check( $ok, $label ) {
 // The page for people.
 $page = tbe_view_site_map();
 check( 1 === substr_count( $page, '<h1' ) && str_contains( $page, '>Site map</h1>' ), 'the page has one h1, "Site map"' );
-preg_match_all( '/<section class="tbe-sitemap__group" id="([a-z]+)"/', $page, $m );
+preg_match_all( '/<section class="tbe-sitemap__group tbe-sitemap__group--[a-z]+" id="([a-z]+)"/', $page, $m );
 check( array( 'bible', 'further', 'septuagint', 'study', 'commentary', 'glossary', 'about' ) === $m[1], 'its parts, in order: ' . implode( ', ', $m[1] ) );
 preg_match_all( '/<a class="tbe-chip" href="#([a-z]+)"/', $page, $j );
 check( $m[1] === $j[1], 'the jump links name every part, in the same order' );
@@ -84,6 +84,7 @@ check( str_contains( $page, 'href="https://thebible.exposed/bible/1-enoch/"' ) &
 check( str_contains( $page, 'href="https://thebible.exposed/lexicon/hebrew/aleph/"' ) && str_contains( $page, 'href="https://thebible.exposed/manuscripts/' ), 'the lexicon letters and the manuscript passages are linked' );
 check( str_contains( $page, '>Textual criticism</a></h3>' ) && str_contains( $page, '>The ending of Mark</a>' ) && str_contains( $page, 'Other notes' ), 'commentary is listed by section, then the notes with none' );
 check( str_contains( $page, '>Abraham</a>' ) && str_contains( $page, '>About</a>' ) && str_contains( $page, '>Sources</a>' ), 'the glossary, the pages and the sources are listed' );
+check( str_contains( $page, '<h2 class="tbe-sitemap__banner" id="bible-h">The Bible</h2>' ) && 1 === substr_count( $page, '<div class="tbe-sitemap__grid">' ) && strpos( $page, 'tbe-sitemap__grid' ) < strpos( $page, 'id="further"' ) && strpos( $page, 'tbe-sitemap__grid' ) > strpos( $page, 'id="bible"' ), 'each part has a banner heading; the Bible runs full width and the other parts share a grid' );
 check( str_contains( $page, 'href="https://thebible.exposed/sitemap_index.xml"' ), 'it ends with a link to the XML sitemap' );
 
 // The XML parts for search engines.

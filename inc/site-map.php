@@ -283,8 +283,8 @@ function tbe_site_map_links( array $links, string $class = '' ): string {
 
 /** One section of the site map: a heading with its anchor, a line on what it holds, and its content. */
 function tbe_site_map_section( string $id, string $title, string $lead, string $body ): string {
-	return '<section class="tbe-sitemap__group" id="' . esc_attr( $id ) . '" aria-labelledby="' . esc_attr( $id ) . '-h"><h2 class="tbe-ornament" id="' . esc_attr( $id ) . '-h">' . esc_html( $title ) . '</h2>'
-		. ( '' !== $lead ? '<p class="tbe-sitemap__lead">' . esc_html( $lead ) . '</p>' : '' ) . $body . '</section>';
+	return '<section class="tbe-sitemap__group tbe-sitemap__group--' . esc_attr( $id ) . '" id="' . esc_attr( $id ) . '" aria-labelledby="' . esc_attr( $id ) . '-h"><h2 class="tbe-sitemap__banner" id="' . esc_attr( $id ) . '-h">' . esc_html( $title ) . '</h2>'
+		. '<div class="tbe-sitemap__body">' . ( '' !== $lead ? '<p class="tbe-sitemap__lead">' . esc_html( $lead ) . '</p>' : '' ) . $body . '</div></section>';
 }
 
 /** The site map page. */
@@ -350,7 +350,7 @@ function tbe_view_site_map(): string {
 	foreach ( TBE_Manuscripts::passages() as $id => $passage ) {
 		$passages[] = array( TBE_Manuscripts::url( (string) $id ), TBE_Manuscripts::label( $passage ), '' );
 	}
-	$study      = tbe_site_map_links( $tools, 'tbe-sitemap__links--wide' ) . $letters
+	$study      = tbe_site_map_links( $tools, 'tbe-sitemap__links--described' ) . $letters
 		. ( $passages ? '<h3 class="tbe-sitemap__sub">' . esc_html__( 'Manuscript passages', 'tbe-child' ) . '</h3>' . tbe_site_map_links( $passages ) : '' );
 	$sections[] = array( 'study', __( 'Study tools', 'tbe-child' ), __( 'The languages, the manuscripts and the canons behind the text.', 'tbe-child' ), $study );
 
@@ -454,9 +454,12 @@ function tbe_view_site_map(): string {
 		$out .= '<li><a class="tbe-chip" href="#' . esc_attr( (string) $section[0] ) . '">' . esc_html( (string) $section[1] ) . '</a></li>';
 	}
 	$out .= '</ul></nav>';
-	foreach ( $sections as $section ) {
+	// The Bible runs the full width; the other parts sit side by side, two to a row on a wide screen.
+	foreach ( $sections as $i => $section ) {
+		$out .= 1 === $i ? '<div class="tbe-sitemap__grid">' : '';
 		$out .= tbe_site_map_section( (string) $section[0], (string) $section[1], (string) $section[2], (string) $section[3] );
 	}
+	$out .= count( $sections ) > 1 ? '</div>' : '';
 	$xml  = tbe_active_sitemap_url();
 	$out .= '' !== $xml ? '<p class="tbe-sitemap__xml">' . esc_html__( 'For search engines:', 'tbe-child' ) . ' <a href="' . esc_url( $xml ) . '">' . esc_html__( 'the XML sitemap', 'tbe-child' ) . '</a></p>' : '';
 	return $out . '</div>';
