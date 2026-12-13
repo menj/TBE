@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.41
+Nothing to do by hand. The caching rules live in the theme folder's `.htaccess` and work on Apache and LiteSpeed; on nginx, ask the host for the same. For the page itself, turn on compression (gzip or Brotli) and HTTP/2 or HTTP/3 in the hosting panel or a caching plugin: the theme cannot set those.
+
 ### To 0.10.40
 Nothing to do by hand: `/sitemap/` is added when the theme's rewrite rules refresh on the version change. If a page already uses the slug `sitemap`, the theme's site map takes the address; rename the page. In Search Console, the sitemap index you submitted now includes the theme's five parts; nothing needs resubmitting.
 

@@ -81,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.40. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.41. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -293,6 +293,7 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 |---|---|---|
 | `tbe_site_map_sections` | filter | The parts of the `/sitemap/` page, each as [id, title, lead, HTML] (`inc/site-map.php`). |
 | `tbe_seo_meta` | filter | What the theme says about a page: title, description, canonical, noindex, Open Graph type and dates (`inc/seo.php`). |
+| `tbe_keep_emoji` | filter | True keeps WordPress's emoji script and styles, which the theme removes (`inc/hardening.php`). Default false. |
 | `tbe_security_headers` | filter | The security headers sent with every page (`inc/hardening.php`), as name => value. An empty value sends nothing. |
 | `TBE_ESV_API_TOKEN` | constant | The ESV API token for the live fallback. Set it in `wp-config.php` only. |
 | `TBE_KEEP_DOTFILES` | constant | Keeps `.git`, `.claude`, `tools/` and the other dev files on a live site. A local or development site keeps them anyway. |
@@ -337,6 +338,11 @@ Every page follows Google's "Search Engine Optimization Starter Guide" (`inc/seo
 
 The values come from `tbe_seo_meta()`, and the filter `tbe_seo_meta` changes them.
 
+## Speed (0.10.41)
+
+- The theme folder's `.htaccess` gives its stylesheets and scripts `Cache-Control: public, max-age=31536000, immutable`, since each is requested with `?ver=` set from its content, and its fonts and images 30 days. With `mod_deflate`, stylesheets, scripts, SVG and XML go compressed. These rules reach only files in the theme folder; the page itself, WordPress's own files and the protocol (HTTP/1.1 or HTTP/2) are set by the host.
+- WordPress's emoji detection script and styles are not loaded (`inc/hardening.php`). The filter `tbe_keep_emoji` returning true keeps them.
+
 ## Site maps (0.10.40)
 Two site maps, as Google's SEO Starter Guide asks: one for people, one for search engines (`inc/site-map.php`).
 
@@ -354,7 +360,7 @@ Fixes from the live logs, where an FTP upload of a working copy, password guessi
 - **A theme caught half uploaded.** `functions.php` checks every file in `inc/` before it loads any (`tbe_theme_files()`, `tbe_theme_support_files()`), and loads them inside a `try`. A missing or half-written file gives the static 503 page with `Retry-After: 300` and one line in the error log every ten minutes (`tbe_incomplete_theme()`). A missing file leaves the admin alone; the login screen, AJAX, cron and the command line never get the page.
 - **Accounts.** `/wp/v2/users` and `/wp/v2/users/<id>` are refused to visitors who are not logged in (`tbe_hide_rest_users()`), `?author=N` and `?author_name=` go to the home page with a 301 (`tbe_block_author_query()`), and the users sitemap goes.
 - **Scanner probes** (0.10.6) get a short plain 404, `Not found.`, from `tbe_short_circuit_probe()` on `parse_request` at priority 0, before the REST API, the query and the 74 KB theme 404. A probe (`tbe_is_probe()`) is a path with a dot file or folder in it (`/.env`, `/.env.local`, `/sitemaps/.env`, `/.git/config`, `/.aws/credentials`); a PHP file, or a backup of one (`x.php~`, `x.php.bak`), that is not one of WordPress's entry points or in `wp-admin/`; or `wp-config`, `phpinfo` or `_environment`, bare or with an extension (`/phpinfo`, `/_profiler/phpinfo`, `/webroot/index.php/_environment`). `.well-known`, the admin, AJAX, cron, the login screen, REST routes and any path with a real file behind it, such as a plugin's own PHP endpoint, are never caught.
-- **Security headers** (0.10.38). Every public page, admin screen and the login screen sends `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`, a `Permissions-Policy` that turns off the camera, microphone, location, payment and USB, and over HTTPS `Strict-Transport-Security: max-age=31536000`. The Content Security Policy is sent as `Content-Security-Policy-Report-Only`: it blocks nothing, and the browser console lists what a strict policy would refuse. A header the host or a plugin already sent is left alone. The list comes from `tbe_security_headers()` in `inc/hardening.php`, and the filter `tbe_security_headers` changes it; to enforce the policy, rename the key to `Content-Security-Policy` once the console shows nothing it would refuse.
+- **Security headers** (0.10.38). Every public page, admin screen and the login screen sends `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`, a `Permissions-Policy` that turns off the camera, microphone, location, payment and USB, and over HTTPS `Strict-Transport-Security: max-age=31536000`. The Content Security Policy is sent as `Content-Security-Policy-Report-Only`: it blocks nothing, and the browser console lists what a strict policy would refuse. The policy allows Google Analytics and Google Tag Manager (0.10.41). A header the host or a plugin already sent is left alone. The list comes from `tbe_security_headers()` in `inc/hardening.php`, and the filter `tbe_security_headers` changes it; to enforce the policy, rename the key to `Content-Security-Policy` once the console shows nothing it would refuse.
 - **XML-RPC** is off: no methods, no pingback header, and `xmlrpc.php` answers 403. It stays on while Jetpack is active, or with `define( 'TBE_ALLOW_XMLRPC', true );` in `wp-config.php`.
 - **At the web server.** The theme does not write the site's `.htaccess`. The Error pages tab shows the lines to paste after the WordPress section (`tbe_security_htaccess_snippet()`): a "Block xmlrpc.php" section, left out while XML-RPC is allowed, and "TBE: deny direct core files", which answers 403 for the PHP files in `wp-includes` (TinyMCE's loader and `ms-files.php` excepted), `wp-settings.php`, `wp-config-sample.php`, `readme.html` and `wp-admin/install.php`. With WordPress in its own subfolder the lines carry it. At the domain root they read:
 

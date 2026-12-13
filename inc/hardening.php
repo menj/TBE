@@ -112,7 +112,7 @@ function tbe_security_headers(): array {
 		'X-Frame-Options'                     => 'SAMEORIGIN',
 		'Referrer-Policy'                     => 'strict-origin-when-cross-origin',
 		'Permissions-Policy'                  => 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
-		'Content-Security-Policy-Report-Only' => "default-src 'self'; img-src 'self' data: https:; media-src 'self' https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'",
+		'Content-Security-Policy-Report-Only' => "default-src 'self'; img-src 'self' data: https:; media-src 'self' https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'",
 	);
 	if ( is_ssl() ) {
 		$headers['Strict-Transport-Security'] = 'max-age=31536000';
@@ -359,3 +359,25 @@ function tbe_send_probe_404(): void {
 	echo 'Not found.';
 	exit;
 }
+
+/**
+ * WordPress's emoji script and styles (0.10.41): about 22 KiB on every page, for old browsers that cannot draw
+ * emoji themselves. Every browser the theme supports can. Filter tbe_keep_emoji to keep them.
+ */
+add_action(
+	'init',
+	static function (): void {
+		if ( apply_filters( 'tbe_keep_emoji', false ) ) {
+			return;
+		}
+		remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+		remove_action( 'admin_print_scripts', 'print_emoji_detection_script' );
+		remove_action( 'wp_print_styles', 'print_emoji_styles' );
+		remove_action( 'admin_print_styles', 'print_emoji_styles' );
+		remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+		remove_action( 'admin_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+		remove_filter( 'the_content_feed', 'wp_staticize_emoji' );
+		remove_filter( 'comment_text_rss', 'wp_staticize_emoji' );
+		remove_filter( 'wp_mail', 'wp_staticize_emoji_for_email' );
+	}
+);
