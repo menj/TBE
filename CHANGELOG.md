@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.45
+
+"The text examined" completed. Nothing removed, nothing renamed.
+
+### Added
+- 175 more notes in `data/commentary/text-examined.json` (267 in all), covering every non-Islamic point of the owner's research list, with three new themes: The patriarchs and prophets, The church and its teaching, The law in the New Testament. Closely related points share a note.
+
+### Changed
+- `tools/test_text_examined.php` allows a passage that another pack also discusses, from another angle.
+
 ## 0.10.44
 
 A new starter commentary pack. Nothing removed, nothing renamed.

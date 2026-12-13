@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.45
+Nothing to do by hand. If you imported "The text examined" in 0.10.44, the 175 new notes arrive as drafts with the next sync, and your edits to the first 92 are kept; if not, import it from the Starter commentary tab.
+
 ### To 0.10.44
 Nothing to do by hand unless you want the new notes. Appearance, TBE, Starter commentary lists "The text examined" (92 notes); import it there, as drafts to read first or published.
 
