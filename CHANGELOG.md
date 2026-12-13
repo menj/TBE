@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.46
+
+A lightbox for pictures. Nothing removed, nothing renamed.
+
+### Added
+- `inc/lightbox.php` with Lightbox2 2.12.0 (Lokesh Dhakar, MIT) in `assets/vendor/lightbox2/`: images in posts, pages, commentary and glossary terms, the manuscript gallery and page scans, and the Which Bible? graphic open enlarged, with captions, arrows and the keyboard. Loaded only on pages with such a picture. Filters `tbe_lightbox`, `tbe_lightbox_options`.
+- A page scan keeps a link to the book's PDF at that page, below the picture.
+- Credit on the Sources page and in readme.txt.
+- Test: `tools/test_lightbox.php`.
+
+### Changed
+- `.gitignore` ignores only the root `vendor/`.
+
 ## 0.10.45
 
 "The text examined" completed. Nothing removed, nothing renamed.

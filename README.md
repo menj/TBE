@@ -81,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.45. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.46. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -287,6 +287,15 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 ## Cross-references between the Testaments
 `data/commentary/cross-references.json` holds 32 critical cross-references, each written once and filed on **both** passages, so the note appears under the New Testament verse and under the Old Testament verse it cites. They cover how Paul reworks the Law (Galatians 3:10-17, Romans 3, 9 and 10, 1 Corinthians 9), how New Testament authors quote the Old Testament differently from its wording (Ephesians 4:8, Hebrews 10:5, Acts 7, Luke 3:36), and Jesus’ own use of Scripture (Matthew 5, 15 and 22, Mark 2 and 12, Luke 4, John 10 and 17). Each note sets the two ESV texts side by side and says plainly where they differ. They are tagged **Cross-reference**, imported and kept in step like the other starter commentary, and carry no typology: they compare wording and context only.
 
+## Lightbox (0.10.46)
+Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT), bundled in `assets/vendor/lightbox2/` (`js/lightbox.min.js`, `css/lightbox.min.css`, its four images and `LICENSE.txt`); the script needs jQuery, which WordPress provides. `inc/lightbox.php`:
+
+- A link takes part when it carries `data-lightbox` (the set) and optionally `data-title` (the caption); `tbe_lightbox_attrs( $set, $title )` writes both and notes that the page needs the lightbox.
+- In posts, pages, commentary and glossary terms (`the_content`, priority 30), an image linked to an image file gets the attributes, and an image with no link gets a link to its full size (`wp_get_attachment_image_url()` for `wp-image-N`, else its own address). An image linked to anything else keeps its link. Each post's pictures form one set; the caption is the figure caption or the alt text.
+- The manuscript gallery (set `manuscripts`, caption with its credit), each page scan (with a separate link to the book's PDF at that page) and the Which Bible? graphic open in it too.
+- The script and stylesheet load only on a page with such a picture: the views and the content are built before the head is printed. Options: wrap around, plain-text captions (`sanitizeTitle`), the label "Picture %1 of %2", shorter fades; filter `tbe_lightbox_options`. The colours follow the scheme. Filter `tbe_lightbox` returning false turns it off.
+- `.gitignore` now ignores only the root `vendor/` (Composer), so `assets/vendor/` is kept.
+
 ## The text examined (0.10.44)
 `data/commentary/text-examined.json` holds 267 critical notes (92 in 0.10.44, the rest in 0.10.45) on points long raised about the Bible's text: who wrote the Torah (Deuteronomy 34, Genesis 12:6, the Samaritan reading of Deuteronomy 27:4), how God is described (regret, the face of God, the divine council), numbers and dates (the ages in Genesis 5 and 11, the census of Numbers 1, Solomon's provisions), the law and its keeping, the Gospels compared (the genealogies, the empty tomb, the anointing), the sayings of Jesus, who Jesus is said to be, the patriarchs and prophets, the church and its teaching, and the law in the New Testament. Each note quotes the verses from the ESV and checks the point against the text, saying where it holds and where it is answered. A handful of passages are also discussed by another pack, from another angle. The pack is `manual`: it is imported from the Starter commentary tab, as drafts or published, never automatically. `tools/test_text_examined.php` checks every quotation against the bundled ESV text.
 
@@ -296,6 +305,8 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 |---|---|---|
 | `tbe_site_map_sections` | filter | The parts of the `/sitemap/` page, each as [id, title, lead, HTML] (`inc/site-map.php`). |
 | `tbe_seo_meta` | filter | What the theme says about a page: title, description, canonical, noindex, Open Graph type and dates (`inc/seo.php`). |
+| `tbe_lightbox` | filter | False turns the lightbox off (`inc/lightbox.php`). Default true. |
+| `tbe_lightbox_options` | filter | The Lightbox2 options, as an array. |
 | `tbe_combine_styles` | filter | False loads the theme's stylesheets separately instead of as one joined file (`inc/style-bundle.php`). Default true. |
 | `tbe_keep_emoji` | filter | True keeps WordPress's emoji script and styles, which the theme removes (`inc/hardening.php`). Default false. |
 | `tbe_security_headers` | filter | The security headers sent with every page (`inc/hardening.php`), as name => value. An empty value sends nothing. |
