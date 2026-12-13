@@ -107,6 +107,7 @@ The fixed facts and the rules of the TBE theme. When README.md, readme.txt, CHAN
 - The licences in `assets/fonts/` for SBL, Angel, Noto Naskh Arabic, Abyssinica SIL and Montserrat, and the Angel credit with its link on the Sources page.
 - The Minimalist Social and Platform Icons Pack (GPL) for the profile icons, and Font Awesome (CC BY 4.0) for the LinkedIn and Scribd icons, on the Sources page. The CC BY licence requires it.
 - Vladimir Carrer's Hartija CSS Print Framework (MIT) for the print styles, on the Sources page and in `assets/css/LICENSE-HARTIJA.txt`.
+- Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).
 - The source of the critical-commentary pack, on the Sources page and nowhere else.
 
 ## Contributor rules

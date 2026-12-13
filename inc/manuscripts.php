@@ -268,7 +268,9 @@ function tbe_manuscripts_gallery( string $id ): string {
 			esc_html( (string) $i['license'] ),
 			'<a href="' . esc_url( (string) $i['page'] ) . '" rel="noopener">' . esc_html( (string) ( $i['via'] ?? 'Wikimedia Commons' ) ) . '</a>'
 		);
-		$out .= '<figure class="tbe-ms__figure"><a href="' . esc_url( (string) $i['page'] ) . '" rel="noopener"><img src="' . esc_url( $uri . '/' . $i['src'] ) . '" width="' . (int) $i['width'] . '" height="' . (int) $i['height'] . '" loading="lazy" decoding="async" alt="' . esc_attr( sprintf( /* translators: %s: manuscript name */ __( 'A page of %s', 'tbe-child' ), $name ) ) . '"></a>'
+		$big  = $uri . '/' . $i['src'];
+		$lbox = function_exists( 'tbe_lightbox_attrs' ) ? tbe_lightbox_attrs( 'manuscripts', trim( (string) $i['caption'] . ' ' . wp_strip_all_tags( $credit ) ) ) : '';
+		$out .= '<figure class="tbe-ms__figure"><a href="' . esc_url( '' !== $lbox ? $big : (string) $i['page'] ) . '"' . ( '' !== $lbox ? $lbox : ' rel="noopener"' ) . '><img src="' . esc_url( $uri . '/' . $i['src'] ) . '" width="' . (int) $i['width'] . '" height="' . (int) $i['height'] . '" loading="lazy" decoding="async" alt="' . esc_attr( sprintf( /* translators: %s: manuscript name */ __( 'A page of %s', 'tbe-child' ), $name ) ) . '"></a>'
 			. '<figcaption>' . esc_html( (string) $i['caption'] ) . ' <span class="tbe-muted">' . $credit . '</span></figcaption></figure>';
 	}
 	return $out . '</div>';
@@ -285,8 +287,11 @@ function tbe_manuscripts_book( array $entry, array $source, string $intro ): str
 	$out .= '</dl>';
 	if ( ! empty( $entry['img'] ) && is_readable( TBE_DIR . '/' . $entry['img'] ) ) {
 		$link = '' !== $pdf ? $pdf . '#page=' . (int) $entry['pdf'] : $uri . '/' . $entry['img'];
+		$lbox = function_exists( 'tbe_lightbox_attrs' ) ? tbe_lightbox_attrs( 'scan-' . sanitize_key( (string) ( $source['title'] ?? 'page' ) ), sprintf( /* translators: 1: book title, 2: page number */ __( '%1$s, page %2$d', 'tbe-child' ), (string) ( $source['title'] ?? '' ), (int) $entry['page'] ) ) : '';
 		$out .= '<details class="tbe-ms__scan"><summary>' . esc_html( sprintf( /* translators: %d: page number */ __( 'See the page (page %d)', 'tbe-child' ), (int) $entry['page'] ) ) . '</summary>'
-			. '<a href="' . esc_url( $link ) . '" rel="noopener"><img src="' . esc_url( $uri . '/' . $entry['img'] ) . '" width="' . (int) $entry['w'] . '" height="' . (int) $entry['h'] . '" loading="lazy" decoding="async" alt="' . esc_attr( sprintf( /* translators: 1: book title, 2: page number */ __( '%1$s, page %2$d', 'tbe-child' ), (string) ( $source['title'] ?? '' ), (int) $entry['page'] ) ) . '"></a></details>';
+			. '<a href="' . esc_url( '' !== $lbox ? $uri . '/' . $entry['img'] : $link ) . '"' . ( '' !== $lbox ? $lbox : ' rel="noopener"' ) . '><img src="' . esc_url( $uri . '/' . $entry['img'] ) . '" width="' . (int) $entry['w'] . '" height="' . (int) $entry['h'] . '" loading="lazy" decoding="async" alt="' . esc_attr( sprintf( /* translators: 1: book title, 2: page number */ __( '%1$s, page %2$d', 'tbe-child' ), (string) ( $source['title'] ?? '' ), (int) $entry['page'] ) ) . '"></a>'
+			. ( '' !== $lbox && '' !== $pdf ? '<p class="tbe-ms__pdf"><a href="' . esc_url( $link ) . '" rel="noopener">' . esc_html__( 'Open the book at this page (PDF)', 'tbe-child' ) . '</a></p>' : '' )
+			. '</details>';
 	}
 	return $out . '</div>';
 }

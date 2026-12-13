@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.45
+Stable tag: 0.10.46
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -119,8 +119,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Fonts: SBL BibLit, SBL Hebrew and SBL Greek under the SBL and Tiro Typeworks licence; Angel, freeware by JuliaL; Noto Naskh Arabic, Abyssinica SIL and Montserrat under the SIL Open Font License.
 * Profile icons: the Minimalist Social and Platform Icons Pack, GPL; the LinkedIn and Scribd icons by Font Awesome, CC BY 4.0.
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
+* Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
 
 == Changelog ==
+
+= 0.10.46 =
+* Pictures open enlarged over the page: images in posts, pages and commentary, the manuscript pages and scans, and the Which Bible? graphic. Arrows step through a set, Escape closes.
 
 = 0.10.45 =
 * "The text examined" grows from 92 to 267 notes, with three new themes: the patriarchs and prophets, the church and its teaching, and the law in the New Testament.
