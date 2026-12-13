@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.44
+
+A new starter commentary pack. Nothing removed, nothing renamed.
+
+### Added
+- `data/commentary/text-examined.json`, "The text examined": 92 notes in seven themes (Who wrote the Torah, How God is described, Numbers and dates, The law and its keeping, The Gospels compared, Sayings of Jesus, Who Jesus is said to be), each quoting its passages from the ESV, none repeating a passage another pack covers. The pack is `manual`, imported from the Starter commentary tab.
+- Test: `tools/test_text_examined.php`.
+
 ## 0.10.43
 
 Pages and Posts put to use without changing the site's structure. Nothing removed, nothing renamed.
