@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.42
+Nothing to do by hand. The theme writes its joined stylesheet to `wp-content/uploads/tbe-css/` on the first page view; that folder must be writable, as uploads already are. If a caching plugin also combines stylesheets, turn one of them off. After updating, clear any page cache so pages ask for the new file.
+
 ### To 0.10.41
 Nothing to do by hand. The caching rules live in the theme folder's `.htaccess` and work on Apache and LiteSpeed; on nginx, ask the host for the same. For the page itself, turn on compression (gzip or Brotli) and HTTP/2 or HTTP/3 in the hosting panel or a caching plugin: the theme cannot set those.
 

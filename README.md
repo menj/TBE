@@ -81,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.41. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.42. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -293,6 +293,7 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 |---|---|---|
 | `tbe_site_map_sections` | filter | The parts of the `/sitemap/` page, each as [id, title, lead, HTML] (`inc/site-map.php`). |
 | `tbe_seo_meta` | filter | What the theme says about a page: title, description, canonical, noindex, Open Graph type and dates (`inc/seo.php`). |
+| `tbe_combine_styles` | filter | False loads the theme's stylesheets separately instead of as one joined file (`inc/style-bundle.php`). Default true. |
 | `tbe_keep_emoji` | filter | True keeps WordPress's emoji script and styles, which the theme removes (`inc/hardening.php`). Default false. |
 | `tbe_security_headers` | filter | The security headers sent with every page (`inc/hardening.php`), as name => value. An empty value sends nothing. |
 | `TBE_ESV_API_TOKEN` | constant | The ESV API token for the live fallback. Set it in `wp-config.php` only. |
@@ -341,6 +342,7 @@ The values come from `tbe_seo_meta()`, and the filter `tbe_seo_meta` changes the
 ## Speed (0.10.41)
 
 - The theme folder's `.htaccess` gives its stylesheets and scripts `Cache-Control: public, max-age=31536000, immutable`, since each is requested with `?ver=` set from its content, and its fonts and images 30 days. With `mod_deflate`, stylesheets, scripts, SVG and XML go compressed. These rules reach only files in the theme folder; the page itself, WordPress's own files and the protocol (HTTP/1.1 or HTTP/2) are set by the host.
+- One stylesheet in place of many (0.10.42, `inc/style-bundle.php`). Just before the head prints its styles, the theme's sheets at the start of WordPress's print order (base, reader, scripture, components, polish, mobile-first, and any the page adds between them, such as interlinear or article) are joined with the inline CSS each carries, in the same order, comments and extra spaces removed, into `wp-content/uploads/tbe-css/<hash>.css`. The name changes whenever the content does, and the folder's own `.htaccess` gives the file a year's cache. A sheet from a plugin in the middle of the run ends it, so the order stays as it was; the print sheet stays separate. Files older than a day are removed when a new one is written. If uploads cannot be written, or a sheet is missing, the sheets load separately as before. The filter `tbe_combine_styles` returning false turns this off.
 - WordPress's emoji detection script and styles are not loaded (`inc/hardening.php`). The filter `tbe_keep_emoji` returning true keeps them.
 
 ## Site maps (0.10.40)

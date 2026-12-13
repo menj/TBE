@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.42
+
+One stylesheet in place of six, for the "render-blocking requests" item in PageSpeed Insights. Nothing removed, nothing renamed.
+
+### Added
+- `inc/style-bundle.php`: the theme's front-end stylesheets, with their inline CSS, joined in their print order into one file in `wp-content/uploads/tbe-css/`, named by a hash of its contents and cached for a year. The handles stay registered, so whatever depends on them still loads after them. Filter `tbe_combine_styles`.
+- Test: `tools/test_style_bundle.php`.
+
 ## 0.10.41
 
 Speed fixes from a PageSpeed Insights report (desktop: 95 performance, 96 best practices). Nothing removed, nothing renamed.

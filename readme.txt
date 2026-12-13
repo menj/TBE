@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.41
+Stable tag: 0.10.42
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -121,6 +121,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 
 == Changelog ==
+
+= 0.10.42 =
+* Faster first paint: the theme's stylesheets load as one file instead of six.
 
 = 0.10.41 =
 * Faster pages: the theme's stylesheets and scripts are cached by the browser for a year and sent compressed, and WordPress's emoji script is no longer loaded. Google Analytics no longer shows as a security warning in the browser.
