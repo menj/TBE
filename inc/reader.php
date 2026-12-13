@@ -37,6 +37,8 @@ function tbe_render_reader(): string {
 			return tbe_view_manuscripts_hebrew();
 		case 'which-bible':
 			return tbe_view_which_bible();
+		case 'sitemap':
+			return tbe_view_site_map();
 		case 'lexicon':
 			return tbe_view_lexicon();
 		case 'lexicon-frequency':

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.40
+
+A site map for people at `/sitemap/`, the theme's pages in the XML sitemap, and a readable sitemap in the browser. Nothing removed, nothing renamed.
+
+### Added
+- `/sitemap/` (`tbe_view_site_map()` in `inc/site-map.php`): the whole site by subject in the theme's style, with jump links: the Bible, the books beyond the 66, the Septuagint, the study tools, the commentary by section, the glossary and the pages. Filter `tbe_site_map_sections`.
+- The theme's own pages in the XML sitemap, in five parts (`/tbe-{bible,further,septuagint,lexicon,study}-sitemap.xml`, about 22,400 addresses), added to Rank Math's or Yoast SEO's sitemap index, or to WordPress's as the provider `tbe` (`inc/site-map-provider.php`). Before, the sitemap listed only the commentary, the glossary and the sections.
+- `/tbe-sitemap.xsl`: the stylesheet every sitemap of the site uses in a browser, in the theme's colours, in place of Rank Math's `main-sitemap.xsl` and WordPress's.
+- Test: `tools/test_site_map.php`.
+
 ## 0.10.39
 
 Search engine basics on every page, after Google's "Search Engine Optimization Starter Guide". Nothing removed, nothing renamed.

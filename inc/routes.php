@@ -22,6 +22,7 @@ add_action(
 		add_rewrite_rule( '^manuscripts/([a-z0-9-]+)/?$', 'index.php?tbe_view=manuscript&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
+		add_rewrite_rule( '^sitemap/?$', 'index.php?tbe_view=sitemap', 'top' );
 		add_rewrite_rule( '^credits/?$', 'index.php?tbe_view=credits-old', 'top' );
 		add_rewrite_rule( '^septuagint/?$', 'index.php?tbe_view=lxx', 'top' );
 		add_rewrite_rule( '^septuagint/([a-z0-9-]+)/?$', 'index.php?tbe_view=lxx-book&tbe_book=$matches[1]', 'top' );
@@ -51,7 +52,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'lexicon-entry' === $view ) {
@@ -287,6 +288,9 @@ add_filter(
 				break;
 			case 'which-bible':
 				$parts['title'] = __( 'Which Bible?', 'tbe-child' );
+				break;
+			case 'sitemap':
+				$parts['title'] = __( 'Site map', 'tbe-child' );
 				break;
 			case 'manuscripts':
 				$parts['title'] = __( 'Manuscripts', 'tbe-child' );

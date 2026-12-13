@@ -57,6 +57,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/branding.php` | Favicon, touch icon, web app manifest, `/favicon.ico`, social preview and theme colour |
 | `inc/error-pages.php`, `inc/error-page-html.php` | Drop-ins, static error pages and the Error pages tab |
 | `inc/social.php`, `inc/progress.php`, `inc/unlist.php`, `inc/unlist-admin.php`, `inc/login.php` | Profile links, the reading bar, unlisted posts and the login screen |
+| `inc/site-map.php`, `inc/site-map-provider.php` | The site map page `/sitemap/`, the theme's XML sitemap parts and the sitemap stylesheet |
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
 | `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
@@ -80,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.39. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.40. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -290,6 +291,7 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 
 | Name | Kind | What it does |
 |---|---|---|
+| `tbe_site_map_sections` | filter | The parts of the `/sitemap/` page, each as [id, title, lead, HTML] (`inc/site-map.php`). |
 | `tbe_seo_meta` | filter | What the theme says about a page: title, description, canonical, noindex, Open Graph type and dates (`inc/seo.php`). |
 | `tbe_security_headers` | filter | The security headers sent with every page (`inc/hardening.php`), as name => value. An empty value sends nothing. |
 | `TBE_ESV_API_TOKEN` | constant | The ESV API token for the live fallback. Set it in `wp-config.php` only. |
@@ -334,6 +336,13 @@ Every page follows Google's "Search Engine Optimization Starter Guide" (`inc/seo
 2. On every other page the plugin's value is kept. Where it is empty (a post with no description written in Rank Math), the theme's value fills it.
 
 The values come from `tbe_seo_meta()`, and the filter `tbe_seo_meta` changes them.
+
+## Site maps (0.10.40)
+Two site maps, as Google's SEO Starter Guide asks: one for people, one for search engines (`inc/site-map.php`).
+
+- **`/sitemap/`, for people.** The whole site by subject, in the theme's style: the 66 books with their chapter counts, the books beyond the 66, the Septuagint, the study tools (with the Greek and Hebrew lexicon letters and the manuscript passages), the commentary by section, the glossary A to Z, and the pages. Jump links at the top lead to each part; the page ends with a link to the XML sitemap. The filter `tbe_site_map_sections` changes the parts.
+- **The theme's pages in the XML sitemap.** The reader pages are not posts, so no plugin lists them. The theme serves them in five parts, `/tbe-bible-sitemap.xml` (books, chapters, interlinear chapters), `/tbe-further-sitemap.xml`, `/tbe-septuagint-sitemap.xml`, `/tbe-lexicon-sitemap.xml` (every entry and letter) and `/tbe-study-sitemap.xml`, and adds them to the live index: Rank Math's (`rank_math/sitemap/index`), Yoast SEO's (`wpseo_sitemap_index`), or WordPress's own as the `tbe` provider (`inc/site-map-provider.php`). `/tbe-sitemap.xml` lists the five.
+- **In a browser,** every sitemap of the site (the plugin's, WordPress's and the theme's) is shown with the theme's stylesheet `/tbe-sitemap.xsl`: the theme's colours in light and dark, a count, a readable table, and a link to `/sitemap/`. The sitemap files carry `X-Robots-Tag: noindex, follow`.
 
 ## Sitemaps (0.10.6)
 WordPress serves `/wp-sitemap.xml` only while Settings, Reading, "Search engine visibility" is unticked. On the live site the box was ticked, so `/sitemap.xml` answered 301 to `/wp-sitemap.xml`, which answered 404, `robots.txt` named no sitemap, and every page carried `noindex, nofollow`. `inc/sitemaps.php` keeps WordPress's sitemaps on either way (`tbe_core_sitemaps_enabled()` on `wp_sitemaps_enabled` at priority 1), unless an SEO plugin serves its own: Yoast SEO, Rank Math, All in One SEO, SEOPress or The SEO Framework, while its sitemap is on (`tbe_plugin_sitemap_url()`). A plugin that turns WordPress's sitemaps off still does so. `robots.txt` names the live sitemap, the plugin's or WordPress's, once (`tbe_robots_sitemap()`). The box itself stays as the owner set it; while it is ticked, the dashboard and Appearance, TBE say so, with a link to Settings, Reading. To serve no sitemap at all, add `add_filter( 'tbe_core_sitemaps', '__return_false' );`.
