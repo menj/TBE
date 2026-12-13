@@ -428,3 +428,67 @@
 	.tbe-lxx-text[data-tbe-view="both"] .tbe-vt { padding-inline-start: 0.9rem; border-inline-start: 2px solid var(--tbe-gold); }
 }
 .tbe-lxx-link { text-align: center; font: 0.9rem/1.5 var(--tbe-ui); color: var(--tbe-muted); margin-block: 0 1.2rem; }
+
+/* Site map (0.10.40): /sitemap/, the whole site by subject. Each part is a card with a banner in its own
+   colour from the scheme; the Bible runs full width, the other parts sit side by side. ------------------ */
+.tbe-sitemap { --sm-colour: var(--tbe-accent); }
+.tbe-reader.tbe-sitemap { max-width: min(72rem, 100%); }
+.tbe-reader .tbe-sitemap__intro, .tbe-reader .tbe-sitemap__lead { hyphens: manual; }
+.tbe-reader.tbe-sitemap > p.tbe-sitemap__intro { text-align: center; text-align-last: center; color: var(--tbe-muted); max-width: 38rem; margin: 0 auto 1.25rem; }
+.tbe-sitemap__jump ul { list-style: none; padding: 0; margin: 0 auto 2.25rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 0.5rem; }
+.tbe-sitemap__jump .tbe-chip { display: inline-block; padding: 0.4rem 0.8rem; border: 1px solid var(--tbe-line); border-radius: 999px; background: var(--tbe-surface); }
+.tbe-sitemap__jump .tbe-chip:hover, .tbe-sitemap__jump .tbe-chip:focus-visible { border-color: var(--tbe-accent); }
+
+.tbe-sitemap__group--bible { --sm-colour: var(--tbe-accent); }
+.tbe-sitemap__group--further { --sm-colour: var(--tbe-rubric); }
+.tbe-sitemap__group--septuagint { --sm-colour: var(--tbe-gold); }
+.tbe-sitemap__group--study { --sm-colour: color-mix(in srgb, var(--tbe-accent) 55%, var(--tbe-ink)); }
+.tbe-sitemap__group--commentary { --sm-colour: color-mix(in srgb, var(--tbe-rubric) 70%, var(--tbe-gold)); }
+.tbe-sitemap__group--glossary { --sm-colour: color-mix(in srgb, var(--tbe-gold) 65%, var(--tbe-ink)); }
+.tbe-sitemap__group--about { --sm-colour: var(--tbe-muted); }
+
+.tbe-sitemap__group { break-inside: avoid; margin: 0 0 1.5rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 12px; overflow: hidden; scroll-margin-top: 5rem; }
+.tbe-sitemap__banner {
+	margin: 0; padding: 0.7rem 1.1rem 0.65rem; color: #fff; font-family: var(--tbe-ui); font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+	background:
+		radial-gradient(circle at 92% 30%, rgb(255 255 255 / 0.18) 0 1.6rem, transparent 1.65rem),
+		radial-gradient(circle at 84% 120%, rgb(255 255 255 / 0.1) 0 2.6rem, transparent 2.65rem),
+		linear-gradient(90deg, var(--sm-colour) 0%, var(--sm-colour) 45%, color-mix(in srgb, var(--sm-colour) 55%, var(--tbe-surface)) 100%);
+	text-shadow: 0 1px 1px rgb(0 0 0 / 0.25);
+}
+.tbe-sitemap__body { padding: 0.9rem 1.1rem 1.1rem; }
+.tbe-reader .tbe-sitemap__lead { color: var(--tbe-muted); font-size: 0.92rem; margin: 0 0 0.75rem; text-align: start; }
+.tbe-sitemap__grid { columns: 2 22rem; column-gap: 1.5rem; }
+.tbe-sitemap__grid .tbe-sitemap__links { columns: 2 10rem; }
+.tbe-sitemap__grid .tbe-sitemap__group--further .tbe-sitemap__links, .tbe-sitemap__grid .tbe-sitemap__group--septuagint .tbe-sitemap__links { columns: 1; }
+.tbe-sitemap__grid .tbe-sitemap__group { display: inline-block; width: 100%; }
+
+.tbe-sitemap__sub { font-family: var(--tbe-ui); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sm-colour); margin: 1rem 0 0.4rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--tbe-line); }
+.tbe-sitemap__body > .tbe-sitemap__sub:first-child, .tbe-sitemap__lead + .tbe-sitemap__sub { margin-top: 0.25rem; }
+.tbe-sitemap__sub a { color: inherit; text-decoration: none; }
+.tbe-sitemap__sub a:hover { text-decoration: underline; }
+
+.tbe-sitemap__links { list-style: none; padding: 0; margin: 0 0 0.25rem; columns: 2 11rem; column-gap: 1.5rem; }
+.tbe-sitemap__group--bible .tbe-sitemap__links { columns: 4 13rem; }
+.tbe-sitemap__grid .tbe-sitemap__links--dense { columns: 3 8rem; }
+.tbe-sitemap__grid .tbe-sitemap__links--described { columns: 1; }
+.tbe-sitemap__links li { break-inside: avoid; position: relative; padding: 0.18rem 0 0.18rem 1rem; display: flex; align-items: baseline; justify-content: space-between; gap: 0.6rem; }
+.tbe-sitemap__links li::before { content: ""; position: absolute; left: 0.1rem; top: 0.72em; border: 0.27rem solid transparent; border-left: 0.38rem solid var(--sm-colour); }
+.tbe-sitemap__links a { color: var(--tbe-ink); text-decoration: none; }
+.tbe-sitemap__links a:hover, .tbe-sitemap__links a:focus-visible { color: var(--sm-colour); text-decoration: underline; text-underline-offset: 0.18em; }
+.tbe-sitemap__note { font-family: var(--tbe-ui); font-size: 0.68rem; color: var(--tbe-muted); white-space: nowrap; }
+.tbe-sitemap__links--described li { display: block; padding-block: 0.3rem; }
+.tbe-sitemap__links--described a { font-weight: 700; color: var(--sm-colour); }
+.tbe-sitemap__links--described .tbe-sitemap__note { font-family: inherit; font-size: 0.92rem; white-space: normal; }
+
+.tbe-sitemap__letters { grid-template-columns: repeat(auto-fill, minmax(2.3rem, 1fr)); gap: 0.35rem; margin: 0 0 0.25rem; }
+.tbe-sitemap__letters a { font-size: 1.05rem; text-align: center; padding-block: 0.3rem; }
+.tbe-sitemap__more { font-family: var(--tbe-ui); font-size: 0.75rem; letter-spacing: 0.04em; margin: 0.6rem 0 0; }
+.tbe-sitemap__more a { color: var(--sm-colour); font-weight: 600; }
+.tbe-sitemap__xml { text-align: center; font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-muted); margin-top: 0.5rem; }
+.tbe-sitemap__xml a { color: var(--tbe-accent); }
+@media (max-width: 30rem) {
+	.tbe-sitemap__links { columns: 1; }
+	.tbe-sitemap__group--bible .tbe-sitemap__links { columns: 2; }
+	.tbe-sitemap__group--bible .tbe-sitemap__note { display: none; }
+}

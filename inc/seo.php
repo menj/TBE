@@ -129,6 +129,7 @@ function tbe_seo_route_description( array $request ): string {
 		'which-bible'        => __( 'Which Bible? How the canons of the Jewish, Protestant, Catholic, Orthodox and Ethiopian churches differ, book by book.', 'tbe-child' ),
 		'lexicon'            => __( 'A Hebrew and Greek lexicon of the Bible: every Strong\'s number with its meaning, grammar and the verses where the word is used.', 'tbe-child' ),
 		'lexicon-frequency'  => __( 'The Greek words of the New Testament by how often they occur, for learning the most common words first.', 'tbe-child' ),
+		'sitemap'            => __( 'A map of The Bible Exposed by subject: every book of the Bible and beyond, the study tools, the commentary, the glossary and the pages.', 'tbe-child' ),
 		'lxx'                => __( 'The Septuagint, the Greek Old Testament, in Greek with Brenton\'s English translation, book by book and chapter by chapter.', 'tbe-child' ),
 	);
 	return $fixed[ $request['view'] ] ?? '';

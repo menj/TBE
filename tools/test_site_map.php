@@ -1,0 +1,121 @@
+<?php
+/**
+ * Self-test for inc/site-map.php (0.10.40): the /sitemap/ page for people, the theme's XML sitemap parts for
+ * search engines, the stylesheet that shows a sitemap in a browser, and the entries added to Rank Math's index.
+ * WordPress is stubbed; the Bible, the further books, the Septuagint, the lexicon and the manuscripts are read
+ * from data/. Run: php tools/test_site_map.php [--html file] to also write the page for a look in a browser.
+ * Exit code 0 on success.
+ *
+ * @package tbe-child
+ */
+
+// Run from the command line only: on a web server this file does nothing.
+if ( 'cli' !== PHP_SAPI ) {
+	exit;
+}
+
+define( 'ABSPATH', __DIR__ . '/' );
+define( 'TBE_DIR', dirname( __DIR__ ) );
+$GLOBALS['filters'] = array();
+function __( $s ) { return $s; }
+function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
+function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function wp_kses_post( $s ) { return (string) $s; }
+function wp_kses( $s ) { return (string) $s; }
+function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
+function get_bloginfo( $k ) { return 'The Bible Exposed'; }
+function add_filter( $hook, $cb, $prio = 10 ) { $GLOBALS['filters'][ $hook ][] = $cb; }
+function add_action( $hook, $cb, $prio = 10 ) { add_filter( $hook, $cb, $prio ); }
+function apply_filters( $hook, $value ) {
+	foreach ( $GLOBALS['filters'][ $hook ] ?? array() as $cb ) {
+		$value = $cb( $value );
+	}
+	return $value;
+}
+function tbe_setting( $k ) { return false; }
+function tbe_plugin_sitemap_url() { return 'https://thebible.exposed/sitemap_index.xml'; }
+function tbe_active_sitemap_url() { return tbe_plugin_sitemap_url(); }
+function tbe_which_bible_url() { return home_url( '/which-bible/' ); }
+function post_type_exists( $t ) { return true; }
+function taxonomy_exists( $t ) { return true; }
+function get_terms() { return array( (object) array( 'term_id' => 1, 'name' => 'Textual criticism' ) ); }
+function get_term_link( $t ) { return home_url( '/section/textual-criticism/' ); }
+function get_posts( $args ) {
+	if ( 'tbe_term' === $args['post_type'] ) {
+		return array( (object) array( 'ID' => 9, 'post_title' => 'Aaron' ), (object) array( 'ID' => 10, 'post_title' => 'Abraham' ) );
+	}
+	return isset( $args['tax_query'] ) ? array( (object) array( 'ID' => 1, 'post_title' => 'The ending of Mark' ) ) : array( (object) array( 'ID' => 2, 'post_title' => 'A note with no section' ) );
+}
+function get_pages() { return array( (object) array( 'ID' => 5, 'post_title' => 'About' ) ); }
+function get_option( $k ) { return 0; }
+function get_permalink( $p ) { return home_url( '/p/' . $p->ID . '/' ); }
+function get_the_title( $p ) { return $p->post_title; }
+function get_post_type_archive_link( $t ) { return home_url( 'tbe_term' === $t ? '/glossary/' : '/commentary/' ); }
+require TBE_DIR . '/inc/bible.php';
+require TBE_DIR . '/inc/canon.php';
+require TBE_DIR . '/inc/further.php';
+require TBE_DIR . '/inc/septuagint.php';
+require TBE_DIR . '/inc/lexicon.php';
+require TBE_DIR . '/inc/manuscripts.php';
+require TBE_DIR . '/inc/interlinear.php';
+require TBE_DIR . '/inc/site-map.php';
+
+$fail = 0;
+function check( $ok, $label ) {
+	global $fail;
+	echo ( $ok ? 'ok   ' : 'FAIL ' ) . $label . "\n";
+	$fail += $ok ? 0 : 1;
+}
+
+// The page for people.
+$page = tbe_view_site_map();
+check( 1 === substr_count( $page, '<h1' ) && str_contains( $page, '>Site map</h1>' ), 'the page has one h1, "Site map"' );
+preg_match_all( '/<section class="tbe-sitemap__group tbe-sitemap__group--[a-z]+" id="([a-z]+)"/', $page, $m );
+check( array( 'bible', 'further', 'septuagint', 'study', 'commentary', 'glossary', 'about' ) === $m[1], 'its parts, in order: ' . implode( ', ', $m[1] ) );
+preg_match_all( '/<a class="tbe-chip" href="#([a-z]+)"/', $page, $j );
+check( $m[1] === $j[1], 'the jump links name every part, in the same order' );
+check( 66 === substr_count( substr( $page, 0, strpos( $page, 'id="further"' ) ), '<li><a href="https://thebible.exposed/bible/' ), 'the Bible part links the 66 books' );
+check( str_contains( $page, '>Genesis</a> <span class="tbe-sitemap__note">50 chapters</span>' ), 'each book says how many chapters it has' );
+check( str_contains( $page, 'href="https://thebible.exposed/bible/1-enoch/"' ) && str_contains( $page, 'href="https://thebible.exposed/septuagint/genesis/"' ), 'the books beyond the 66 and the Septuagint books are linked' );
+check( str_contains( $page, 'href="https://thebible.exposed/lexicon/hebrew/aleph/"' ) && str_contains( $page, 'href="https://thebible.exposed/manuscripts/' ), 'the lexicon letters and the manuscript passages are linked' );
+check( str_contains( $page, '>Textual criticism</a></h3>' ) && str_contains( $page, '>The ending of Mark</a>' ) && str_contains( $page, 'Other notes' ), 'commentary is listed by section, then the notes with none' );
+check( str_contains( $page, '>Abraham</a>' ) && str_contains( $page, '>About</a>' ) && str_contains( $page, '>Sources</a>' ), 'the glossary, the pages and the sources are listed' );
+check( str_contains( $page, '<h2 class="tbe-sitemap__banner" id="bible-h">The Bible</h2>' ) && 1 === substr_count( $page, '<div class="tbe-sitemap__grid">' ) && strpos( $page, 'tbe-sitemap__grid' ) < strpos( $page, 'id="further"' ) && strpos( $page, 'tbe-sitemap__grid' ) > strpos( $page, 'id="bible"' ), 'each part has a banner heading; the Bible runs full width and the other parts share a grid' );
+check( str_contains( $page, 'href="https://thebible.exposed/sitemap_index.xml"' ), 'it ends with a link to the XML sitemap' );
+
+// The XML parts for search engines.
+$bible = tbe_sitemap_urls( 'bible' );
+check( count( $bible ) > 1189 + 66 && in_array( 'https://thebible.exposed/bible/genesis/1/', $bible, true ) && in_array( 'https://thebible.exposed/bible/revelation/22/', $bible, true ), 'the Bible part lists the books and all chapters (' . count( $bible ) . ' addresses)' );
+check( (bool) preg_grep( '#/bible/genesis/1/interlinear/$#', $bible ), 'and the interlinear chapters' );
+$lex = tbe_sitemap_urls( 'lexicon' );
+check( count( $lex ) > 10000 && in_array( 'https://thebible.exposed/lexicon/g3056/', $lex, true ), 'the lexicon part lists every entry (' . count( $lex ) . ')' );
+check( count( tbe_sitemap_urls( 'further' ) ) > 35 && count( tbe_sitemap_urls( 'septuagint' ) ) > 50 && in_array( 'https://thebible.exposed/sitemap/', tbe_sitemap_urls( 'study' ), true ), 'the further books, the Septuagint and the study pages, with the site map itself' );
+foreach ( array_keys( tbe_sitemap_parts() ) as $part ) {
+	$n = count( tbe_sitemap_urls( $part ) );
+	check( $n > 0 && $n < 50000, "part $part stays under the 50,000 addresses a sitemap may hold ($n)" );
+}
+$xml = tbe_sitemap_xml( 'septuagint' );
+$doc = new DOMDocument();
+check( $doc->loadXML( $xml ) && 'urlset' === $doc->documentElement->localName && str_contains( $xml, 'href="https://thebible.exposed/tbe-sitemap.xsl"' ), 'a part is valid XML with the theme\'s stylesheet' );
+$index = apply_filters( 'rank_math/sitemap/index', '' );
+check( 5 === substr_count( $index, '<sitemap>' ) && str_contains( $index, '<loc>https://thebible.exposed/tbe-bible-sitemap.xml</loc>' ), 'the five parts are added to Rank Math\'s sitemap index' );
+
+// The stylesheet.
+$xsl = new DOMDocument();
+check( $xsl->loadXML( tbe_sitemap_xsl() ), 'the stylesheet is well-formed XML' );
+if ( class_exists( 'XSLTProcessor' ) ) {
+	$proc = new XSLTProcessor();
+	$proc->importStylesheet( $xsl );
+	$html = (string) $proc->transformToXml( $doc );
+	check( str_contains( $html, '<table' ) && str_contains( $html, 'https://thebible.exposed/septuagint/genesis/' ) && str_contains( $html, 'href="https://thebible.exposed/sitemap/"' ), 'it turns a sitemap into a table that links the site map for people' );
+}
+
+if ( false !== ( $i = array_search( '--html', $argv, true ) ) && isset( $argv[ $i + 1 ] ) ) {
+	file_put_contents( $argv[ $i + 1 ], $page );
+}
+echo $fail ? "$fail failed\n" : "all passed\n";
+exit( $fail ? 1 : 0 );
