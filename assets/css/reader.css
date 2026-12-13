@@ -445,6 +445,7 @@
 .tbe-sitemap__group--study { --sm-colour: color-mix(in srgb, var(--tbe-accent) 55%, var(--tbe-ink)); }
 .tbe-sitemap__group--commentary { --sm-colour: color-mix(in srgb, var(--tbe-rubric) 70%, var(--tbe-gold)); }
 .tbe-sitemap__group--glossary { --sm-colour: color-mix(in srgb, var(--tbe-gold) 65%, var(--tbe-ink)); }
+.tbe-sitemap__group--updates { --sm-colour: color-mix(in srgb, var(--tbe-accent) 70%, var(--tbe-gold)); }
 .tbe-sitemap__group--about { --sm-colour: var(--tbe-muted); }
 
 .tbe-sitemap__group { break-inside: avoid; margin: 0 0 1.5rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 12px; overflow: hidden; scroll-margin-top: 5rem; }

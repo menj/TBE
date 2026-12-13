@@ -48,12 +48,16 @@ function get_posts( $args ) {
 	if ( 'tbe_term' === $args['post_type'] ) {
 		return array( (object) array( 'ID' => 9, 'post_title' => 'Aaron' ), (object) array( 'ID' => 10, 'post_title' => 'Abraham' ) );
 	}
+	if ( 'post' === $args['post_type'] ) {
+		return array( (object) array( 'ID' => 20, 'post_title' => 'The Septuagint is here' ) );
+	}
 	return isset( $args['tax_query'] ) ? array( (object) array( 'ID' => 1, 'post_title' => 'The ending of Mark' ) ) : array( (object) array( 'ID' => 2, 'post_title' => 'A note with no section' ) );
 }
 function get_pages() { return array( (object) array( 'ID' => 5, 'post_title' => 'About' ) ); }
 function get_option( $k ) { return 0; }
 function get_permalink( $p ) { return home_url( '/p/' . $p->ID . '/' ); }
 function get_the_title( $p ) { return $p->post_title; }
+function get_the_date() { return '13 December 2026'; }
 function get_post_type_archive_link( $t ) { return home_url( 'tbe_term' === $t ? '/glossary/' : '/commentary/' ); }
 require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/canon.php';
@@ -75,7 +79,7 @@ function check( $ok, $label ) {
 $page = tbe_view_site_map();
 check( 1 === substr_count( $page, '<h1' ) && str_contains( $page, '>Site map</h1>' ), 'the page has one h1, "Site map"' );
 preg_match_all( '/<section class="tbe-sitemap__group tbe-sitemap__group--[a-z]+" id="([a-z]+)"/', $page, $m );
-check( array( 'bible', 'further', 'septuagint', 'study', 'commentary', 'glossary', 'about' ) === $m[1], 'its parts, in order: ' . implode( ', ', $m[1] ) );
+check( array( 'bible', 'further', 'septuagint', 'study', 'commentary', 'glossary', 'updates', 'about' ) === $m[1], 'its parts, in order: ' . implode( ', ', $m[1] ) );
 preg_match_all( '/<a class="tbe-chip" href="#([a-z]+)"/', $page, $j );
 check( $m[1] === $j[1], 'the jump links name every part, in the same order' );
 check( 66 === substr_count( substr( $page, 0, strpos( $page, 'id="further"' ) ), '<li><a href="https://thebible.exposed/bible/' ), 'the Bible part links the 66 books' );
@@ -118,4 +122,5 @@ if ( false !== ( $i = array_search( '--html', $argv, true ) ) && isset( $argv[ $
 	file_put_contents( $argv[ $i + 1 ], $page );
 }
 echo $fail ? "$fail failed\n" : "all passed\n";
+check( false !== strpos( $page, 'tbe-sitemap__group--updates' ) && false !== strpos( $page, 'The Septuagint is here' ), 'published posts are listed under Site updates' );
 exit( $fail ? 1 : 0 );

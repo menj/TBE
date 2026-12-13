@@ -1,0 +1,66 @@
+{
+ "pages": [
+  {
+   "key": "about",
+   "title": "About",
+   "slug": "about",
+   "order": 1,
+   "content": "<!-- wp:paragraph -->\n<p>The Bible Exposed is a place to read the Bible closely: the text itself, the languages it was written in, the manuscripts that carry it, and the books that were left out of it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Every claim the commentary makes is meant to be checked. Each chapter can be read in English, in the original Hebrew or Greek word by word, and beside the ancient witnesses, so a reader can see the evidence and decide for themselves.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What you will find</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"{home}/bible/\">The Bible</a>, every book and chapter, with notes, cross references and an interlinear for the Hebrew and Greek.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"{home}/septuagint/\">The Septuagint</a>, the Greek Old Testament the first Christians read, with Brenton's English beside it.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>The books beyond the 66: 1 Enoch, Jubilees, the Shepherd of Hermas, the Didache, the Ethiopian canon and more, on the <a href=\"{home}/bible/index/\">book list</a>.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"{home}/lexicon/\">The lexicon</a>, every Hebrew and Greek word with its dictionary article.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"{home}/manuscripts/\">Manuscripts</a>: where the copies differ, with page images from the editions that record it.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"{home}/commentary/\">Commentary</a> on passages where the text says something other than what is often assumed.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><a href=\"{home}/which-bible/\">Which Bible?</a>: how many books each church counts, and why.</li>\n<!-- /wp:list-item -->\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The texts, translations and reference works the site uses, with their licences, are listed on the <a href=\"{home}/sources/\">Sources</a> page.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Get in touch</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Corrections and questions are welcome: see <a href=\"{home}/contact/\">Contact and corrections</a>.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "how-to-use",
+   "title": "How to use this site",
+   "slug": "how-to-use",
+   "order": 2,
+   "content": "<!-- wp:paragraph -->\n<p>A short guide to the reading tools. Everything here works on a phone as well as a computer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Finding a passage</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Type a reference such as John 3:16 or Genesis 1 into the box on the front page, or open the <a href=\"{home}/bible/index/\">book list</a> and choose a book. <a href=\"{home}/bible/search/\">Search</a> finds words and phrases across the whole Bible.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Reading a chapter</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>The toolbar above each chapter changes the text size and the version, and plays the chapter aloud where a recording exists.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>Words with a dotted underline have a note: point at one, or tap it, to read it.</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>The Print button gives a clean page for paper, or for saving the chapter as a PDF.</li>\n<!-- /wp:list-item -->\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">The original languages</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Open the interlinear from any chapter to see the Hebrew or Greek word by word, with its meaning and grammar. Each word links to its entry in the <a href=\"{home}/lexicon/\">lexicon</a>, which lists every place the word is used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Commentary and glossary</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Chapters with <a href=\"{home}/commentary/\">commentary</a> link to it at the verse it discusses. Names, places and terms are explained in the <a href=\"{home}/glossary/\">glossary</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Everything on one page</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The <a href=\"{home}/sitemap/\">site map</a> lists every part of the site by subject.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "contact",
+   "title": "Contact and corrections",
+   "slug": "contact",
+   "order": 3,
+   "content": "<!-- wp:paragraph -->\n<p>Found a mistake, a broken link or a verse that does not display correctly? Please say so: every correction makes the site better for the next reader.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>When you write about a passage, give the reference (for example, Mark 1:2) and the address of the page you were reading.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[Add the email address or contact form readers should use.]</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "privacy",
+   "title": "Privacy Policy",
+   "slug": "privacy-policy",
+   "order": 4,
+   "privacy": true,
+   "content": "<!-- wp:paragraph -->\n<p>This page explains what information the site collects when you read it, and why.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What the site stores on your device</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Your reading preferences, such as text size, version and the language switch, are kept in your own browser's local storage so they stay the same on your next visit. They are not sent to the site.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Analytics</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The site uses Google Analytics, through Google Site Kit, to count visits and see which pages are read. Google Analytics sets cookies and receives your IP address and details of your browser. Google's own policy explains how it uses this information: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Comments</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>If you leave a comment, the name, email address and text you enter are stored, along with your IP address and browser details to help catch spam. Your email address is never shown publicly.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Server logs</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Like every web server, this one records each request (the address asked for, the IP address and the browser) to keep the site secure and working. These logs are kept for a short time and are not shared.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Your choices</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>You can block or delete cookies in your browser's settings, and the site will still work. To ask for a comment or other information about you to be removed, see <a href=\"{home}/contact/\">Contact and corrections</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>[Review this page and add anything specific to your setup, such as other plugins that collect data.]</p>\n<!-- /wp:paragraph -->\n\n"
+  }
+ ],
+ "posts": [
+  {
+   "key": "septuagint",
+   "title": "The Septuagint is here",
+   "content": "<!-- wp:paragraph -->\n<p>The Greek Old Testament can now be read in full at <a href=\"{home}/septuagint/\">/septuagint/</a>, with Sir Lancelot Brenton's English translation beside the Greek. A switch shows the Greek, the English or both.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The Septuagint is the Bible the apostles quoted most often. Where the New Testament cites the Old and the wording does not match your Bible, the Septuagint is usually the reason.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Every Old Testament chapter now links to its Greek chapter, renumbered where the Greek counts differently, as it does in the Psalms and Jeremiah.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "which-bible",
+   "title": "Which Bible? One page, every canon",
+   "content": "<!-- wp:paragraph -->\n<p>Christians do not all have the same Bible. A Protestant Bible has 66 books, a Catholic one 73, and the Ethiopian Orthodox canon more than 80.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The new <a href=\"{home}/which-bible/\">Which Bible?</a> page sets them side by side: how many books each church counts, which text each translation follows, which verses differ, and which books were dropped. Every point links to its evidence, and there is a graphic to share.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "more-books",
+   "title": "Nine more books to read",
+   "content": "<!-- wp:paragraph -->\n<p>Nine more early writings have been added to the <a href=\"{home}/bible/index/\">book list</a>:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>1 and 2 Clement</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>The Didache</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>The Epistle of Barnabas</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>3 Corinthians</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>3 and 4 Maccabees</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>Psalm 151</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>4 Baruch, in a new translation with the Greek under each verse</li>\n<!-- /wp:list-item -->\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>They join 1 Enoch, Jubilees, the Shepherd of Hermas, the Apocalypse of Peter and the books of the Ethiopian canon. Each one says which churches read it, and where it was left out.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "manuscripts",
+   "title": "Where the manuscripts differ",
+   "content": "<!-- wp:paragraph -->\n<p>The <a href=\"{home}/manuscripts/hebrew/\">Hebrew manuscripts</a> page lists 1,528 places where the Hebrew text is written one way and read another, the scribes' own notes on their copies.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The Dead Sea Scroll comparison now covers the whole of Isaiah, and the <a href=\"{home}/manuscripts/\">manuscripts</a> section shows, passage by passage, where the Greek copies of the Gospels disagree, with page images from the editions that record it.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "print",
+   "title": "Print any chapter, or save it as a PDF",
+   "content": "<!-- wp:paragraph -->\n<p>Every chapter now has a Print button on its reading toolbar. It gives a clean page for paper, with the notes printed open, and your browser's \"Save as PDF\" turns it into a file to keep or share.</p>\n<!-- /wp:paragraph -->\n\n"
+  },
+  {
+   "key": "site-map",
+   "title": "The whole site on one page",
+   "content": "<!-- wp:paragraph -->\n<p>The new <a href=\"{home}/sitemap/\">site map</a> lists every part of the site by subject: the Bible, the books beyond the 66, the Septuagint, the study tools, the commentary and the glossary, with jump links to each.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Search engines get the same: every chapter, lexicon entry and reader page is now in the site's XML sitemap, so they can be found from a search.</p>\n<!-- /wp:paragraph -->\n\n"
+  }
+ ],
+ "category": "Site updates"
+}

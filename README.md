@@ -81,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.42. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.43. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -338,6 +338,15 @@ Every page follows Google's "Search Engine Optimization Starter Guide" (`inc/seo
 2. On every other page the plugin's value is kept. Where it is empty (a post with no description written in Rank Math), the theme's value fills it.
 
 The values come from `tbe_seo_meta()`, and the filter `tbe_seo_meta` changes them.
+
+## Pages and posts (0.10.43)
+
+The reader, commentary and glossary do not use WordPress's Pages and Posts. From 0.10.43 they hold the site's own pages and its news:
+
+- On the upgrade, the update step `site_content` (`inc/update-steps.php`) drafts the pages and posts in `data/site/content.json`: About (`/about/`), How to use this site (`/how-to-use/`), Contact and corrections (`/contact/`), Privacy Policy (`/privacy-policy/`), and six posts in the category Site updates. Text in square brackets is for the owner to fill in before publishing.
+- Nothing that exists is changed. An item whose address is taken is left alone, and the keys made are kept in the option `tbe_site_content_made`, so one trashed or deleted is never made again, even by Run again.
+- The privacy page becomes WordPress's privacy policy page (Settings, Privacy) when none is set.
+- Published pages appear on the site map under About the site, as before; published posts appear under Site updates (`inc/site-map.php`). No route, menu, template or reading setting changes.
 
 ## Speed (0.10.41)
 
