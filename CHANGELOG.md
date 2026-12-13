@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.41
+
+Speed fixes from a PageSpeed Insights report (desktop: 95 performance, 96 best practices). Nothing removed, nothing renamed.
+
+### Added
+- Browser caching and compression for the theme's own files in the theme folder's `.htaccess`: a year for stylesheets and scripts, which carry a content hash in `?ver=`, and 30 days for fonts and images.
+- Filter `tbe_keep_emoji`.
+
+### Changed
+- WordPress's emoji script and styles (about 22 KiB) are no longer loaded.
+
+### Fixed
+- The report-only Content Security Policy listed Google Tag Manager and Google Analytics as violations, which PageSpeed counted against best practices; it now allows them.
+
 ## 0.10.40
 
 A site map for people at `/sitemap/`, the theme's pages in the XML sitemap, and a readable sitemap in the browser. Nothing removed, nothing renamed.
