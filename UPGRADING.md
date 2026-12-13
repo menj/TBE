@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.44
+Nothing to do by hand unless you want the new notes. Appearance, TBE, Starter commentary lists "The text examined" (92 notes); import it there, as drafts to read first or published.
+
 ### To 0.10.43
 After the update runs, Pages has four drafts and Posts six. Read each one, fill in the parts in square brackets (the contact address on Contact and corrections, anything else your site collects on Privacy Policy), and publish. Add the pages to the footer menu if you want them there. An item you do not want can be deleted; it will not come back.
 

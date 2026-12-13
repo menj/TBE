@@ -81,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.43. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.44. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -286,6 +286,9 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 
 ## Cross-references between the Testaments
 `data/commentary/cross-references.json` holds 32 critical cross-references, each written once and filed on **both** passages, so the note appears under the New Testament verse and under the Old Testament verse it cites. They cover how Paul reworks the Law (Galatians 3:10-17, Romans 3, 9 and 10, 1 Corinthians 9), how New Testament authors quote the Old Testament differently from its wording (Ephesians 4:8, Hebrews 10:5, Acts 7, Luke 3:36), and Jesus’ own use of Scripture (Matthew 5, 15 and 22, Mark 2 and 12, Luke 4, John 10 and 17). Each note sets the two ESV texts side by side and says plainly where they differ. They are tagged **Cross-reference**, imported and kept in step like the other starter commentary, and carry no typology: they compare wording and context only.
+
+## The text examined (0.10.44)
+`data/commentary/text-examined.json` holds 92 critical notes on points long raised about the Bible's text: who wrote the Torah (Deuteronomy 34, Genesis 12:6, the Samaritan reading of Deuteronomy 27:4), how God is described (regret, the face of God, the divine council), numbers and dates (the ages in Genesis 5 and 11, the census of Numbers 1, Solomon's provisions), the law and its keeping, the Gospels compared (the genealogies, the empty tomb, the anointing), the sayings of Jesus and who Jesus is said to be. Each note quotes the verses from the ESV and checks the point against the text, saying where it holds and where it is answered. No passage repeats one another pack covers. The pack is `manual`: it is imported from the Starter commentary tab, as drafts or published, never automatically. `tools/test_text_examined.php` checks every quotation against the bundled ESV text.
 
 ## Hooks, filters and constants
 
