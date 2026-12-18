@@ -20,6 +20,12 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.48
+If the ReOrder Posts within Categories plugin is active, deactivate it once the update has run: while it is active, the theme leaves the ordering to it. Your orders carry over, and the update copies the plugin's choices into Appearance, TBE, Post order. Check that tab. If you did not use the plugin, nothing to do; tick a post type there to start ordering. New files: `inc/post-order.php`, `inc/post-order-admin.php`, `assets/js/post-order.js`, `assets/css/post-order.css`.
+
+### To 0.10.47
+Nothing to do by hand.
+
 ### To 0.10.46
 Nothing to do by hand. Images in your posts that link to their own file, or are not linked, now open in the lightbox; to keep an image linked to a page, link it to that page.
 
@@ -195,6 +201,7 @@ These are plans, not promises. An item leaves this list when it ships, and CHANG
 - Enforce the Content Security Policy. Why: it is sent as report-only since 0.10.38; once a week of browsing shows no report, rename the header in the `tbe_security_headers` filter.
 - Test the Nginx lines in README.md on a real Nginx. Why: they are written from the Apache rules and marked untested.
 - Settle the Qur'an cross-references. Why: the owner's rule that nothing Islamic goes on the site for now (restated 7 November 2026) meets references still shown on entry pages, in the reader, in the structured data and in link tips, and SSOT.md still calls the position "Islamic-leaning". The owner decides whether the public pages hide them; the admin field keeps what is saved.
+- Remove the ReOrder Posts within Categories plugin from the live site. Why: 0.10.48 does its work and reads its orders. Delete it from Plugins once the orders look right on the site. Its uninstall leaves its data in place; before that, do not save its own settings page, which deletes the orders of every taxonomy left unticked there, and never tick its "delete data" box.
 - More passages in the manuscripts section, and a per-book table of every place the editions differ. Why: 0.10.18 has twenty-two passages; the interlinear data records about 4,100 Greek words outside NA28 and about 3,850 variant readings, and `tools/build_manuscripts.py` takes a new passage in one line.
 
 ### Later

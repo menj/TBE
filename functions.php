@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TBE_VERSION', '0.10.46' );
+define( 'TBE_VERSION', '0.10.48' );
 define( 'TBE_DIR', get_stylesheet_directory() );
 define( 'TBE_MIN_PHP', '8.4' );
 
@@ -30,14 +30,14 @@ define( 'TBE_URI', get_stylesheet_directory_uri() );
 
 /** The theme's files in inc/, in the order they load, without ".php". */
 function tbe_theme_files(): array {
-	return array( 'settings', 'bible', 'canon', 'further', 'septuagint', 'which-bible', 'interlinear', 'dss', 'manuscripts', 'lexicon', 'audio', 'esv-api', 'quran', 'commentary', 'frontend-edit', 'entry-fields', 'starter-commentary', 'glossary', 'enrich', 'search', 'schema', 'routes', 'seo', 'reader', 'blocks', 'article', 'toc', 'contextual-links', 'enqueue', 'lightbox', 'style-bundle', 'branding', 'error-pages', 'social', 'progress', 'unlist', 'search-permalinks', 'login', 'site-links', 'site-map', 'hardening', 'sitemaps', 'dev-files', 'update-steps', 'updater' );
+	return array( 'settings', 'bible', 'canon', 'further', 'septuagint', 'which-bible', 'interlinear', 'dss', 'manuscripts', 'lexicon', 'audio', 'esv-api', 'quran', 'commentary', 'frontend-edit', 'entry-fields', 'starter-commentary', 'glossary', 'enrich', 'search', 'schema', 'routes', 'seo', 'reader', 'blocks', 'article', 'toc', 'contextual-links', 'enqueue', 'lightbox', 'style-bundle', 'branding', 'error-pages', 'social', 'progress', 'unlist', 'post-order', 'search-permalinks', 'login', 'site-links', 'site-map', 'hardening', 'sitemaps', 'dev-files', 'update-steps', 'updater' );
 }
 
 /**
  * Files in inc/ that other files load, checked with the rest before anything loads.
  */
 function tbe_theme_support_files(): array {
-	return array( 'error-page-html', 'unlist-admin', 'schema-nodes', 'site-map-provider' );
+	return array( 'error-page-html', 'unlist-admin', 'post-order-admin', 'schema-nodes', 'site-map-provider' );
 }
 
 /**

@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.10.48
+
+The features of the ReOrder Posts within Categories plugin, built into the theme. Nothing removed, nothing renamed.
+
+### Added
+- A hand-set order for the posts of a category, tag, section or other term. Appearance, TBE has a new Post order tab: tick the post types and taxonomies to order, and choose whether a newly published post goes first or last (`post_order`, `order_new_first` in `tbe_settings`).
+- A Reorder screen under each ticked post type (`inc/post-order-admin.php`, `assets/js/post-order.js`, `assets/css/post-order.css`): choose a term, drag cards into order, move a card with its arrows or by typing its position, or tick several and move them to the top, the bottom or a position together. Two switches per term: use the order on the site, and use it even where a list asks for its own order. "Start again" resets the order newest first or A to Z.
+- On the site (`inc/post-order.php`), a term's page follows its order when switched on, and so do the previous and next links that keep to the same term. A post with no place in the order still shows, after the ordered ones; the plugin dropped it from the list. Unlisted posts stay out of the previous and next links.
+- Orders keep themselves up to date: a post takes a place when it is published in a term and loses it when it goes back to draft, goes to the Trash or leaves the term; a deleted term takes its places with it.
+- The orders are stored as the plugin stored them (post meta `_rpwc2`), so orders made with the plugin carry over. The update step "Take over the post orders of the ReOrder Posts within Categories plugin" copies its choices and per-term switches into the theme's settings and option `tbe_post_order_terms`, and leaves the plugin's own data alone. While the plugin is active, the theme leaves the ordering to it.
+- The plugin's functions `get_rpwc2_order()` and `get_adjacent_rpwc2_posts()`, for code written against it.
+- Filters `tbe_post_order_enabled`, `tbe_post_order_statuses`, `tbe_post_order_applies`, `tbe_post_order_adjacent_term`, `tbe_post_order_capability`.
+- Credit on the Sources page and in readme.txt.
+- Test: `tools/test_post_order.php`, which runs the theme's SQL on SQLite.
+
+### Security
+- Every save and reset checks the user's capability (`manage_categories` by default) and a nonce for that post type and term, and every query is prepared. The plugin's AJAX handlers checked only a nonce and wrote posted values into its SQL.
+
+### Changed
+- CI loads the `pdo_sqlite` extension for the new test.
+
+## 0.10.47
+
+The site is light only everywhere, as the owner decided on 6 November 2026. Nothing removed, nothing renamed.
+
+### Fixed
+- The browser view of the sitemap (`/tbe-sitemap.xsl`, built in `inc/site-map.php`) no longer turns dark when the visitor's system is set to dark.
+- The update progress page (`assets/css/updater.css`) no longer turns dark either.
+
+### Added
+- Test: `tools/test_light_only.php` fails if a stylesheet, script, PHP file, template or error page carries a dark colour scheme.
+
+### Changed
+- README.md no longer describes a dark mode for the login screen, the hover colours, the sitemap, the error pages or the brand mark.
+- SSOT.md and `.claude/CLAUDE.md` record the same owner decisions.
+
 ## 0.10.46
 
 A lightbox for pictures. Nothing removed, nothing renamed.

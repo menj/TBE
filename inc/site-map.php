@@ -147,8 +147,7 @@ function tbe_sitemap_xsl(): string {
 <meta name="robots" content="noindex, follow"/>
 <title><xsl:choose><xsl:when test="s:sitemapindex">{$index}</xsl:when><xsl:otherwise>{$list}</xsl:otherwise></xsl:choose> | {$site}</title>
 <style>
-:root{--paper:#f4eedc;--surface:#fbf7ea;--ink:#231d14;--muted:#6b604f;--accent:#6e1f2e;--gold:#a67c2e;--line:#d9cdb0;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--paper:#1b1712;--surface:#241f18;--ink:#efe6d2;--muted:#b3a68c;--accent:#e2a2ad;--gold:#d2a85a;--line:#3d3528}}
+:root{--paper:#f4eedc;--surface:#fbf7ea;--ink:#231d14;--muted:#6b604f;--accent:#6e1f2e;--gold:#a67c2e;--line:#d9cdb0;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.6 Georgia,"Times New Roman",serif}
 .wrap{max-width:60rem;margin:0 auto;padding:clamp(1.5rem,5vw,3rem) 1rem 4rem}

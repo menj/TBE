@@ -108,6 +108,9 @@ function tbe_defaults(): array {
 		'progress_track'    => '',
 		// Profile links.
 		'social_profiles'   => array(),
+		// Post order (0.10.48): post type => taxonomies whose terms can order it.
+		'post_order'        => array(),
+		'order_new_first'   => 0,
 		// Login screen.
 		'login_design'      => 1,
 		'login_logo'        => '',
@@ -207,6 +210,7 @@ function tbe_settings_tabs(): array {
 		'article'    => __( 'Commentary pages', 'tbe-child' ),
 		'reading'    => __( 'Reading bar', 'tbe-child' ),
 		'social'     => __( 'Profile links', 'tbe-child' ),
+		'order'      => __( 'Post order', 'tbe-child' ),
 		'esv'        => __( 'ESV and licence', 'tbe-child' ),
 		'login'      => __( 'Login screen', 'tbe-child' ),
 		'starter'    => __( 'Starter commentary', 'tbe-child' ),
@@ -297,6 +301,11 @@ function tbe_sanitize_settings( $input ): array {
 				}
 			}
 			$new['social_profiles'] = $profiles;
+			break;
+
+		case 'order':
+			$new['post_order']      = function_exists( 'tbe_order_sanitize_types' ) ? tbe_order_sanitize_types( $input['post_order'] ?? array() ) : array();
+			$new['order_new_first'] = $flag( 'order_new_first' );
 			break;
 
 		case 'login':
@@ -413,6 +422,10 @@ function tbe_render_settings_page(): void {
 					tbe_render_social_tab( $s );
 					break;
 
+				case 'order':
+					tbe_render_order_tab( $s );
+					break;
+
 				case 'esv':
 					tbe_render_esv_tab( $s );
 					break;
@@ -445,6 +458,7 @@ function tbe_settings_tab_icon( string $slug ): string {
 		'article'    => 'dashicons-media-document',
 		'reading'    => 'dashicons-chart-bar',
 		'social'     => 'dashicons-share',
+		'order'      => 'dashicons-sort',
 		'esv'        => 'dashicons-text-page',
 		'login'      => 'dashicons-admin-users',
 		'starter'    => 'dashicons-download',

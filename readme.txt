@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.46
+Stable tag: 0.10.48
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -62,10 +62,22 @@ Everything lives under Appearance, TBE:
 * Commentary pages: the contents list (in the page, or a bar that stays at the top), the "In short" box, the next step at the end, related entries, an optional "Ask a question" page, and links from known phrases to the pages that treat them.
 * Reading bar: the thin bar that shows how far down a page you are.
 * Profile links: the addresses of the site's social profiles, shown in the footer.
+* Post order: which kinds of post you can put in your own order within a category, tag or section, and whether a newly published post goes first or last.
 * ESV and licence: the token status, the live fallback and the copyright line.
 * Login screen: the site's look on the login page.
 * Starter commentary: import the ready-made notes again, as drafts.
 * Error pages: the site's own pages for errors, and lines to paste into .htaccess.
+
+== Putting posts in your own order ==
+
+A category, tag or section page lists its posts newest first. To choose the order yourself:
+
+1. Under Appearance, TBE, Post order, tick the kind of post and the kind of term, for example Commentary and Sections, and save.
+2. Open the Reorder screen in that post type's menu (Commentary, Reorder) and choose a term.
+3. Drag the cards into order. You can also use the arrows on each card, type a position number, or tick several cards and move them together.
+4. Switch on "Use this order on the site" and click Save order.
+
+The order stays off until you switch it on, so you can prepare it first. A post you publish later joins the order at the end, or at the start if you choose that under Post order. "Start again" puts the posts back newest first or A to Z. The previous and next links at the foot of a post follow the order when they keep to the same term.
 
 == Writing commentary ==
 
@@ -95,6 +107,9 @@ Appearance, TBE, Error pages writes them into wp-content, and gives you a few li
 = A visitor saw "Back shortly" during an update. =
 That is the theme waiting for the rest of its files. It goes away by itself once the upload finishes.
 
+= I used the ReOrder Posts within Categories plugin. Do I lose my orders? =
+No. The theme reads the orders the plugin saved, and the update takes over its choices. Deactivate the plugin after updating: while it is active, the theme leaves the ordering to it.
+
 = Can I turn the reading bar or the login design off? =
 Yes, on the Reading bar and Login screen tabs.
 
@@ -120,8 +135,15 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Profile icons: the Minimalist Social and Platform Icons Pack, GPL; the LinkedIn and Scribd icons by Font Awesome, CC BY 4.0.
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
+* Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.48 =
+* Put the posts of a category, tag or section in your own order, by dragging them on a Reorder screen. This replaces the ReOrder Posts within Categories plugin and keeps its orders.
+
+= 0.10.47 =
+* The browser view of the sitemap and the update progress page are light only, like the rest of the site.
 
 = 0.10.46 =
 * Pictures open enlarged over the page: images in posts, pages and commentary, the manuscript pages and scans, and the Which Bible? graphic. Arrows step through a set, Escape closes.
@@ -273,6 +295,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.48 =
+If you use the ReOrder Posts within Categories plugin, deactivate it after updating. Your orders carry over.
 
 = 0.10.29 =
 Nothing to do by hand.

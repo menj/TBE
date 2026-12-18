@@ -36,6 +36,12 @@ function tbe_update_steps(): array {
 			// Each item is made once: one you trash or delete is not made again.
 			'repeatable' => true,
 		),
+		'post_order_import'   => array(
+			'label'      => __( 'Take over the post orders of the ReOrder Posts within Categories plugin', 'tbe-child' ),
+			'run'        => 'tbe_update_step_post_order_import',
+			// It fills only what the theme does not have yet, and leaves the plugin's own data alone.
+			'repeatable' => true,
+		),
 		'clear_old_caches'    => array(
 			'label'      => __( 'Clear search caches from earlier versions', 'tbe-child' ),
 			'run'        => 'tbe_update_step_clear_old_caches',
@@ -55,6 +61,7 @@ function tbe_update_versions(): array {
 		'0.10.36' => array( 'renumber_ezra_links' ),
 		'0.10.37' => array( 'check_data', 'clear_old_caches' ),
 		'0.10.43' => array( 'site_content' ),
+		'0.10.48' => array( 'post_order_import' ),
 	);
 }
 
@@ -207,4 +214,64 @@ function tbe_update_step_site_content( TBE_Update_Context $ctx ): void {
 		$ctx->row( $item['title'], 'page' === $type ? __( 'page drafted', 'tbe-child' ) : __( 'post drafted', 'tbe-child' ), 'change' );
 	}
 	update_option( 'tbe_site_content_made', array_values( array_unique( $made ) ), false );
+}
+
+/**
+ * Step (0.10.48): the settings of the ReOrder Posts within Categories plugin, for the theme's post order. Which
+ * post types and taxonomies are ordered (the plugin's option deefuse_ReOrderSettingAdminOptions) fills the
+ * Post order tab when the theme has none yet; each term's switches (_rpwc2_sort_options) fill
+ * tbe_post_order_terms where the theme has no switches for that term. The orders themselves need no copy: the
+ * theme reads the plugin's _rpwc2 rows. The plugin's options are left as they are, so it can be used again.
+ */
+function tbe_update_step_post_order_import( TBE_Update_Context $ctx ): void {
+	$plugin = get_option( 'deefuse_ReOrderSettingAdminOptions', array() );
+	$terms  = get_option( '_rpwc2_sort_options', array() );
+	if ( ! is_array( $plugin ) || ! is_array( $terms ) || ( ! $plugin && ! $terms ) ) {
+		$ctx->row( __( 'Plugin settings', 'tbe-child' ), __( 'none found', 'tbe-child' ) );
+		return;
+	}
+	$settings = get_option( 'tbe_settings', array() );
+	$settings = is_array( $settings ) ? $settings : array();
+	if ( empty( $settings['post_order'] ) && ! empty( $plugin['categories_checked'] ) && is_array( $plugin['categories_checked'] ) ) {
+		$types = array();
+		foreach ( $plugin['categories_checked'] as $type => $taxes ) {
+			$type  = sanitize_key( (string) $type );
+			$taxes = array_values( array_filter( array_map( 'sanitize_key', (array) $taxes ) ) );
+			if ( '' !== $type && $taxes ) {
+				$types[ $type ] = $taxes;
+			}
+		}
+		if ( $types ) {
+			$settings['post_order'] = $types;
+			update_option( 'tbe_settings', $settings );
+			/* translators: %d: number of post types */
+			$ctx->row( __( 'Post types to order', 'tbe-child' ), sprintf( _n( '%d taken over', '%d taken over', count( $types ), 'tbe-child' ), count( $types ) ), 'change' );
+		}
+	}
+	$theme = get_option( 'tbe_post_order_terms', array() );
+	$theme = is_array( $theme ) ? $theme : array();
+	$added = 0;
+	foreach ( $terms as $type => $list ) {
+		$type = sanitize_key( (string) $type );
+		if ( '' === $type || ! is_array( $list ) ) {
+			continue;
+		}
+		foreach ( $list as $term_id => $state ) {
+			if ( (int) $term_id > 0 && is_array( $state ) && ! isset( $theme[ $type ][ (int) $term_id ] ) ) {
+				$theme[ $type ][ (int) $term_id ] = array(
+					'order'    => empty( $state['order'] ) ? 0 : 1,
+					'override' => empty( $state['override'] ) ? 0 : 1,
+				);
+				++$added;
+			}
+		}
+	}
+	if ( $added ) {
+		update_option( 'tbe_post_order_terms', $theme, true );
+		if ( function_exists( 'tbe_order_terms' ) ) {
+			tbe_order_terms( true );
+		}
+	}
+	/* translators: %d: number of terms */
+	$ctx->row( __( 'Ordered terms', 'tbe-child' ), sprintf( _n( '%d taken over', '%d taken over', $added, 'tbe-child' ), $added ), $added ? 'change' : '' );
 }

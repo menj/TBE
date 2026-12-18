@@ -1,7 +1,7 @@
 /*
  * The update progress page (inc/updater.php). Full screen, minimal. Colours come from the site's colour scheme
- * (--tbe-paper, --tbe-ink, --tbe-accent, --tbe-gold ..., written inline by tbe_scheme_css()); dark mode mixes them
- * towards black, and reduced motion stops the pulse and the bar's easing.
+ * (--tbe-paper, --tbe-ink, --tbe-accent, --tbe-gold ..., written inline by tbe_scheme_css()). The page is light only,
+ * as the site is, and reduced motion stops the pulse and the bar's easing.
  */
 .tbe-update {
 	--u-bg: var(--tbe-paper, #f4eedc);
@@ -23,18 +23,6 @@
 	color: var(--u-ink);
 	font: 400 1rem/1.5 var(--u-font);
 	-webkit-font-smoothing: antialiased;
-}
-
-@media (prefers-color-scheme: dark) {
-	.tbe-update {
-		--u-bg: color-mix(in srgb, var(--tbe-ink, #231d14) 88%, #000);
-		--u-card: color-mix(in srgb, var(--tbe-ink, #231d14) 75%, #000);
-		--u-ink: var(--tbe-paper, #f4eedc);
-		--u-muted: color-mix(in srgb, var(--tbe-paper, #f4eedc) 65%, transparent);
-		--u-accent: color-mix(in srgb, var(--tbe-accent, #6e1f2e) 45%, #fff);
-		--u-done: var(--tbe-gold, #a67c2e);
-		--u-line: color-mix(in srgb, var(--tbe-paper, #f4eedc) 18%, transparent);
-	}
 }
 
 .tbe-update__card {
