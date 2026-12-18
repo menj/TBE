@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.49
+Stable tag: 0.10.50
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -61,6 +61,8 @@ Everything lives under Appearance, TBE:
 * Appearance: the colour scheme, or your own colours.
 * Reader and commentary: text size, verse numbers and section names.
 * Commentary pages: the contents list (in the page, or a bar that stays at the top), the "In short" box, the next step at the end, related entries, an optional "Ask a question" page, and links from known phrases to the pages that treat them.
+* Citations lets readers copy a reference in one of 20 styles or download it in six formats. Choose which articles show the box and whether to count activity. Off until you turn it on; counting starts off too.
+* Closing marks lets you choose a symbol or image for the end of an article, its position and the entries to skip. You can hide the mark on an individual entry. Off until you turn it on.
 * Reading bar: the thin bar that shows how far down a page you are.
 * Profile links: the addresses of the site's social profiles, shown in the footer.
 * Post order: which kinds of post you can put in your own order within a category, tag or section, and whether a newly published post goes first or last.
@@ -79,6 +81,14 @@ A category, tag or section page lists its posts newest first. To choose the orde
 4. Switch on "Use this order on the site" and click Save order.
 
 The order stays off until you switch it on, so you can prepare it first. A post you publish later joins the order at the end, or at the start if you choose that under Post order. "Start again" puts the posts back newest first or A to Z. The previous and next links at the foot of a post follow the order when they keep to the same term.
+
+== Citations and closing marks ==
+
+Both start switched off, so nothing changes on the site until you choose. To add them automatically, turn on automatic placement under Appearance, TBE, and choose the content types.
+
+To choose the position yourself, insert the Citation or Closing mark block. For numbered references, use inline citations and put a bibliography at the end. In the Citations tab you can choose the formats readers see and the files they can download.
+
+If you previously used separate plugins for these features, deactivate them after updating the theme. Open Appearance, TBE and check both tabs before removing any old files. The theme can read the earlier blocks and shortcodes.
 
 == Writing commentary ==
 
@@ -142,6 +152,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.50 =
+* Citations, bibliographies and closing marks are part of TBE, off until you turn them on under Appearance, TBE. Earlier content keeps working.
 
 = 0.10.49 =
 * Gospel parallels at /parallels/: the four Gospels side by side, passage by passage, with the Greek words they share and seventeen notes on where they disagree. Each Gospel chapter links to its passages.
@@ -303,6 +316,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.50 =
+Nothing changes until you turn Citations or Closing marks on under Appearance, TBE. If you used separate plugins for these, deactivate them after updating and check both tabs.
 
 = 0.10.49 =
 Nothing to do by hand. Read the seventeen notes at /parallels/ (each passage marked Differs) before you share the section.

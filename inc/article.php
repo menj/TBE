@@ -358,6 +358,9 @@ function tbe_render_sources(): string {
 	$out = '<section class="tbe-sources" aria-labelledby="tbe-sources-title"><h2 id="tbe-sources-title" class="tbe-sources__title">' . esc_html__( 'Notes and sources', 'tbe-child' ) . '</h2>';
 	if ( '' !== $notes ) {
 		$out .= '<h3 class="tbe-sources__sub">' . esc_html__( 'Notes', 'tbe-child' ) . '</h3>' . $notes;
+		if ( function_exists( 'tbe_closing_after_notes' ) ) {
+			$out .= tbe_closing_after_notes( $post->ID );
+		}
 	}
 	if ( $items ) {
 		$out .= '<h3 class="tbe-sources__sub">' . esc_html__( 'Sources', 'tbe-child' ) . '</h3><ul class="tbe-sources__list"><li>' . implode( '</li><li>', $items ) . '</li></ul>';

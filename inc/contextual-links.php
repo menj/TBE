@@ -170,7 +170,7 @@ function tbe_ctx_lookup( array $phrases, string $match ): ?array {
 function tbe_ctx_forbids( string $tag, string $piece ): bool {
 	static $tags = array( 'a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'q', 'figure', 'figcaption', 'cite', 'code', 'pre', 'sup', 'sub', 'nav', 'table', 'button', 'label', 'select', 'textarea', 'summary', 'script', 'style', 'aside', 'header', 'footer' );
 	// Scripture and the original languages, the passage line, the apparatus and the article's own blocks.
-	static $classes = array( 'tbe-passage', 'tbe-variants', 'tbe-quranrefs', 'tbe-tablewrap', 'tbe-verse', 'tbe-ref', 'tbe-term', 'tbe-answer', 'tbe-contents', 'tbe-next', 'tbe-sources', 'tbe-related', 'wp-block-footnotes', 'is-style-scripture', 'wp-block-quote', 'wp-block-pullquote', 'wp-block-table' );
+	static $classes = array( 'tbe-citation', 'tbe-citation-text', 'tbe-bibliography', 'tbe-closing-mark', 'tbe-passage', 'tbe-variants', 'tbe-quranrefs', 'tbe-tablewrap', 'tbe-verse', 'tbe-ref', 'tbe-term', 'tbe-answer', 'tbe-contents', 'tbe-next', 'tbe-sources', 'tbe-related', 'wp-block-footnotes', 'is-style-scripture', 'wp-block-quote', 'wp-block-pullquote', 'wp-block-table' );
 	if ( in_array( $tag, $tags, true ) ) {
 		return true;
 	}
