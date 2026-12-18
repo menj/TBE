@@ -26,7 +26,7 @@ function tbe_transform_text_nodes( string $html, callable $transform ): string {
 
 	$xpath = new DOMXPath( $doc );
 	$nodes = $xpath->query(
-		"//div[@id='tbe-root']//text()[normalize-space() and not(ancestor::a) and not(ancestor::button) and not(ancestor::code) and not(ancestor::pre) and not(ancestor::script) and not(ancestor::style) and not(ancestor::sup) and not(ancestor::h1 or ancestor::h2 or ancestor::h3 or ancestor::h4 or ancestor::h5 or ancestor::h6)]"
+		"//div[@id='tbe-root']//text()[normalize-space() and not(ancestor::*[@data-tbe-publishing]) and not(ancestor::a) and not(ancestor::button) and not(ancestor::code) and not(ancestor::pre) and not(ancestor::script) and not(ancestor::style) and not(ancestor::sup) and not(ancestor::h1 or ancestor::h2 or ancestor::h3 or ancestor::h4 or ancestor::h5 or ancestor::h6)]"
 	);
 	$list  = array();
 	foreach ( $nodes as $node ) {

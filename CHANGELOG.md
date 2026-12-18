@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.47
+
+### Added
+- Citations and Closing marks under Appearance, TBE, with blocks in the editor and commentary drawer.
+- Twenty citation styles, inline references, bibliographies, six download formats, academic metadata and optional citation counts.
+- Symbols and image marks with five placement modes, entry overrides and exclusions. The article template can place a mark after its own footnotes.
+- Compatibility with previous content, settings, hidden marks and counts. New standalone checks in `tools/test_publishing.php`.
+
 ## 0.10.46
 
 A lightbox for pictures. Nothing removed, nothing renamed.

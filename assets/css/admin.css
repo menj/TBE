@@ -140,3 +140,21 @@
 /* Updates tab (inc/updater.php): the last run's report. */
 .tbe-update-error td { color: #b32d2e; }
 .tbe-update-actions { margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+.tbe-publishing-choices {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+	gap: .75rem;
+	margin-block: .75rem;
+}
+.tbe-publishing-preview {
+	padding: 1rem 1.2rem;
+	border: 1px solid #daceba;
+	background: #fbf7ea;
+	color: #231d14;
+	font: 1rem/1.6 Georgia, serif;
+	border-radius: .5rem;
+	overflow-wrap: anywhere;
+}
+.tbe-publishing-preview img { vertical-align: middle; object-fit: contain; }
+.tbe-publishing-preview strong { display: block; color: #6e1f2e; font: 600 .9rem/1.8 system-ui, sans-serif; }

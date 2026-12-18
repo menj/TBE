@@ -69,7 +69,7 @@ function tbe_lightbox_content( $html ) {
 		'#<figure\b[^>]*>.*?</figure>|<a\b[^>]*>\s*<img\b[^>]*>\s*</a>|<img\b[^>]*>#is',
 		static function ( $m ) use ( $set ) {
 			$part = $m[0];
-			if ( false !== stripos( $part, 'data-lightbox' ) || false === stripos( $part, '<img' ) ) {
+			if ( str_contains( $part, 'data-tbe-ornament' ) || false !== stripos( $part, 'data-lightbox' ) || false === stripos( $part, '<img' ) ) {
 				return $part;
 			}
 			$caption = preg_match( '#<figcaption\b[^>]*>(.*?)</figcaption>#is', $part, $c ) ? trim( wp_strip_all_tags( $c[1] ) ) : '';
