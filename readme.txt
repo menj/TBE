@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.46
+Stable tag: 0.10.47
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -122,6 +122,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
 
 == Changelog ==
+
+= 0.10.47 =
+* The browser view of the sitemap and the update progress page are light only, like the rest of the site.
 
 = 0.10.46 =
 * Pictures open enlarged over the page: images in posts, pages and commentary, the manuscript pages and scans, and the Which Bible? graphic. Arrows step through a set, Escape closes.

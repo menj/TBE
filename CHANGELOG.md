@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.47
+
+The site is light only everywhere, as the owner decided on 6 November 2026. Nothing removed, nothing renamed.
+
+### Fixed
+- The browser view of the sitemap (`/tbe-sitemap.xsl`, built in `inc/site-map.php`) no longer turns dark when the visitor's system is set to dark.
+- The update progress page (`assets/css/updater.css`) no longer turns dark either.
+
+### Added
+- Test: `tools/test_light_only.php` fails if a stylesheet, script, PHP file, template or error page carries a dark colour scheme.
+
+### Changed
+- README.md no longer describes a dark mode for the login screen, the hover colours, the sitemap, the error pages or the brand mark.
+- SSOT.md and `.claude/CLAUDE.md` record the same owner decisions.
+
 ## 0.10.46
 
 A lightbox for pictures. Nothing removed, nothing renamed.

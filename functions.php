@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TBE_VERSION', '0.10.46' );
+define( 'TBE_VERSION', '0.10.47' );
 define( 'TBE_DIR', get_stylesheet_directory() );
 define( 'TBE_MIN_PHP', '8.4' );
 

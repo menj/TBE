@@ -20,6 +20,9 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.47
+Nothing to do by hand.
+
 ### To 0.10.46
 Nothing to do by hand. Images in your posts that link to their own file, or are not linked, now open in the lightbox; to keep an image linked to a page, link it to that page.
 
