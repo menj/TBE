@@ -65,6 +65,7 @@ require TBE_DIR . '/inc/further.php';
 require TBE_DIR . '/inc/septuagint.php';
 require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/manuscripts.php';
+require TBE_DIR . '/inc/gospels.php';
 require TBE_DIR . '/inc/interlinear.php';
 require TBE_DIR . '/inc/site-map.php';
 
@@ -90,6 +91,7 @@ check( str_contains( $page, '>Textual criticism</a></h3>' ) && str_contains( $pa
 check( str_contains( $page, '>Abraham</a>' ) && str_contains( $page, '>About</a>' ) && str_contains( $page, '>Sources</a>' ), 'the glossary, the pages and the sources are listed' );
 check( str_contains( $page, '<h2 class="tbe-sitemap__banner" id="bible-h">The Bible</h2>' ) && 1 === substr_count( $page, '<div class="tbe-sitemap__grid">' ) && strpos( $page, 'tbe-sitemap__grid' ) < strpos( $page, 'id="further"' ) && strpos( $page, 'tbe-sitemap__grid' ) > strpos( $page, 'id="bible"' ), 'each part has a banner heading; the Bible runs full width and the other parts share a grid' );
 check( str_contains( $page, 'href="https://thebible.exposed/sitemap_index.xml"' ), 'it ends with a link to the XML sitemap' );
+check( str_contains( $page, 'href="https://thebible.exposed/parallels/"' ) && in_array( 'https://thebible.exposed/parallels/254-the-rich-young-man/', tbe_sitemap_urls( 'study' ), true ), 'the Gospel parallels are linked, and every passage is in the study sitemap' );
 
 // The XML parts for search engines.
 $bible = tbe_sitemap_urls( 'bible' );
@@ -111,6 +113,9 @@ check( 5 === substr_count( $index, '<sitemap>' ) && str_contains( $index, '<loc>
 // The stylesheet.
 $xsl = new DOMDocument();
 check( $xsl->loadXML( tbe_sitemap_xsl() ), 'the stylesheet is well-formed XML' );
+check( str_contains( tbe_sitemap_xsl(), ':root{--paper:#f4eedc;' ) && str_contains( tbe_sitemap_xsl(), 'color-scheme:light}' ), 'the stylesheet carries the colour scheme and stays light' );
+function tbe_active_colors() { return array( 'accent' => '#1f4e6e', 'paper' => 'red;}body{' ); }
+check( str_contains( tbe_sitemap_xsl(), '--accent:#1f4e6e;' ) && str_contains( tbe_sitemap_xsl(), '--paper:#f4eedc;' ), 'the active scheme\'s colours are used, and a value that is not a colour is not' );
 if ( class_exists( 'XSLTProcessor' ) ) {
 	$proc = new XSLTProcessor();
 	$proc->importStylesheet( $xsl );

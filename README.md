@@ -58,10 +58,11 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/error-pages.php`, `inc/error-page-html.php` | Drop-ins, static error pages and the Error pages tab |
 | `inc/social.php`, `inc/progress.php`, `inc/unlist.php`, `inc/unlist-admin.php`, `inc/login.php` | Profile links, the reading bar, unlisted posts and the login screen |
 | `inc/post-order.php`, `inc/post-order-admin.php` | The hand-set order of a term's posts, its Reorder screens and the Post order tab |
+| `inc/gospels.php`, `data/gospels/` | The Gospel parallels at `/parallels/`: the table, the columns, the shared Greek words, the notes on where the Gospels differ and the chapter note |
 | `inc/site-map.php`, `inc/site-map-provider.php` | The site map page `/sitemap/`, the theme's XML sitemap parts and the sitemap stylesheet |
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
-| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
+| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
 | `assets/js/` | `reader.js`, `tooltips.js`, `interlinear.js`, `audio.js`, `article.js` (the sticky contents bar), `progress.js`, `admin.js`, `admin-entry.js`, `unlist-admin.js` |
 | `assets/fonts/`, `assets/img/`, `assets/audio/` | Fonts with their licences, brand and social images, recordings |
 | `data/esv/{book}/{chapter}.json` | Bundled ESV text, one file per chapter (1,189) |
@@ -82,7 +83,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.48. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.49. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -297,6 +298,13 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - The manuscript gallery (set `manuscripts`, caption with its credit), each page scan (with a separate link to the book's PDF at that page) and the Which Bible? graphic open in it too.
 - The script and stylesheet load only on a page with such a picture: the views and the content are built before the head is printed. Options: wrap around, plain-text captions (`sanitizeTitle`), the label "Picture %1 of %2", shorter fades; filter `tbe_lightbox_options`. The colours follow the scheme. Filter `tbe_lightbox` returning false turns it off.
 - `.gitignore` now ignores only the root `vendor/` (Composer), so `assets/vendor/` is kept.
+
+## Gospel parallels (0.10.49)
+`/parallels/` lists 366 passages in 18 sections, each with the verses Matthew, Mark, Luke and John give it; `/parallels/{n}-{title}/` sets them side by side. The site names no source for the table (owner decision, 18 December 2026).
+
+- **Data.** `data/gospels/parallels.json`, built by `python3 -I tools/build_parallels.py SYNOPTIC.html JOHN.html` from the owner's two saved tables (not kept in the theme). Each passage has `id` (`{n}-{slug}`), `n`, `section`, `title`, `refs` (per Gospel, the table's `label` and `ranges` as `[c1, v1, c2, v2]`), `words` (Greek words per Gospel), `shared` (per pair, the size of the multiset intersection of lemmas from `data/interlinear/`) and `also` (the other places the table lists the same title). The script stops on a reference it cannot read or that leaves its ESV chapter. Part-verse letters ("9a") are dropped: the whole verse is shown and counted.
+- **Notes.** `data/gospels/notes.json`: each note has `passages` (title slugs, so every placement carries it), `head`, `quotes` (`ref` as `book c:v`, `text` as the ESV has it), `text` and `reply` (the usual defence). `tools/test_gospels.php` checks every quotation word for word against `data/esv/`, and the prose for contractions, em dashes and Islamic claims.
+- **Pages.** `TBE_Gospels` reads the data; `tbe_view_gospels()` and `tbe_view_gospel_passage()` draw the pages; `tbe_gospels_chapter_note()` lists a Gospel chapter's passages in the reader. Views `gospels` and `gospel` in `tbe_request()`; the title is the passage's, clipped to 38 characters so the full title stays under 60. `assets/css/gospels.css` loads on those views only: one column on a phone, two from 48rem (the columns then take the page's width, up to 80rem), three from 64rem, four from 76rem.
 
 ## Post order (0.10.48)
 The features of the ReOrder Posts within Categories plugin (Aurovrata V. and contributors, GPLv2 or later), written again for the theme. Nothing of the plugin's code is copied: its AJAX handlers checked a nonce but not the user's capability, and wrote posted values into its SQL.

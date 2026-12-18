@@ -373,6 +373,21 @@ function tbe_ld_graph(): array {
 		$page['license']   = 'https://creativecommons.org/licenses/by-sa/4.0/';
 		$extra[]           = tbe_ld_cntr_node();
 
+	} elseif ( $request && 'gospels' === $request['view'] ) {
+		$page['@type'] = 'CollectionPage';
+		$trail[]       = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );
+
+	} elseif ( $request && 'gospel' === $request['view'] ) {
+		$passage       = $request['passage'];
+		$trail[]       = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );
+		$trail[]       = array( (string) $passage['title'], TBE_Gospels::url( (string) $passage['id'] ) );
+		$page['about'] = array();
+		foreach ( TBE_Gospels::books_of( $passage ) as $book ) {
+			$first = $passage['refs'][ $book ]['ranges'][0] ?? null;
+			if ( $first ) {
+				$page['about'][] = tbe_ld_ref( tbe_ld_chapter_id( $book, (int) $first[0] ) );
+			}
+		}
 	} elseif ( is_singular( 'tbe_commentary' ) ) {
 		$entry              = get_queried_object();
 		$trail[]            = array( __( 'Commentary', 'tbe-child' ), home_url( '/commentary/' ) );

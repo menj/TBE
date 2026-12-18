@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.48
+Stable tag: 0.10.49
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -25,6 +25,7 @@ What a visitor gets:
 * A Christian and Jewish side-by-side view for Genesis to Deuteronomy (ESV and JPS 1917), and Dead Sea Scroll readings for the whole of Isaiah.
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
 * A Manuscripts section at /manuscripts/: twenty-two places where the Greek manuscripts disagree, most of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
+* Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
 * Three colour schemes, or your own colours. The site is light only.
 
 The theme is made for thebible.exposed and is not meant for other sites.
@@ -110,6 +111,9 @@ That is the theme waiting for the rest of its files. It goes away by itself once
 = I used the ReOrder Posts within Categories plugin. Do I lose my orders? =
 No. The theme reads the orders the plugin saved, and the update takes over its choices. Deactivate the plugin after updating: while it is active, the theme leaves the ordering to it.
 
+= Where do the notes on the Gospel parallels come from? =
+They were written for the site and quote only the ESV the theme carries; a test checks every quotation word for word. Each gives the usual defence as well. They are drafts for you to read: change them in data/gospels/notes.json.
+
 = Can I turn the reading bar or the login design off? =
 Yes, on the Reading bar and Login screen tabs.
 
@@ -138,6 +142,10 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.49 =
+* Gospel parallels at /parallels/: the four Gospels side by side, passage by passage, with the Greek words they share and seventeen notes on where they disagree. Each Gospel chapter links to its passages.
+* The sitemap's browser view follows your colour scheme, and a stricter test keeps every stylesheet of the theme light only.
 
 = 0.10.48 =
 * Put the posts of a category, tag or section in your own order, by dragging them on a Reorder screen. This replaces the ReOrder Posts within Categories plugin and keeps its orders.
@@ -295,6 +303,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.49 =
+Nothing to do by hand. Read the seventeen notes at /parallels/ (each passage marked Differs) before you share the section.
 
 = 0.10.48 =
 If you use the ReOrder Posts within Categories plugin, deactivate it after updating. Your orders carry over.

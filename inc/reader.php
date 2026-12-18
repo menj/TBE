@@ -49,6 +49,10 @@ function tbe_render_reader(): string {
 			return tbe_view_lexicon_entry( $request['entry'] );
 		case 'manuscript':
 			return tbe_view_manuscript_passage( $request['passage'] );
+		case 'gospels':
+			return tbe_view_gospels();
+		case 'gospel':
+			return tbe_view_gospel_passage( $request['passage'] );
 		case 'further-book':
 			return tbe_view_further_book( $request['book'] );
 		case 'further-chapter':
@@ -120,6 +124,9 @@ function tbe_view_credits(): string {
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Greek manuscripts', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to CNTR, 2: link to the licence */ __( 'The manuscript pages are built from the electronic transcriptions of the early Greek manuscripts by Alan Bunning and the %1$s, licensed %2$s. The tables and texts built from them are shared under the same licence. The English wording beside them comes from the public-domain King James Version (Pure Cambridge Edition), World English Bible and Berean Standard Bible, as set out on the Center’s translation pages. The photographs of manuscript pages come from Wikimedia Commons and from public-domain photographic facsimiles on the Internet Archive: Codex Bezae Cantabrigiensis (Cambridge University Press, 1899) and Henry A. Sanders’ Facsimile of the Washington Manuscript of the Four Gospels (University of Michigan, 1912). Each is credited under the picture, with its licence and a link to its page.', 'tbe-child' ), '<a href="https://greekcntr.org/" rel="noopener">Center for New Testament Restoration</a>', '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>' ) ) . '</p>';
+
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</h2><p>'
+		. wp_kses_post( sprintf( /* translators: %s: link to the Gospel parallels on this site */ __( 'The text of the %s is the ESV, and the count of Greek words two Gospels share is made on this site from the STEPBible interlinear.', 'tbe-child' ), '<a href="' . esc_url( TBE_Gospels::url() ) . '">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to STEP Bible, 2: link to Metzger */ __( 'The lexicon’s definitions come from the Translators Brief lexicons of Extended Strongs by %1$s (CC BY 4.0): the Greek after G. Abbott-Smith’s Manual Greek Lexicon of the New Testament, the Hebrew after the abridged Brown-Driver-Briggs. The list of Greek words by frequency, and the frequency note on each Greek word, come from %2$s by Bruce M. Metzger (new edition, 1969), read from the scan by machine.', 'tbe-child' ), '<a href="https://www.STEPBible.org" rel="noopener">STEP Bible</a>', '<a href="' . esc_url( home_url( '/pdf/lexical-aids.pdf' ) ) . '"><cite>Lexical Aids for Students of New Testament Greek</cite></a>' ) ) . '</p>';
@@ -305,6 +312,7 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 		$out .= tbe_render_box( $entry, $slug, $chapter, true );
 	}
 	$out .= tbe_manuscripts_chapter_note( $slug, $chapter );
+	$out .= tbe_gospels_chapter_note( $slug, $chapter );
 	$out .= tbe_polyglot_note( $slug, $chapter );
 	$out .= tbe_lxx_chapter_link( $slug, $chapter );
 	$out .= tbe_render_notes_contents( $starts, $slug, $chapter );
