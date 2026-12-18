@@ -1,0 +1,107 @@
+/*
+ * The Reorder screen (inc/post-order-admin.php, assets/js/post-order.js). Builds on admin.css: the same head,
+ * cards, switches and accent. The accent follows --tbe-a, so the screen keeps the settings screens' colour.
+ */
+.tbe-order { max-width: 72rem; }
+.tbe-order .tbe-card { background: #fff; border: 1px solid var(--tbe-line); margin: 0 0 1.25rem; }
+.tbe-order .tbe-card h2 { margin-top: 0; }
+.tbe-order__pick { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.tbe-order__pick label { font-weight: 600; }
+.tbe-order__pick select { min-width: 16rem; max-width: 100%; }
+.tbe-order__pick .description { flex-basis: 100%; margin: 0; }
+
+.tbe-order__tools {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+	margin: 1rem 0 0.5rem;
+	padding: 0.6rem 0.75rem;
+	border: 1px solid var(--tbe-line);
+	border-radius: 6px;
+	background: var(--tbe-soft);
+	position: sticky;
+	top: 32px;
+	z-index: 2;
+}
+.tbe-order__tools[hidden] { display: none; }
+.tbe-order__count { font-weight: 600; color: var(--tbe-a); margin-inline-end: 0.25rem; }
+.tbe-order__to { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+.tbe-order__list {
+	list-style: none;
+	margin: 0.75rem 0 1.25rem;
+	padding: 0;
+	display: grid;
+	gap: 0.6rem;
+	grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+	counter-reset: none;
+}
+.tbe-order__card {
+	display: grid;
+	grid-template-columns: auto 3rem 1fr;
+	grid-template-rows: auto auto;
+	gap: 0.4rem 0.6rem;
+	align-items: center;
+	margin: 0;
+	padding: 0.6rem 0.7rem;
+	background: #fff;
+	border: 1px solid var(--tbe-line);
+	border-radius: 6px;
+	cursor: grab;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+.tbe-order__card:hover { border-color: var(--tbe-a); }
+.tbe-order__card:focus-within { border-color: var(--tbe-a); box-shadow: 0 0 0 1px var(--tbe-a); }
+.tbe-order__card.is-picked { background: var(--tbe-soft); border-color: var(--tbe-a); }
+.tbe-order__card.is-dragging { opacity: 0.45; cursor: grabbing; }
+.tbe-order__select { grid-row: 1 / span 2; align-self: start; }
+.tbe-order__thumb {
+	grid-row: 1 / span 2;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 4px;
+	background: var(--tbe-soft) center / cover no-repeat;
+	border: 1px solid var(--tbe-line);
+}
+.tbe-order__body { min-width: 0; display: flex; flex-direction: column; gap: 0.15rem; }
+.tbe-order__title {
+	font-weight: 600;
+	color: #1d2327;
+	text-decoration: none;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+.tbe-order__title:hover { color: var(--tbe-a); text-decoration: underline; }
+.tbe-order__status {
+	align-self: start;
+	font-size: 0.7rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: #50575e;
+	border: 1px solid var(--tbe-line);
+	border-radius: 999px;
+	padding: 0 0.45rem;
+}
+.tbe-order__controls { grid-column: 3; display: flex; align-items: center; gap: 0.2rem; }
+.tbe-order__pos input { width: 3.75rem; }
+.tbe-order__arrow { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 4px; color: #50575e; }
+.tbe-order__arrow:hover, .tbe-order__arrow:focus-visible { color: var(--tbe-a); background: var(--tbe-soft); }
+.tbe-order__card:first-child [data-tbe-order-step="-1"],
+.tbe-order__card:last-child [data-tbe-order-step="1"] { visibility: hidden; }
+.tbe-order__actions { display: flex; gap: 0.5rem; padding-top: 0.75rem; border-top: 1px solid #f0f0f1; }
+.tbe-order__reset .button { margin-inline-end: 0.5rem; }
+
+/* Without the script the cards cannot be dragged: the position boxes set the order. */
+.tbe-order__list:not(.is-ready) .tbe-order__card { cursor: default; }
+
+@media (prefers-reduced-motion: reduce) {
+	.tbe-order__card { transition: none; }
+}
+
+@media (max-width: 600px) {
+	.tbe-order__list { grid-template-columns: 1fr; }
+	.tbe-order__tools { position: static; }
+}

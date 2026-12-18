@@ -57,6 +57,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/branding.php` | Favicon, touch icon, web app manifest, `/favicon.ico`, social preview and theme colour |
 | `inc/error-pages.php`, `inc/error-page-html.php` | Drop-ins, static error pages and the Error pages tab |
 | `inc/social.php`, `inc/progress.php`, `inc/unlist.php`, `inc/unlist-admin.php`, `inc/login.php` | Profile links, the reading bar, unlisted posts and the login screen |
+| `inc/post-order.php`, `inc/post-order-admin.php` | The hand-set order of a term's posts, its Reorder screens and the Post order tab |
 | `inc/site-map.php`, `inc/site-map-provider.php` | The site map page `/sitemap/`, the theme's XML sitemap parts and the sitemap stylesheet |
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
@@ -81,7 +82,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.47. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.48. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -128,7 +129,7 @@ npm run lint
 The buttons sat in the hero until 0.10.4 and now close the page; the header menu carries the same links at the top. The templates write their links as root paths (`/bible/`); `inc/site-links.php` turns them into full addresses under `home_url()` as each block renders, so a subfolder install keeps them inside the site. A new template link to another section goes in `tbe_site_link_sections()`. Each section heading is an ornamented `h2` followed by one line (`.tbe-section-lede`). A front-page template saved in the Site Editor keeps its own layout; reset it (Appearance → Editor → Templates → Front page → Reset) to take this one.
 
 ## Settings (Appearance → TBE)
-Tabbed: **General** (tagline, structured data), **Appearance** (three colour schemes, burgundy and gold by default, or fully custom colours), **Reader and commentary** (text size, verse numbers, section names), **Commentary pages** (contents and its style, the answer box, the next step and its mid-article line, related entries, an Ask a question page, contextual links), **Reading bar** (on or off, where it shows, top or bottom, height, colours), **Profile links** (the address of each of the site's profiles), **ESV and licence** (token status, local-text count, live fallback, copyright notice), **Login screen** (the theme's dress on wp-login.php on or off, a logo URL, a line above the form), **Starter commentary** (import the packs again as drafts) and **Error pages** (the drop-ins, the static copies and the `.htaccess` lines). The search base is set under Settings → Permalinks.
+Tabbed: **General** (tagline, structured data), **Appearance** (three colour schemes, burgundy and gold by default, or fully custom colours), **Reader and commentary** (text size, verse numbers, section names), **Commentary pages** (contents and its style, the answer box, the next step and its mid-article line, related entries, an Ask a question page, contextual links), **Reading bar** (on or off, where it shows, top or bottom, height, colours), **Profile links** (the address of each of the site's profiles), **Post order** (the post types and taxonomies to order by hand, and where a new post goes), **ESV and licence** (token status, local-text count, live fallback, copyright notice), **Login screen** (the theme's dress on wp-login.php on or off, a logo URL, a line above the form), **Starter commentary** (import the packs again as drafts) and **Error pages** (the drop-ins, the static copies and the `.htaccess` lines). The search base is set under Settings → Permalinks.
 
 Every setting is one key in the option `tbe_settings`, read with `tbe_setting( $key )` and merged with the defaults in `inc/settings.php`, which also draws the tabs (`tbe_render_settings_page()`). The Error pages tab is drawn by `tbe_render_errors_tab()` in `inc/error-pages.php`; the Starter commentary tab by `inc/starter-commentary.php`. The keys, by tab:
 
@@ -140,6 +141,7 @@ Every setting is one key in the option `tbe_settings`, read with `tbe_setting( $
 | Commentary pages | `toc`, `toc_style`, `answer_box`, `next_step`, `mid_next`, `related_count`, `ask_url`, `ctx_out`, `ctx_out_max`, `ctx_own_max`, `ctx_extra` |
 | Reading bar | `progress`, `progress_types`, `progress_position`, `progress_height`, `progress_color`, `progress_track` |
 | Profile links | `social_profiles` |
+| Post order | `post_order` (post type => taxonomies), `order_new_first` |
 | ESV and licence | `esv_live_fallback`, `copyright` |
 | Login screen | `login_design`, `login_logo`, `login_message` |
 
@@ -296,6 +298,18 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - The script and stylesheet load only on a page with such a picture: the views and the content are built before the head is printed. Options: wrap around, plain-text captions (`sanitizeTitle`), the label "Picture %1 of %2", shorter fades; filter `tbe_lightbox_options`. The colours follow the scheme. Filter `tbe_lightbox` returning false turns it off.
 - `.gitignore` now ignores only the root `vendor/` (Composer), so `assets/vendor/` is kept.
 
+## Post order (0.10.48)
+The features of the ReOrder Posts within Categories plugin (Aurovrata V. and contributors, GPLv2 or later), written again for the theme. Nothing of the plugin's code is copied: its AJAX handlers checked a nonce but not the user's capability, and wrote posted values into its SQL.
+
+- **Storage.** The plugin's format, so its orders carry over and it can read the theme's: one post meta row `_rpwc2` (constant `TBE_ORDER_META`) per post and term, valued with the term ID; the order is the rows' `meta_id` order. `tbe_order_write()` replaces a term's rows of one post type in a single multi-row insert, so the IDs rise in the order given, and clears the posts' meta cache. Per-term switches are in the option `tbe_post_order_terms`: post type => term ID => `order` (use it on the site) and `override` (use it even where a list sets its own `orderby`).
+- **Settings.** `post_order` in `tbe_settings` (post type => taxonomies), read by `tbe_order_types()`, which drops a type or taxonomy that no longer exists or no longer pair. `order_new_first` puts a newly published post first instead of last.
+- **The site.** `tbe_order_clauses()` on `posts_clauses` (front end only) for a query of one term (`tbe_order_query_target()`): a category, tag or taxonomy page, or a Query Loop of one term. The post type is the query's own, or the first set-up type whose order for the term is on. It adds a `LEFT JOIN` on the term's lowest `_rpwc2` row per post and puts `tbe_rank.rank_id IS NULL, tbe_rank.rank_id` before the query's own `ORDER BY`, so posts with no place follow in the usual order instead of dropping out. A query for `any` post type, or two terms, is left alone.
+- **Previous and next.** `get_previous_post_where` and `get_next_post_where`, when the links keep to the same term (`in_same_term`) and the post has a place in that term's order: the neighbour by `meta_id`, published, unlisted posts skipped; the term join is dropped. Otherwise WordPress's own links stand.
+- **Up to date.** `tbe_order_sync_post()` on `transition_post_status` and `set_object_terms` (the block editor saves terms after the status): a post in a ranked status (`publish`, `private`, `future`) gets a place in each set-up term it is in, at the end or the start; a draft, pending or trashed post, or one that left a term, loses it. Places in a taxonomy the settings no longer cover are kept. `delete_term` removes a term's rows and switches.
+- **Admin.** A Reorder submenu under each set-up post type (`edit.php?page=tbe-order-post`, `edit.php?post_type={type}&page=tbe-order-{type}`), capability `manage_categories`. The term menu lists each taxonomy's terms under their parents, with the count of the term's own posts of the type; fewer than two are greyed out. The cards carry `order[]` in their order and a `pos[ID]` box each: without the script the boxes alone set the order, and `tbe_order_by_positions()` sorts by them, ties kept in place. `admin-post.php` actions `tbe_post_order_save` and `tbe_post_order_reset` go through `tbe_order_request()`: capability, nonce `tbe_post_order_{type}_{term}`, and a term of a set-up taxonomy. A save keeps only the term's own posts of the type and adds any the form left out after the rest.
+- **The plugin.** While it is active (`REORDER_POST_WITHIN_CATEGORIES_VERSION` or its class), `tbe_order_on()` is false and the theme adds no hook; the tab says so. The update step `post_order_import` (`inc/update-steps.php`) copies its options `deefuse_ReOrderSettingAdminOptions` and `_rpwc2_sort_options` where the theme has nothing yet. Its functions `get_rpwc2_order()` and `get_adjacent_rpwc2_posts()` are defined when it is not loaded.
+- Test: `php tools/test_post_order.php` runs the theme's SQL on SQLite (needs `pdo_sqlite`).
+
 ## The text examined (0.10.44)
 `data/commentary/text-examined.json` holds 267 critical notes (92 in 0.10.44, the rest in 0.10.45) on points long raised about the Bible's text: who wrote the Torah (Deuteronomy 34, Genesis 12:6, the Samaritan reading of Deuteronomy 27:4), how God is described (regret, the face of God, the divine council), numbers and dates (the ages in Genesis 5 and 11, the census of Numbers 1, Solomon's provisions), the law and its keeping, the Gospels compared (the genealogies, the empty tomb, the anointing), the sayings of Jesus, who Jesus is said to be, the patriarchs and prophets, the church and its teaching, and the law in the New Testament. Each note quotes the verses from the ESV and checks the point against the text, saying where it holds and where it is answered. A handful of passages are also discussed by another pack, from another angle. The pack is `manual`: it is imported from the Starter commentary tab, as drafts or published, never automatically. `tools/test_text_examined.php` checks every quotation against the bundled ESV text.
 
@@ -307,6 +321,11 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 | `tbe_seo_meta` | filter | What the theme says about a page: title, description, canonical, noindex, Open Graph type and dates (`inc/seo.php`). |
 | `tbe_lightbox` | filter | False turns the lightbox off (`inc/lightbox.php`). Default true. |
 | `tbe_lightbox_options` | filter | The Lightbox2 options, as an array. |
+| `tbe_post_order_enabled` | filter | False turns the theme's post order off (`inc/post-order.php`). Default true, false while the ReOrder Posts within Categories plugin is active. |
+| `tbe_post_order_statuses` | filter | The post statuses that hold a place in an order. Default `publish`, `private`, `future`. |
+| `tbe_post_order_applies` | filter | The [post type, term ID] whose order a query follows, or null; with the query and the term. |
+| `tbe_post_order_adjacent_term` | filter | The term whose order the previous and next links follow; with the post's ordered terms, the post and the taxonomy. |
+| `tbe_post_order_capability` | filter | The capability for a post type's Reorder screen (`inc/post-order-admin.php`). Default `manage_categories`. |
 | `tbe_combine_styles` | filter | False loads the theme's stylesheets separately instead of as one joined file (`inc/style-bundle.php`). Default true. |
 | `tbe_keep_emoji` | filter | True keeps WordPress's emoji script and styles, which the theme removes (`inc/hardening.php`). Default false. |
 | `tbe_security_headers` | filter | The security headers sent with every page (`inc/hardening.php`), as name => value. An empty value sends nothing. |

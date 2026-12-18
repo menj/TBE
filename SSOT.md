@@ -65,6 +65,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 ## Addresses
 
 - Which Bible?: `/which-bible/` (0.10.28).
+- Reorder screens: `wp-admin/edit.php?page=tbe-order-post` and `wp-admin/edit.php?post_type={type}&page=tbe-order-{type}`, with `admin-post.php` actions `tbe_post_order_save` and `tbe_post_order_reset` (capability `manage_categories`, nonce `tbe_post_order_{type}_{term}`) (0.10.48).
 - Update progress: `wp-admin/admin.php?page=tbe-update`, with `admin-ajax.php` actions `tbe_update_run` and `tbe_update_status` (administrators, `tbe_update` nonce), and `admin-post.php` actions `tbe_update_again` and `tbe_update_undo` (0.10.37).
 - Reader: `/bible/`, `/bible/{book}/`, `/bible/{book}/{chapter}/`, `/bible/{book}/{chapter}/interlinear/`, `/bible/interlinear/`, `/bible/index/`, `/bible/search/`, the further books at `/bible/{slug}/` and `/bible/{slug}/{chapter}/` (0.10.26) and `/sources/` (the old `/credits/` answers 301), and `/manuscripts/` with `/manuscripts/{passage}/`, and `/septuagint/` with `/septuagint/{book}/` and `/septuagint/{book}/{chapter}/` (0.10.36), and `/lexicon/` with `/lexicon/{number}/`, `/lexicon/{greek|hebrew}/{letter}/` and `/lexicon/greek/frequency/` (`inc/routes.php`).
 - Commentary: post type `tbe_commentary` at `/commentary/`, its sections at `/section/`. Glossary: post type `tbe_term` at `/glossary/`.
@@ -75,11 +76,11 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 
 ## Names that must not change
 
-- Options: `tbe_settings` (every setting on Appearance, TBE), `tbe_search_base`, `tbe_search_rules_base`, `tbe_unlisted`, `tbe_rewrite_version`, `tbe_dropins`, `tbe_dev_files_version`, `tbe_dev_files_lock`, `tbe_glossary_seeded`, `tbe_update_version`, `tbe_update_lock`, `tbe_update_state`, `tbe_update_progress`, `tbe_update_report`, `tbe_update_journal`, `tbe_update_force`, `tbe_sections_seeded`, `tbe_themes_to_tags`, `tbe_unlisted_src`, and the `tbe_pack_sync_*` family.
-- Post meta: `_tbe_unlisted`, `tbe_takeaways`, `tbe_reviewed`.
+- Options: `tbe_settings` (every setting on Appearance, TBE), `tbe_search_base`, `tbe_search_rules_base`, `tbe_unlisted`, `tbe_rewrite_version`, `tbe_dropins`, `tbe_dev_files_version`, `tbe_dev_files_lock`, `tbe_glossary_seeded`, `tbe_update_version`, `tbe_update_lock`, `tbe_update_state`, `tbe_update_progress`, `tbe_update_report`, `tbe_update_journal`, `tbe_update_force`, `tbe_sections_seeded`, `tbe_themes_to_tags`, `tbe_unlisted_src`, `tbe_post_order_terms`, and the `tbe_pack_sync_*` family.
+- Post meta: `_tbe_unlisted`, `tbe_takeaways`, `tbe_reviewed`, and `_rpwc2`, the ReOrder Posts within Categories plugin's key for a post's place in a term's order, kept so its orders carry over (0.10.48).
 - Post types and taxonomy: `tbe_commentary`, `tbe_term`, the `section` rewrite slug.
 - Constants a site sets in `wp-config.php`: `TBE_ESV_API_TOKEN`, `TBE_KEEP_DOTFILES`, `TBE_ALLOW_XMLRPC`.
-- Filters: `tbe_core_sitemaps`, `tbe_plugin_sitemap_url`, `tbe_login_plugin_active`, `tbe_search_permalinks_enabled`, `tbe_search_reserved_bases`, `tbe_social_meta`, `tbe_social_networks`, `tbe_unlist_enabled`, `tbe_contextual_links_map`, `tbe_contextual_links_enabled`, `tbe_toc_post_types`. Shortcodes: `[wp_toc]` and `[auto_toc]`, kept compatible with the WP TOC plugin.
+- Filters: `tbe_core_sitemaps`, `tbe_plugin_sitemap_url`, `tbe_login_plugin_active`, `tbe_search_permalinks_enabled`, `tbe_search_reserved_bases`, `tbe_social_meta`, `tbe_social_networks`, `tbe_unlist_enabled`, `tbe_contextual_links_map`, `tbe_contextual_links_enabled`, `tbe_toc_post_types`, `tbe_post_order_enabled`, `tbe_post_order_statuses`, `tbe_post_order_applies`, `tbe_post_order_adjacent_term`, `tbe_post_order_capability`. The functions `get_rpwc2_order()` and `get_adjacent_rpwc2_posts()`, kept compatible with the plugin. Shortcodes: `[wp_toc]` and `[auto_toc]`, kept compatible with the WP TOC plugin.
 - Block and shortcode: `tbe/social`, `[tbe_social]`. The commentary page blocks: `tbe/breadcrumbs`, `tbe/dek`, `tbe/article-meta`, `tbe/answer-box`, `tbe/contents`, `tbe/sources`, `tbe/next-step`, `tbe/related`. The block style `is-style-faq` on `core/details` and the pattern `tbe/faq`.
 - Design tokens in `assets/css/base.css`: `--tbe-paper`, `--tbe-surface`, `--tbe-ink`, `--tbe-muted`, `--tbe-accent`, `--tbe-rubric`, `--tbe-gold`, `--tbe-line`, `--tbe-scale`, `--tbe-ui`, and the radius tokens in `assets/css/polish.css`.
 - The default scheme: paper `#f4eedc`, ink `#231d14`, accent (burgundy) `#6e1f2e`, gold `#a67c2e`.
@@ -108,6 +109,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - The Minimalist Social and Platform Icons Pack (GPL) for the profile icons, and Font Awesome (CC BY 4.0) for the LinkedIn and Scribd icons, on the Sources page. The CC BY licence requires it.
 - Vladimir Carrer's Hartija CSS Print Framework (MIT) for the print styles, on the Sources page and in `assets/css/LICENSE-HARTIJA.txt`.
 - Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).
+- Aurovrata V. and the contributors of the ReOrder Posts within Categories plugin (GPL), whose features and storage the post order follows, on the Sources page and in readme.txt (0.10.48).
 - The source of the critical-commentary pack, on the Sources page and nowhere else.
 
 ## Contributor rules
