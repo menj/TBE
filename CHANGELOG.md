@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.10.49
+
+The Gospel parallels, and the review notes on 0.10.47. Nothing removed, nothing renamed.
+
+### Added
+- Gospel parallels at `/parallels/` and `/parallels/{passage}/` (`inc/gospels.php`, `assets/css/gospels.css`): 366 passages in 18 sections, from the owner's synopsis tables. A passage page sets each Gospel's ESV text in its own column, side by side from 48rem, with a link into the reader, the previous and next passages, and the other place the table lists a passage it gives twice.
+- Greek words in common: for each pair of Gospels in a passage, how many words they share, counted by dictionary form from the STEPBible interlinear, and what share of each that is. The page explains the method and its limits.
+- Where the Gospels differ: seventeen notes (`data/gospels/notes.json`) on passages where one Gospel changes another or where they disagree, from the voice at the baptism to the women at the tomb. Each quotes only the bundled ESV and gives the usual defence. The index marks those passages "Differs". They are drafts for the owner to read.
+- Each Gospel chapter in the reader lists the passages it takes part in.
+- The section in the study sitemap (367 addresses), on the `/sitemap/` page, on the Sources page, in the SEO titles and descriptions and in the structured data.
+- `tools/build_parallels.py`, which builds `data/gospels/parallels.json` and checks every reference against the ESV, and the test `tools/test_gospels.php`, which checks every quotation in the notes against the ESV.
+
+### Fixed
+- `tools/test_light_only.php` reads every stylesheet, script, template, PHP and JSON file at any depth, `style.css` included; catches `"color-scheme": "dark"` in JSON, `[data-theme=dark]` without quotes and a `.dark` class; fails on a file it cannot read; and tests its own patterns.
+- The update progress page declares `color-scheme: light`, so the browser's scrollbars and controls stay light.
+- The browser view of the sitemap takes the active colour scheme's colours instead of the default ones.
+
 ## 0.10.48
 
 The features of the ReOrder Posts within Categories plugin, built into the theme. Nothing removed, nothing renamed.

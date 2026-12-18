@@ -3,7 +3,10 @@
  * (--tbe-paper, --tbe-ink, --tbe-accent, --tbe-gold ..., written inline by tbe_scheme_css()). The page is light only,
  * as the site is, and reduced motion stops the pulse and the bar's easing.
  */
+:root { color-scheme: light; }
+
 .tbe-update {
+	color-scheme: light;
 	--u-bg: var(--tbe-paper, #f4eedc);
 	--u-card: var(--tbe-surface, #fbf7ea);
 	--u-ink: var(--tbe-ink, #231d14);

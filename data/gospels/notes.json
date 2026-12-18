@@ -1,0 +1,435 @@
+{
+ "review": "Drafted 18 December 2026 for the owner to read before release. Every quotation is the bundled ESV, checked by tools/test_gospels.php.",
+ "notes": [
+  {
+   "passages": [
+    "the-baptism-of-jesus"
+   ],
+   "head": "Whom the voice speaks to",
+   "quotes": [
+    {
+     "ref": "mark 1:11",
+     "text": "You are my beloved Son; with you I am well pleased."
+    },
+    {
+     "ref": "luke 3:22",
+     "text": "You are my beloved Son; with you I am well pleased."
+    },
+    {
+     "ref": "matthew 3:17",
+     "text": "This is my beloved Son, with whom I am well pleased."
+    }
+   ],
+   "text": "In Mark the voice speaks to Jesus, after he alone sees the heavens torn open (Mark 1:10). Luke keeps those words. Matthew turns them into an announcement about Jesus to whoever stands by. The voice is said to be God’s, so at least one Gospel reports the words of God differently from the way they were spoken.",
+   "reply": "The usual answer is that the writers give the sense of what was said, not the words. That grants the point the page makes: the Gospels are free with even the words they give to God."
+  },
+  {
+   "passages": [
+    "the-genealogy-of-jesus"
+   ],
+   "head": "Two fathers for Joseph",
+   "quotes": [
+    {
+     "ref": "matthew 1:16",
+     "text": "Jacob the father of Joseph"
+    },
+    {
+     "ref": "luke 3:23",
+     "text": "Joseph, the son of Heli"
+    },
+    {
+     "ref": "matthew 1:6",
+     "text": "David was the father of Solomon"
+    },
+    {
+     "ref": "luke 3:31",
+     "text": "the son of Nathan, the son of David"
+    }
+   ],
+   "text": "Matthew traces Joseph through Solomon to a father called Jacob. Luke traces him through Nathan, another son of David, to a father called Heli. Between David and Joseph the two lists share almost no names.",
+   "reply": "The usual answers are that Luke gives the line of Mary, or that a levirate marriage gave Joseph one legal father and one natural father, the solution set out by Julius Africanus in the early third century. Luke names Joseph, not Mary, and neither Gospel says a word about a levirate marriage."
+  },
+  {
+   "passages": [
+    "the-first-cleansing-of-the-temple",
+    "the-second-cleansing-of-the-temple",
+    "jesus-in-jerusalem-cleansing-the-temple-return-to-bethany"
+   ],
+   "head": "At the start or at the end",
+   "quotes": [
+    {
+     "ref": "john 2:13",
+     "text": "The Passover of the Jews was at hand, and Jesus went up to Jerusalem."
+    },
+    {
+     "ref": "mark 11:15",
+     "text": "he entered the temple and began to drive out those who sold and those who bought in the temple"
+    },
+    {
+     "ref": "mark 11:18",
+     "text": "the chief priests and the scribes heard it and were seeking a way to destroy him"
+    }
+   ],
+   "text": "John puts the driving out of the traders at the start of the ministry. Mark, Matthew and Luke put it in the last week, and Mark makes it the act that turns the chief priests against Jesus. The table this section follows calls them the first and the second cleansing: the harmonist’s answer is written into the titles. No Gospel tells it twice.",
+   "reply": "The usual answer is that Jesus did it twice. In John the plot to kill him follows the raising of Lazarus (John 11:53), not the temple, so the two accounts disagree about the cause of his death as well as the date of the act."
+  },
+  {
+   "passages": [
+    "plucking-grain-on-the-sabbath"
+   ],
+   "head": "In the time of Abiathar",
+   "quotes": [
+    {
+     "ref": "mark 2:26",
+     "text": "in the time of Abiathar the high priest"
+    },
+    {
+     "ref": "1-samuel 21:1",
+     "text": "Then David came to Nob, to Ahimelech the priest."
+    }
+   ],
+   "text": "Mark names the wrong priest. In 1 Samuel the priest who gave David the bread is Ahimelech; Abiathar is his son. Matthew and Luke follow Mark closely through this story, and both leave the name out (Matthew 12:4, Luke 6:4).",
+   "reply": "The usual answer reads the Greek as “at the passage about Abiathar”, the way Mark 12:26 speaks of “the passage about the bush”. Abiathar is not the subject of 1 Samuel 21, and Matthew and Luke, who had Mark in front of them, did not read it that way: they dropped it."
+  },
+  {
+   "passages": [
+    "the-centurion-of-capernaum-and-his-servant"
+   ],
+   "head": "Did the centurion come himself",
+   "quotes": [
+    {
+     "ref": "matthew 8:5",
+     "text": "a centurion came forward to him, appealing to him"
+    },
+    {
+     "ref": "luke 7:3",
+     "text": "he sent to him elders of the Jews"
+    },
+    {
+     "ref": "luke 7:6",
+     "text": "the centurion sent friends"
+    }
+   ],
+   "text": "In Matthew the centurion comes to Jesus and speaks to him, and Jesus answers him to his face (Matthew 8:13). In Luke he never meets Jesus: he sends Jewish elders first and then friends, and the friends speak the words that Matthew gives to the centurion.",
+   "reply": "The usual answer is that a man is said to do what he does through others. Matthew does more than shorten: he has Jesus turn to the centurion and speak to him."
+  },
+  {
+   "passages": [
+    "the-gadarene-demoniacs",
+    "the-gerasene-demoniac"
+   ],
+   "head": "One man or two, and where",
+   "quotes": [
+    {
+     "ref": "mark 5:1",
+     "text": "to the country of the Gerasenes"
+    },
+    {
+     "ref": "mark 5:2",
+     "text": "a man with an unclean spirit"
+    },
+    {
+     "ref": "matthew 8:28",
+     "text": "to the country of the Gadarenes, two demon-possessed men met him"
+    },
+    {
+     "ref": "luke 8:27",
+     "text": "a man from the city who had demons"
+    }
+   ],
+   "text": "Mark and Luke have one man; Matthew has two. Mark and Luke place the story among the Gerasenes; Matthew among the Gadarenes. Gerasa lies far from the lake, and the copyists saw the difficulty: the manuscripts of all three Gospels disagree over the name.",
+   "reply": "The usual answer is that Mark and Luke name only the man who spoke. Their story turns on that one man, who begs to go with Jesus and is sent home (Mark 5:18–19). Matthew doubles again at Jericho, with two blind men where Mark and Luke have one (Matthew 20:30)."
+  },
+  {
+   "passages": [
+    "jairus-daughter-and-the-woman-with-a-hemorrhage"
+   ],
+   "head": "Dying, or already dead",
+   "quotes": [
+    {
+     "ref": "mark 5:23",
+     "text": "My little daughter is at the point of death."
+    },
+    {
+     "ref": "mark 5:35",
+     "text": "Your daughter is dead."
+    },
+    {
+     "ref": "matthew 9:18",
+     "text": "My daughter has just died"
+    }
+   ],
+   "text": "In Mark the father says that his daughter is dying, and messengers come later to say she has died. Matthew has the father say at once that she is dead. Both Gospels give his words in quotation, and they cannot both be his.",
+   "reply": "The usual answer is that Matthew shortens the story and folds the later message into the first request. That is an account of how the change was made. It leaves Matthew putting into the father’s mouth words that Mark says came from someone else."
+  },
+  {
+   "passages": [
+    "commissioning-the-twelve"
+   ],
+   "head": "A staff, or no staff",
+   "quotes": [
+    {
+     "ref": "mark 6:8",
+     "text": "to take nothing for their journey except a staff"
+    },
+    {
+     "ref": "matthew 10:10",
+     "text": "or two tunics or sandals or a staff"
+    },
+    {
+     "ref": "luke 9:3",
+     "text": "Take nothing for your journey, no staff"
+    }
+   ],
+   "text": "Mark allows the twelve a staff and sandals (Mark 6:9). Matthew forbids sandals and a staff. Luke forbids the staff.",
+   "reply": "Some read Matthew as forbidding them to acquire a new staff, since his verb is “acquire” (Matthew 10:9). Luke has the same verb as Mark, “take”, and still forbids what Mark allows."
+  },
+  {
+   "passages": [
+    "jesus-preaching-at-nazareth",
+    "jesus-is-rejected-at-nazareth"
+   ],
+   "head": "Could not, or did not",
+   "quotes": [
+    {
+     "ref": "mark 6:5",
+     "text": "he could do no mighty work there"
+    },
+    {
+     "ref": "matthew 13:58",
+     "text": "he did not do many mighty works there, because of their unbelief"
+    },
+    {
+     "ref": "mark 6:3",
+     "text": "Is not this the carpenter, the son of Mary"
+    },
+    {
+     "ref": "matthew 13:55",
+     "text": "Is not this the carpenter’s son?"
+    }
+   ],
+   "text": "Mark says Jesus was unable to work miracles at Nazareth, and that he marveled at their unbelief (Mark 6:6). Matthew says he did few, and gives their unbelief as the reason. Matthew also makes Jesus the carpenter’s son where Mark makes him the carpenter. Both edits remove something Mark says plainly about Jesus.",
+   "reply": "The usual answer reads “could not” as “would not”: Jesus chose not to act where there was no faith. Mark’s word is “could”, and Matthew, who changes it, read it the same way."
+  },
+  {
+   "passages": [
+    "the-rich-young-man"
+   ],
+   "head": "Matthew changes the question",
+   "quotes": [
+    {
+     "ref": "mark 10:18",
+     "text": "Why do you call me good? No one is good except God alone."
+    },
+    {
+     "ref": "luke 18:19",
+     "text": "Why do you call me good? No one is good except God alone."
+    },
+    {
+     "ref": "matthew 19:17",
+     "text": "Why do you ask me about what is good? There is only one who is good."
+    },
+    {
+     "ref": "mark 10:17",
+     "text": "Good Teacher, what must I do"
+    },
+    {
+     "ref": "matthew 19:16",
+     "text": "Teacher, what good deed must I do"
+    }
+   ],
+   "text": "In Mark and Luke the man calls Jesus good, and Jesus turns the word aside: only God is good. Matthew moves the word good from Jesus to the deed, so that Jesus is no longer heard refusing it. Matthew follows Mark closely through the rest of the story, so this is an edit, and the likeliest reason is that Mark’s words set Jesus apart from God.",
+   "reply": "The usual answer is that Jesus was leading the man to see that he is God. Matthew is the earliest reader of Mark’s words, and he did not take them that way: he changed them."
+  },
+  {
+   "passages": [
+    "two-blind-men-healed",
+    "the-healing-of-the-blind-men-bartimaeus"
+   ],
+   "head": "One man or two, leaving Jericho or coming to it",
+   "quotes": [
+    {
+     "ref": "mark 10:46",
+     "text": "as he was leaving Jericho with his disciples and a great crowd, Bartimaeus, a blind beggar"
+    },
+    {
+     "ref": "matthew 20:30",
+     "text": "there were two blind men sitting by the roadside"
+    },
+    {
+     "ref": "luke 18:35",
+     "text": "As he drew near to Jericho, a blind man was sitting by the roadside begging."
+    }
+   ],
+   "text": "Mark has one blind man, named, as Jesus leaves Jericho. Luke has one, unnamed, as Jesus comes to Jericho. Matthew has two, and he tells of two blind men healed earlier as well (Matthew 9:27).",
+   "reply": "Harmonists propose an old and a new Jericho a short walk apart, with the healing between them, or two healings. None of the three Gospels says either, and each tells a single healing."
+  },
+  {
+   "passages": [
+    "the-cursing-of-the-fig-tree",
+    "the-lesson-from-the-withered-fig-tree"
+   ],
+   "head": "At once, or the next morning",
+   "quotes": [
+    {
+     "ref": "matthew 21:19",
+     "text": "And the fig tree withered at once."
+    },
+    {
+     "ref": "mark 11:14",
+     "text": "May no one ever eat fruit from you again."
+    },
+    {
+     "ref": "mark 11:20",
+     "text": "As they passed by in the morning, they saw the fig tree withered away to its roots."
+    }
+   ],
+   "text": "In Mark the tree is cursed one day and found withered the next morning, and the cleansing of the temple comes between. In Matthew the temple is cleansed first (Matthew 21:12), the tree is cursed the next morning, and it withers while the disciples watch.",
+   "reply": "Some say the tree began to wither at once and was seen dead the next day. Matthew’s disciples marvel on the spot and ask how it withered at once (Matthew 21:20)."
+  },
+  {
+   "passages": [
+    "peters-denial-predicted",
+    "peters-denial"
+   ],
+   "head": "Twice, or once",
+   "quotes": [
+    {
+     "ref": "mark 14:30",
+     "text": "before the rooster crows twice, you will deny me three times"
+    },
+    {
+     "ref": "matthew 26:34",
+     "text": "before the rooster crows, you will deny me three times"
+    },
+    {
+     "ref": "mark 14:72",
+     "text": "the rooster crowed a second time"
+    }
+   ],
+   "text": "Mark has the rooster crow twice, and counts both crowings. Matthew, Luke and John have it crow once (Luke 22:34, John 13:38, Matthew 26:75).",
+   "reply": "The usual answer is that the other three mean the last crowing, the one that marks the dawn. That leaves Mark alone with a count the other three leave out, in a prophecy whose point is its exactness."
+  },
+  {
+   "passages": [
+    "preparation-for-the-passover",
+    "the-crucifixion"
+   ],
+   "head": "Which day, and which hour",
+   "quotes": [
+    {
+     "ref": "mark 14:12",
+     "text": "on the first day of Unleavened Bread, when they sacrificed the Passover lamb"
+    },
+    {
+     "ref": "john 18:28",
+     "text": "so that they would not be defiled, but could eat the Passover"
+    },
+    {
+     "ref": "john 19:14",
+     "text": "Now it was the day of Preparation of the Passover. It was about the sixth hour."
+    },
+    {
+     "ref": "mark 15:25",
+     "text": "And it was the third hour when they crucified him."
+    }
+   ],
+   "text": "In Mark the last supper is the Passover meal, and Jesus dies the next afternoon, on the feast day. In John the priests have not yet eaten the Passover on the morning of the trial, and Jesus is still before Pilate at the sixth hour on the day of Preparation: he dies as the lambs are killed. Mark has him on the cross three hours before John has him sentenced.",
+   "reply": "Some read the Passover in John 18:28 as the whole week of the feast, and the day of Preparation as the Friday of that week; others propose two calendars in use at once. John calls Jesus the Lamb of God (John 1:29), which gives him a reason to place the death at the hour of the lambs."
+  },
+  {
+   "passages": [
+    "the-two-thieves"
+   ],
+   "head": "Both mocked him, or one",
+   "quotes": [
+    {
+     "ref": "mark 15:32",
+     "text": "Those who were crucified with him also reviled him."
+    },
+    {
+     "ref": "matthew 27:44",
+     "text": "the robbers who were crucified with him also reviled him in the same way"
+    },
+    {
+     "ref": "luke 23:39",
+     "text": "One of the criminals who were hanged railed at him"
+    },
+    {
+     "ref": "luke 23:40",
+     "text": "But the other rebuked him"
+    }
+   ],
+   "text": "Mark and Matthew have both men revile Jesus. Luke has one revile him and the other rebuke the first, and Jesus promises that one paradise (Luke 23:43).",
+   "reply": "The usual answer is that both mocked at first and one changed his mind. Luke gives no such change: in his account the second man rebukes the first from the start."
+  },
+  {
+   "passages": [
+    "the-death-of-jesus"
+   ],
+   "head": "The last words",
+   "quotes": [
+    {
+     "ref": "mark 15:34",
+     "text": "My God, my God, why have you forsaken me?"
+    },
+    {
+     "ref": "luke 23:46",
+     "text": "Father, into your hands I commit my spirit!"
+    },
+    {
+     "ref": "john 19:30",
+     "text": "It is finished"
+    }
+   ],
+   "text": "Mark and Matthew give one saying from the cross, a cry of abandonment (Matthew 27:46). Luke leaves it out and gives a prayer of trust. John leaves out both and gives a word of completion. Each Gospel’s last word fits its own picture of Jesus.",
+   "reply": "The usual answer adds the sayings together as the seven words from the cross. No Gospel has more than three of them, and none has the cry of Mark together with the prayer of Luke."
+  },
+  {
+   "passages": [
+    "the-women-at-the-tomb"
+   ],
+   "head": "Who went, whom they saw, and what they did",
+   "quotes": [
+    {
+     "ref": "mark 16:1",
+     "text": "Mary Magdalene, Mary the mother of James, and Salome"
+    },
+    {
+     "ref": "matthew 28:1",
+     "text": "Mary Magdalene and the other Mary went to see the tomb"
+    },
+    {
+     "ref": "john 20:1",
+     "text": "Mary Magdalene came to the tomb early"
+    },
+    {
+     "ref": "mark 16:5",
+     "text": "they saw a young man sitting on the right side"
+    },
+    {
+     "ref": "matthew 28:2",
+     "text": "an angel of the Lord descended from heaven"
+    },
+    {
+     "ref": "luke 24:4",
+     "text": "two men stood by them in dazzling apparel"
+    },
+    {
+     "ref": "john 20:12",
+     "text": "she saw two angels in white"
+    },
+    {
+     "ref": "mark 16:8",
+     "text": "they said nothing to anyone, for they were afraid"
+    },
+    {
+     "ref": "matthew 28:8",
+     "text": "ran to tell his disciples"
+    }
+   ],
+   "text": "Three women in Mark, two in Matthew, more in Luke (Luke 24:10), Mary Magdalene alone in John. A young man sitting inside in Mark, an angel coming down outside in Matthew, two men standing in Luke, two angels sitting in John. In Mark the women tell no one; in Matthew and Luke they go and tell the disciples (Luke 24:9).",
+   "reply": "The usual answer is that each writer names some of those present and leaves the rest out. That covers the women. It does not cover the ending, where Mark’s women say nothing and Matthew’s run to tell. On where Mark ends, see the manuscripts."
+  }
+ ]
+}

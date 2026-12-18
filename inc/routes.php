@@ -1,7 +1,8 @@
 <?php
 /**
  * Pretty URLs for the reader: /bible/, /bible/john/, /bible/john/3/, and the manuscripts: /manuscripts/,
- * /manuscripts/mark-16-9-20/, and the Septuagint: /septuagint/, /septuagint/psalms/, /septuagint/psalms/22/
+ * /manuscripts/mark-16-9-20/, the Septuagint: /septuagint/, /septuagint/psalms/, /septuagint/psalms/22/, and the Gospel
+ * parallels: /parallels/, /parallels/254-the-rich-young-man/
  *
  * @package tbe-child
  */
@@ -20,6 +21,8 @@ add_action(
 		add_rewrite_rule( '^manuscripts/?$', 'index.php?tbe_view=manuscripts', 'top' );
 		add_rewrite_rule( '^manuscripts/hebrew/?$', 'index.php?tbe_view=manuscripts-hebrew', 'top' );
 		add_rewrite_rule( '^manuscripts/([a-z0-9-]+)/?$', 'index.php?tbe_view=manuscript&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^parallels/?$', 'index.php?tbe_view=gospels', 'top' );
+		add_rewrite_rule( '^parallels/([a-z0-9-]+)/?$', 'index.php?tbe_view=gospel&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
 		add_rewrite_rule( '^sitemap/?$', 'index.php?tbe_view=sitemap', 'top' );
@@ -52,7 +55,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'lexicon-entry' === $view ) {
@@ -75,6 +78,13 @@ function tbe_request(): ?array {
 		$passage        = TBE_Manuscripts::passage( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
 		return $request = $passage ? array(
 			'view'    => 'manuscript',
+			'passage' => $passage,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'gospel' === $view ) {
+		$passage        = TBE_Gospels::passage( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $passage ? array(
+			'view'    => 'gospel',
 			'passage' => $passage,
 		) : array( 'view' => 'missing' );
 	}
@@ -294,6 +304,13 @@ add_filter(
 				break;
 			case 'manuscripts':
 				$parts['title'] = __( 'Manuscripts', 'tbe-child' );
+				break;
+			case 'gospels':
+				$parts['title'] = __( 'Gospel parallels', 'tbe-child' );
+				break;
+			case 'gospel':
+				// The site name follows, so the passage keeps 38 characters (0.10.49).
+				$parts['title'] = tbe_seo_clip( (string) $request['passage']['title'], 38 );
 				break;
 			case 'lexicon':
 				$parts['title'] = __( 'Lexicon', 'tbe-child' );

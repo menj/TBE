@@ -88,6 +88,10 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Manuscripts::passages() ) as $id ) {
 				$urls[] = TBE_Manuscripts::url( (string) $id );
 			}
+			$urls[] = TBE_Gospels::url();
+			foreach ( array_keys( TBE_Gospels::passages() ) as $id ) {
+				$urls[] = TBE_Gospels::url( (string) $id );
+			}
 			$urls[] = tbe_which_bible_url();
 			$urls[] = home_url( '/sources/' );
 			break;
@@ -135,6 +139,27 @@ function tbe_sitemap_xsl(): string {
 	$mod   = esc_html__( 'Last changed', 'tbe-child' );
 	$files = esc_html__( 'sitemaps', 'tbe-child' );
 	$pages = esc_html__( 'addresses', 'tbe-child' );
+	// The active colour scheme, as the front end, the login and the update screens have it (0.10.49).
+	$colors = array(
+		'paper'   => '#f4eedc',
+		'surface' => '#fbf7ea',
+		'ink'     => '#231d14',
+		'muted'   => '#6b604f',
+		'accent'  => '#6e1f2e',
+		'gold'    => '#a67c2e',
+		'line'    => '#d9cdb0',
+	);
+	if ( function_exists( 'tbe_active_colors' ) ) {
+		foreach ( tbe_active_colors() as $role => $hex ) {
+			if ( isset( $colors[ $role ] ) && preg_match( '/^#[0-9a-f]{3,8}$/i', (string) $hex ) ) {
+				$colors[ $role ] = (string) $hex;
+			}
+		}
+	}
+	$root = '';
+	foreach ( $colors as $role => $hex ) {
+		$root .= '--' . $role . ':' . $hex . ';';
+	}
 	return <<<XSL
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:s="http://www.sitemaps.org/schemas/sitemap/0.9" exclude-result-prefixes="s">
@@ -147,7 +172,7 @@ function tbe_sitemap_xsl(): string {
 <meta name="robots" content="noindex, follow"/>
 <title><xsl:choose><xsl:when test="s:sitemapindex">{$index}</xsl:when><xsl:otherwise>{$list}</xsl:otherwise></xsl:choose> | {$site}</title>
 <style>
-:root{--paper:#f4eedc;--surface:#fbf7ea;--ink:#231d14;--muted:#6b604f;--accent:#6e1f2e;--gold:#a67c2e;--line:#d9cdb0;color-scheme:light}
+:root{{$root}color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.6 Georgia,"Times New Roman",serif}
 .wrap{max-width:60rem;margin:0 auto;padding:clamp(1.5rem,5vw,3rem) 1rem 4rem}
@@ -330,6 +355,7 @@ function tbe_view_site_map(): string {
 		array( home_url( '/lexicon/greek/frequency/' ), __( 'Greek words by frequency', 'tbe-child' ), '' ),
 		array( TBE_Manuscripts::url(), __( 'Manuscripts', 'tbe-child' ), __( 'Where the witnesses disagree', 'tbe-child' ) ),
 		array( home_url( '/manuscripts/hebrew/' ), __( 'Written one way, read another', 'tbe-child' ), __( 'Ketiv and qere', 'tbe-child' ) ),
+		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),
 		array( tbe_which_bible_url(), __( 'Which Bible?', 'tbe-child' ), __( 'The canons compared', 'tbe-child' ) ),
 		array( home_url( '/bible/index/' ), __( 'Index of commentary', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
 		array( home_url( '/bible/search/' ), __( 'Search', 'tbe-child' ), '' ),

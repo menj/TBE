@@ -115,6 +115,11 @@ function tbe_seo_route_description( array $request ): string {
 			$lang = 'hebrew' === ( $request['lang'] ?? '' ) ? __( 'Hebrew', 'tbe-child' ) : __( 'Greek', 'tbe-child' );
 			/* translators: 1: Hebrew or Greek, 2: letter */
 			return sprintf( __( 'Every %1$s word that begins with %2$s, with its Strong\'s number, meaning and the verses where it is used.', 'tbe-child' ), $lang, (string) ( TBE_Lexicon::letters( (string) $request['lang'] )[ $request['letter'] ] ?? '' ) );
+		case 'gospel':
+			$p     = (array) $request['passage'];
+			$where = array_map( static fn( $b ) => TBE_Gospels::label( $p, $b ), TBE_Gospels::books_of( $p ) );
+			/* translators: 1: passage title, 2: references */
+			return tbe_seo_clip( sprintf( __( '%1$s: %2$s side by side in the ESV, with the Greek words they share and where they differ.', 'tbe-child' ), (string) $p['title'], implode( ', ', $where ) ) );
 		case 'manuscript':
 			/* translators: %s: passage such as Mark 16:9-20 */
 			return sprintf( __( 'What the manuscripts say about %s: the witnesses, their dates, page images and the variant readings side by side.', 'tbe-child' ), TBE_Manuscripts::label( (array) $request['passage'] ) );
@@ -125,6 +130,7 @@ function tbe_seo_route_description( array $request ): string {
 		'credits'            => __( 'The texts, translations, data and images used on The Bible Exposed, with their licences and the people to thank for them.', 'tbe-child' ),
 		'interlinear-index'  => __( 'Hebrew and Greek interlinear for every chapter of the Bible: each word with transliteration, gloss, grammar and Strong\'s number.', 'tbe-child' ),
 		'manuscripts'        => __( 'Passages where the ancient manuscripts disagree, with the witnesses, their dates, page images and the readings compared.', 'tbe-child' ),
+		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where one Gospel copied another, where a later one changed it, and where they disagree.', 'tbe-child' ),
 		'manuscripts-hebrew' => __( 'Places where the Hebrew Bible is written one way and read another (ketiv and qere), with what each reading means.', 'tbe-child' ),
 		'which-bible'        => __( 'Which Bible? How the canons of the Jewish, Protestant, Catholic, Orthodox and Ethiopian churches differ, book by book.', 'tbe-child' ),
 		'lexicon'            => __( 'A Hebrew and Greek lexicon of the Bible: every Strong\'s number with its meaning, grammar and the verses where the word is used.', 'tbe-child' ),

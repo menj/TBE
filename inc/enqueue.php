@@ -261,10 +261,19 @@ add_action(
 			);
 		}
 
+		// The Gospel parallels: columns side by side (0.10.49).
+		$gospels = $request && in_array( $request['view'], array( 'gospels', 'gospel' ), true );
+		if ( $gospels ) {
+			tbe_enqueue_theme_style( 'tbe-gospels', 'assets/css/gospels.css', array( 'tbe-components', 'tbe-scripture' ) );
+		}
+
 		// Shape and motion go last so they refine everything above.
 		$polish_deps = array( 'tbe-components', 'tbe-scripture' );
 		if ( $request && 'interlinear' === $request['view'] ) {
 			$polish_deps[] = 'tbe-interlinear';
+		}
+		if ( $gospels ) {
+			$polish_deps[] = 'tbe-gospels';
 		}
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 

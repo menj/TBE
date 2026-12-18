@@ -1,0 +1,107 @@
+/*
+ * Gospel parallels (0.10.49): /parallels/ and /parallels/{passage}/.
+ * The columns stand side by side where there is room and one under another on a phone. Colours come from the
+ * scheme's tokens, so a custom scheme carries through.
+ */
+
+.tbe-gospels__toc ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem 1.2rem;
+	margin: 1.5rem 0;
+	padding: 0;
+	list-style: none;
+	font-family: var(--tbe-ui);
+	font-size: 0.85rem;
+	counter-reset: tbe-section;
+}
+
+.tbe-gospels__toc li { counter-increment: tbe-section; }
+.tbe-gospels__toc li::before { content: counter(tbe-section) ". "; color: var(--tbe-muted); }
+
+.tbe-gospels__index { min-width: 36rem; table-layout: fixed; }
+.tbe-gospels__index th:first-child { width: 40%; }
+.tbe-gospels__index td:not(:first-child) { font-family: var(--tbe-ui); font-size: 0.85rem; }
+
+.tbe-gospels__flag {
+	display: inline-block;
+	margin-inline-start: 0.4rem;
+	padding: 0 0.45rem;
+	border: 1px solid var(--tbe-rubric);
+	border-radius: 999px;
+	font-family: var(--tbe-ui);
+	font-size: 0.68rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--tbe-rubric);
+	vertical-align: 0.1em;
+}
+
+.tbe-gospels__method { margin: 1.5rem 0; font-size: 0.95em; }
+.tbe-gospels__method summary { cursor: pointer; font-family: var(--tbe-ui); font-size: 0.85rem; color: var(--tbe-accent); }
+
+.tbe-gospels__cols {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.25rem;
+	margin: 2rem 0;
+}
+
+/* Side by side as soon as there is room: the columns leave the reading width for the page's, up to 80rem. */
+@media (min-width: 48rem) {
+	.tbe-gospels__cols:not(.tbe-gospels__cols--1) {
+		--tbe-cols-w: min(calc(100vw - 3rem), 80rem);
+		width: var(--tbe-cols-w);
+		max-width: none;
+		margin-inline: calc(50% - var(--tbe-cols-w) / 2);
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.tbe-gospels__cols--1 { max-width: 40rem; margin-inline: auto; }
+}
+
+@media (min-width: 64rem) {
+	.tbe-gospels__cols.tbe-gospels__cols--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 76rem) {
+	.tbe-gospels__cols.tbe-gospels__cols--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.tbe-gospels__col {
+	padding: 1rem 1.1rem;
+	border-top: 3px solid var(--tbe-gold);
+	background: var(--tbe-surface);
+	border-radius: 0 0 var(--tbe-radius, 12px) var(--tbe-radius, 12px);
+}
+
+.tbe-gospels__book { margin: 0 0 0.75rem; font-family: var(--tbe-ui); font-size: 0.95rem; letter-spacing: 0.04em; }
+.tbe-gospels__book a { color: var(--tbe-ink); text-decoration: none; }
+.tbe-gospels__book a:hover .tbe-gospels__ref, .tbe-gospels__book a:focus-visible .tbe-gospels__ref { color: var(--tbe-accent); }
+.tbe-gospels__ref { color: var(--tbe-muted); font-weight: 400; }
+
+.tbe-gospels__text { margin: 0; line-height: 1.7; }
+.tbe-gospels__text .tbe-vn { margin-inline-end: 0.15em; font-size: 0.7em; vertical-align: super; color: var(--tbe-muted); }
+.tbe-gospels__gap { margin: 0.4rem 0; text-align: center; color: var(--tbe-muted); }
+
+.tbe-gospels__notes { margin: 2rem 0; }
+
+.tbe-gospels__note {
+	margin: 1rem 0;
+	padding: 1rem 1.25rem;
+	border-inline-start: 3px solid var(--tbe-rubric);
+	background: color-mix(in srgb, var(--tbe-rubric) 5%, var(--tbe-paper));
+}
+
+.tbe-gospels__note h3 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.tbe-gospels__quotes { margin: 0 0 0.75rem; padding: 0; list-style: none; }
+.tbe-gospels__quotes li { margin: 0.25rem 0; }
+.tbe-gospels__qref { display: inline-block; min-width: 7.5rem; font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-muted); }
+.tbe-gospels__reply { color: var(--tbe-muted); font-size: 0.95em; }
+
+.tbe-gospels__shares td:first-of-type { font-variant-numeric: tabular-nums; }
+
+.tbe-gospels__chapter ul { margin: 0.5rem 0 0; padding-inline-start: 1.2rem; }
+.tbe-gospels__chapter summary { cursor: pointer; }
+
+.tbe-gospels__credit { margin-top: 2.5rem; font-size: 0.85rem; }
