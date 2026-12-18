@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.46
+Stable tag: 0.10.47
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -60,12 +60,22 @@ Everything lives under Appearance, TBE:
 * Appearance: the colour scheme, or your own colours.
 * Reader and commentary: text size, verse numbers and section names.
 * Commentary pages: the contents list (in the page, or a bar that stays at the top), the "In short" box, the next step at the end, related entries, an optional "Ask a question" page, and links from known phrases to the pages that treat them.
+* Citations lets readers copy a reference in one of 20 styles or download it in six formats. Choose which articles show the box and whether to count activity. Counting starts off.
+* Closing marks lets you choose a symbol or image for the end of an article, its position and the entries to skip. You can hide the mark on an individual entry.
 * Reading bar: the thin bar that shows how far down a page you are.
 * Profile links: the addresses of the site's social profiles, shown in the footer.
 * ESV and licence: the token status, the live fallback and the copyright line.
 * Login screen: the site's look on the login page.
 * Starter commentary: import the ready-made notes again, as drafts.
 * Error pages: the site's own pages for errors, and lines to paste into .htaccess.
+
+== Citations and closing marks ==
+
+On a new installation, posts and commentary entries get a collapsible citation box and a small square at the end. Choose other content types or turn off automatic placement under Appearance, TBE.
+
+To choose the position yourself, insert the Citation or Closing mark block. For numbered references, use inline citations and put a bibliography at the end. In the Citations tab you can choose the formats readers see and the files they can download.
+
+If you previously used separate plugins for these features, deactivate them after updating the theme. Open Appearance, TBE and check both tabs before removing any old files. The theme can read the earlier blocks and shortcodes.
 
 == Writing commentary ==
 
@@ -122,6 +132,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
 
 == Changelog ==
+
+= 0.10.47 =
+* Citations, bibliographies and closing marks are part of TBE. Earlier content keeps working.
 
 = 0.10.46 =
 * Pictures open enlarged over the page: images in posts, pages and commentary, the manuscript pages and scans, and the Which Bible? graphic. Arrows step through a set, Escape closes.
@@ -273,6 +286,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.47 =
+Deactivate the previous citation and closing mark plugins after updating. Open Appearance, TBE to check the imported settings and any existing counts.
 
 = 0.10.29 =
 Nothing to do by hand.

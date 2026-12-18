@@ -20,6 +20,14 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.47
+
+On a site with no previous settings, check Appearance, TBE, Citations and Closing marks. Both appear automatically on posts and commentary entries. Counting is off by default.
+
+If a separate plugin provides either feature, update TBE first and then deactivate that plugin. Open Appearance, TBE as an administrator. Check the settings, an older post, one entry with a hidden mark and the citation report. Clear the page cache. The theme reads earlier blocks and shortcodes without rewriting posts.
+
+Keep the old plugins installed but inactive while checking the transfer. Their uninstall routines can delete the original settings, counts and entry overrides. The theme copies up to 100 hidden mark overrides per administrator visit and reads any remaining ones in place. A developer can check `tbe_mark_imported` for completion and `tbe_citation_history` if there was an earlier event table.
+
 ### To 0.10.46
 Nothing to do by hand. Images in your posts that link to their own file, or are not linked, now open in the lightbox; to keep an image linked to a page, link it to that page.
 

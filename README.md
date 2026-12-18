@@ -81,7 +81,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.46. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.47. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -286,6 +286,20 @@ The books keep the Greek order, names and numbering: 1 to 4 Kingdoms, 2 Esdras (
 
 ## Cross-references between the Testaments
 `data/commentary/cross-references.json` holds 32 critical cross-references, each written once and filed on **both** passages, so the note appears under the New Testament verse and under the Old Testament verse it cites. They cover how Paul reworks the Law (Galatians 3:10-17, Romans 3, 9 and 10, 1 Corinthians 9), how New Testament authors quote the Old Testament differently from its wording (Ephesians 4:8, Hebrews 10:5, Acts 7, Luke 3:36), and Jesus’ own use of Scripture (Matthew 5, 15 and 22, Mark 2 and 12, Luke 4, John 10 and 17). Each note sets the two ESV texts side by side and says plainly where they differ. They are tagged **Cross-reference**, imported and kept in step like the other starter commentary, and carry no typology: they compare wording and context only.
+
+## Citations and closing marks (0.10.47)
+
+These features load through the normal theme file list. They use the active light colour scheme and the theme asset helpers. They need no plugin, build step or external service. New installations show both features on posts and individual commentary entries. Automatic display skips reader routes, feeds, excerpts, archives and password prompts.
+
+- `inc/publishing.php` registers `tbe/citation` and `tbe/closing-mark`, loads the editor controls in the block editor and commentary drawer, and extends the existing schema graph. Scholarly articles retain their existing article ID, authorship and citations. The Google Scholar and extra Open Graph tags stand down with the supported SEO plugins.
+- `inc/publishing-settings.php` supplies the Citations and Closing marks tabs under Appearance, TBE. The options `tbe_citations` and `tbe_closing` are separate so saving one tab leaves the others alone.
+- `inc/citations.php` renders `[cite]`, `[tbe_cite]`, `[cite_bibliography]` and `[tbe_bibliography]`. Use `[cite mode="inline" style="ieee"]` followed by `[cite_bibliography style="mla"]` for linked markers and return links. The bibliography belongs to the current entry. Use `mode="bibliography"` for a single formatted reference. The box accepts `formats`, `exclude_formats`, `custom_author`, `show_toggle`, `show_copy` and `show_export`. Inline references accept `page` and `link`.
+- `inc/closing-marks.php` handles `[tbe_mark]`, automatic placement, the post override `_tbe_hide_mark`, and the notes moved by the commentary template. It protects quotes, lists, tables, FAQs, microdata, code and footnotes. A custom selector takes a single class or ID. A missing target places the mark at the end.
+- `inc/publishing-compat.php` handles old storage keys, block names and shortcodes. An active provider keeps control of its own automatic output. After deactivation an administrator visit copies settings, previous counts and up to 100 post overrides per visit. The original data stays in place. The theme reads remaining overrides directly until migration finishes.
+- `inc/citation-stats.php` uses the site table `tbe_citation_events` for optional counts, created when enabled or when importing history. The AJAX action `tbe_citation_count` accepts views, copies and downloads. Counting defaults to off. With consent required, a missing signal blocks collection. The `tbe_citation_consent` filter accepts true or false, and `tbe_citation_optout` blocks counting when true. Daily event `tbe_citation_retention` expires old counts after 90 days by default. The administrator action `tbe_clear_citation_counts` clears the theme counts.
+- `assets/js/citations.js` switches the single rendered reference and handles copying, keyboard controls and local downloads in BibTeX, RIS, EndNote, CSL-JSON, CFF and Dublin Core XML. The other assets are `assets/js/publishing-editor.js`, `assets/js/publishing-settings.js` and `assets/css/publishing.css`.
+
+Run `php tools/test_publishing.php` for the standalone checks. For a WordPress smoke test, save each tab, switch a commentary entry between automatic and manual placement, check a previous block in the editor, and confirm that one article node and one closing mark appear. Verify an excluded entry and an ordinary Bible chapter separately.
 
 ## Lightbox (0.10.46)
 Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT), bundled in `assets/vendor/lightbox2/` (`js/lightbox.min.js`, `css/lightbox.min.css`, its four images and `LICENSE.txt`); the script needs jQuery, which WordPress provides. `inc/lightbox.php`:

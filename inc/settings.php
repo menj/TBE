@@ -205,6 +205,8 @@ function tbe_settings_tabs(): array {
 		'appearance' => __( 'Appearance', 'tbe-child' ),
 		'reader'     => __( 'Reader and commentary', 'tbe-child' ),
 		'article'    => __( 'Commentary pages', 'tbe-child' ),
+		'citations'  => __( 'Citations', 'tbe-child' ),
+		'closing'    => __( 'Closing marks', 'tbe-child' ),
 		'reading'    => __( 'Reading bar', 'tbe-child' ),
 		'social'     => __( 'Profile links', 'tbe-child' ),
 		'esv'        => __( 'ESV and licence', 'tbe-child' ),
@@ -357,6 +359,8 @@ function tbe_render_settings_page(): void {
 
 		<?php if ( 'starter' === $tab ) : ?>
 			<div class="tbe-panel tbe-card"><?php tbe_render_starter_tab(); ?></div>
+		<?php elseif ( in_array( $tab, array( 'closing', 'citations' ), true ) ) : ?>
+			<div class="tbe-panel tbe-card"><?php tbe_publishing_tab( $tab ); ?></div>
 		<?php elseif ( 'errors' === $tab ) : ?>
 			<div class="tbe-panel tbe-card"><?php tbe_render_errors_tab(); ?></div>
 		<?php elseif ( 'updates' === $tab ) : ?>
@@ -443,6 +447,8 @@ function tbe_settings_tab_icon( string $slug ): string {
 		'appearance' => 'dashicons-art',
 		'reader'     => 'dashicons-book',
 		'article'    => 'dashicons-media-document',
+		'citations'  => 'dashicons-editor-quote',
+		'closing'    => 'dashicons-editor-paragraph',
 		'reading'    => 'dashicons-chart-bar',
 		'social'     => 'dashicons-share',
 		'esv'        => 'dashicons-text-page',

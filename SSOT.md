@@ -110,6 +110,13 @@ The fixed facts and the rules of the TBE theme. When README.md, readme.txt, CHAN
 - Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).
 - The source of the critical-commentary pack, on the Sources page and nowhere else.
 
+## Article tools (0.10.47)
+
+- Citations and closing marks belong to Appearance, TBE. Options are `tbe_citations` and `tbe_closing`. The block names are `tbe/citation` and `tbe/closing-mark`. The per-entry override is `_tbe_hide_mark`.
+- Both tools default to automatic placement on posts and standalone commentary. Manual placement suppresses the automatic copy. The site stays light. Commentary citations use the theme author unless an editor supplies an override for that reference.
+- Keep the original settings and content intact during transfer. Keep old identifiers in the compatibility reader. The event table is `tbe_citation_events` with the site prefix. The migration options are `tbe_citation_table`, `tbe_citation_history` and `tbe_mark_imported`. Counts default to off.
+- The citation templates by MENJ carry GPL-2.0-or-later. The closing mark adaptation by MENJ carries GPL-3.0-or-later. The combined theme remains GPL-3.0-or-later.
+
 ## Contributor rules
 
 - Never remove a feature. A rename comes with a redirect or a fallback.
