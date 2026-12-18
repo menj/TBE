@@ -2,7 +2,7 @@
 
 ## 0.10.50
 
-Citations and closing marks, built into the theme. Both are off until turned on. Nothing removed, nothing renamed.
+Citations and closing marks, built into the theme. Citation boxes appear on posts and commentary entries; closing marks are off until turned on. Nothing removed, nothing renamed.
 
 ### Added
 - Citations and Closing marks under Appearance, TBE, with blocks in the editor and commentary drawer (`inc/publishing.php`, `inc/publishing-settings.php`, `inc/citations.php`, `inc/closing-marks.php`).
@@ -12,7 +12,8 @@ Citations and closing marks, built into the theme. Both are off until turned on.
 - Test: `tools/test_publishing.php`.
 
 ### Changed
-- Automatic citation boxes and closing marks default to off, so nothing appears on the site until an administrator turns them on.
+- Automatic closing marks default to off; automatic citation boxes default to on.
+- Small clean-ups from review: one template lookup per citation, one export list per box, the mark's class escaped, no empty `article:author` tag when the author has no address.
 - `assets/css/publishing.css` loads only on a page that shows a citation box or a closing mark.
 
 ## 0.10.49

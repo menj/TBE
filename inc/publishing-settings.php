@@ -58,7 +58,7 @@ function tbe_publishing_fields( string $tab ): array {
 		);
 	}
 	return array(
-		'auto_display'                  => array( __( 'Add a citation box automatically', 'tbe-child' ), false, 'flag' ),
+		'auto_display'                  => array( __( 'Add a citation box automatically', 'tbe-child' ), true, 'flag' ),
 		'post_types'                    => array( __( 'Content types', 'tbe-child' ), $types, 'types' ),
 		'excluded_posts'                => array( __( 'Exclude post IDs, separated by commas', 'tbe-child' ), array(), 'ids' ),
 		'display_position'              => array(

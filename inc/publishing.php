@@ -216,8 +216,11 @@ function tbe_citation_head(): void {
 		}
 	}
 	if ( $options['show_og_academic'] ) {
-		$terms = get_the_terms( $post, 'tbe_commentary' === $post->post_type ? 'tbe_section' : 'category' );
-		echo '<meta property="article:author" content="' . esc_url( tbe_ld_author_node()['url'] ) . '">' . "\n";
+		$terms  = get_the_terms( $post, 'tbe_commentary' === $post->post_type ? 'tbe_section' : 'category' );
+		$author = (string) ( tbe_ld_author_node()['url'] ?? '' );
+		if ( '' !== $author ) {
+			echo '<meta property="article:author" content="' . esc_url( $author ) . '">' . "\n";
+		}
 		if ( is_array( $terms ) && $terms ) {
 			echo '<meta property="article:section" content="' . esc_attr( $terms[0]->name ) . '">' . "\n";
 		}

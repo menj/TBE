@@ -157,6 +157,6 @@ The theme's `.htaccess` refuses every `*.md` file, in any letter case, and every
 ## Article tools (0.10.50)
 
 - Citations and closing marks belong to Appearance, TBE. Options are `tbe_citations` and `tbe_closing`. The block names are `tbe/citation` and `tbe/closing-mark`. The per-entry override is `_tbe_hide_mark`.
-- Both tools default to off, and automatic placement covers posts and standalone commentary once turned on. Manual placement suppresses the automatic copy. The site stays light. Commentary citations use the theme author unless an editor supplies an override for that reference.
+- Automatic citation boxes default to on and automatic closing marks to off (owner decision, 18 December 2026); automatic placement covers posts and standalone commentary. Manual placement suppresses the automatic copy. The site stays light. Commentary citations use the theme author unless an editor supplies an override for that reference.
 - Keep the original settings and content intact during transfer. Keep old identifiers in the compatibility reader. The event table is `tbe_citation_events` with the site prefix. The migration options are `tbe_citation_table`, `tbe_citation_history` and `tbe_mark_imported`. Counts default to off.
 - The citation templates by MENJ carry GPL-2.0-or-later. The closing mark adaptation by MENJ carries GPL-3.0-or-later. The combined theme remains GPL-3.0-or-later.

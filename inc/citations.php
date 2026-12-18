@@ -80,7 +80,6 @@ function tbe_citation_templates( bool $inline = false ): array {
 		'asa'       => '{author}. {publication_date}. "{title}." <em>{sitename}</em>. Retrieved {date} ({permalink})',
 		'turabian'  => '{author}. "{title}." <em>{sitename}</em>. {publication_date}. {permalink}',
 		'wikipedia' => '{{cite web |url={permalink_url} |title={title} |website={sitename} |author={author} |date={publication_date_dmy} |access-date={date_dmy} |language={language}}}',
-
 		'acs'       => '{author}. {title}. <em>{sitename}</em> [Online] {publication_date}. {permalink} (accessed {date}).',
 		'aip'       => '{author}, "{title}," <em>{sitename}</em> {publication_year}. [Online]. Available: {permalink}',
 		'nlm'       => '{author}. {title}. <em>{sitename}</em> [Internet]. {publication_date} [cited {date}]. Available from: {permalink}',
@@ -162,8 +161,9 @@ function tbe_citation_tokens( array $data, int $limit ): array {
 }
 
 function tbe_citation_format( array $data, string $style, int $limit ): string {
-	$template = tbe_citation_templates()[ $style ] ?? tbe_citation_templates()['apa'];
-	$tokens   = tbe_citation_tokens( $data, $limit );
+	$templates = tbe_citation_templates();
+	$template  = $templates[ $style ] ?? $templates['apa'];
+	$tokens    = tbe_citation_tokens( $data, $limit );
 	if ( 'wikipedia' === $style ) {
 		$tokens = array_map( static fn( $s ) => str_replace( '|', '{{!}}', $s ), $tokens );
 	}
@@ -343,9 +343,10 @@ function tbe_citation_box( array $data, string $style, array $formats, array $op
 		$html .= '<button type="button" data-copy>' . esc_html__( 'Copy citation', 'tbe-child' ) . '</button>';
 	}
 	if ( wp_validate_boolean( $attrs['show_export'] ) && $options['enabled_export_formats'] ) {
-		$html .= '<select data-export aria-label="' . esc_attr__( 'Download citation', 'tbe-child' ) . '"><option value="">' . esc_html__( 'Download as…', 'tbe-child' ) . '</option>';
+		$exports = tbe_citation_exports();
+		$html   .= '<select data-export aria-label="' . esc_attr__( 'Download citation', 'tbe-child' ) . '"><option value="">' . esc_html__( 'Download as…', 'tbe-child' ) . '</option>';
 		foreach ( $options['enabled_export_formats'] as $key ) {
-			$html .= '<option value="' . esc_attr( $key ) . '">' . esc_html( tbe_citation_exports()[ $key ] ) . '</option>';
+			$html .= '<option value="' . esc_attr( $key ) . '">' . esc_html( $exports[ $key ] ) . '</option>';
 		}
 		$html .= '</select>';
 	}

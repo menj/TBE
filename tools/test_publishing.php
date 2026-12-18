@@ -55,7 +55,7 @@ $settings = tbe_publishing_options( 'citations' );
 check( ! $settings['enable_analytics'] && $settings['require_consent_for_analytics'], 'counts are opt-in' );
 check( 20 === count( $settings['enabled_formats'] ) && 6 === count( $settings['enabled_export_formats'] ), 'all formats are available' );
 check( array( 'post', 'tbe_commentary' ) === $settings['post_types'], 'automatic placement defaults to articles' );
-check( ! $settings['auto_display'] && ! tbe_publishing_options( 'closing' )['enabled'], 'automatic boxes and marks start off' );
+check( $settings['auto_display'] && ! tbe_publishing_options( 'closing' )['enabled'], 'citation boxes start on, closing marks start off' );
 check( ! str_contains( (string) file_get_contents( dirname( __DIR__ ) . '/inc/publishing.php' ), 'is_singular() ) {' ), 'the stylesheet loads only where used' );
 check( array( 'mla' ) === tbe_citation_formats( array( 'formats' => 'mla,ieee,bad,mla', 'exclude_formats' => 'ieee' ), $settings ), 'per-box selection and exclusions' );
 check( array( 'apa' ) === tbe_citation_formats( array( 'formats' => 'unknown' ), $settings ), 'unknown format has a fallback' );

@@ -90,7 +90,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 
 ## Citations and closing marks (0.10.50)
 
-These features load through the normal theme file list. They use the active light colour scheme and the theme asset helpers. They need no plugin, build step or external service. Both start switched off: turn on automatic placement under Appearance, TBE, or place them by hand with the blocks or shortcodes, which work either way. The stylesheet loads only on a page that shows one of them. Automatic display skips reader routes, feeds, excerpts, archives and password prompts.
+These features load through the normal theme file list. They use the active light colour scheme and the theme asset helpers. They need no plugin, build step or external service. Citation boxes appear automatically on posts and commentary entries; closing marks start off. Change either under Appearance, TBE, or place them by hand with the blocks or shortcodes, which work either way. The stylesheet loads only on a page that shows one of them. Automatic display skips reader routes, feeds, excerpts, archives and password prompts.
 
 - `inc/publishing.php` registers `tbe/citation` and `tbe/closing-mark`, loads the editor controls in the block editor and commentary drawer, and extends the existing schema graph. Scholarly articles retain their existing article ID, authorship and citations. The Google Scholar and extra Open Graph tags stand down with the supported SEO plugins.
 - `inc/publishing-settings.php` supplies the Citations and Closing marks tabs under Appearance, TBE. The options `tbe_citations` and `tbe_closing` are separate so saving one tab leaves the others alone.

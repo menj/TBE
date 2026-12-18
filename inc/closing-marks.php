@@ -72,7 +72,7 @@ function tbe_closing_mark(): string {
 	$inner                              = $image ? sprintf( '<img data-tbe-ornament src="%s" alt="" width="%d" height="%d" loading="lazy" decoding="async">', esc_url( $image ), $s['image_size_px'], $s['image_size_px'] ) : esc_html( $s['symbol'] );
 	$GLOBALS['tbe_closing_used'][ $id ] = true;
 	$class                              = 'tbe-closing-mark' . ( $s['hide_on_mobile'] ? ' tbe-closing-mark--wide' : '' );
-	return '<span class="' . $class . '" data-tbe-publishing="mark" aria-hidden="true">' . $inner . '</span>';
+	return '<span class="' . esc_attr( $class ) . '" data-tbe-publishing="mark" aria-hidden="true">' . $inner . '</span>';
 }
 
 /**

@@ -22,7 +22,7 @@ Only the versions that need something done by hand are listed.
 
 ### To 0.10.50
 
-Nothing changes on the site until you choose. Citations and Closing marks are new tabs under Appearance, TBE; automatic placement is off for both, and counting is off. Turn them on there, or insert the Citation or Closing mark block where you want one.
+Citations and Closing marks are new tabs under Appearance, TBE. After the update, posts and commentary entries show a "Cite this article" box at the end; turn this off there if you do not want it. Closing marks and counting are off. Clear the page cache so the boxes appear.
 
 If a separate plugin provides either feature, update TBE first and then deactivate that plugin. Open Appearance, TBE as an administrator. Check the settings, an older post, one entry with a hidden mark and the citation report. Clear the page cache. The theme reads earlier blocks and shortcodes without rewriting posts.
 
