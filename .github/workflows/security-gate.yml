@@ -1,0 +1,52 @@
+name: Security Gate
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+permissions:
+  contents: read
+  security-events: read
+
+concurrency:
+  group: security-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: Security alerts (none open)
+    runs-on: ubuntu-latest
+    env:
+      MAX_CRITICAL: 0
+      MAX_HIGH: 0
+      MAX_MEDIUM: 0
+      MAX_LOW: 0
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install Perl modules
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmojolicious-perl libreadonly-perl
+      - name: Code scanning alerts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        working-directory: tools/security-gate
+        run: |
+          if ! gh api "repos/$REPO/code-scanning/analyses?per_page=1" >/dev/null 2>&1; then
+            echo "No code scanning analysis yet; the CodeQL workflow creates the first one."
+            exit 0
+          fi
+          perl security-gate.pl -t "$GH_TOKEN" -r "$REPO" -c "$MAX_CRITICAL" -h "$MAX_HIGH" -m "$MAX_MEDIUM" -l "$MAX_LOW" --code-alerts
+      - name: Dependabot and secret scanning alerts
+        env:
+          TOKEN: ${{ secrets.SECURITY_GATE_TOKEN }}
+          REPO: ${{ github.repository }}
+        working-directory: tools/security-gate
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::Add the SECURITY_GATE_TOKEN secret (a token that can read Dependabot and secret scanning alerts) to check them too."
+            exit 0
+          fi
+          perl security-gate.pl -t "$TOKEN" -r "$REPO" -c "$MAX_CRITICAL" -h "$MAX_HIGH" -m "$MAX_MEDIUM" -l "$MAX_LOW" --dependency-alerts --secret-alerts
