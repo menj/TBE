@@ -83,10 +83,18 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.50. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.51. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
+
+## Security gate (0.10.51)
+
+The repository blocks a change while GitHub reports an open security alert. `.github/workflows/security-gate.yml` runs Security Gate 0.1.0 by LESIS (MIT), kept unchanged in `tools/security-gate/` (removed from the live theme with the rest of `tools/`), with a limit of 0 at every severity:
+
+- Code scanning alerts, read with the workflow's own token. CodeQL (`.github/workflows/codeql.yml`) scans the JavaScript and the workflows on every change and weekly. Until its first analysis exists the step passes with a note.
+- Dependabot and secret scanning alerts, read with the `SECURITY_GATE_TOKEN` secret. Without it the step passes with a notice.
+- `.github/dependabot.yml` checks the workflow actions, Composer and npm weekly. `SECURITY.md` says how to report a problem privately. Checkouts in the workflows do not keep the token on disk.
 
 ## Citations and closing marks (0.10.50)
 

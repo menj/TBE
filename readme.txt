@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.50
+Stable tag: 0.10.51
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -152,6 +152,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.51 =
+* A security check on every change to the theme's code: it fails when GitHub reports an open security alert. Nothing changes on the site.
 
 = 0.10.50 =
 * Citations, bibliographies and closing marks are part of TBE. Citation boxes appear on posts and commentary entries; closing marks are off until you turn them on. Earlier content keeps working.
@@ -316,6 +319,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.51 =
+Nothing to do by hand.
 
 = 0.10.50 =
 Posts and commentary entries now show a citation box; turn it off under Appearance, TBE, Citations if you do not want it. If you used separate plugins for these, deactivate them after updating and check both tabs.

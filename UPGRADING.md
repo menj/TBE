@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.51
+
+Nothing to do on the site. In the repository, add a secret named `SECURITY_GATE_TOKEN` (Settings, Secrets and variables, Actions): a fine-grained token for this repository with read access to Dependabot alerts and secret scanning alerts. Without it, the gate checks code scanning alerts only. Turn on Dependabot alerts under Settings, Code security.
+
 ### To 0.10.50
 
 Citations and Closing marks are new tabs under Appearance, TBE. After the update, posts and commentary entries show a "Cite this article" box at the end; turn this off there if you do not want it. Closing marks and counting are off. Clear the page cache so the boxes appear.

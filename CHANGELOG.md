@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.51
+
+A security gate for the repository, after Security Gate by LESIS (MIT). Nothing on the site changes.
+
+### Added
+- `.github/workflows/security-gate.yml` runs `tools/security-gate/` (Security Gate 0.1.0, unchanged) on every pull request and push to `main`. It fails when any code scanning alert is open, and, once the `SECURITY_GATE_TOKEN` secret is set, any Dependabot or secret scanning alert. The limit is 0 at every severity.
+- `.github/workflows/codeql.yml`: CodeQL code scanning for the JavaScript and the workflows, on every change and weekly.
+- `.github/dependabot.yml`: weekly update checks for the workflow actions, Composer and npm, minor and patch updates grouped.
+- `SECURITY.md`: how to report a security problem privately.
+
+### Changed
+- `ci.yml` checks out without keeping the GitHub token on disk (`persist-credentials: false`).
+
 ## 0.10.50
 
 Citations and closing marks, built into the theme. Citation boxes appear on posts and commentary entries; closing marks are off until turned on. Nothing removed, nothing renamed.
