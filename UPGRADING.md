@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.53
+
+Nothing to do by hand. The update step "Tag the commentary entries and site update posts" runs once and replaces the old capitalised tags with the new lower-case ones. Posts you wrote yourself keep their tags.
+
 ### To 0.10.52
 
 Justified text is on after the update on posts, pages and commentary entries; turn it off under Appearance, TBE, Text if you prefer ragged text. Link previews and inline notes are on and act only where an entry has a Wikipedia link or text in double brackets.

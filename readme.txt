@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.52
+Stable tag: 0.10.53
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.53 =
+* Every commentary entry and site update post has tags: lower case, chosen for search, six at most.
 
 = 0.10.52 =
 * Justified text, inline notes, Wikipedia link previews and a private login address are now part of TBE, under Appearance, TBE. Your earlier notes and login address keep working.
@@ -334,6 +337,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.53 =
+Nothing to do by hand. The update tags the theme's commentary entries and site update posts.
 
 = 0.10.52 =
 If you used separate plugins for justified text, footnotes, Wikipedia previews or a hidden login address, deactivate them after updating. Your login address carries over; bookmark it before you deactivate.

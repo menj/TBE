@@ -80,8 +80,29 @@ function tbe_write_entry( int $existing_id, array $entry, string $status ): int 
 	update_post_meta( $id, 'tbe_vstart', $ref['vstart'] );
 	update_post_meta( $id, 'tbe_vend', $ref['vend'] );
 	wp_set_object_terms( $id, array( (string) $entry['section'] ), 'tbe_section' );
-	wp_set_post_tags( $id, array_map( 'strval', (array) $entry['themes'] ), false );
+	wp_set_post_tags( $id, tbe_pack_tags( $entry ), false );
 	return (int) $id;
+}
+
+/**
+ * An entry's tags: its own list, else its themes, in lower case, without repeats, six at most.
+ *
+ * @return string[]
+ */
+function tbe_tags_clean( array $tags ): array {
+	$out = array();
+	foreach ( $tags as $tag ) {
+		$tag = trim( mb_strtolower( wp_strip_all_tags( (string) $tag ) ) );
+		if ( '' !== $tag && ! in_array( $tag, $out, true ) ) {
+			$out[] = $tag;
+		}
+	}
+	return array_slice( $out, 0, 6 );
+}
+
+/** The tags of a pack entry. */
+function tbe_pack_tags( array $entry ): array {
+	return tbe_tags_clean( (array) ( $entry['tags'] ?? $entry['themes'] ?? array() ) );
 }
 
 /**
