@@ -12,6 +12,9 @@ Four tools built into the theme. Nothing removed, nothing renamed.
 - Credit for the preview script on the Sources page and in readme.txt.
 - Test: `tools/test_built_in_tools.php`.
 
+### Fixed
+- The security gate installs the TLS module its web client needs (`libio-socket-ssl-perl`). Without it the code scanning check stopped with an error once CodeQL had made its first analysis.
+
 ## 0.10.51
 
 A security gate for the repository, after Security Gate by LESIS (MIT). Nothing on the site changes.

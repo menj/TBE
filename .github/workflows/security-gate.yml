@@ -27,7 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Perl modules
-        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmojolicious-perl libreadonly-perl
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmojolicious-perl libreadonly-perl libio-socket-ssl-perl
       - name: Code scanning alerts
         env:
           GH_TOKEN: ${{ github.token }}
