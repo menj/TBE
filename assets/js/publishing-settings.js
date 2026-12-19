@@ -20,7 +20,7 @@
 		try {
 			const url = new URL( value, window.location.href );
 			return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '';
-		} catch ( e ) {
+		} catch {
 			return '';
 		}
 	}
