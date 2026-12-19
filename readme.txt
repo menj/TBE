@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.51
+Stable tag: 0.10.52
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -63,6 +63,9 @@ Everything lives under Appearance, TBE:
 * Commentary pages: the contents list (in the page, or a bar that stays at the top), the "In short" box, the next step at the end, related entries, an optional "Ask a question" page, and links from known phrases to the pages that treat them.
 * Citations lets readers copy a reference in one of 20 styles or download it in six formats. Choose which articles show the box and whether to count activity. The box appears on posts and commentary entries; counting starts off.
 * Closing marks lets you choose a symbol or image for the end of an article, its position and the entries to skip. You can hide the mark on an individual entry. Off until you turn it on.
+* Text: justified text with hyphenation for posts, pages and commentary, ragged on phones unless you choose otherwise, and two finishing touches (no short word alone on a last line, thin spaces around dashes).
+* Notes: text written ((between double brackets)) becomes a numbered note, listed after the text or in Notes and sources, with the note shown when a reader points at its number.
+* Link previews: a short preview of a Wikipedia article when a reader hovers over or taps a link to it.
 * Reading bar: the thin bar that shows how far down a page you are.
 * Profile links: the addresses of the site's social profiles, shown in the footer.
 * Post order: which kinds of post you can put in your own order within a category, tag or section, and whether a newly published post goes first or last.
@@ -89,6 +92,14 @@ A citation box appears at the end of posts and commentary entries. Closing marks
 To choose the position yourself, insert the Citation or Closing mark block. For numbered references, use inline citations and put a bibliography at the end. In the Citations tab you can choose the formats readers see and the files they can download.
 
 If you previously used separate plugins for these features, deactivate them after updating the theme. Open Appearance, TBE and check both tabs before removing any old files. The theme can read the earlier blocks and shortcodes.
+
+== Notes, text and the login address ==
+
+To add a note, write it in double brackets where it belongs: "added later ((The oldest copies omit it.))". It gets a number, and the note is listed at the end. ((ref:1)) repeats the first note.
+
+Justified text is on for posts, pages and commentary entries. Scripture and the Greek and Hebrew are never justified. Change it under Appearance, TBE, Text.
+
+Under Appearance, TBE, Login screen you can set a private login address, such as /enter-here/. The login form then answers there only. Bookmark it. If it is lost, add define( 'TBE_LOGIN_ADDRESS_OFF', true ); to wp-config.php.
 
 == Writing commentary ==
 
@@ -149,9 +160,13 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Profile icons: the Minimalist Social and Platform Icons Pack, GPL; the LinkedIn and Scribd icons by Font Awesome, CC BY 4.0.
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
+* Link previews: the preview script by the Wikimedia Foundation and contributors, MIT.
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.52 =
+* Justified text, inline notes, Wikipedia link previews and a private login address are now part of TBE, under Appearance, TBE. Your earlier notes and login address keep working.
 
 = 0.10.51 =
 * A security check on every change to the theme's code: it fails when GitHub reports an open security alert. Nothing changes on the site.
@@ -319,6 +334,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.52 =
+If you used separate plugins for justified text, footnotes, Wikipedia previews or a hidden login address, deactivate them after updating. Your login address carries over; bookmark it before you deactivate.
 
 = 0.10.51 =
 Nothing to do by hand.

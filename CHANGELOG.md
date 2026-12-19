@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.10.52
+
+Four tools built into the theme. Nothing removed, nothing renamed.
+
+### Added
+- `inc/text-setting.php` and `assets/css/text-setting.css`: justified text with hyphenation for posts, pages and commentary entries, ragged on phones by default, editor selectors to leave alone, and two optional refinements (a short last word kept on the line before, thin no-break spaces around dashes). Scripture, the original languages, captions, notes, tables and citations are never justified; the Bible reader is untouched. New tab: Appearance, TBE, Text.
+- `inc/inline-notes.php` and `assets/css/inline-notes.css`: text ((between double brackets)) becomes a numbered note, with `ref:N`, identical notes combined, `<!--startnum=N-->`, seven numbering styles (the custom field `footnote_style` per entry) and the note shown on hover or focus. On a commentary page the list joins Notes and sources. New tab: Notes.
+- `inc/link-previews.php` with `assets/vendor/link-preview/` (MIT, licence beside it): previews of Wikipedia articles on hover or tap, loaded only on an entry with a Wikipedia link or a `data-wp-title` word, in the site's light colours. The content security policy allows `*.wikipedia.org` for the previews. New tab: Link previews.
+- `inc/login-address.php`: an optional private login address (`login_slug` on the Login screen tab). `/wp-login.php`, `/wp-register.php` and, for visitors not logged in, `/wp-admin/` answer with the 404 page. `TBE_LOGIN_ADDRESS_OFF` in wp-config.php restores the usual address. An earlier address carries over once.
+- Credit for the preview script on the Sources page and in readme.txt.
+- Test: `tools/test_built_in_tools.php`.
+
 ## 0.10.51
 
 A security gate for the repository, after Security Gate by LESIS (MIT). Nothing on the site changes.

@@ -7,7 +7,7 @@
  * Appearance → TBE → Login screen: a switch (login_design, on by default), an optional logo URL
  * (login_logo) and an optional line above the form (login_message). While a plugin that styles the
  * login screen is active (LoginPress, Custom Login, Login Logo, Branda and the like), the theme steps
- * aside. The module builds no login address, so WPS Hide Login keeps moving it.
+ * aside. The address itself is moved by inc/login-address.php; the design follows it.
  *
  * @package tbe-child
  */

@@ -165,3 +165,9 @@ The theme's `.htaccess` refuses every `*.md` file, in any letter case, and every
 
 - The repository fails a pull request or push to `main` while any security alert is open: code scanning always, Dependabot and secret scanning once `SECURITY_GATE_TOKEN` is set. Limits are 0 at every severity. The gate is Security Gate 0.1.0 by LESIS (MIT) in `tools/security-gate/`, unchanged; workflows in `.github/workflows/security-gate.yml` and `codeql.yml`.
 - Workflows run with read-only permissions by default and check out with `persist-credentials: false`.
+
+## Built-in tools (0.10.52)
+
+- Text setting, inline notes, link previews and the private login address are theme modules with neutral names (`inc/text-setting.php`, `inc/inline-notes.php`, `inc/link-previews.php`, `inc/login-address.php`). Their files carry no product names, authors or links of the plugins they replace (owner decision, 19 December 2026). The only old names left are data keys read once to carry earlier settings over, and the licence notice the preview script's MIT licence requires.
+- Justified text is on by default; scripture and the original languages are never justified. Link previews and inline notes are on and act only where an entry uses them. The login address is empty, and so off, until set. `TBE_LOGIN_ADDRESS_OFF` is the way back in.
+- Link previews show Wikipedia's text with Wikipedia's credit; that credit stays.

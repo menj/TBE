@@ -20,6 +20,12 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.52
+
+Justified text is on after the update on posts, pages and commentary entries; turn it off under Appearance, TBE, Text if you prefer ragged text. Link previews and inline notes are on and act only where an entry has a Wikipedia link or text in double brackets.
+
+If separate plugins provided these tools, deactivate them after updating. A login address set in such a plugin carries over to Appearance, TBE, Login screen the first time an administrator opens the admin after the plugin is deactivated: bookmark the address first. If you are locked out, add `define( 'TBE_LOGIN_ADDRESS_OFF', true );` to wp-config.php. Clear the page cache.
+
 ### To 0.10.51
 
 Nothing to do on the site. In the repository, add a secret named `SECURITY_GATE_TOKEN` (Settings, Secrets and variables, Actions): a fine-grained token for this repository with read access to Dependabot alerts and secret scanning alerts. Without it, the gate checks code scanning alerts only. Turn on Dependabot alerts under Settings, Code security.

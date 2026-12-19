@@ -83,10 +83,20 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.51. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.52. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
+
+## Text, notes, link previews and the login address (0.10.52)
+
+Four tools that were plugins are built in, each with its own tab under Appearance, TBE, and nothing to install.
+
+- **Text** (`inc/text-setting.php`, `assets/css/text-setting.css`). Body classes `tbe-justify`, `tbe-justify-hyphens` and `tbe-justify-wide` switch the static rules; only `justify_exclude` is printed inline, after `tbe_text_clean_selectors()` strips anything that is not a selector. Applies to singular entries outside the Bible reader. The rules skip centred and right-aligned text, right-to-left text, `:lang(grc|he|hbo|ar|syc)`, scripture, citations, notes, captions and tables. `text_widows` and `text_dashes` run on `the_content` at priority 25, on text nodes only. Settings: `justify` (on), `justify_hyphens` (on), `justify_narrow` (off), `justify_exclude`, `text_widows` (off), `text_dashes` (off). Filter `tbe_text_setting`.
+- **Notes** (`inc/inline-notes.php`, `assets/css/inline-notes.css`). `the_content` at priority 9, before paragraphs are made, turns `((text))` into `<sup class="tbe-noteref">` links and a list `<ol class="wp-block-footnotes tbe-notes">`, with links both ways (`tbe-note-{post}-{n}`, `tbe-noteref-{post}-{i}`). On a commentary page whose template has the Notes and sources block, the list is added to the WordPress footnotes there. Outside a single entry the notes are removed. Settings: `notes_inline`, `notes_combine`, `notes_tips` (on), `notes_style`. Filter `tbe_notes_markers`.
+- **Link previews** (`inc/link-previews.php`, `assets/vendor/link-preview/`). The vendored MIT script, made light only (its dark rules removed), loads only when the entry has a Wikipedia link or a `data-wp-title` word, and is started on the entry's text with `detectLinks` and the light scheme. Previews are fetched from `*.wikipedia.org`, allowed in `connect-src`. Setting: `link_previews` (on). Filter `tbe_link_previews`.
+- **Login address** (`inc/login-address.php`, loaded right after the settings). The request is read as the theme loads, ahead of `wp_loaded`, where the old addresses get the 404 page and the new one serves `wp-login.php`. `site_url`, `network_site_url` and `wp_redirect` turn links to `wp-login.php` into the new address. Off on multisite, while another plugin moves the address (filter `tbe_login_address_taken`), and with `TBE_LOGIN_ADDRESS_OFF`. `tbe_login_slug_clean()` refuses query variables, WordPress's own names, words under four letters and words a post or page already uses.
+- `tools/test_built_in_tools.php` checks all four, and that none of their files carries a product name.
 
 ## Security gate (0.10.51)
 
