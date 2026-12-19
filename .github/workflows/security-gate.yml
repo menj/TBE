@@ -27,7 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Perl modules
-        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmojolicious-perl libreadonly-perl
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmojolicious-perl libreadonly-perl libio-socket-ssl-perl
       - name: Code scanning alerts
         env:
           GH_TOKEN: ${{ github.token }}
@@ -38,6 +38,7 @@ jobs:
             echo "No code scanning analysis yet; the CodeQL workflow creates the first one."
             exit 0
           fi
+          gh api "repos/$REPO/code-scanning/alerts?state=open&per_page=100" --jq '.[] | "open alert #\(.number): \(.rule.security_severity_level // .rule.severity) \(.rule.id) at \(.most_recent_instance.location.path):\(.most_recent_instance.location.start_line)"' || true
           perl security-gate.pl -t "$GH_TOKEN" -r "$REPO" -c "$MAX_CRITICAL" -h "$MAX_HIGH" -m "$MAX_MEDIUM" -l "$MAX_LOW" --code-alerts
       - name: Dependabot and secret scanning alerts
         env:

@@ -111,7 +111,22 @@ function tbe_defaults(): array {
 		// Post order (0.10.48): post type => taxonomies whose terms can order it.
 		'post_order'        => array(),
 		'order_new_first'   => 0,
+		// Text setting (inc/text-setting.php).
+		'justify'           => 1,
+		'justify_hyphens'   => 1,
+		'justify_narrow'    => 0,
+		'justify_exclude'   => '',
+		'text_widows'       => 0,
+		'text_dashes'       => 0,
+		// Inline notes (inc/inline-notes.php).
+		'notes_inline'      => 1,
+		'notes_combine'     => 1,
+		'notes_tips'        => 1,
+		'notes_style'       => 'decimal',
+		// Link previews (inc/link-previews.php).
+		'link_previews'     => 1,
 		// Login screen.
+		'login_slug'        => '',
 		'login_design'      => 1,
 		'login_logo'        => '',
 		'login_message'     => '',
@@ -210,6 +225,9 @@ function tbe_settings_tabs(): array {
 		'article'    => __( 'Commentary pages', 'tbe-child' ),
 		'citations'  => __( 'Citations', 'tbe-child' ),
 		'closing'    => __( 'Closing marks', 'tbe-child' ),
+		'text'       => __( 'Text', 'tbe-child' ),
+		'notes'      => __( 'Notes', 'tbe-child' ),
+		'previews'   => __( 'Link previews', 'tbe-child' ),
 		'reading'    => __( 'Reading bar', 'tbe-child' ),
 		'social'     => __( 'Profile links', 'tbe-child' ),
 		'order'      => __( 'Post order', 'tbe-child' ),
@@ -310,7 +328,28 @@ function tbe_sanitize_settings( $input ): array {
 			$new['order_new_first'] = $flag( 'order_new_first' );
 			break;
 
+		case 'text':
+			$new['justify']         = $flag( 'justify' );
+			$new['justify_hyphens'] = $flag( 'justify_hyphens' );
+			$new['justify_narrow']  = $flag( 'justify_narrow' );
+			$new['justify_exclude'] = tbe_text_clean_selectors( (string) ( $input['justify_exclude'] ?? '' ) );
+			$new['text_widows']     = $flag( 'text_widows' );
+			$new['text_dashes']     = $flag( 'text_dashes' );
+			break;
+
+		case 'notes':
+			$new['notes_inline']  = $flag( 'notes_inline' );
+			$new['notes_combine'] = $flag( 'notes_combine' );
+			$new['notes_tips']    = $flag( 'notes_tips' );
+			$new['notes_style']   = array_key_exists( (string) ( $input['notes_style'] ?? '' ), tbe_notes_styles() ) ? (string) $input['notes_style'] : 'decimal';
+			break;
+
+		case 'previews':
+			$new['link_previews'] = $flag( 'link_previews' );
+			break;
+
 		case 'login':
+			$new['login_slug']    = tbe_login_slug_clean( (string) ( $input['login_slug'] ?? '' ) );
 			$new['login_design']  = $flag( 'login_design' );
 			$new['login_logo']    = esc_url_raw( trim( (string) ( $input['login_logo'] ?? '' ) ), array( 'https', 'http' ) );
 			$new['login_message'] = sanitize_text_field( $input['login_message'] ?? '' );
@@ -418,6 +457,19 @@ function tbe_render_settings_page(): void {
 					tbe_render_article_tab( $s );
 					break;
 
+				case 'text':
+					tbe_render_text_tab( $s );
+					break;
+
+				case 'notes':
+					tbe_render_notes_tab( $s );
+					break;
+
+				case 'previews':
+					tbe_field_check( 'link_previews', __( 'Show a short preview of the Wikipedia article when a reader hovers over or taps a Wikipedia link', 'tbe-child' ), $s['link_previews'] );
+					echo '<p class="description">' . esc_html__( 'Applies to links to any language edition of Wikipedia in posts, pages and commentary. The preview is fetched from Wikipedia when it is opened, and shows Wikipedia\'s text with its credit. To give a word a preview without a link, wrap it in a span with data-wp-title="Article title" (and data-wp-lang="en" for another language).', 'tbe-child' ) . '</p>';
+					break;
+
 				case 'reading':
 					tbe_render_reading_tab( $s );
 					break;
@@ -435,8 +487,9 @@ function tbe_render_settings_page(): void {
 					break;
 
 				case 'login':
+					tbe_render_login_address_field( $s );
 					tbe_field_check( 'login_design', __( 'Dress the login screen in the site design: the broken-cross mark, the name in Angel and the active colour scheme', 'tbe-child' ), $s['login_design'] );
-					echo '<p class="description">' . esc_html__( 'Covers the log-in, lost-password, reset and registration screens and the box shown when a session expires. A plugin that styles the login screen, such as LoginPress, takes over while it is active. WPS Hide Login keeps working: it moves the address and the design follows.', 'tbe-child' ) . '</p>';
+					echo '<p class="description">' . esc_html__( 'Covers the log-in, lost-password, reset and registration screens and the box shown when a session expires. A plugin that styles the login screen, such as LoginPress, takes over while it is active. The design follows the private login address, when one is set above.', 'tbe-child' ) . '</p>';
 					tbe_field_text( 'login_logo', __( 'Logo URL', 'tbe-child' ), $s['login_logo'], __( 'Optional. A square image shown at 72 pixels in place of the mark.', 'tbe-child' ) );
 					tbe_field_text( 'login_message', __( 'Line above the form', 'tbe-child' ), $s['login_message'], __( 'Optional plain text on the log-in screen only, for example who may sign in.', 'tbe-child' ) );
 					break;
@@ -462,6 +515,9 @@ function tbe_settings_tab_icon( string $slug ): string {
 		'article'    => 'dashicons-media-document',
 		'citations'  => 'dashicons-editor-quote',
 		'closing'    => 'dashicons-editor-paragraph',
+		'text'       => 'dashicons-editor-justify',
+		'notes'      => 'dashicons-editor-ol',
+		'previews'   => 'dashicons-visibility',
 		'reading'    => 'dashicons-chart-bar',
 		'social'     => 'dashicons-share',
 		'order'      => 'dashicons-sort',

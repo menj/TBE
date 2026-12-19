@@ -1,0 +1,25 @@
+/*
+ * Text setting (inc/text-setting.php). Loaded only on an entry whose text is justified.
+ * Paragraphs and list items of the entry's text. Centred and right-aligned text, right-to-left text, the
+ * original languages, scripture, captions, notes, tables and citations keep their own alignment.
+ */
+body.tbe-justify .wp-block-post-content :is(p, li):not(.has-text-align-center, .has-text-align-right, .has-text-align-left, .no-justify, [dir="rtl"], :lang(grc), :lang(he), :lang(hbo), :lang(ar), :lang(syc), .is-style-scripture, .is-style-scripture *, .tbe-verse, .tbe-passage *, .tbe-term *, .tbe-answer *, .tbe-citation *, .tbe-bibliography *, .tbe-sources *, .wp-block-footnotes li, figcaption, td *, th *) {
+	text-align: justify;
+	text-justify: inter-word;
+	text-align-last: start;
+}
+
+body.tbe-justify.tbe-justify-hyphens .wp-block-post-content :is(p, li):not(.has-text-align-center, .has-text-align-right, .has-text-align-left, .no-justify, [dir="rtl"], :lang(grc), :lang(he), :lang(hbo), :lang(ar), :lang(syc), .is-style-scripture, .is-style-scripture *, .tbe-verse, .tbe-passage *, .tbe-term *, .tbe-answer *, .tbe-citation *, .tbe-bibliography *, .tbe-sources *, .wp-block-footnotes li, figcaption, td *, th *) {
+	-webkit-hyphens: auto;
+	hyphens: auto;
+	overflow-wrap: break-word;
+}
+
+/* Phones keep ragged text unless the setting says otherwise. */
+@media (max-width: 767.98px) {
+	body.tbe-justify.tbe-justify-wide .wp-block-post-content :is(p, li):not(.has-text-align-center, .has-text-align-right, .has-text-align-left, .no-justify, [dir="rtl"], :lang(grc), :lang(he), :lang(hbo), :lang(ar), :lang(syc), .is-style-scripture, .is-style-scripture *, .tbe-verse, .tbe-passage *, .tbe-term *, .tbe-answer *, .tbe-citation *, .tbe-bibliography *, .tbe-sources *, .wp-block-footnotes li, figcaption, td *, th *) {
+		text-align: start;
+		-webkit-hyphens: manual;
+		hyphens: manual;
+	}
+}
