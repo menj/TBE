@@ -20,6 +20,14 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.50
+
+Citations and Closing marks are new tabs under Appearance, TBE. After the update, posts and commentary entries show a "Cite this article" box at the end; turn this off there if you do not want it. Closing marks and counting are off. Clear the page cache so the boxes appear.
+
+If a separate plugin provides either feature, update TBE first and then deactivate that plugin. Open Appearance, TBE as an administrator. Check the settings, an older post, one entry with a hidden mark and the citation report. Clear the page cache. The theme reads earlier blocks and shortcodes without rewriting posts.
+
+Keep the old plugins installed but inactive while checking the transfer. Their uninstall routines can delete the original settings, counts and entry overrides. The theme copies up to 100 hidden mark overrides per administrator visit and reads any remaining ones in place. A developer can check `tbe_mark_imported` for completion and `tbe_citation_history` if there was an earlier event table.
+
 ### To 0.10.49
 Nothing to do by hand. The new addresses `/parallels/` answer once the update has run (the theme refreshes its permalinks when its version changes). Read the seventeen notes on where the Gospels differ before you share the section: they are drafts, in `data/gospels/notes.json`. New files: `inc/gospels.php`, `assets/css/gospels.css`, `data/gospels/`.
 

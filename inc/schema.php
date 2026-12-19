@@ -542,6 +542,10 @@ function tbe_ld_graph(): array {
 		);
 	}
 
+	if ( function_exists( 'tbe_publishing_graph' ) && is_singular() && get_queried_object() instanceof WP_Post ) {
+		tbe_publishing_graph( $page, $extra, get_queried_object() );
+	}
+
 	$nodes[] = $page;
 	$nodes[] = tbe_ld_breadcrumb( $url . '#webpage', $trail );
 	$nodes   = array_merge( $nodes, $chrome, $extra );

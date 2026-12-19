@@ -46,7 +46,8 @@ add_action(
 		if ( ! $context ) {
 			return;
 		}
-		$core = array( 'wp-element', 'wp-components', 'wp-block-editor', 'wp-blocks', 'wp-block-library', 'wp-format-library', 'wp-data', 'wp-api-fetch', 'wp-i18n' );
+		tbe_publishing_editor();
+		$core = array( 'tbe-publishing-editor', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-blocks', 'wp-block-library', 'wp-format-library', 'wp-data', 'wp-api-fetch', 'wp-i18n' );
 		foreach ( array( 'wp-components', 'wp-block-editor', 'wp-block-library', 'wp-format-library' ) as $style ) {
 			wp_enqueue_style( $style );
 		}

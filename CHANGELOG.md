@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.50
+
+Citations and closing marks, built into the theme. Citation boxes appear on posts and commentary entries; closing marks are off until turned on. Nothing removed, nothing renamed.
+
+### Added
+- Citations and Closing marks under Appearance, TBE, with blocks in the editor and commentary drawer (`inc/publishing.php`, `inc/publishing-settings.php`, `inc/citations.php`, `inc/closing-marks.php`).
+- Twenty citation styles, inline references, bibliographies, six download formats, Google Scholar metadata and optional citation counts (`inc/citation-stats.php`, off by default, consent required).
+- Symbols and image marks with five placement modes, entry overrides and exclusions. The article template can place a mark after its own footnotes.
+- Reads earlier CitePress and Endmark settings, blocks, shortcodes, hidden marks and counts (`inc/publishing-compat.php`).
+- Test: `tools/test_publishing.php`.
+
+### Changed
+- Automatic closing marks default to off; automatic citation boxes default to on.
+- Small clean-ups from review: one template lookup per citation, one export list per box, the mark's class escaped, no empty `article:author` tag when the author has no address.
+- `assets/css/publishing.css` loads only on a page that shows a citation box or a closing mark.
+
 ## 0.10.49
 
 The Gospel parallels, and the review notes on 0.10.47. Nothing removed, nothing renamed.
