@@ -15,3 +15,4 @@ Keep the five base documents to `.claude/skills/theme-docs/SKILL.md` whenever a 
 - 18 December 2026: the Gospel parallels name no source for their table of passages. In the owner's words: "dont mention the source". The ESV and STEPBible credits stay (0.10.49).
 - 18 December 2026: automatic citation boxes are on by default; closing marks stay off. In the owner's words: "citations on by default".
 - 19 December 2026: four plugins (justified text, footnotes, Wikipedia previews, hidden login) are built into the theme with every product name, author and link removed, except data keys read once to carry settings over and the licence notices the licences require. In the owner's words: "strip all unique identity and identifying factors, strictly nativise and integrate fully".
+- 19 December 2026: tags on posts are lower case, SEO optimised, six at most. In the owner's words: "must be lowercase, seo optimised, 6 at most".

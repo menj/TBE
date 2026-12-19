@@ -171,3 +171,7 @@ The theme's `.htaccess` refuses every `*.md` file, in any letter case, and every
 - Text setting, inline notes, link previews and the private login address are theme modules with neutral names (`inc/text-setting.php`, `inc/inline-notes.php`, `inc/link-previews.php`, `inc/login-address.php`). Their files carry no product names, authors or links of the plugins they replace (owner decision, 19 December 2026). The only old names left are data keys read once to carry earlier settings over, and the licence notice the preview script's MIT licence requires.
 - Justified text is on by default; scripture and the original languages are never justified. Link previews and inline notes are on and act only where an entry uses them. The login address is empty, and so off, until set. `TBE_LOGIN_ADDRESS_OFF` is the way back in.
 - Link previews show Wikipedia's text with Wikipedia's credit; that credit stays.
+
+## Tags (0.10.53)
+
+- Tags are lower case, chosen for search, and six at most per post (owner decision, 19 December 2026). Every pack entry and site update post carries three to six. `tools/test_tags.php` enforces it.

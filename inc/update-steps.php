@@ -42,6 +42,12 @@ function tbe_update_steps(): array {
 			// It fills only what the theme does not have yet, and leaves the plugin's own data alone.
 			'repeatable' => true,
 		),
+		'post_tags'           => array(
+			'label'      => __( 'Tag the commentary entries and site update posts (lower case, six at most)', 'tbe-child' ),
+			'run'        => 'tbe_update_step_post_tags',
+			// Only the theme's own entries and posts are tagged, and running it again changes nothing more.
+			'repeatable' => true,
+		),
 		'clear_old_caches'    => array(
 			'label'      => __( 'Clear search caches from earlier versions', 'tbe-child' ),
 			'run'        => 'tbe_update_step_clear_old_caches',
@@ -62,6 +68,7 @@ function tbe_update_versions(): array {
 		'0.10.37' => array( 'check_data', 'clear_old_caches' ),
 		'0.10.43' => array( 'site_content' ),
 		'0.10.48' => array( 'post_order_import' ),
+		'0.10.53' => array( 'post_tags' ),
 	);
 }
 
@@ -202,6 +209,9 @@ function tbe_update_step_site_content( TBE_Update_Context $ctx ): void {
 			}
 			$post['post_category'] = $cat ? array( $cat ) : array();
 		}
+		if ( 'post' === $type && ! empty( $item['tags'] ) ) {
+			$post['tags_input'] = tbe_tags_clean( (array) $item['tags'] );
+		}
 		$id = wp_insert_post( $post, true );
 		if ( is_wp_error( $id ) ) {
 			$ctx->row( $item['title'], $id->get_error_message(), 'error' );
@@ -214,6 +224,74 @@ function tbe_update_step_site_content( TBE_Update_Context $ctx ): void {
 		$ctx->row( $item['title'], 'page' === $type ? __( 'page drafted', 'tbe-child' ) : __( 'post drafted', 'tbe-child' ), 'change' );
 	}
 	update_option( 'tbe_site_content_made', array_values( array_unique( $made ) ), false );
+}
+
+/**
+ * Step (0.10.53): the tags of the commentary entries the starter packs made, and of the site update posts, from
+ * the theme's data: lower case, six at most. Tags only: titles, text and the owner's edits are not touched. A tag
+ * the theme used before that no longer has any post (the old capitalised themes) is removed.
+ */
+function tbe_update_step_post_tags( TBE_Update_Context $ctx ): void {
+	$want = array();
+	foreach ( tbe_packs() as $pack ) {
+		foreach ( $pack['entries'] as $entry ) {
+			$want[ 'pack:' . $entry['key'] ] = tbe_pack_tags( $entry );
+		}
+	}
+	$old_themes = array();
+	foreach ( tbe_packs() as $pack ) {
+		foreach ( $pack['entries'] as $entry ) {
+			$old_themes = array_merge( $old_themes, (array) ( $entry['themes'] ?? array() ) );
+		}
+	}
+	$ids     = get_posts(
+		array(
+			'post_type'      => 'tbe_commentary',
+			'post_status'    => 'any',
+			'posts_per_page' => -1,
+			'fields'         => 'ids',
+			'meta_key'       => 'tbe_pack_key', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- A one-off update step.
+		)
+	);
+	$changed = 0;
+	foreach ( $ids as $i => $id ) {
+		$ctx->progress( $i + 1, count( $ids ) );
+		$tags = $want[ 'pack:' . get_post_meta( $id, 'tbe_pack_key', true ) ] ?? null;
+		if ( null === $tags ) {
+			continue;
+		}
+		$now  = (array) wp_get_post_tags( $id, array( 'fields' => 'names' ) );
+		$sort = $tags;
+		sort( $now );
+		sort( $sort );
+		if ( $now !== $sort ) {
+			wp_set_post_tags( $id, $tags, false );
+			++$changed;
+		}
+	}
+	$ctx->row( __( 'Commentary entries', 'tbe-child' ), sprintf( /* translators: 1: changed, 2: all */ __( '%1$d of %2$d tagged', 'tbe-child' ), $changed, count( $ids ) ), $changed ? 'change' : '' );
+
+	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/site/content.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+	foreach ( (array) ( $data['posts'] ?? array() ) as $item ) {
+		$slug = (string) ( $item['slug'] ?? sanitize_title( $item['title'] ) );
+		$post = get_page_by_path( $slug, OBJECT, 'post' );
+		if ( $post && ! empty( $item['tags'] ) ) {
+			wp_set_post_tags( $post->ID, tbe_tags_clean( (array) $item['tags'] ), false );
+			$ctx->row( $item['title'], __( 'tagged', 'tbe-child' ), 'change' );
+		}
+	}
+
+	$removed = 0;
+	foreach ( array_unique( $old_themes ) as $name ) {
+		$term = get_term_by( 'name', $name, 'post_tag' );
+		if ( $term && 0 === (int) $term->count && mb_strtolower( $name ) !== $name ) {
+			wp_delete_term( $term->term_id, 'post_tag' );
+			++$removed;
+		}
+	}
+	if ( $removed ) {
+		$ctx->row( __( 'Old tags', 'tbe-child' ), sprintf( /* translators: %d: number */ __( '%d unused capitalised tags removed', 'tbe-child' ), $removed ), 'change' );
+	}
 }
 
 /**

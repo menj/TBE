@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.53
+
+Tags for the posts. Nothing removed, nothing renamed.
+
+### Added
+- Every commentary pack entry (413) carries `tags`: three to six, lower case, chosen for search. They are built from the entry's theme (for example "nature of god", "authorship of the torah"), its book ("book of genesis", "gospel of matthew"), the subjects it discusses ("moses", "genealogy of jesus"), the pack's field ("biblical criticism", "textual criticism") and its testament.
+- The six site update posts in `data/site/content.json` carry tags too, and new ones are drafted with them.
+- Update step `post_tags`: tags the entries the packs made and the site update posts, replacing the old capitalised theme tags, and removes those old tags once no post uses them. Titles, text and your edits are not touched.
+- `tbe_tags_clean()` and `tbe_pack_tags()` (lower case, no repeats, six at most). Test: `tools/test_tags.php`.
+
 ## 0.10.52
 
 Four tools built into the theme. Nothing removed, nothing renamed.

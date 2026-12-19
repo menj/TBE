@@ -34,31 +34,79 @@
   {
    "key": "septuagint",
    "title": "The Septuagint is here",
+   "tags": [
+    "septuagint",
+    "greek old testament",
+    "brenton septuagint",
+    "lxx",
+    "bible translations",
+    "old testament"
+   ],
    "content": "<!-- wp:paragraph -->\n<p>The Greek Old Testament can now be read in full at <a href=\"{home}/septuagint/\">/septuagint/</a>, with Sir Lancelot Brenton's English translation beside the Greek. A switch shows the Greek, the English or both.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The Septuagint is the Bible the apostles quoted most often. Where the New Testament cites the Old and the wording does not match your Bible, the Septuagint is usually the reason.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Every Old Testament chapter now links to its Greek chapter, renumbered where the Greek counts differently, as it does in the Psalms and Jeremiah.</p>\n<!-- /wp:paragraph -->\n\n"
   },
   {
    "key": "which-bible",
    "title": "Which Bible? One page, every canon",
+   "tags": [
+    "biblical canon",
+    "bible canons compared",
+    "catholic bible",
+    "ethiopian bible",
+    "deuterocanonical books",
+    "bible translations"
+   ],
    "content": "<!-- wp:paragraph -->\n<p>Christians do not all have the same Bible. A Protestant Bible has 66 books, a Catholic one 73, and the Ethiopian Orthodox canon more than 80.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The new <a href=\"{home}/which-bible/\">Which Bible?</a> page sets them side by side: how many books each church counts, which text each translation follows, which verses differ, and which books were dropped. Every point links to its evidence, and there is a graphic to share.</p>\n<!-- /wp:paragraph -->\n\n"
   },
   {
    "key": "more-books",
    "title": "Nine more books to read",
+   "tags": [
+    "apocrypha",
+    "early christian writings",
+    "didache",
+    "1 clement",
+    "maccabees",
+    "book of enoch"
+   ],
    "content": "<!-- wp:paragraph -->\n<p>Nine more early writings have been added to the <a href=\"{home}/bible/index/\">book list</a>:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>1 and 2 Clement</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>The Didache</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>The Epistle of Barnabas</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>3 Corinthians</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>3 and 4 Maccabees</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>Psalm 151</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>4 Baruch, in a new translation with the Greek under each verse</li>\n<!-- /wp:list-item -->\n</ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>They join 1 Enoch, Jubilees, the Shepherd of Hermas, the Apocalypse of Peter and the books of the Ethiopian canon. Each one says which churches read it, and where it was left out.</p>\n<!-- /wp:paragraph -->\n\n"
   },
   {
    "key": "manuscripts",
    "title": "Where the manuscripts differ",
+   "tags": [
+    "bible manuscripts",
+    "dead sea scrolls",
+    "textual variants",
+    "hebrew manuscripts",
+    "great isaiah scroll",
+    "textual criticism"
+   ],
    "content": "<!-- wp:paragraph -->\n<p>The <a href=\"{home}/manuscripts/hebrew/\">Hebrew manuscripts</a> page lists 1,528 places where the Hebrew text is written one way and read another, the scribes' own notes on their copies.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>The Dead Sea Scroll comparison now covers the whole of Isaiah, and the <a href=\"{home}/manuscripts/\">manuscripts</a> section shows, passage by passage, where the Greek copies of the Gospels disagree, with page images from the editions that record it.</p>\n<!-- /wp:paragraph -->\n\n"
   },
   {
    "key": "print",
    "title": "Print any chapter, or save it as a PDF",
+   "tags": [
+    "printable bible",
+    "bible pdf",
+    "print bible chapters",
+    "esv bible",
+    "bible reader",
+    "bible study"
+   ],
    "content": "<!-- wp:paragraph -->\n<p>Every chapter now has a Print button on its reading toolbar. It gives a clean page for paper, with the notes printed open, and your browser's \"Save as PDF\" turns it into a file to keep or share.</p>\n<!-- /wp:paragraph -->\n\n"
   },
   {
    "key": "site-map",
    "title": "The whole site on one page",
+   "tags": [
+    "site map",
+    "bible study resources",
+    "online bible",
+    "bible commentary",
+    "biblical criticism",
+    "septuagint"
+   ],
    "content": "<!-- wp:paragraph -->\n<p>The new <a href=\"{home}/sitemap/\">site map</a> lists every part of the site by subject: the Bible, the books beyond the 66, the Septuagint, the study tools, the commentary and the glossary, with jump links to each.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Search engines get the same: every chapter, lexicon entry and reader page is now in the site's XML sitemap, so they can be found from a search.</p>\n<!-- /wp:paragraph -->\n\n"
   }
  ],
