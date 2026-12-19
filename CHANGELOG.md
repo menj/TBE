@@ -14,6 +14,8 @@ Four tools built into the theme. Nothing removed, nothing renamed.
 
 ### Fixed
 - The security gate installs the TLS module its web client needs (`libio-socket-ssl-perl`). Without it the code scanning check stopped with an error once CodeQL had made its first analysis.
+- The closing-mark image preview on the settings screen (`assets/js/publishing-settings.js`) now parses the typed address and shows only an http or https image. Code scanning had raised it as a high alert (DOM text used as a URL).
+- The security gate prints each open code scanning alert (rule and file) before it checks them. CodeQL runs on version 4 of its action.
 
 ## 0.10.51
 

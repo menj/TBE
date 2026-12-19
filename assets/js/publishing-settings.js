@@ -15,16 +15,26 @@
 			media.open();
 		} );
 	}
+	// Only a web address (http or https) is shown; anything else, such as javascript: or data:, gives nothing.
+	function safeUrl( value ) {
+		try {
+			const url = new URL( value, window.location.href );
+			return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '';
+		} catch ( e ) {
+			return '';
+		}
+	}
 	function update() {
 		preview.replaceChildren();
 		if ( field( 'symbol' ) ) {
 			const image = field( 'type' ).value === 'image';
 			preview.append( preview.dataset.sample + ' ' );
-			if ( image && /^https?:\/\//i.test( field( 'image_url' ).value ) ) {
+			const src = image ? safeUrl( field( 'image_url' ).value ) : '';
+			if ( src ) {
 				const img = document.createElement( 'img' );
 				img.width = img.height = Math.max( 12, Math.min( 32, Number( field( 'image_size_px' ).value ) ) );
 				img.alt = '';
-				img.src = field( 'image_url' ).value;
+				img.src = src;
 				preview.append( img );
 			} else {
 				preview.append( field( 'symbol' ).value.slice( 0, 12 ) || '∎' );
