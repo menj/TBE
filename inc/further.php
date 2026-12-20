@@ -170,6 +170,19 @@ function tbe_further_names( array $canon ): string {
 	return $out;
 }
 
+/** A book's background ("background" in data/canons.json): paragraphs on where it came from and what became of it. */
+function tbe_further_background( array $canon ): string {
+	$paras = array_filter( array_map( 'strval', (array) ( $canon['background'] ?? array() ) ) );
+	if ( ! $paras ) {
+		return '';
+	}
+	$out = '<section class="tbe-further__background" aria-labelledby="tbe-further-background"><h2 class="tbe-ornament" id="tbe-further-background">' . esc_html__( 'Background', 'tbe-child' ) . '</h2>';
+	foreach ( $paras as $para ) {
+		$out .= '<p>' . esc_html( $para ) . '</p>';
+	}
+	return $out . '</section>';
+}
+
 function tbe_view_further_book( array $book ): string {
 	$canon = TBE_Further::canon( (string) $book['slug'] );
 	$out   = '<div class="tbe-reader tbe-book tbe-further">';
@@ -187,6 +200,7 @@ function tbe_view_further_book( array $book ): string {
 	if ( '' !== $chips ) {
 		$out .= '<div class="tbe-canon-line"><span class="tbe-canon-line__label">' . esc_html__( 'Counted as scripture by', 'tbe-child' ) . '</span>' . $chips . '</div>';
 	}
+	$out   .= tbe_further_background( $canon );
 	$out   .= tbe_further_credit( $book );
 	$titled = '' !== (string) ( $book['chapters'][0]['title'] ?? '' );
 	$out   .= '<h2 class="tbe-ornament">' . esc_html__( 'Chapters', 'tbe-child' ) . '</h2><ol class="' . ( $titled ? 'tbe-further__parts' : 'tbe-chapters' ) . '">';

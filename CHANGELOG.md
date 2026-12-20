@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.80
+
+The Diatessaron. Nothing removed, nothing renamed.
+
+### Added
+- `data/further/diatessaron.json`: Tatian's Diatessaron in Hope W. Hogg's translation from the Arabic (Ante-Nicene Fathers 9, 1896; public domain), from the copy on earlychristianwritings.com that the owner supplied. 54 printed sections (the copy has no Section XXXIII), 321 paragraphs, about 64,000 words, and the two subscriptions that end the manuscripts. `tools/build_diatessaron.py` drops the print's line numbers (they split sentences), the "Arabic" footnote marks and the broken-word hyphens, marks one gap the copy has ("xxxxxx") as [...], and cuts each section into paragraphs at the print's short lines. Not reworded.
+- A "Background" section on a further book's page (`background` in `data/canons.json`, `tbe_further_background()`). For the Diatessaron: Tatian and the harmony; its use in the Syriac-speaking churches; its removal under Rabbula of Edessa and Theodoret of Cyrrhus; what survives (Ephrem's commentary, Codex Fuldensis, the Dura-Europos fragment, the Arabic translation); and why critics read it.
+- The Diatessaron in the "Which books were once scripture?" list on Which Bible?.
+- Tests in `tools/test_further.php`.
 ## 0.10.79
 
 Home page width, 25 December 2026. Nothing removed, nothing renamed.

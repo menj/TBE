@@ -131,7 +131,7 @@ function tbe_view_which_bible(): string {
 	// 4. Which books were scripture?
 	$out    .= '<h2 class="tbe-ornament" id="dropped">' . esc_html__( 'Which books were once scripture?', 'tbe-child' ) . '</h2>';
 	$dropped = array();
-	foreach ( array( 'hermas', 'apocalypse-of-peter', 'laodiceans' ) as $slug ) {
+	foreach ( array( 'hermas', 'apocalypse-of-peter', 'laodiceans', 'diatessaron' ) as $slug ) {
 		$book = class_exists( 'TBE_Further' ) ? TBE_Further::book( $slug ) : null;
 		if ( $book ) {
 			$dropped[] = $link( TBE_Bible::url( $slug ), (string) $book['name'] );
@@ -140,7 +140,7 @@ function tbe_view_which_bible(): string {
 	$out .= '<p>' . wp_kses_post(
 		sprintf(
 			/* translators: %s: links to the books */
-			__( 'Some books were read in churches as scripture and are in no Bible today. Codex Sinaiticus, the oldest complete New Testament, includes the Shepherd of Hermas; the Muratorian fragment accepts the Apocalypse of Peter; Laodiceans stood in Latin Bibles for a thousand years. They can be read here: %s.', 'tbe-child' ),
+			__( 'Some books were read in churches as scripture and are in no Bible today. Codex Sinaiticus, the oldest complete New Testament, includes the Shepherd of Hermas; the Muratorian fragment accepts the Apocalypse of Peter; Laodiceans stood in Latin Bibles for a thousand years; and Tatian\'s Diatessaron, the four Gospels woven into one, was the Gospel of the Syriac-speaking churches until bishops replaced it in the fifth century. They can be read here: %s.', 'tbe-child' ),
 			implode( ', ', $dropped )
 		)
 	) . '</p>';

@@ -487,6 +487,21 @@
      "language": "Latin",
      "status": "available",
      "note": "A short letter in Paul's name, in many Latin Vulgate manuscripts and in Wycliffe's English Bible."
+    },
+    {
+     "slug": "diatessaron",
+     "name": "Diatessaron (Tatian)",
+     "traditions": [],
+     "badge": "Once read as scripture",
+     "language": "Syriac, read here in the Arabic translation",
+     "status": "available",
+     "note": "The four Gospels woven into one story by Tatian about 170. It was the Gospel text of the Syriac-speaking churches for generations, until bishops in the fifth century had it taken out of use and replaced with the four Gospels.",
+     "background": [
+      "Tatian was an Assyrian by birth, as he says himself, and a pupil of Justin Martyr in Rome. Around the year 170 he left Rome for the East and put the four Gospels together into one continuous story. The Greek name Diatessaron means \"through four\"; the Syriac name was Evangelion da-Mehallete, \"the Gospel of the Mixed\". Where the Gospels tell the same event differently, Tatian chose, joined or reworded, so the book is neither Matthew, Mark, Luke nor John, but a single narrative drawn from all four. Whether he composed it in Greek or in Syriac is still argued. A Greek fragment of fourteen lines, found at Dura-Europos on the Euphrates in 1933 and dated before the town fell in 256, shows that some such harmony was read in Greek.",
+      "In the Syriac-speaking churches the Diatessaron was the Gospel for generations. Aphrahat quotes it in the fourth century, and Ephrem the Syrian wrote a commentary on it that survives in Armenian and in a Syriac manuscript. The four separate Gospels reached the same churches in an Old Syriac translation, and later in the Peshitta, and the two circulated side by side until bishops moved against the harmony. Rabbula, bishop of Edessa from 411 to 435, ordered his clergy to see that every church had the \"Separated Gospels\" and to take the Diatessaron out of use. Theodoret, bishop of Cyrrhus (423 to about 457), writes that he found more than two hundred copies in the churches of his own diocese, gathered them up, put them away, and put the Gospels of the four evangelists in their place. By then the book also carried the name of a man whom some churches counted a heretic, for Irenaeus and Eusebius charged Tatian's later followers with rejecting marriage and wine.",
+      "The Syriac Diatessaron itself is lost. What we have is a witness at one remove or more: Ephrem's commentary, readings in later Syriac writers, a Latin harmony in Codex Fuldensis (written for Victor of Capua in 546, with the Vulgate's words but the Diatessaron's order), medieval harmonies in Old Dutch and Old High German, and the Arabic translation printed here. It was made in the eleventh century by Abu'l Faraj 'Abdullah ibn at-Tayyib, a priest and physician of Baghdad, from a Syriac copy, and it survives in two manuscripts (the Vatican and the Borgian), which Antonio Ciasca printed in 1888. Hope W. Hogg put it into English for the Ante-Nicene Fathers in 1896. Because it passed through a late Syriac copy, its wording has been influenced by the Peshitta, so it shows Tatian's plan better than his words.",
+      "Textual critics read it for two reasons. It is one of the earliest witnesses to the Gospel text in the second century, earlier than the great Greek manuscripts, and its readings sometimes agree with the Old Syriac and with the \"Western\" text where the later Greek tradition differs. It also shows how the four Gospels were handled before every church read the four side by side: as sources to be combined into one account."
+     ]
     }
    ]
   },

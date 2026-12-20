@@ -396,6 +396,8 @@
 .tbe-booklist--planned li > a { flex-direction: row; }
 .tbe-further__credit { max-width: 42rem; margin: 0 auto 1.6rem; font-size: 0.9rem; }
 .tbe-further__heading { font-style: italic; text-align: center; color: var(--tbe-muted); margin-block: 0 1.2rem; }
+.tbe-further__background { max-width: 40rem; margin: 0 auto 1.6rem; }
+.tbe-further__background p { margin: 0 0 1rem; }
 .tbe-further__names { max-width: 34rem; margin: 0 auto 1.4rem; padding: 0.9rem 1.1rem; border: 1px solid var(--tbe-line); border-radius: 0.4rem; color: var(--tbe-muted); font-size: 0.95rem; }
 .tbe-further__names-title { margin: 0 0 0.4rem; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tbe-accent); }
 .tbe-further__names ul { margin: 0 0 0.5rem; padding-left: 1.1rem; }
