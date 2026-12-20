@@ -162,7 +162,7 @@ npm run lint
 | 2 | Passage search, in the hero | The reader's question: go straight to any passage or word. |
 | 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). |
 | 2a+ | "Popular passages" chips (`.tbe-passages`) and "Listen" cards (`.tbe-tiles--pair`) | Quick entry points: ten well-read chapters, and the two recorded readings (0.10.57). |
-| 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, from an Islamic-leaning position, with proposals labelled (0.10.55). |
+| 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, manuscripts first, with proposals labelled (0.10.55). |
 | 3 | "Latest commentary", the six latest notes | The evidence. Its line says each note is filed under the passage it reads, so it can be checked against the text. |
 | 4 | "Read the text yourself", the Read the books, Interlinear and Browse commentary buttons | The next step: the 66 books of the ESV with the Hebrew and Greek beneath them. |
 

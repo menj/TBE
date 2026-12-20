@@ -172,7 +172,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Home page cards and search use the scheme's colours, and reduced motion also stops movement on keyboard focus.
 
 = 0.10.55 =
-* The home page has a short note on how the site reads the text: critically, from an Islamic-leaning position, with proposals labelled as such.
+* The home page has a short note on how the site reads the text: critically, manuscripts first, with proposals labelled as such.
 
 = 0.10.54 =
 * A new home page: a warm band with a larger search box, a "Start reading today" panel of quick links, and a grid of ways to study (books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index).

@@ -22,7 +22,7 @@ Review fixes for the home page. Nothing removed, nothing renamed.
 Owner decision of 20 December 2026. Nothing removed, nothing renamed.
 
 ### Added
-- Home page: a short approach note under the study grid (`.tbe-approach`) saying the site reads the text critically from an Islamic-leaning position and labels proposals as proposals. It links to the book list.
+- Home page: a short approach note under the study grid (`.tbe-approach`) saying the site reads the text critically, manuscripts first, and labels proposals as proposals. It links to the book list.
 
 ## 0.10.54
 
