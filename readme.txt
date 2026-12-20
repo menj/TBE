@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.57
+Stable tag: 0.10.58
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.58 =
+* The Gospel parallels notes no longer print "The defence" under each note.
 
 = 0.10.57 =
 * The home page has a row of popular passages and a Listen strip with the recorded readings.
@@ -349,6 +352,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.58 =
+Nothing to do by hand.
 
 = 0.10.57 =
 Nothing to do by hand. Reset a saved Front page template to see the new sections.

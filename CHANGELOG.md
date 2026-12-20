@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.58
+
+Owner request, 20 December 2026: the site does not argue the other side for its subject. Nothing renamed.
+
+### Removed
+- The "The defence." paragraph under each of the 17 Gospel parallels notes, and the `reply` field behind it (`data/gospels/notes.json`, `inc/gospels.php`, `assets/css/gospels.css`, `tools/test_gospels.php`).
+
 ## 0.10.57
 
 More home page sections, with cues from five Bible study sites (popular passages, a listen strip). No text, image or name was copied. Nothing removed, nothing renamed.
