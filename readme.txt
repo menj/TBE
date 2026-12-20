@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.53
+Stable tag: 0.10.55
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.55 =
+* The home page has a short note on how the site reads the text: critically, from an Islamic-leaning position, with proposals labelled as such.
+
+= 0.10.54 =
+* A new home page: a warm band with a larger search box, a "Start reading today" panel of quick links, and a grid of ways to study (books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index).
 
 = 0.10.53 =
 * Every commentary entry and site update post has tags: lower case, chosen for search, six at most.
@@ -337,6 +343,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.55 =
+Nothing to do by hand. Reset a saved Front page template to see the new note.
+
+= 0.10.54 =
+Nothing to do by hand. If you saved your own copy of the Front page template in the Site Editor, reset it to see the new home page.
 
 = 0.10.53 =
 Nothing to do by hand. The update tags the theme's commentary entries and site update posts.

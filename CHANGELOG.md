@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.55
+
+Owner decision of 20 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- Home page: a short approach note under the study grid (`.tbe-approach`) saying the site reads the text critically from an Islamic-leaning position and labels proposals as proposals. It links to the book list.
+
+## 0.10.54
+
+A new home page, with its layout taken from a Bible portal's front page. No text, image or name was copied. Nothing removed, nothing renamed.
+
+### Changed
+- `templates/front-page.html`: a "Start reading today" panel of four quick links under the hero, a grid of eight "Ways to study" cards (books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index) and the latest commentary under "Latest commentary".
+- `assets/css/base.css`: a warm full-width band behind the hero, a larger passage search with a gold border, the accent-coloured quick-link panel and the card grid (`.tbe-quick`, `.tbe-tiles`). Every colour comes from the scheme's tokens; the site stays light only.
+- `tbe_site_link_sections()` also covers `lexicon`, `manuscripts`, `parallels` and `septuagint`, so the new links stay inside a subfolder install.
+
 ## 0.10.53
 
 Tags for the posts. Nothing removed, nothing renamed.
