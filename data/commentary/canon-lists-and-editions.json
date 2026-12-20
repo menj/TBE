@@ -1,0 +1,62 @@
+{
+ "id": "canon-lists-and-editions",
+ "name": "Canon lists and critical editions",
+ "source": "Michael E. Stone, Armenian Canon Lists II to IV, Harvard Theological Review 68, 69 and 72 (1975, 1976, 1979); Vrej Nersessian, The Bible in the Armenian Tradition (British Library, 2001); Richard D. Weis, Biblia Hebraica Quinta and the Making of Critical Editions of the Hebrew Bible; Robert Philip, The Life, Times, and Missionary Enterprises of the Rev. John Campbell; the National Library of Scotland catalogue of the Newhailes manuscripts",
+ "licence": "Original text; the sources are named for their facts and are not quoted at length",
+ "note": "Commentary written for this site; the source is named on the Sources page.",
+ "held_back": 0,
+ "manual": true,
+ "entries": [
+  {
+   "key": "canon-lists-and-editions:armenian-3-corinthians",
+   "title": "Armenian lists and 3 Corinthians: 1 Corinthians 7:1",
+   "passage": "1 Corinthians 7:1",
+   "themes": [
+    "How the canon was formed"
+   ],
+   "section": "critical-commentary",
+   "content": "<!-- wp:paragraph --><p>Paul opens this part of 1 Corinthians by answering a letter the Corinthians had sent him. A later writing called 3 Corinthians presents itself as the Corinthians' letter to Paul and his reply to it.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>The site carries that writing as a further book, <a href=\"/bible/3-corinthians/\">3 Corinthians</a>. It survives in Greek, Latin, Coptic and Armenian copies.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">What the Armenian lists show</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>Armenian canon lists survive from the 7th century onward. Michael Stone edited three of them: Anania Shirakatsi (7th century), Mechitar of Ayrivank (13th century) and Gregory of Tatew (14th century). Three manuscript editions of the Armenian Bible, from Erznka (1269), Cilicia (1319) and Lvov (1619), can be set beside them.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>Across those six witnesses the standard books are the same. The differences lie at the edges. 3 Corinthians appears in Mechitar, Gregory, Cilicia and Lvov, and is missing from Anania and Erznka.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>Other items come and go as well. Anania alone lists 4 Maccabees. Mechitar leaves out the Wisdom of Solomon. Gregory adds 3 and 4 Ezra and several writings attributed to Peter, Dionysius the Areopagite and others.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">What follows</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The Armenian church read 3 Corinthians within the letters of Paul for centuries, yet its own lists do not agree on it. Nersessian describes the growth of the Armenian canon as complex, with no clear and consistent idea of what made a book canonical, and the evidence is incomplete.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph {\"className\":\"tbe-source\"} --><p class=\"tbe-source\">Commentary written for this site. See <a href=\"/sources/\">Sources</a>.</p><!-- /wp:paragraph -->",
+   "tags": [
+    "armenian bible",
+    "biblical canon",
+    "3 corinthians",
+    "new testament apocrypha",
+    "how the canon was formed"
+   ]
+  },
+  {
+   "key": "canon-lists-and-editions:bhq-jeremiah-23-3",
+   "title": "What a critical edition marks: Jeremiah 23:3",
+   "passage": "Jeremiah 23:3",
+   "themes": [
+    "How the text was handed down"
+   ],
+   "section": "critical-commentary",
+   "content": "<!-- wp:paragraph --><p>In Jeremiah 23:3 the Hebrew text has God gather the remnant of \"my flock\". The Old Greek has \"my people\" in its place. Richard Weis uses this verse to show how Biblia Hebraica Quinta (BHQ) differs from the older editions in the same series.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">Two reasons to flag a verse</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The third and fourth editions (BH3 and Biblia Hebraica Stuttgartensia) note that verse 3 has been added. No manuscript or ancient version lacks the verse. The note rests on a literary judgment that the verse sits awkwardly in its context.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>BHQ includes a note only where the surviving witnesses differ. It has no entry for an omitted verse 3, because no witness omits it. It does record the Old Greek reading, and it labels that reading as assimilation to the usual biblical expression, which points back to the Hebrew.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">Why it matters to a reader</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>In BHQ the printed text is a reference point, taken from the Leningrad Codex. The apparatus then states which reading the editors prefer and gives a short reason for rejecting the others, so the reader can disagree. Weis calls such an edition prescriptive and collative.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>BHQ is still being completed. Nine of about twenty volumes have appeared, the latest being Job in 2024. Jeremiah is in preparation, edited by Weis with Miika Tucker.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph {\"className\":\"tbe-source\"} --><p class=\"tbe-source\">Commentary written for this site. See <a href=\"/sources/\">Sources</a>.</p><!-- /wp:paragraph -->",
+   "tags": [
+    "biblia hebraica quinta",
+    "textual criticism",
+    "book of jeremiah",
+    "masoretic text",
+    "old greek"
+   ]
+  },
+  {
+   "key": "canon-lists-and-editions:hailes-missing-verses",
+   "title": "The Lord Hailes story: Matthew 5:18",
+   "passage": "Matthew 5:18",
+   "themes": [
+    "How the text was handed down"
+   ],
+   "section": "critical-commentary",
+   "content": "<!-- wp:paragraph --><p>Books and talks on the reliability of the New Testament often say that the whole of it, except about eleven verses, could be rebuilt from the writings of the first three centuries. The claim is credited to Sir David Dalrymple, Lord Hailes, a Scottish judge who died in 1792.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">Where the story comes from</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The earliest printed telling is in Robert Philip's memoir of the Rev. John Campbell. It passes through three people. Hailes told Walter Buchanan, Buchanan told Campbell, and Campbell's account was printed.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>In that account a guest at a dinner asks whether the New Testament could be recovered from the first three centuries. About two months later Hailes tells Buchanan that he has found all of it except \"seven or eleven verses, I forget which\".</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">What the record shows</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>A short memoir of Hailes, printed in the second and third editions of his book on Gibbon (1808 and 1810), says that he left almost nothing in manuscript fit for printing. It adds that he made some progress on a work for verifying the canon in an interleaved New Testament, that those who have seen it do not think it considerable enough to publish, and that it is uncertain whether he meant it for anyone else.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph --><p>His notebooks on the Greek New Testament are in the National Library of Scotland, in the Newhailes papers (MSS 25396 to 25412, described in the catalogue as printed leaves with notes, about 1759). A published count of those notebooks, which this site has not checked, finds that in the best case about 4,336 of the New Testament's 7,956 verses are not cited in them. That is about 54 percent, against the roughly 0.1 percent that eleven verses would be. The same count finds that Hailes worked on the project on and off for at least four years, not two months.</p><!-- /wp:paragraph -->\n<!-- wp:heading --><h2 class=\"wp-block-heading\">What follows</h2><!-- /wp:heading -->\n<!-- wp:paragraph --><p>The claim rests on one third-hand report of a private project that its author never published. That does not show that early quotations are useless to textual critics. It shows that this particular figure has no document behind it.</p><!-- /wp:paragraph -->\n<!-- wp:paragraph {\"className\":\"tbe-source\"} --><p class=\"tbe-source\">Commentary written for this site. See <a href=\"/sources/\">Sources</a>.</p><!-- /wp:paragraph -->",
+   "tags": [
+    "textual criticism",
+    "new testament manuscripts",
+    "church fathers",
+    "bible reliability",
+    "lord hailes"
+   ]
+  }
+ ]
+}

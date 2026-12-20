@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.59
+
+Owner request, 21 December 2026: add the material on the Armenian canon lists, Biblia Hebraica Quinta and the Lord Hailes story. Nothing removed, nothing renamed.
+
+### Added
+- The `canon-lists-and-editions` commentary pack (`data/commentary/canon-lists-and-editions.json`): three notes, filed under 1 Corinthians 7:1 (the Armenian canon lists and 3 Corinthians), Jeremiah 23:3 (what Biblia Hebraica Quinta marks, after Richard D. Weis) and Matthew 5:18 (the Lord Hailes story). The pack is marked `manual`, so the editor imports it from the Starter commentary tab.
+
 ## 0.10.58
 
 Owner request, 20 December 2026: the site does not argue the other side for its subject. Nothing renamed.

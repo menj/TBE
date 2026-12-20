@@ -41,6 +41,8 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - 9 November 2026: the owner holds the rights to use Bart D. Ehrman, *Lost Scriptures: Books that Did Not Make It into the New Testament* (Oxford University Press, 2003), including the translation of the Apocalypse of Peter by J. K. Elliott that it prints, on the site. In the owner's words: "i have all rights".
 - 23 November 2026: the owner asked for "a separate Section identifying them as possible Suhuf": the book list's `suhuf` section holds books scholars propose as the Scrolls of Abraham and Moses, presented as proposals. Otherwise nothing Islamic goes on the site for now.
 - 18 December 2026: the Gospel parallels name no source for their table of passages. In the owner's words: "dont mention the source". The ESV and STEPBible credits stay (0.10.49).
+- 21 December 2026: the owner said "do not name IA as a source". No page, pack or credit on the site names that organisation as a source; the primary sources are named instead (0.10.59).
+- 21 December 2026: the owner said "keep theHailes verse counts". The Lord Hailes note keeps the published count of the notebooks, worded as a count this site has not checked (0.10.59).
 
 ## Content facts
 
@@ -54,7 +56,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Lexicon: every Hebrew and Greek Strong's number in `data/lexicon/`, from STEPBible's TBESG and TBESH (CC BY 4.0), and Metzger's frequency list in `data/lexicon/metzger.json`.
 - Manuscripts evidence from the printed apparatuses: `data/manuscripts/editions.json` (UBS for all twenty-two passages, Swanson for the four in Matthew) with page images in `assets/img/manuscripts/books/`.
 - Manuscripts: twenty-two New Testament passages in `data/manuscripts/passages.json`, built from the CNTR transcriptions (CC BY-SA 4.0). That file and the pages built from it stay under CC BY-SA 4.0, whatever the theme's licence.
-- Starter commentary packs in `data/commentary/`: `combat-kit` (70 entries), `cross-references` (32 cross-references, each filed on both passages, so 64 entries) `gospels-and-canon` (8 entries, after two videos by C. J. Cornthwaite, restated in the site's own words) and `canon-history` (4 entries on Luke 24:44, Jude 14 to 15, Hebrews 1:3 and Revelation 22:18 to 19, after Samuel Davidson, *The Canon of the Bible*, 1877, each with its printed page numbers). Every entry key starts with its pack id.
+- Starter commentary packs in `data/commentary/`: `combat-kit` (70 entries), `cross-references` (32 cross-references, each filed on both passages, so 64 entries) `gospels-and-canon` (8 entries, after two videos by C. J. Cornthwaite, restated in the site's own words) and `canon-history` (4 entries on Luke 24:44, Jude 14 to 15, Hebrews 1:3 and Revelation 22:18 to 19, after Samuel Davidson, *The Canon of the Bible*, 1877, each with its printed page numbers). `canon-lists-and-editions` (3 notes, `manual`, on 1 Corinthians 7:1, Jeremiah 23:3 and Matthew 5:18: the Armenian canon lists, Biblia Hebraica Quinta after Richard D. Weis, and the Lord Hailes story). Every entry key starts with its pack id.
 - Glossary: 13 starter terms, created as drafts (`tbe_seed_terms()`).
 - Canons in `data/canons.json`: Jewish, Protestant, Catholic, Orthodox and Ethiopian. The deuterocanonical, further Orthodox and Ethiopian books are prepared sections marked "Not on the site yet", except 1 to 3 Meqabyan.
 - Further books from the KJV Apocrypha (public domain): Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees, the Additions to Esther and to Daniel, 1 Esdras, the Prayer of Manasseh, Ezra Sutu'el (2 Esdras 3 to 14), 5 Ezra (2 Esdras 1 and 2) and 6 Ezra (2 Esdras 15 and 16). Their names say which part of 2 Esdras each is, and each book page lists its other names (Vulgate 4 Esdras, Slavonic 3 Esdras, and so on) from `also_called` in `data/canons.json`. 2 Esdras 7:36-105, which the KJV lacks, is the English Revised Version Apocrypha (1895), public domain; the KJV's 7:36-70 are numbered 7:106-140.
@@ -113,6 +115,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).
 - Aurovrata V. and the contributors of the ReOrder Posts within Categories plugin (GPL), whose features and storage the post order follows, on the Sources page and in readme.txt (0.10.48).
 - The source of the critical-commentary pack, on the Sources page and nowhere else.
+- Michael E. Stone (Armenian Canon Lists, Harvard Theological Review), Vrej Nersessian, Richard D. Weis, Robert Philip and the National Library of Scotland catalogue, named on the Sources page through the `canon-lists-and-editions` pack's `source`.
 
 ## Contributor rules
 
