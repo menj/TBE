@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.55
+
+Owner decision of 20 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- Home page: a short approach note under the study grid (`.tbe-approach`) saying the site reads the text critically from an Islamic-leaning position and labels proposals as proposals. It links to the book list.
+
 ## 0.10.54
 
 A new home page, with its layout taken from a Bible portal's front page. No text, image or name was copied. Nothing removed, nothing renamed.

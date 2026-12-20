@@ -205,6 +205,8 @@ body:has(.tbe-hero) .tbe-hero .tbe-search input[type="search"]:focus { border-co
 .tbe-quick__link:hover .tbe-quick__arrow { transform: translateX(4px); }
 @media (min-width: 48rem) { .tbe-quick__links { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } }
 
+.tbe-approach { max-width: 40rem; margin: calc(-1 * clamp(1rem, 3vw, 2rem)) auto clamp(2.5rem, 6vw, 4rem); padding-inline-start: 1rem; border-inline-start: 3px solid var(--tbe-gold); color: var(--tbe-muted); font-size: 0.95rem; }
+.tbe-approach p { margin: 0; }
 .tbe-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; padding: 0; margin: 0 0 clamp(2.5rem, 6vw, 4rem); list-style: none; }
 .tbe-tiles > li { margin: 0; }
 .tbe-tile {
