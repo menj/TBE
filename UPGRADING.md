@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.54
+
+Nothing to do by hand. A Front page template saved in the Site Editor keeps its own layout: reset it (Appearance, Editor, Templates, Front page, Reset) to see the new home page.
+
 ### To 0.10.53
 
 Nothing to do by hand. The update step "Tag the commentary entries and site update posts" runs once and replaces the old capitalised tags with the new lower-case ones. Posts you wrote yourself keep their tags.
