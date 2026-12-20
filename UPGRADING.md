@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.59
+
+Optional: open Appearance, TBE, Starter commentary and import the Canon lists and critical editions pack. It is marked `manual`, so it is not imported by itself.
+
 ### To 0.10.58
 
 Nothing to do by hand.

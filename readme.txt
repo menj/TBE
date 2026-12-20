@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.58
+Stable tag: 0.10.59
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.59 =
+* Three new notes on the canon and the text, ready to import from the Starter commentary tab: the Armenian canon lists, Biblia Hebraica Quinta at Jeremiah 23:3, and the Lord Hailes story.
 
 = 0.10.58 =
 * The Gospel parallels notes no longer print "The defence" under each note.
@@ -352,6 +355,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.59 =
+Optional: import the new Canon lists and critical editions pack from Appearance, TBE, Starter commentary.
 
 = 0.10.58 =
 Nothing to do by hand.

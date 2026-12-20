@@ -17,3 +17,5 @@ Keep the five base documents to `.claude/skills/theme-docs/SKILL.md` whenever a 
 - 18 December 2026: automatic citation boxes are on by default; closing marks stay off. In the owner's words: "citations on by default".
 - 19 December 2026: four plugins (justified text, footnotes, Wikipedia previews, hidden login) are built into the theme with every product name, author and link removed, except data keys read once to carry settings over and the licence notices the licences require. In the owner's words: "strip all unique identity and identifying factors, strictly nativise and integrate fully".
 - 19 December 2026: tags on posts are lower case, SEO optimised, six at most. In the owner's words: "must be lowercase, seo optimised, 6 at most".
+- 21 December 2026: the owner said "do not name IA as a source". No page, pack or credit on the site names that organisation as a source; the primary sources are named instead (0.10.59).
+- 21 December 2026: the owner said "keep theHailes verse counts". The Lord Hailes note keeps the published count of the notebooks, worded as a count this site has not checked (0.10.59).
