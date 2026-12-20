@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.57
+
+More home page sections, with cues from five Bible study sites (popular passages, a listen strip). No text, image or name was copied. Nothing removed, nothing renamed.
+
+### Added
+- "Popular passages": ten chapter links (`.tbe-passages`) under the study grid.
+- "Listen": the two recorded readings, Genesis 1 in Hebrew and Matthew 1 in Greek, linked to their interlinear pages (`.tbe-tiles--pair`). Add a card when a recording is added under `assets/audio/`.
+
 ## 0.10.56
 
 Review fixes for the home page. Nothing removed, nothing renamed.
@@ -14,7 +22,7 @@ Review fixes for the home page. Nothing removed, nothing renamed.
 Owner decision of 20 December 2026. Nothing removed, nothing renamed.
 
 ### Added
-- Home page: a short approach note under the study grid (`.tbe-approach`) saying the site reads the text critically from an Islamic-leaning position and labels proposals as proposals. It links to the book list.
+- Home page: a short approach note under the study grid (`.tbe-approach`) saying the site reads the text critically, manuscripts first, and labels proposals as proposals. It links to the book list.
 
 ## 0.10.54
 

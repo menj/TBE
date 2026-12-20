@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.57
+
+Nothing to do by hand. Reset a saved Front page template to see the new sections.
+
 ### To 0.10.56
 
 Nothing to do by hand.

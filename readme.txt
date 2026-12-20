@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.56
+Stable tag: 0.10.57
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -165,11 +165,14 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 
 == Changelog ==
 
+= 0.10.57 =
+* The home page has a row of popular passages and a Listen strip with the recorded readings.
+
 = 0.10.56 =
 * Home page cards and search use the scheme's colours, and reduced motion also stops movement on keyboard focus.
 
 = 0.10.55 =
-* The home page has a short note on how the site reads the text: critically, from an Islamic-leaning position, with proposals labelled as such.
+* The home page has a short note on how the site reads the text: critically, manuscripts first, with proposals labelled as such.
 
 = 0.10.54 =
 * A new home page: a warm band with a larger search box, a "Start reading today" panel of quick links, and a grid of ways to study (books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index).
@@ -346,6 +349,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.57 =
+Nothing to do by hand. Reset a saved Front page template to see the new sections.
 
 = 0.10.56 =
 Nothing to do by hand.

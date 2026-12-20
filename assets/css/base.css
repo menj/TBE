@@ -205,6 +205,25 @@ body:has(.tbe-hero) .tbe-hero .tbe-search input[type="search"]:focus { border-co
 .tbe-quick__link:hover .tbe-quick__arrow { transform: translateX(4px); }
 @media (min-width: 48rem) { .tbe-quick__links { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } }
 
+.tbe-passages { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; padding: 0; margin: 0 0 clamp(2.5rem, 6vw, 4rem); list-style: none; }
+.tbe-passages li { margin: 0; }
+.tbe-passages a {
+	display: block;
+	padding: 0.4rem 1rem;
+	background: var(--tbe-surface);
+	color: var(--tbe-accent);
+	border: 1px solid var(--tbe-line);
+	border-radius: 999px;
+	font-family: var(--tbe-ui);
+	font-weight: 600;
+	font-size: 0.9rem;
+	text-decoration: none;
+	transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.tbe-passages a:hover, .tbe-passages a:focus-visible { border-color: var(--tbe-gold); background: color-mix(in srgb, var(--tbe-gold) 16%, var(--tbe-surface)); }
+.tbe-tiles.tbe-tiles--pair { max-width: 36rem; margin-inline: auto; }
+@media (min-width: 48rem) { .tbe-tiles.tbe-tiles--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .tbe-passages a { transition: none; } }
 .tbe-approach { max-width: 40rem; margin: calc(-1 * clamp(1rem, 3vw, 2rem)) auto clamp(2.5rem, 6vw, 4rem); padding-inline-start: 1rem; border-inline-start: 3px solid var(--tbe-gold); color: var(--tbe-muted); font-size: 0.95rem; }
 .tbe-approach p { margin: 0; }
 .tbe-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; padding: 0; margin: 0 0 clamp(2.5rem, 6vw, 4rem); list-style: none; }
