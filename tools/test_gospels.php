@@ -94,7 +94,7 @@ foreach ( $notes as $i => $note ) {
 			check( false, 'quotation is the ESV word for word: ' . $q['ref'] . ' “' . $q['text'] . '”' );
 		}
 	}
-	$prose = $note['head'] . ' ' . $note['text'] . ' ' . $note['reply'];
+	$prose = $note['head'] . ' ' . $note['text'];
 	if ( preg_match( '/n[’\']t\b|[’\'](?:re|ve|ll|d)\b|—|\b(?:Islam|Muslim|Qur|Quran|Allah)/u', $prose, $hit ) ) {
 		check( false, "note $i keeps the house rules (no contraction, em dash or Islamic claim): " . $hit[0] );
 	}

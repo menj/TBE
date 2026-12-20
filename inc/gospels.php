@@ -297,7 +297,7 @@ function tbe_view_gospel_passage( array $p ): string {
 				$out .= '<li><span class="tbe-gospels__qref">' . esc_html( TBE_Manuscripts::key_label( (string) $q['ref'] ) ) . '</span> <q>' . esc_html( (string) $q['text'] ) . '</q></li>';
 			}
 			$out .= '</ul><p>' . esc_html( (string) $note['text'] ) . '</p>';
-			$out .= '<p class="tbe-gospels__reply"><strong>' . esc_html__( 'The defence.', 'tbe-child' ) . '</strong> ' . esc_html( (string) $note['reply'] ) . '</p></article>';
+			$out .= '</article>';
 		}
 		$out .= '</section>';
 	}

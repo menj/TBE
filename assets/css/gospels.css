@@ -97,7 +97,6 @@
 .tbe-gospels__quotes { margin: 0 0 0.75rem; padding: 0; list-style: none; }
 .tbe-gospels__quotes li { margin: 0.25rem 0; }
 .tbe-gospels__qref { display: inline-block; min-width: 7.5rem; font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-muted); }
-.tbe-gospels__reply { color: var(--tbe-muted); font-size: 0.95em; }
 
 .tbe-gospels__shares td:first-of-type { font-variant-numeric: tabular-nums; }
 
