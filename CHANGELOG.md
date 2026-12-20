@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.56
+
+Review fixes for the home page. Nothing removed, nothing renamed.
+
+### Fixed
+- The home search box, quick-link tiles and study cards use `--tbe-surface`, and their shadows are mixed from `--tbe-ink`, so every colour now follows the active scheme (the 0.10.54 note said so; two literal whites and a literal shadow did not).
+- Reduced motion also cancels the tile lift on keyboard focus and the quick-link arrow shift on hover.
+- README: the home page table lists the approach note.
+
 ## 0.10.55
 
 Owner decision of 20 December 2026. Nothing removed, nothing renamed.
