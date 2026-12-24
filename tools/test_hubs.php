@@ -62,6 +62,11 @@ require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
+require TBE_DIR . '/inc/manuscripts.php';
+require TBE_DIR . '/inc/text-comparisons.php';
+require TBE_DIR . '/inc/witnesses.php';
+require TBE_DIR . '/inc/gospels.php';
+require TBE_DIR . '/inc/gospel-tools.php';
 require TBE_DIR . '/inc/questions.php';
 
 $failures = 0;
@@ -198,6 +203,14 @@ foreach ( TBE_Hubs::parents() as $id => $hub ) {
 foreach ( array( 'difficulties/difficulties.json', 'manuscripts/old-testament.json', 'manuscripts/readings.json' ) as $file ) {
 	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
 	$used = array_merge( $used, ...array_column( array_values( (array) reset( $data ) ), 'sources' ) );
+}
+// So do the comparisons of the Gospels and the pages on the manuscripts (0.10.70).
+foreach ( array(
+	'gospels/narratives.json'    => 'narratives',
+	'manuscripts/witnesses.json' => 'witnesses',
+) as $file => $list ) {
+	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
+	$used = array_merge( $used, ...array_column( $data[ $list ], 'sources' ) );
 }
 check( ! array_diff( array_keys( $sources ), $used ), 'no source is listed without use: ' . implode( ', ', array_diff( array_keys( $sources ), $used ) ) );
 check( $quoted > 50, "quotations checked ($quoted)" );

@@ -71,6 +71,8 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/difficulties.php`, `data/difficulties/difficulties.json` | The biblical difficulties at `/difficulties/`: the entries, their filters and pages |
+| `inc/gospel-tools.php`, `data/gospels/narratives.json` | The tools of the Gospel parallels: translations, the Greek in line, files to download, and the comparisons at `/parallels/crucifixion/` and `/parallels/resurrection/` |
+| `inc/witnesses.php`, `data/manuscripts/witnesses.json` | The manuscripts themselves at `/manuscripts/witnesses/` |
 | `inc/text-comparisons.php`, `data/manuscripts/old-testament.json` | Verses of the Old Testament in four ancient texts, at `/manuscripts/hebrew/{id}/` |
 | `inc/questions.php` | The questions index at `/questions/` |
 | `inc/filters.php` | The filter form and the page links that the lists and study tools share |
@@ -102,7 +104,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.69. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.70. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -421,6 +423,15 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Addresses.** `/encyclopedia/mary/` lists everyone called Mary; each of them has an address with the first verse. `TBE_Encyclopedia::listed()` decides which entries search engines get.
 - **Search.** `tbe_search_bible( $query, $translation, $book )` reads one translation, `tbe_search_all()` all four, with the translations that have the words in `in`. Both keep their answer for six hours and stop at `TBE_SEARCH_MAX_HITS`.
 - **Rate limit.** `tbe_rate_allows()` counts only searches that have to read the texts. The visitor's address is kept as a hash, for two minutes.
+
+## Gospel tools and the manuscripts themselves (0.10.70)
+
+- **Choices in the address.** A page of the Gospel parallels takes `t` (`esv`, `kjv`, `asv`, `web`), `g` (two Gospels, such as `mark-luke`) and `export` (`csv` or `txt`). They work without script; a value that does not exist is ignored; the canonical address has none of them. `tbe_gospels_export()` sends the file on `template_redirect`, with `X-Robots-Tag: noindex` and the notice of the translation in it.
+- **The Greek in line.** `TBE_Gospel_Tools::align()` finds the longest run of the same dictionary forms in the same order, then the longest on either side of it, and so on. A run of one or two small words (articles, conjunctions, pronouns) is left out. Runs of `TBE_Gospel_Tools::RUN` (4) words or more are marked and the five longest listed. The Greek is read from `data/interlinear/` when the page is asked for; the slowest pair takes a few milliseconds.
+- **Comparisons of narratives.** `data/gospels/narratives.json`. A point has `id`, `title`, `kind` (`differ`, `three` for told alike, `one` for one writer only), `cells` (book => `ref`, `text`), a `note` and `see`, the id of a difficulty or empty. `section` is the section of the parallels whose passages the page lists.
+- **Manuscripts.** `data/manuscripts/witnesses.json`. `id` is the address, `ms` the number in the tables; `date` begins with the date `TBE_Manuscripts::witness()` gives; `compares` lists comparisons of the Old Testament's texts (`*mt` for all of them). What a manuscript has at each passage is read from `passages.json`, so a new passage appears by itself. A new manuscript in the tables needs an entry; the test says so.
+- **Pictures of manuscripts.** Add an entry to `data/manuscripts/images.json` with the `file` on Wikimedia Commons, `ms`, `passage` (`witness` for the manuscript's own page only) and `caption`, run `tools/fetch_manuscript_images.py`, and look at the result. An entry without a file is not shown.
+- `tools/test_gospel_tools.php` holds the quotations to the ESV and checks the alignment of every pair; `tools/test_witnesses.php` checks the manuscripts.
 
 ## Biblical difficulties and compared texts (0.10.69)
 

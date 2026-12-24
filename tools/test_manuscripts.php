@@ -72,6 +72,7 @@ function tbe_comparisons_list() {
 function tbe_hub_sources() {
 	return ''; }
 require __DIR__ . '/../inc/manuscripts.php';
+require __DIR__ . '/../inc/witnesses.php';
 
 $fail = 0;
 function check( $ok, $label ) {
@@ -111,8 +112,8 @@ check( 'John 7:53–8:11' === TBE_Manuscripts::label( $all['john-7-53-8-11'] ) &
 
 $imgs = json_decode( (string) file_get_contents( TBE_DIR . '/data/manuscripts/images.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 check( is_array( $imgs ) && ! empty( $imgs['images'] ), 'the photograph list reads' );
-$bad = array_filter( (array) $imgs['images'], static fn( $i ) => ! isset( $all[ $i['passage'] ?? '' ]['mss'][ $i['ms'] ?? '' ] ) || '' === trim( (string) ( $i['caption'] ?? '' ) ) );
-check( ! $bad, 'every photograph names a passage and a manuscript on it, with a caption' );
+$bad = array_filter( (array) $imgs['images'], static fn( $i ) => ( 'witness' === ( $i['passage'] ?? '' ) ? null === TBE_Witnesses::by_number( (string) $i['ms'] ) : ! isset( $all[ $i['passage'] ?? '' ]['mss'][ $i['ms'] ?? '' ] ) ) || '' === trim( (string) ( $i['caption'] ?? '' ) ) );
+check( ! $bad, 'every photograph names a manuscript, and a passage on it unless it is for the manuscript’s own page, with a caption' );
 $shown = TBE_Manuscripts::images( 'mark-16-9-20' );
 foreach ( $shown as $i ) {
 	check( preg_match( '/^(public domain|pd\b|cc0|cc by(-sa)? [0-9.]+)/i', (string) $i['license'] ) && preg_match( '#^https://(commons\.wikimedia\.org|archive\.org)/#', (string) $i['page'] ), 'photograph ' . $i['src'] . ' is free and links to its source' );

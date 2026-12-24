@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.69
+Stable tag: 0.10.70
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -25,7 +25,9 @@ What a visitor gets:
 * Christian, Jewish and Samaritan texts for Genesis to Deuteronomy (ESV, JPS 1917 and the Samaritan Hebrew, with what differs explained), and Dead Sea Scroll readings for the whole of Isaiah.
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
 * A Manuscripts section at /manuscripts/: thirty-eight places where the Greek manuscripts disagree, many of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
-* Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
+* Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree. Each passage can be read in four translations, with the Greek of two Gospels set in line, and saved as a file.
+* The crucifixion and the resurrection compared point by point, at /parallels/crucifixion/ and /parallels/resurrection/.
+* The manuscripts themselves, at /manuscripts/witnesses/: 31 papyri, codices and Hebrew scrolls, with their dates, where they were found, where they are and what they have at the disputed places.
 * Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
@@ -178,6 +180,13 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.70 =
+* The crucifixion and the resurrection, point by point: what each writer says, where they differ, the proposed harmonies and the critical responses.
+* The Gospel parallels can be read in the ESV, the King James Version, the American Standard Version and the World English Bible.
+* The Greek of any two Gospels in line, word by word, with the longest runs of the same words in the same order.
+* Save a passage or a comparison as a spreadsheet or plain text, or print it.
+* The manuscripts themselves, at /manuscripts/witnesses/: 31 papyri, codices and Hebrew scrolls, with their dates, history and places.
 
 = 0.10.69 =
 * Biblical difficulties, at /difficulties/: 49 places where two passages do not seem to agree, with the proposed harmonies, the critical responses, the manuscripts and an assessment.
@@ -427,6 +436,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.70 =
+New pages in the Gospel parallels and the Manuscripts section. Open an admin screen once after the upload.
 
 = 0.10.69 =
 New pages at /difficulties/ and /manuscripts/hebrew/. Open an admin screen once after the upload.

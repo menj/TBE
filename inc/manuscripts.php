@@ -170,6 +170,18 @@ final class TBE_Manuscripts {
 	 * licence) whose file is in the theme.
 	 */
 	public static function images( string $id ): array {
+		return array_values( array_filter( self::photographs(), static fn( $i ) => ( $i['passage'] ?? '' ) === $id ) );
+	}
+
+	/** The photographs of one manuscript, wherever they are shown; those chosen for its own page come first. */
+	public static function images_of( string $ms ): array {
+		$mine = array_values( array_filter( self::photographs(), static fn( $i ) => ( $i['ms'] ?? '' ) === $ms ) );
+		usort( $mine, static fn( $a, $b ) => ( 'witness' === $b['passage'] ) <=> ( 'witness' === $a['passage'] ) );
+		return $mine;
+	}
+
+	/** Every photograph that has its licence and whose file is in the theme. */
+	private static function photographs(): array {
 		static $all = null;
 		if ( null === $all ) {
 			$file = TBE_DIR . '/data/manuscripts/images.json';
@@ -179,7 +191,7 @@ final class TBE_Manuscripts {
 		return array_values(
 			array_filter(
 				$all,
-				static fn( $i ) => ( $i['passage'] ?? '' ) === $id && ! empty( $i['license'] ) && ! empty( $i['src'] ) && is_readable( TBE_DIR . '/' . $i['src'] )
+				static fn( $i ) => ! empty( $i['license'] ) && ! empty( $i['src'] ) && is_readable( TBE_DIR . '/' . $i['src'] )
 			)
 		);
 	}
@@ -290,7 +302,11 @@ function tbe_manuscripts_credit(): string {
 
 /** The photographs of a passage's manuscripts, each with its caption and its Commons credit. */
 function tbe_manuscripts_gallery( string $id ): string {
-	$images = TBE_Manuscripts::images( $id );
+	return tbe_manuscripts_figures( TBE_Manuscripts::images( $id ) );
+}
+
+/** Photographs of manuscripts with their captions and credits. @param array<int,array> $images */
+function tbe_manuscripts_figures( array $images ): string {
 	if ( ! $images ) {
 		return '';
 	}
@@ -386,6 +402,7 @@ function tbe_view_manuscripts(): string {
 		return $out . '<p class="tbe-notice">' . esc_html__( 'The manuscript data has not been built yet.', 'tbe-child' ) . '</p></div>';
 	}
 	$out  .= tbe_picture( 'manuscripts' );
+	$out  .= '<p class="tbe-center"><a class="tbe-btn" href="' . esc_url( TBE_Witnesses::url() ) . '">' . esc_html__( 'The manuscripts themselves', 'tbe-child' ) . '</a></p>';
 	$words = array_filter( $passages, static fn( $p ) => null !== TBE_Manuscripts::reading( (string) $p['id'] ) );
 	$out  .= '<h2 class="tbe-ornament" id="passages">' . esc_html__( 'Verses and phrases that some copies leave out', 'tbe-child' ) . '</h2>' . tbe_manuscripts_table( array_diff_key( $passages, $words ), __( 'Passages', 'tbe-child' ) );
 	$out  .= '<h2 class="tbe-ornament" id="readings">' . esc_html__( 'Places where the copies have different words', 'tbe-child' ) . '</h2>'
@@ -533,6 +550,8 @@ function tbe_view_manuscript_passage( array $p ): string {
 		}
 		[ $name, $date ] = TBE_Manuscripts::witness( (string) $sig );
 		$out            .= '<details class="tbe-ms__text" id="ms-' . esc_attr( (string) $sig ) . '"><summary><strong>' . esc_html( $name ) . '</strong> <span class="tbe-muted">' . esc_html( trim( $sig . ( '' !== $date ? ', ' . $date : '' ) ) ) . '</span> · ' . esc_html( TBE_Manuscripts::state_label( (string) $m['s'], $wording ) ) . '</summary>';
+		$about           = TBE_Witnesses::by_number( (string) $sig );
+		$out            .= $about ? '<p class="tbe-ms__about"><a href="' . esc_url( TBE_Witnesses::url( (string) $about['id'] ) ) . '">' . esc_html( sprintf( /* translators: %s: manuscript */ __( 'About %s: its history, its date and where it is', 'tbe-child' ), $name ) ) . '</a></p>' : '';
 		foreach ( (array) $m['t'] as $key => $lines ) {
 			$inside = isset( $m['v'][ preg_replace( '/^[a-z0-9-]+ /', '', (string) $key ) ] ) && 0 === strpos( (string) $key, (string) $p['book'] . ' ' );
 			$out   .= '<div class="tbe-ms__verse' . ( $inside ? ' tbe-ms__verse--in' : '' ) . '"><p class="tbe-ms__ref">' . esc_html( TBE_Manuscripts::key_label( (string) $key ) ) . '</p><p class="tbe-ms__greek" lang="grc">' . implode( '<br>', array_map( 'esc_html', (array) $lines ) ) . '</p></div>';

@@ -262,9 +262,13 @@ add_action(
 		}
 
 		// The Gospel parallels: columns side by side (0.10.49).
-		$gospels = $request && in_array( $request['view'], array( 'gospels', 'gospel' ), true );
+		$gospels = $request && in_array( $request['view'], array( 'gospels', 'gospel', 'narrative' ), true );
 		if ( $gospels ) {
-			tbe_enqueue_theme_style( 'tbe-gospels', 'assets/css/gospels.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-gospels', 'assets/css/gospels.css', array( 'tbe-hubs' ) );
+			if ( 'narrative' === $request['view'] ) {
+				tbe_toc_enqueue();
+			}
 		}
 
 		// The Words of Jesus (0.10.64). Its lists and words table are those of the hubs.
@@ -289,12 +293,12 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-evidence', 'assets/css/evidence.css', array( 'tbe-filters' ) );
 		}
 		// The difficulties database and the comparisons of the ancient texts (0.10.69).
-		$compared = $request && in_array( $request['view'], array( 'difficulties', 'difficulty', 'comparison', 'manuscripts', 'manuscripts-hebrew', 'manuscript' ), true );
+		$compared = $request && in_array( $request['view'], array( 'difficulties', 'difficulty', 'comparison', 'manuscripts', 'manuscripts-hebrew', 'manuscript', 'witnesses', 'witness' ), true );
 		if ( $compared ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-difficulties', 'assets/css/difficulties.css', array( $evidence ? 'tbe-evidence' : 'tbe-hubs' ) );
 		}
-		if ( $compared && 'comparison' === $request['view'] ) {
+		if ( $compared && in_array( $request['view'], array( 'comparison', 'witness' ), true ) ) {
 			tbe_toc_enqueue();
 		}
 		if ( $evidence && in_array( $request['view'], array( 'evidence-page', 'difficulty' ), true ) ) {

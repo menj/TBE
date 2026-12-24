@@ -1199,5 +1199,83 @@
 		"title": "Genesis",
 		"publisher": "Word Biblical Commentary, Word Books",
 		"year": "two volumes, 1987 and 1994"
+	},
+	"aland-text": {
+		"kind": "study",
+		"author": "Kurt Aland and Barbara Aland",
+		"title": "The Text of the New Testament",
+		"publisher": "Eerdmans",
+		"year": "1995"
+	},
+	"parker-manuscripts": {
+		"kind": "study",
+		"author": "D. C. Parker",
+		"title": "An Introduction to the New Testament Manuscripts and Their Texts",
+		"publisher": "Cambridge University Press",
+		"year": "2008"
+	},
+	"parker-bezae": {
+		"kind": "study",
+		"author": "D. C. Parker",
+		"title": "Codex Bezae",
+		"publisher": "Cambridge University Press",
+		"year": "1992"
+	},
+	"nongbri-p66": {
+		"kind": "study",
+		"author": "Brent Nongbri",
+		"title": "The Limits of Palaeographic Dating of Literary Papyri",
+		"publisher": "Museum Helveticum",
+		"year": "2014"
+	},
+	"nongbri-p75": {
+		"kind": "study",
+		"author": "Brent Nongbri",
+		"title": "Reconsidering the Place of Papyrus Bodmer XIV-XV (P75) in the Textual Criticism of the New Testament",
+		"publisher": "Journal of Biblical Literature",
+		"year": "2016"
+	},
+	"cross-samuel": {
+		"kind": "study",
+		"author": "Frank Moore Cross, Donald W. Parry, Richard J. Saley and Eugene Ulrich",
+		"title": "Qumran Cave 4, XII: 1-2 Samuel",
+		"publisher": "Discoveries in the Judaean Desert 17, Clarendon Press",
+		"year": "2005"
+	},
+	"charlesworth-desert": {
+		"kind": "study",
+		"author": "James H. Charlesworth, James C. VanderKam and Monica Brady",
+		"title": "Miscellaneous Texts from the Judaean Desert",
+		"publisher": "Discoveries in the Judaean Desert 38, Clarendon Press",
+		"year": "2000"
+	},
+	"wenham-easter": {
+		"kind": "study",
+		"author": "John Wenham",
+		"title": "Easter Enigma",
+		"publisher": "Paternoster",
+		"year": "1984"
+	},
+	"wright-resurrection": {
+		"kind": "study",
+		"author": "N. T. Wright",
+		"title": "The Resurrection of the Son of God",
+		"publisher": "Fortress Press",
+		"year": "2003"
+	},
+	"guignard": {
+		"kind": "study",
+		"author": "Christophe Guignard",
+		"title": "0323: A Forgotten 4th or 5th Century Greek Fragment of the Gospel of John in the Syrus Sinaiticus",
+		"publisher": "Novum Testamentum 57",
+		"year": "2015"
+	},
+	"intf-liste": {
+		"kind": "reference",
+		"author": "Institute for New Testament Textual Research, Münster",
+		"title": "Kurzgefasste Liste (the register of Greek New Testament manuscripts)",
+		"publisher": "New Testament Virtual Manuscript Room",
+		"year": "online",
+		"url": "https://ntvmr.uni-muenster.de/liste"
 	}
 }

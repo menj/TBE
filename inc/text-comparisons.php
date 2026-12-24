@@ -113,7 +113,7 @@ function tbe_view_comparison( array $each ): string {
 		. '<h2 class="tbe-ornament" id="readings">' . esc_html__( 'The readings', 'tbe-child' ) . '</h2><div class="tbe-tablewrap" role="region" tabindex="0" aria-label="' . esc_attr__( 'The readings', 'tbe-child' ) . '"><table class="tbe-table tbe-compared__table"><thead><tr><th scope="col">' . esc_html__( 'Reading', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Texts that have it', 'tbe-child' ) . '</th></tr></thead><tbody>' . $rows . '</tbody></table></div>'
 		. tbe_hub_paras( (array) $each['paras'] )
 		. '<h2 class="tbe-ornament" id="reasons">' . esc_html__( 'Which reading is older?', 'tbe-child' ) . '</h2><div class="tbe-hub__assessment">' . tbe_hub_text( (string) $each['why'] ) . '</div>'
-		. '<h2 class="tbe-ornament" id="texts">' . esc_html__( 'The texts', 'tbe-child' ) . '</h2><dl class="tbe-hub__readings">' . $key . '</dl>' . ( $p ? tbe_comparison_links( $p ) . tbe_manuscripts_bearing( $p['book'], array( $p['chapter'], $p['vstart'], $p['chapter'], $p['vend'] ) ) : '' )
+		. '<h2 class="tbe-ornament" id="texts">' . esc_html__( 'The texts', 'tbe-child' ) . '</h2><dl class="tbe-hub__readings">' . $key . '</dl>' . tbe_witnesses_behind( (string) $each['id'] ) . '<h3>' . esc_html__( 'Read the verse', 'tbe-child' ) . '</h3>' . ( $p ? tbe_comparison_links( $p ) . tbe_manuscripts_bearing( $p['book'], array( $p['chapter'], $p['vstart'], $p['chapter'], $p['vend'] ) ) : '' )
 		. '<h2 class="tbe-ornament" id="sources">' . esc_html__( 'Sources', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $each['sources'] );
 
 	$pages = array();

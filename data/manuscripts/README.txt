@@ -14,3 +14,7 @@ Built by tools/build_manuscripts.py from:
 readings.json and old-testament.json (0.10.69) are written for the site: what is said of the places where the
 Greek copies have different words, and the verses of the Old Testament compared in the Hebrew, Samaritan, Greek and
 Dead Sea texts. Their sources are ids of data/hubs/sources.json. tools/test_difficulties.php checks both.
+
+witnesses.json (0.10.70) is written for the site: what each manuscript is, where it was found and is kept, and how it
+is dated. images.json lists the photographs; tools/fetch_manuscript_images.py downloads them from Wikimedia Commons
+and records the licence. tools/test_witnesses.php checks both.

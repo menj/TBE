@@ -38,6 +38,11 @@ function esc_url( $s ) {
 	return (string) $s; }
 function wp_kses_post( $s ) {
 	return (string) $s; }
+function add_action() {}
+function sanitize_key( $s ) {
+	return preg_replace( '/[^a-z0-9_-]/', '', strtolower( (string) $s ) ); }
+function add_query_arg( $args, $url ) {
+	return $url . '?' . http_build_query( $args ); }
 function home_url( $p = '' ) {
 	return 'https://thebible.exposed' . $p; }
 final class TBE_Bible { // phpcs:ignore
@@ -58,6 +63,8 @@ final class TBE_Bible { // phpcs:ignore
 		$file = TBE_DIR . "/data/esv/$slug/$chapter.json";
 		return is_readable( $file ) ? json_decode( (string) file_get_contents( $file ), true )['verses'] : null; // phpcs:ignore WordPress.WP.AlternativeFunctions
 	}
+	public static function jps(): array {
+		return array(); }
 	public static function url( ?string $slug = null, ?int $chapter = null, ?int $verse = null ): string {
 		return home_url( '/bible/' . ( $slug ? $slug . '/' . ( $chapter ? $chapter . '/' . ( $verse ? '#v' . $verse : '' ) : '' ) : '' ) );
 	}
@@ -68,7 +75,12 @@ final class TBE_Bible { // phpcs:ignore
 }
 require_once dirname( __DIR__ ) . '/inc/pictures.php';
 require __DIR__ . '/../inc/manuscripts.php';
+require __DIR__ . '/../inc/text-comparisons.php';
+require __DIR__ . '/../inc/witnesses.php';
+require __DIR__ . '/../inc/translations.php';
+require __DIR__ . '/../inc/compare.php';
 require __DIR__ . '/../inc/gospels.php';
+require __DIR__ . '/../inc/gospel-tools.php';
 
 $fail = 0;
 function check( $ok, $label ) {

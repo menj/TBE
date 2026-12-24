@@ -141,6 +141,11 @@ function tbe_passage_links( array $p ): array {
 			$study[] = array( TBE_Difficulties::url( (string) $id ), (string) $difficulty['title'], __( 'Difficulties', 'tbe-child' ) );
 		}
 	}
+	foreach ( TBE_Gospel_Tools::narratives() as $id => $narrative ) {
+		if ( TBE_Passage::touches( $p, TBE_Gospel_Tools::refs( $narrative ) ) ) {
+			$study[] = array( TBE_Gospels::url( (string) $id ), (string) $narrative['title'], __( 'Gospel parallels', 'tbe-child' ) );
+		}
+	}
 	$names = array();
 	for ( $c = $p['c1']; $c <= $p['c2']; $c++ ) {
 		[ $from, $to ] = TBE_Passage::span( $p, $c );

@@ -66,7 +66,7 @@ function tbe_commentary_for_chapter() {
 	return array(); }
 function tbe_linkify_references( $html ) {
 	return $html; }
-foreach ( array( 'bible', 'septuagint', 'interlinear', 'dss', 'samaritan', 'manuscripts', 'text-comparisons', 'gospels', 'hubs', 'theology', 'filters', 'grammar', 'concordance', 'encyclopedia', 'translations', 'passages', 'compare', 'passage-cite', 'passage-page', 'evidence', 'difficulties', 'lexicon' ) as $tbe_file ) {
+foreach ( array( 'bible', 'septuagint', 'interlinear', 'dss', 'samaritan', 'manuscripts', 'text-comparisons', 'witnesses', 'gospels', 'gospel-tools', 'hubs', 'theology', 'filters', 'grammar', 'concordance', 'encyclopedia', 'translations', 'passages', 'compare', 'passage-cite', 'passage-page', 'evidence', 'difficulties', 'lexicon' ) as $tbe_file ) {
 	require TBE_DIR . '/inc/' . $tbe_file . '.php';
 }
 

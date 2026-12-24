@@ -486,6 +486,30 @@ function tbe_ld_graph(): array {
 			);
 			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
 		}
+	} elseif ( $request && in_array( $request['view'], array( 'witnesses', 'witness' ), true ) ) {
+		$trail[] = array( __( 'Manuscripts', 'tbe-child' ), TBE_Manuscripts::url() );
+		$trail[] = array( __( 'The manuscripts themselves', 'tbe-child' ), TBE_Witnesses::url() );
+		if ( 'witnesses' === $request['view'] ) {
+			$page['@type'] = 'CollectionPage';
+		} else {
+			$witness            = $request['witness'];
+			$trail[]            = array( (string) $witness['name'], TBE_Witnesses::url( (string) $witness['id'] ) );
+			$page['mainEntity'] = array(
+				'@type'          => 'Manuscript',
+				'@id'            => TBE_Witnesses::url( (string) $witness['id'] ) . '#manuscript',
+				'name'           => (string) $witness['name'],
+				'dateCreated'    => (string) $witness['date'],
+				'material'       => (string) $witness['material'],
+				'description'    => (string) $witness['contents'],
+				'holdingArchive' => array_map(
+					static fn( $place ) => array(
+						'@type' => 'ArchiveOrganization',
+						'name'  => (string) $place['place'],
+					),
+					$witness['kept']
+				),
+			);
+		}
 	} elseif ( $request && 'difficulties' === $request['view'] ) {
 		$trail[] = array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );
 		$parts   = array();
@@ -503,15 +527,29 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison' ), true ) ) {
-		// One article on several passages, or on one verse in several texts.
-		$is_one   = 'comparison' === $request['view'];
-		$each     = $request[ $request['view'] ];
-		$address  = $is_one ? TBE_Comparisons::url( (string) $each['id'] ) : TBE_Difficulties::url( (string) $each['id'] );
-		$trail[]  = $is_one ? array( __( 'Manuscripts', 'tbe-child' ), TBE_Manuscripts::url() ) : array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );
-		$trail[]  = array( $is_one ? TBE_Comparisons::label( $each ) : (string) $each['title'], $address );
+	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative' ), true ) ) {
+		// One article on several passages, on one verse in several texts, or on one narrative in several writers.
+		$each = $request[ $request['view'] ];
+		if ( 'comparison' === $request['view'] ) {
+			$address = TBE_Comparisons::url( (string) $each['id'] );
+			$above   = array( __( 'Manuscripts', 'tbe-child' ), TBE_Manuscripts::url() );
+			$name    = TBE_Comparisons::label( $each );
+			$refs    = array( $each['ref'] );
+		} elseif ( 'narrative' === $request['view'] ) {
+			$address = TBE_Gospels::url( (string) $each['id'] );
+			$above   = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );
+			$name    = (string) $each['title'];
+			$refs    = TBE_Gospel_Tools::refs( $each );
+		} else {
+			$address = TBE_Difficulties::url( (string) $each['id'] );
+			$above   = array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );
+			$name    = (string) $each['title'];
+			$refs    = TBE_Difficulties::refs( $each );
+		}
+		$trail[]  = $above;
+		$trail[]  = array( $name, $address );
 		$chapters = array();
-		foreach ( $is_one ? array( $each['ref'] ) : TBE_Difficulties::refs( $each ) as $ref ) {
+		foreach ( $refs as $ref ) {
 			$p = TBE_Bible::parse_reference( (string) $ref );
 			if ( $p ) {
 				$chapters[ $p['book'] . $p['chapter'] ] = tbe_ld_ref( tbe_ld_chapter_id( $p['book'], $p['chapter'] ) );

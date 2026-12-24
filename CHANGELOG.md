@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.70
+
+The crucifixion and the resurrection point by point, the Greek of the Gospels in line, translations and files for the Gospel parallels, and pages on the manuscripts themselves, 24 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Two comparisons of whole narratives** at `/parallels/crucifixion/` and `/parallels/resurrection/` (`inc/gospel-tools.php`, `data/gospels/narratives.json`): fifteen points and thirteen, with what each writer says, where they differ, the proposed harmonies, the critical responses, an assessment and the sources. The resurrection has a column for 1 Corinthians 15.
+- **A choice of translation** on every passage of the Gospel parallels: ESV, KJV, ASV or WEB.
+- **The Greek of two Gospels in line**: the words that both have in the same order, with their meanings, how many they are, and the longest runs. The page says what such a run shows and what it does not.
+- **Files**: a passage or a comparison as a spreadsheet (CSV) or plain text, with the notice of the translation, and a print button.
+- **The manuscripts themselves** at `/manuscripts/witnesses/` (`inc/witnesses.php`, `data/manuscripts/witnesses.json`): 31 papyri, codices and Hebrew scrolls, each with its date and how it is dated, what it is made of, what it has, where it was found, where it is, its history, its pictures, its readings at the disputed places and its sources.
+- Passages and comparisons in the Manuscripts section link to their manuscripts. Chapters, verse pages, the passages of the Passion and the resurrection, the Bible search and the site map link to the new pages.
+- Eleven sources, `tools/test_gospel_tools.php` and `tools/test_witnesses.php`.
+
 ## 0.10.69
 
 Sixteen more New Testament variants, eighteen comparisons of the Old Testament's ancient texts and a database of biblical difficulties, 24 December 2026. Nothing removed, nothing renamed.
