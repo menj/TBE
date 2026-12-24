@@ -96,6 +96,7 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Evidence::all() ) as $id ) {
 				$urls[] = TBE_Evidence::url( (string) $id );
 			}
+			$urls[] = tbe_compare_url();
 			$urls[] = TBE_Questions::url();
 			$urls[] = TBE_Words::url();
 			foreach ( array_keys( TBE_Words::PAGES ) as $page ) {
@@ -399,6 +400,7 @@ function tbe_view_site_map(): string {
 		array( TBE_Manuscripts::url(), __( 'Manuscripts', 'tbe-child' ), __( 'Where the witnesses disagree', 'tbe-child' ) ),
 		array( home_url( '/manuscripts/hebrew/' ), __( 'Written one way, read another', 'tbe-child' ), __( 'Ketiv and qere', 'tbe-child' ) ),
 		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),
+		array( tbe_compare_url(), __( 'Compare passages', 'tbe-child' ), __( 'Translations and passages side by side', 'tbe-child' ) ),
 		array( TBE_Evidence::url(), __( 'Evidence database', 'tbe-child' ), __( 'Passages for and against a proposition', 'tbe-child' ) ),
 		array( TBE_Questions::url(), __( 'Questions index', 'tbe-child' ), __( 'Every question the studies answer', 'tbe-child' ) ),
 		array( TBE_Words::url(), __( 'The Words of Jesus', 'tbe-child' ), __( 'What he says, where, and to whom', 'tbe-child' ) ),

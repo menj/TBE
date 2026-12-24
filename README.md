@@ -61,6 +61,10 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/post-order.php`, `inc/post-order-admin.php` | The hand-set order of a term's posts, its Reorder screens and the Post order tab |
 | `inc/gospels.php`, `data/gospels/` | The Gospel parallels at `/parallels/`: the table, the columns, the shared Greek words, the notes on where the Gospels differ and the chapter note |
 | `inc/words.php`, `data/gospels/words.json` | The Words of Jesus at `/words-of-jesus/`: the filters, the six pages, the chapter note and the search line |
+| `inc/translations.php`, `data/en/` | The English translations: the ESV, KJV, ASV, WEB and, for Genesis to Deuteronomy, the JPS 1917 |
+| `inc/passages.php`, `inc/passage-page.php`, `inc/passage-cite.php` | A passage and its address; the page of a verse or passage; its citations |
+| `inc/pictures.php`, `data/pictures.json`, `assets/img/pages/` | The picture on a page, with its caption and credit; `tools/build_pictures.py` writes them |
+| `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/questions.php` | The questions index at `/questions/` |
 | `inc/filters.php` | The filter form the three lists share |
@@ -70,7 +74,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
 | `inc/hubs.php`, `data/hubs/` | The subject hubs at `/peccatism/` and `/saviourism/`: landing pages, studies, sources, the chapter note and the search section |
 | `inc/theology.php`, `data/hubs/` | Theological Studies at `/theological-studies/` and its ten one-page subjects |
-| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `words.css` (the Words of Jesus), `filters.css` (the shared filter form), `evidence.css` (the evidence database and the questions index), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
+| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `words.css` (the Words of Jesus), `passage.css` (the verse pages and the comparison), `filters.css` (the shared filter form), `evidence.css` (the evidence database and the questions index), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
 | `assets/js/` | `reader.js`, `tooltips.js`, `interlinear.js`, `audio.js`, `article.js` (the sticky contents bar), `progress.js`, `admin.js`, `admin-entry.js`, `unlist-admin.js` |
 | `assets/fonts/`, `assets/img/`, `assets/audio/` | Fonts with their licences, brand and social images, recordings |
 | `data/esv/{book}/{chapter}.json` | Bundled ESV text, one file per chapter (1,189) |
@@ -91,7 +95,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.66. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.67. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -386,6 +390,19 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Data.** `data/gospels/words.json`: `books`, each a list of units. A unit has `p` (a passage id of the Gospel parallels) or `t` (its own title), `c` (chapter), `v` (verse => `1` for the whole verse, or a list of `[start, end]`), `to` (letters of `TBE_Words::audiences()`), `w` (words) and `n` (notes as `[speaker|text|accounts, verse, text]`). The spans count Unicode characters in the ESV verse with its spaces collapsed, so a change to a verse in `data/esv/` means its spans must be looked at again; `tools/test_words.php` fails when one no longer opens and closes at a quotation mark.
 - **What is left out.** Someone else repeating his words, voices in Acts and Revelation the text does not give to him, and verses the ESV leaves out.
 - **Filters.** `q` (searches his words only), `book`, `to`, `beside` (how many Gospels have the passage), `notes` and `pg`. `tbe_words_query()` drops a value the form does not offer.
+
+## Verse pages and the passage comparison
+
+`/bible/{book}/{chapter}/{verses}/` (view `passage`) is the page of a verse or passage: `16`, `16-18` or, across chapters, `40-2.12`. `/compare/` (view `compare`) sets passages or translations side by side (0.10.67).
+
+- **Passages.** `TBE_Passage` (`inc/passages.php`) reads what a reader types (`parse()`) and what an address says (`from_address()`), holds a passage to the verses the ESV numbers and to 200 of them, and writes its one address. Any other spelling of an address answers 301 to it; a passage that does not exist answers 404. The further books have no verse pages.
+- **Translations.** `TBE_Translations` returns a chapter keyed by the ESV's verse numbers. `?t=kjv,web` chooses; the form's `t[]` answers 302 to that. A translation with `'free' => false` is never offered on a card.
+- **Data.** `data/en/{kjv,asv,web}/{book}.json`, built by `tools/build_english.py` from eBible.org's USFM files. The words are not changed, which the name World English Bible requires. A verse a translation leaves out has no entry. The World English Bible's Romans 14:24-26 is filed as 16:25-27.
+- **The page.** `tbe_passage_links()` gathers what has a verse in common with the passage: commentary, the Septuagint, the Samaritan text, the manuscripts, the Gospel parallels, the studies and the evidence.
+- **Citations.** `tbe_cite_book()` has the abbreviations of the SBL, Chicago and MLA lists. The BibTeX and RIS files are `data:` links, so they need no script.
+- **Script.** `assets/js/passage.js` shows the copy buttons and draws the card on a canvas; nothing is sent anywhere. Without it the rest of the page is complete.
+- **Pictures.** `tbe_picture( $id )` prints a picture of `data/pictures.json`, or nothing. To add one: name its Commons file, write its caption and alt text after looking at it, download it with [commons-image-dl](https://github.com/menj/commons-image-dl), run `python3 tools/build_pictures.py FOLDER`, and print it on a page. The script refuses a licence other than public domain, CC0, CC BY and CC BY-SA.
+- **Search engines.** A verse page repeats its chapter's text, so its canonical address is the chapter and it is in no sitemap.
 
 ## Evidence database and questions index (0.10.65)
 `/evidence/` (view `evidence`) lists the propositions, `/evidence/{id}/` (view `evidence-page`) is one of them, and `/questions/` (view `questions`) lists every question of Theological Studies and every study. The list pages work without script; `assets/js/evidence.js` only copies the summary.

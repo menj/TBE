@@ -52,6 +52,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - The Hebrew Old Testament and the Greek New Testament, word by word, come from STEPBible (CC BY 4.0) in `data/interlinear/`.
 - Recorded readings: Genesis 1 (Hebrew) and Matthew 1 (Greek) only.
 - The chapter pages of Genesis to Deuteronomy offer three texts: Christian (ESV), Jewish (JPS 1917) and Samaritan (Hebrew, 0.10.66). The site has no English translation of the Samaritan text and says so.
+- English translations beside the ESV (0.10.67): KJV (1769), ASV (1901) and WEB Updated (2020), all in the public domain, in `data/en/`, from eBible.org, with their words unchanged. The JPS 1917 covers Genesis to Deuteronomy only.
 - Samaritan Pentateuch comparison: Genesis to Deuteronomy against the Masoretic text, `data/sp/`, from the CACCHT dataset of Stefan Schorch's edition (CC BY-NC 4.0). That data and the pages built from it stay under CC BY-NC 4.0.
 - Dead Sea Scrolls comparison: all of Isaiah (66 chapters) against 1QIsa-a. Hebrew written and read: 1,528 places in `data/manuscripts/hebrew.json`, at `/manuscripts/hebrew/`. The CACCHT source data (CC BY-NC 4.0) is never stored in the theme, only the comparison in `data/dss/`.
 - JPS 1917 parallel text: Genesis to Deuteronomy (`data/jps/`), with the verse-number differences in `data/jps-versification.json` (built by `tools/build_jps_versification.py`).
@@ -81,6 +82,9 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Theological Studies (0.10.63): `/theological-studies/`, and `/theology-proper/`, `/christology/`, `/pneumatology/`, `/biblical-anthropology/`, `/biblical-ethics/`, `/biblical-law/`, `/ecclesiology/`, `/bibliology/`, `/prophetology/`, `/eschatology/`.
 - Studies of Biblical Ethics (0.10.64): `/biblical-ethics/{study}/`.
 - Evidence database and questions index (0.10.65): `/evidence/`, `/evidence/{id}/` and `/questions/`, with the filters `q`, `subject`, `book`, `evidence` and `reception`; types of commentary: `/commentary-type/{kind}/`.
+- Verse pages and the comparison (0.10.67): `/bible/{book}/{chapter}/{verse}/`, `/bible/{book}/{chapter}/{verse}-{verse}/`, `/bible/{book}/{chapter}/{verse}-{chapter}.{verse}/` and `/compare/`, with `p` and `t`. A verse page's canonical address is its chapter.
+- Pictures on pages (0.10.67) come from Wikimedia Commons, with the licence and the link under each; the files are in `assets/img/pages/`.
+- Verse cards are never made from the ESV (0.10.67): only from translations in the public domain.
 - The Words of Jesus (0.10.64): `/words-of-jesus/`, with the filters `q`, `book`, `to`, `beside`, `notes` and `pg`, and `/words-of-jesus/{page}/` for `matthew`, `mark`, `luke`, `john`, `acts-and-letters` and `revelation`. A passage is at `#{book}-{chapter}-{verse}`, a chapter at `#{book}-{chapter}`.
 - Subject hubs (0.10.62): `/peccatism/`, `/peccatism/{study}/`, `/saviourism/`, `/saviourism/{study}/`. `/saviorism/` and the pages under it answer 301 to `/saviourism/`.
 - Reorder screens: `wp-admin/edit.php?page=tbe-order-post` and `wp-admin/edit.php?post_type={type}&page=tbe-order-{type}`, with `admin-post.php` actions `tbe_post_order_save` and `tbe_post_order_reset` (capability `manage_categories`, nonce `tbe_post_order_{type}_{term}`) (0.10.48).

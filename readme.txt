@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.66
+Stable tag: 0.10.67
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -28,6 +28,7 @@ What a visitor gets:
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
 * Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
+* Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
 * An evidence database at /evidence/: 25 propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, and an index of every question the studies answer at /questions/.
 * Commentary notes marked by type, such as textual or historical, with separate labels for the strength of the evidence and how widely a reading is held.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
@@ -66,7 +67,7 @@ Everything lives under Appearance, TBE:
 * Appearance: the colour scheme, or your own colours.
 * Reader and commentary: text size, verse numbers and section names.
 * Commentary pages: the contents list (in the page, or a bar that stays at the top), the "In short" box, the next step at the end, related entries, an optional "Ask a question" page, and links from known phrases to the pages that treat them.
-* Citations lets readers copy a reference in one of 20 styles or download it in six formats. Choose which articles show the box and whether to count activity. The box appears on posts and commentary entries; counting starts off.
+* Citations lets readers copy a reference in one of 21 styles or download it in six formats. Choose which articles show the box and whether to count activity. The box appears on posts and commentary entries; counting starts off.
 * Closing marks lets you choose a symbol or image for the end of an article, its position and the entries to skip. You can hide the mark on an individual entry. Off until you turn it on.
 * Text: justified text with hyphenation for posts, pages and commentary, ragged on phones unless you choose otherwise, and two finishing touches (no short word alone on a last line, thin spaces around dashes).
 * Notes: text written ((between double brackets)) becomes a numbered note, listed after the text or in Notes and sources, with the note shown when a reader points at its number.
@@ -158,6 +159,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * The Hebrew and Greek word-by-word data is from STEPBible (www.STEPBible.org), CC BY 4.0, based on work at Tyndale House Cambridge.
 * The JPS 1917 translation is in the public domain and comes through Sefaria.
 * The Dead Sea Scroll comparison is built from the CACCHT project's data (ETCBC, after Martin Abegg), CC BY-NC 4.0.
+* The King James Version (1769), the American Standard Version (1901) and the World English Bible Updated (2020) are in the public domain and come from eBible.org. World English Bible is a trademark of eBible.org; the text is unchanged. In the United Kingdom the Crown holds the right to print the King James Version.
 * The Manuscripts pages are built from the transcriptions of the early Greek manuscripts by Alan Bunning and the Center for New Testament Restoration, CC BY-SA 4.0, and share that licence. Their English wording is from the public-domain KJV, World English Bible and Berean Standard Bible. The lexicon's definitions are from STEP Bible's brief lexicons (CC BY 4.0), and its Greek frequency list from Bruce M. Metzger's Lexical Aids for Students of New Testament Greek. The manuscript photographs come from Wikimedia Commons, each credited under the picture. The evidence of later manuscripts comes from the United Bible Societies Greek New Testament and from Reuben J. Swanson's New Testament Greek Manuscripts: Matthew, used by the owner's permission. 1 and 2 Clement, the Didache and Barnabas (J. B. Lightfoot), 3 Corinthians (M. R. James) and 3 and 4 Maccabees and Psalm 151 (Brenton, 1844) are public-domain translations.
 * The text of 1, 2 and 3 Meqabyan is the English translation from Ge'ez made by Wikisource contributors, CC BY-SA 4.0, and shares that licence. 1 Enoch (Richard Laurence, 1883), Jubilees (R. H. Charles, 1902), the Shepherd of Hermas (J. B. Lightfoot, 1891) and the Greek Apocalypse of Peter (Andrew Rutherfurd, 1896) are public-domain translations. The Ethiopic Apocalypse of Peter is J. K. Elliott's translation as printed in Bart D. Ehrman's Lost Scriptures (Oxford University Press, 2003), used by the owner's permission.
 * The Septuagint is Sir Lancelot Brenton's Greek text and English translation (1844), public domain, from eBible.org.
@@ -172,6 +174,14 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.67 =
+* Every verse and passage has its own page, such as /bible/john/3/16/: the translations, the Hebrew or Greek, the notes and studies that read it, and how to cite it.
+* Compare passages, at /compare/: one passage in several translations, or up to four passages side by side. Share the address, print it or save it as a PDF.
+* Three more English translations: the King James Version, the American Standard Version and the World English Bible.
+* Make a picture of a verse to share, in a translation that is in the public domain.
+* The citation box offers SBL style.
+* Pictures of Codex Alexandrinus and the Great Isaiah Scroll on the pages about them, each with its source.
 
 = 0.10.66 =
 * Genesis to Deuteronomy have a Samaritan view: the Samaritan Hebrew beside the ESV, with the words that differ marked and explained.
@@ -399,6 +409,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.67 =
+Adds three translations, about 13 MB. Open an admin screen once after the upload.
 
 = 0.10.66 =
 Corrects the Samaritan comparison in thirteen chapters.

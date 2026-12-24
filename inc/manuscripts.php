@@ -347,6 +347,7 @@ function tbe_view_manuscripts(): string {
 	if ( ! $passages ) {
 		return $out . '<p class="tbe-notice">' . esc_html__( 'The manuscript data has not been built yet.', 'tbe-child' ) . '</p></div>';
 	}
+	$out .= tbe_picture( 'manuscripts' );
 	$out .= '<div class="tbe-tablewrap" role="region" tabindex="0" aria-label="' . esc_attr__( 'Passages', 'tbe-child' ) . '"><table class="tbe-table tbe-ms__index"><thead><tr><th scope="col">' . esc_html__( 'Passage', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Early manuscripts that have it', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'That do not', 'tbe-child' ) . '</th></tr></thead><tbody>';
 	foreach ( $passages as $id => $p ) {
 		[ $title ] = TBE_Manuscripts::about( $id );

@@ -152,7 +152,7 @@ function tbe_view_lxx_index(): string {
 	$out  .= '<h1 class="tbe-title">' . esc_html__( 'The Septuagint', 'tbe-child' ) . '</h1>';
 	$out  .= '<p class="tbe-title-sub"><span lang="grc">Ἡ μετάφρασις τῶν Ἑβδομήκοντα</span> <i>' . esc_html__( 'the translation of the Seventy, LXX', 'tbe-child' ) . '</i></p>';
 	$out  .= '<p class="tbe-center">' . esc_html__( 'The Greek translation of the Hebrew scriptures, begun in Alexandria in the third century BCE, with the books the Greek Bible adds. It is the Old Testament the New Testament writers quote most, and the Old Testament of the Orthodox churches today.', 'tbe-child' ) . '</p>';
-	$out  .= tbe_lxx_credit();
+	$out  .= tbe_lxx_credit() . tbe_picture( 'septuagint' );
 	$books = TBE_Septuagint::books();
 	foreach ( TBE_Septuagint::index()['sections'] as $section ) {
 		$out .= '<section class="tbe-testament"><h2 class="tbe-ornament">' . esc_html( (string) $section['title'] ) . '</h2><ul class="tbe-booklist">';

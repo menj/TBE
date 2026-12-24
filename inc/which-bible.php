@@ -101,6 +101,7 @@ function tbe_view_which_bible(): string {
 		)
 	) . '</p>';
 	$out .= '<p>' . wp_kses_post( sprintf( /* translators: %s: link to Isaiah 1 interlinear */ __( 'The Dead Sea Scrolls add a third witness: the Great Isaiah Scroll, a thousand years older than the oldest complete Masoretic manuscript, differs from it again (%s). The Greek Septuagint, the Old Testament the New Testament writers quote most, differs once more.', 'tbe-child' ), $link( TBE_Interlinear::url( 'isaiah', 1 ), __( 'Isaiah 1, compared', 'tbe-child' ) ) ) ) . '</p>';
+	$out .= '<div class="tbe-pictures">' . tbe_picture( 'samaritans' ) . tbe_picture( 'isaiah' ) . '</div>';
 
 	// 3. Which verses?
 	$out  .= '<h2 class="tbe-ornament" id="verses">' . esc_html__( 'Which verses?', 'tbe-child' ) . '</h2>';

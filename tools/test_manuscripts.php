@@ -18,6 +18,10 @@ if ( 'cli' !== PHP_SAPI ) {
 }
 
 define( 'ABSPATH', __DIR__ . '/' );
+define( 'TBE_URI', 'https://example.test/theme' );
+function wp_strip_all_tags( $s ) {
+	return trim( strip_tags( (string) $s ) );
+}
 define( 'TBE_DIR', dirname( __DIR__ ) );
 function __( $s ) {
 	return $s; }
@@ -59,6 +63,7 @@ final class TBE_Bible { // phpcs:ignore
 		return ( $b ? $b['name'] : $slug ) . ' ' . $chapter . ( $vstart ? ':' . $vstart . ( $vend > $vstart ? '–' . $vend : '' ) : '' );
 	}
 }
+require_once dirname( __DIR__ ) . '/inc/pictures.php';
 require __DIR__ . '/../inc/manuscripts.php';
 
 $fail = 0;
