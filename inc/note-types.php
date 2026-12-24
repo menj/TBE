@@ -81,21 +81,26 @@ add_action(
 	20
 );
 
-/** Create the terms that are not there yet. */
+/** Create the terms that are not there yet. Marked done only when all nine exist, so a failed insert is tried again. */
 function tbe_seed_note_types(): void {
+	$done = true;
 	foreach ( tbe_note_types() as $slug => [ $name, $help ] ) {
-		if ( ! term_exists( $slug, 'tbe_type' ) ) {
-			wp_insert_term(
-				$name,
-				'tbe_type',
-				array(
-					'slug'        => $slug,
-					'description' => $help,
-				)
-			);
+		if ( term_exists( $slug, 'tbe_type' ) ) {
+			continue;
 		}
+		$term = wp_insert_term(
+			$name,
+			'tbe_type',
+			array(
+				'slug'        => $slug,
+				'description' => $help,
+			)
+		);
+		$done = $done && ! is_wp_error( $term );
 	}
-	update_option( 'tbe_types_seeded', 1, false );
+	if ( $done ) {
+		update_option( 'tbe_types_seeded', 1, true ); // Autoloaded: read on every request.
+	}
 }
 
 /** A label's key when the theme knows it, else ''. $kind is "confidence" or "reception". */
