@@ -83,6 +83,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Studies of Biblical Ethics (0.10.64): `/biblical-ethics/{study}/`.
 - Evidence database and questions index (0.10.65): `/evidence/`, `/evidence/{id}/` and `/questions/`, with the filters `q`, `subject`, `book`, `evidence` and `reception`; types of commentary: `/commentary-type/{kind}/`.
 - Verse pages and the comparison (0.10.67): `/bible/{book}/{chapter}/{verse}/`, `/bible/{book}/{chapter}/{verse}-{verse}/`, `/bible/{book}/{chapter}/{verse}-{chapter}.{verse}/` and `/compare/`, with `p` and `t`. A verse page's canonical address is its chapter.
+- Pictures on pages (0.10.67) come from Wikimedia Commons, with the licence and the link under each; the files are in `assets/img/pages/`.
 - Verse cards are never made from the ESV (0.10.67): only from translations in the public domain.
 - The Words of Jesus (0.10.64): `/words-of-jesus/`, with the filters `q`, `book`, `to`, `beside`, `notes` and `pg`, and `/words-of-jesus/{page}/` for `matthew`, `mark`, `luke`, `john`, `acts-and-letters` and `revelation`. A passage is at `#{book}-{chapter}-{verse}`, a chapter at `#{book}-{chapter}`.
 - Subject hubs (0.10.62): `/peccatism/`, `/peccatism/{study}/`, `/saviourism/`, `/saviourism/{study}/`. `/saviorism/` and the pages under it answer 301 to `/saviourism/`.

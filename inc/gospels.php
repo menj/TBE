@@ -216,7 +216,7 @@ function tbe_view_gospels(): string {
 	if ( ! $passages ) {
 		return $out . '<p class="tbe-notice">' . esc_html__( 'The Gospel parallels have not been built yet.', 'tbe-child' ) . '</p></div>';
 	}
-	$out .= tbe_gospels_method();
+	$out .= tbe_picture( 'gospels' ) . tbe_gospels_method();
 
 	$out .= '<nav class="tbe-gospels__toc" aria-label="' . esc_attr__( 'Sections', 'tbe-child' ) . '"><ol>';
 	foreach ( $sections as $n => $title ) {

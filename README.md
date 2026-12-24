@@ -63,6 +63,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/words.php`, `data/gospels/words.json` | The Words of Jesus at `/words-of-jesus/`: the filters, the six pages, the chapter note and the search line |
 | `inc/translations.php`, `data/en/` | The English translations: the ESV, KJV, ASV, WEB and, for Genesis to Deuteronomy, the JPS 1917 |
 | `inc/passages.php`, `inc/passage-page.php`, `inc/passage-cite.php` | A passage and its address; the page of a verse or passage; its citations |
+| `inc/pictures.php`, `data/pictures.json`, `assets/img/pages/` | The picture on a page, with its caption and credit; `tools/build_pictures.py` writes them |
 | `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/questions.php` | The questions index at `/questions/` |
@@ -400,6 +401,7 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **The page.** `tbe_passage_links()` gathers what has a verse in common with the passage: commentary, the Septuagint, the Samaritan text, the manuscripts, the Gospel parallels, the studies and the evidence.
 - **Citations.** `tbe_cite_book()` has the abbreviations of the SBL, Chicago and MLA lists. The BibTeX and RIS files are `data:` links, so they need no script.
 - **Script.** `assets/js/passage.js` shows the copy buttons and draws the card on a canvas; nothing is sent anywhere. Without it the rest of the page is complete.
+- **Pictures.** `tbe_picture( $id )` prints a picture of `data/pictures.json`, or nothing. To add one: name its Commons file, write its caption and alt text after looking at it, download it with [commons-image-dl](https://github.com/menj/commons-image-dl), run `python3 tools/build_pictures.py FOLDER`, and print it on a page. The script refuses a licence other than public domain, CC0, CC BY and CC BY-SA.
 - **Search engines.** A verse page repeats its chapter's text, so its canonical address is the chapter and it is in no sitemap.
 
 ## Evidence database and questions index (0.10.65)

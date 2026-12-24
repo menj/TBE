@@ -16,6 +16,9 @@ if ( 'cli' !== PHP_SAPI ) {
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
 define( 'TBE_URI', 'https://thebible.exposed/wp-content/themes/TBE' );
+function wp_strip_all_tags( $s ) {
+	return trim( strip_tags( (string) $s ) );
+}
 define( 'TBE_VERSION', 'test' );
 define( 'DAY_IN_SECONDS', 86400 );
 function __( $s ) {
@@ -55,6 +58,7 @@ final class TBE_Interlinear { // phpcs:ignore
 	public static function url( string $slug, int $c ): string {
 		return home_url( "/bible/$slug/$c/interlinear/" ); }
 }
+require_once dirname( __DIR__ ) . '/inc/pictures.php';
 require __DIR__ . '/../inc/canon.php';
 require __DIR__ . '/../inc/further.php';
 require __DIR__ . '/../inc/manuscripts.php';

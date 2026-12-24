@@ -103,7 +103,7 @@ function tbe_view_compare( array $get ): string {
 		$out .= '<p class="tbe-notice" role="status">' . esc_html( sprintf( __( 'Not shown: %1$s. Write a passage as John 3:16, Mark 1:40-2:12 or Psalm 23, and %2$d at most.', 'tbe-child' ), implode( '; ', $lost ), TBE_COMPARE_MAX ) ) . '</p>';
 	}
 	if ( ! $passages ) {
-		return $out . '</div>' . tbe_compare_start() . '</div>';
+		return $out . '</div>' . tbe_compare_start() . tbe_picture( 'compare' ) . '</div>';
 	}
 
 	$url  = tbe_compare_url( implode( ';', array_map( static fn( $p ) => str_replace( '–', '-', TBE_Passage::label( $p ) ), $passages ) ), $chosen );

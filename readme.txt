@@ -181,6 +181,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Three more English translations: the King James Version, the American Standard Version and the World English Bible.
 * Make a picture of a verse to share, in a translation that is in the public domain.
 * The citation box offers SBL style.
+* Pictures of a codex, a scroll, a canon table and an early printed Bible on the pages about them, each with its source.
 
 = 0.10.66 =
 * Genesis to Deuteronomy have a Samaritan view: the Samaritan Hebrew beside the ESV, with the words that differ marked and explained.
