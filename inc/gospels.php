@@ -201,7 +201,7 @@ function tbe_gospels_credit(): string {
 function tbe_gospels_method(): string {
 	return '<details class="tbe-gospels__method"><summary>' . esc_html__( 'How the shared words are counted', 'tbe-child' ) . '</summary>'
 		. '<p>' . esc_html__( 'Each Gospel’s part of the passage is taken in Greek, word by word, from the STEPBible interlinear. Words are compared by their dictionary form, so “said” and “says” count as the same word. A word counts as shared as many times as both Gospels use it: if Mark has a word four times and Matthew three, they share three. Small words such as “the” and “and” count like any other.', 'tbe-child' ) . '</p>'
-		. '<p>' . esc_html__( 'The count is a measure of wording, not of meaning. Jesus taught in Aramaic, and the Gospels were written in Greek; two writers who remember the same event in their own words do not share most of their Greek. A high share of words, in the same order, is how scholars tell that one Gospel copied another. A low share where the story is the same shows a writer telling it his own way.', 'tbe-child' ) . '</p>'
+		. '<p>' . esc_html__( 'The count is a measure of wording, not of meaning. Jesus taught in Aramaic, and the Gospels were written in Greek; two writers who remember the same event in their own words do not share most of their Greek. A count alone does not show that one Gospel used another. What scholars weigh in that argument is long runs of the same words in the same order, which the columns let you read; the count points to where to look.', 'tbe-child' ) . '</p>'
 		. '<p>' . esc_html__( 'Because the small words count, two Gospels telling the same scene in their own words still share a good part of their Greek: John, whose account of the empty tomb is told in his own way, shares more than half of Mark’s words there. A figure means most beside the same pair elsewhere, and beside the text itself.', 'tbe-child' ) . '</p>'
 		. '<p>' . esc_html__( 'Where the table gives part of a verse (“9a”), the whole verse is counted and shown.', 'tbe-child' ) . '</p></details>';
 }
@@ -210,7 +210,7 @@ function tbe_gospels_method(): string {
 function tbe_view_gospels(): string {
 	$out      = '<div class="tbe-reader tbe-gospels">';
 	$out     .= '<h1 class="tbe-title">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</h1>';
-	$out     .= '<p class="tbe-center tbe-muted">' . esc_html__( 'The same story as Matthew, Mark, Luke and John tell it, set side by side. Read in parallel, the Gospels show where one copied another word for word, where a later writer changed what an earlier one said, and where they cannot all be right about what happened, when, or who said what.', 'tbe-child' ) . '</p>';
+	$out     .= '<p class="tbe-center tbe-muted">' . esc_html__( 'The same story as Matthew, Mark, Luke and John tell it, set side by side. Read in parallel, the Gospels show where they agree word for word, where a later writer changed what an earlier one said, and where they cannot all be right about what happened, when, or who said what.', 'tbe-child' ) . '</p>';
 	$sections = TBE_Gospels::sections();
 	$passages = TBE_Gospels::passages();
 	if ( ! $passages ) {

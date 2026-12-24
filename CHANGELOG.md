@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.60
+
+Small fixes from the audit of 24 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- Three notes in "The text examined" (`data/commentary/text-examined.json`, now 270):
+  - Deuteronomy 32:8: the Masoretic "sons of Israel" against "sons of God" (4QDeut<sup>j</sup>, the ESV) and "angels of God" (the Septuagint).
+  - Psalm 22:16: the Masoretic "like a lion" against the verb "they dug" (some Hebrew manuscripts, the Septuagint) behind the ESV's "pierced".
+  - Matthew 27:16-17: "Jesus Barabbas", which Nestle-Aland and the SBL Greek New Testament print and the ESV leaves out.
+- Each note quotes only the bundled ESV and links to the interlinear, Septuagint or Hebrew variants page that shows the evidence.
+
+### Changed
+- Gospel parallels (`inc/gospels.php`, `inc/seo.php`): the method no longer says that a high share of shared words is how scholars tell that one Gospel copied another. It now says that a count alone does not show that, and that the evidence weighed is long runs of the same words in the same order. The introduction and description say "agree word for word" instead of "copied".
+
 ## 0.10.59
 
 Owner request, 21 December 2026: add the material on the Armenian canon lists, Biblia Hebraica Quinta and the Lord Hailes story. Nothing removed, nothing renamed.

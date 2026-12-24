@@ -83,7 +83,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.59. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.60. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -358,7 +358,7 @@ The features of the ReOrder Posts within Categories plugin (Aurovrata V. and con
 - Test: `php tools/test_post_order.php` runs the theme's SQL on SQLite (needs `pdo_sqlite`).
 
 ## The text examined (0.10.44)
-`data/commentary/text-examined.json` holds 267 critical notes (92 in 0.10.44, the rest in 0.10.45) on points long raised about the Bible's text: who wrote the Torah (Deuteronomy 34, Genesis 12:6, the Samaritan reading of Deuteronomy 27:4), how God is described (regret, the face of God, the divine council), numbers and dates (the ages in Genesis 5 and 11, the census of Numbers 1, Solomon's provisions), the law and its keeping, the Gospels compared (the genealogies, the empty tomb, the anointing), the sayings of Jesus, who Jesus is said to be, the patriarchs and prophets, the church and its teaching, and the law in the New Testament. Each note quotes the verses from the ESV and checks the point against the text, saying where it holds and where it is answered. A handful of passages are also discussed by another pack, from another angle. The pack is `manual`: it is imported from the Starter commentary tab, as drafts or published, never automatically. `tools/test_text_examined.php` checks every quotation against the bundled ESV text.
+`data/commentary/text-examined.json` holds 270 critical notes (92 in 0.10.44, 175 in 0.10.45, 3 in 0.10.60) on points long raised about the Bible's text: who wrote the Torah (Deuteronomy 34, Genesis 12:6, the Samaritan reading of Deuteronomy 27:4), how God is described (regret, the face of God, the divine council), numbers and dates (the ages in Genesis 5 and 11, the census of Numbers 1, Solomon's provisions), the law and its keeping, the Gospels compared (the genealogies, the empty tomb, the anointing), the sayings of Jesus, who Jesus is said to be, the patriarchs and prophets, the church and its teaching, and the law in the New Testament. Each note quotes the verses from the ESV and checks the point against the text, saying where it holds and where it is answered. A handful of passages are also discussed by another pack, from another angle. The pack is `manual`: it is imported from the Starter commentary tab, as drafts or published, never automatically. `tools/test_text_examined.php` checks every quotation against the bundled ESV text.
 
 ## Hooks, filters and constants
 
