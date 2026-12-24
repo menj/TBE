@@ -97,7 +97,7 @@ $css = (string) file_get_contents( TBE_DIR . '/assets/css/text-setting.css' );
 check( str_contains( $css, '.is-style-scripture' ) && str_contains( $css, ':lang(grc)' ) && str_contains( $css, ':lang(he)' ), 'scripture and the original languages are never justified' );
 
 // Inline notes.
-$opts           = array(
+$opts          = array(
 	'style'   => 'decimal',
 	'combine' => true,
 	'tips'    => true,

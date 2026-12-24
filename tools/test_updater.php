@@ -26,32 +26,64 @@ define( 'MINUTE_IN_SECONDS', 60 );
 define( 'TBE_VERSION', '0.10.37' );
 
 $GLOBALS['opts'] = array();
-function get_option( $k, $d = false ) { return array_key_exists( $k, $GLOBALS['opts'] ) ? $GLOBALS['opts'][ $k ] : $d; }
-function update_option( $k, $v ) { $GLOBALS['opts'][ $k ] = $v; return true; }
-function add_option( $k, $v ) { if ( array_key_exists( $k, $GLOBALS['opts'] ) ) { return false; } $GLOBALS['opts'][ $k ] = $v; return true; }
-function delete_option( $k ) { unset( $GLOBALS['opts'][ $k ] ); return true; }
-function tbe_swap_lock( $k, $held, $next ) { if ( ( $GLOBALS['opts'][ $k ] ?? null ) !== $held ) { return false; } $GLOBALS['opts'][ $k ] = $next; return true; }
-function tbe_release_lock( $k, $held ) { if ( ( $GLOBALS['opts'][ $k ] ?? null ) !== $held ) { return false; } unset( $GLOBALS['opts'][ $k ] ); return true; }
-function wp_cache_delete() { return true; }
-function wp_rand( $a, $b ) { return random_int( $a, $b ); }
-function __( $s ) { return $s; }
-function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function number_format_i18n( $n ) { return (string) $n; }
+function get_option( $k, $d = false ) {
+	return array_key_exists( $k, $GLOBALS['opts'] ) ? $GLOBALS['opts'][ $k ] : $d; }
+function update_option( $k, $v ) {
+	$GLOBALS['opts'][ $k ] = $v;
+	return true; }
+function add_option( $k, $v ) {
+	if ( array_key_exists( $k, $GLOBALS['opts'] ) ) {
+		return false;
+	} $GLOBALS['opts'][ $k ] = $v;
+	return true; }
+function delete_option( $k ) {
+	unset( $GLOBALS['opts'][ $k ] );
+	return true; }
+function tbe_swap_lock( $k, $held, $next ) {
+	if ( ( $GLOBALS['opts'][ $k ] ?? null ) !== $held ) {
+		return false;
+	} $GLOBALS['opts'][ $k ] = $next;
+	return true; }
+function tbe_release_lock( $k, $held ) {
+	if ( ( $GLOBALS['opts'][ $k ] ?? null ) !== $held ) {
+		return false;
+	} unset( $GLOBALS['opts'][ $k ] );
+	return true; }
+function wp_cache_delete() {
+	return true; }
+function wp_rand( $a, $b ) {
+	return random_int( $a, $b ); }
+function __( $s ) {
+	return $s; }
+function _n( $one, $many, $n ) {
+	return 1 === (int) $n ? $one : $many; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function number_format_i18n( $n ) {
+	return (string) $n; }
 function add_action() {}
-function admin_url( $p = '' ) { return 'https://example.org/wp-admin/' . $p; }
+function admin_url( $p = '' ) {
+	return 'https://example.org/wp-admin/' . $p; }
 function clean_post_cache() {}
-function get_the_title( $id ) { return 'Post ' . $id; }
-function delete_transient( $k ) { return true; }
-$GLOBALS['can'] = true;
+function get_the_title( $id ) {
+	return 'Post ' . $id; }
+function delete_transient( $k ) {
+	return true; }
+$GLOBALS['can']      = true;
 $GLOBALS['nonce_ok'] = true;
-function current_user_can() { return $GLOBALS['can']; }
-function check_ajax_referer() { return $GLOBALS['nonce_ok']; }
+function current_user_can() {
+	return $GLOBALS['can']; }
+function check_ajax_referer() {
+	return $GLOBALS['nonce_ok']; }
 final class Json_Sent extends Exception {} // phpcs:ignore
-function wp_send_json_error( $data, $code ) { throw new Json_Sent( (string) $code ); }
+function wp_send_json_error( $data, $code ) {
+	throw new Json_Sent( (string) $code ); }
 
 $fail = 0;
 function check( $ok, $label ) {
@@ -63,21 +95,34 @@ function check( $ok, $label ) {
 if ( 'steps' === ( $argv[1] ?? '' ) ) {
 	// The real steps, in their own process (they define tbe_update_steps()).
 	final class Fake_Wpdb { // phpcs:ignore
-		public $posts = 'wp_posts';
+		public $posts   = 'wp_posts';
 		public $options = 'wp_options';
-		public $rows = array( 7 => 'See <a href="/bible/4-ezra/5/#v40">5:40</a>, <a href="/bible/4-ezra/5/#v12">5:12</a> and <a href="/bible/4-ezra/5/#v80">5:80</a>.' );
-		public function prepare( $q, ...$a ) { return array( $q, $a ); }
-		public function esc_like( $s ) { return $s; }
-		public function get_col( $q ) { return str_contains( $q[0], 'option_name' ) ? array( '_transient_tbe_s_abc', '_transient_tbe_sp_counts_0.10.36', '_transient_tbe_sp_counts_' . TBE_VERSION ) : array_keys( $this->rows ); }
-		public function get_var( $q ) { return $this->rows[ $q[1][0] ]; }
-		public function update( $t, $data, $where ) { $this->rows[ $where['ID'] ] = $data['post_content']; return 1; }
+		public $rows    = array( 7 => 'See <a href="/bible/4-ezra/5/#v40">5:40</a>, <a href="/bible/4-ezra/5/#v12">5:12</a> and <a href="/bible/4-ezra/5/#v80">5:80</a>.' );
+		public function prepare( $q, ...$a ) {
+			return array( $q, $a ); }
+		public function esc_like( $s ) {
+			return $s; }
+		public function get_col( $q ) {
+			return str_contains( $q[0], 'option_name' ) ? array( '_transient_tbe_s_abc', '_transient_tbe_sp_counts_0.10.36', '_transient_tbe_sp_counts_' . TBE_VERSION ) : array_keys( $this->rows ); }
+		public function get_var( $q ) {
+			return $this->rows[ $q[1][0] ]; }
+		public function update( $t, $data, $where ) {
+			$this->rows[ $where['ID'] ] = $data['post_content'];
+			return 1; }
 	}
 	$GLOBALS['wpdb'] = new Fake_Wpdb();
 	require __DIR__ . '/../inc/update-steps.php';
 	require __DIR__ . '/../inc/updater.php';
 	check( 'a /bible/4-ezra/5/#v110 b /bible/4-ezra/5#v140 c /bible/4-ezra/5/#v35 d /bible/4-ezra/6/#v40 e /bible/4-ezra/5/#v71' === tbe_update_renumber_ezra( 'a /bible/4-ezra/5/#v40 b /bible/4-ezra/5#v70 c /bible/4-ezra/5/#v35 d /bible/4-ezra/6/#v40 e /bible/4-ezra/5/#v71' ), 'Ezra Sutu\'el 5:36-70 move up by 70; 5:35, 5:71 and chapter 6 stay' );
 	update_option( 'tbe_update_version', '0.10.35' );
-	update_option( 'tbe_update_report', array( 'rows' => array(), 'changes' => 0, 'errors' => 0 ) );
+	update_option(
+		'tbe_update_report',
+		array(
+			'rows'    => array(),
+			'changes' => 0,
+			'errors'  => 0,
+		)
+	);
 	tbe_update_step_renumber_ezra_links( new TBE_Update_Context( 'renumber_ezra_links' ) );
 	check( str_contains( $GLOBALS['wpdb']->rows[7], '#v110' ) && str_contains( $GLOBALS['wpdb']->rows[7], '#v12"' ) && str_contains( $GLOBALS['wpdb']->rows[7], '#v80"' ), 'the step renumbers 5:40 in a post and leaves 5:12 and 5:80' );
 	tbe_update_step_renumber_ezra_links( new TBE_Update_Context( 'renumber_ezra_links' ) );
@@ -95,26 +140,42 @@ if ( 'steps' === ( $argv[1] ?? '' ) ) {
 $GLOBALS['ran']   = array();
 $GLOBALS['throw'] = array();
 if ( true ) {
-function tbe_update_steps(): array {
-	$step = static function ( string $name ) {
-		return static function ( TBE_Update_Context $ctx ) use ( $name ) {
-			$GLOBALS['ran'][] = $name;
-			if ( in_array( $name, $GLOBALS['throw'], true ) ) {
-				throw new RuntimeException( 'broken ' . $name );
-			}
-			$GLOBALS['progress_at_start'][ $name ] = get_option( 'tbe_update_progress' );
-			$ctx->row( $name . '-item', 'ok', 'b' === $name ? 'change' : '' );
+	function tbe_update_steps(): array {
+		$step = static function ( string $name ) {
+			return static function ( TBE_Update_Context $ctx ) use ( $name ) {
+				$GLOBALS['ran'][] = $name;
+				if ( in_array( $name, $GLOBALS['throw'], true ) ) {
+					throw new RuntimeException( 'broken ' . $name );
+				}
+				$GLOBALS['progress_at_start'][ $name ] = get_option( 'tbe_update_progress' );
+				$ctx->row( $name . '-item', 'ok', 'b' === $name ? 'change' : '' );
+			};
 		};
-	};
-	return array(
-		'a' => array( 'label' => 'Step A', 'run' => $step( 'a' ), 'repeatable' => true ),
-		'b' => array( 'label' => 'Step B', 'run' => $step( 'b' ), 'repeatable' => false ),
-		'c' => array( 'label' => 'Step C', 'run' => $step( 'c' ), 'repeatable' => true ),
-	);
-}
-function tbe_update_versions(): array {
-	return $GLOBALS['versions'] ?? array( '0.10.36' => array( 'b' ), '0.10.37' => array( 'a', 'c' ), '0.10.38' => array( 'a' ) );
-}
+		return array(
+			'a' => array(
+				'label'      => 'Step A',
+				'run'        => $step( 'a' ),
+				'repeatable' => true,
+			),
+			'b' => array(
+				'label'      => 'Step B',
+				'run'        => $step( 'b' ),
+				'repeatable' => false,
+			),
+			'c' => array(
+				'label'      => 'Step C',
+				'run'        => $step( 'c' ),
+				'repeatable' => true,
+			),
+		);
+	}
+	function tbe_update_versions(): array {
+		return $GLOBALS['versions'] ?? array(
+			'0.10.36' => array( 'b' ),
+			'0.10.37' => array( 'a', 'c' ),
+			'0.10.38' => array( 'a' ),
+		);
+	}
 }
 require __DIR__ . '/../inc/updater.php';
 
@@ -148,7 +209,10 @@ tbe_update_run();
 check( array( 'a', 'c' ) === $GLOBALS['ran'] && array( 'Step A', 'Step C' ) === $GLOBALS['progress_at_start']['c']['labels'] && 1 === $GLOBALS['progress_at_start']['c']['index'], 'an upgrade from 0.10.36 runs A and C only, and its progress lists only them' );
 
 // One run at a time.
-$GLOBALS['opts'] = array( 'tbe_update_version' => '0.10.35', 'tbe_update_lock' => time() . '.123456' );
+$GLOBALS['opts'] = array(
+	'tbe_update_version' => '0.10.35',
+	'tbe_update_lock'    => time() . '.123456',
+);
 check( 'busy' === tbe_update_run() && tbe_update_running(), 'a fresh lease held by another request: busy' );
 $GLOBALS['opts']['tbe_update_lock'] = ( time() - 6 * MINUTE_IN_SECONDS ) . '.123456';
 check( ! tbe_update_running() && 'done' === tbe_update_run(), 'a lease five minutes stale is taken over' );
@@ -157,8 +221,22 @@ check( ! tbe_update_running() && 'done' === tbe_update_run(), 'a lease five minu
 $GLOBALS['ran']  = array();
 $GLOBALS['opts'] = array(
 	'tbe_update_version' => '0.10.35',
-	'tbe_update_state'   => array( 'steps' => array( 'a', 'b', 'c' ), 'done' => array( 'a' ), 'tries' => array( 'a' => 1, 'b' => 1 ), 'from' => '0.10.35', 'started' => time() - 30 ),
-	'tbe_update_report'  => array( 'rows' => array( array( 'a', 'a-item', 'ok', '' ) ), 'changes' => 0, 'errors' => 0, 'started' => time() - 30 ),
+	'tbe_update_state'   => array(
+		'steps'   => array( 'a', 'b', 'c' ),
+		'done'    => array( 'a' ),
+		'tries'   => array(
+			'a' => 1,
+			'b' => 1,
+		),
+		'from'    => '0.10.35',
+		'started' => time() - 30,
+	),
+	'tbe_update_report'  => array(
+		'rows'    => array( array( 'a', 'a-item', 'ok', '' ) ),
+		'changes' => 0,
+		'errors'  => 0,
+		'started' => time() - 30,
+	),
 );
 tbe_update_run();
 check( array( 'b', 'c' ) === $GLOBALS['ran'] && 3 === count( get_option( 'tbe_update_report' )['rows'] ), 'a restarted run skips the finished step and keeps the report' );
@@ -167,8 +245,22 @@ check( array( 'b', 'c' ) === $GLOBALS['ran'] && 3 === count( get_option( 'tbe_up
 $GLOBALS['ran']  = array();
 $GLOBALS['opts'] = array(
 	'tbe_update_version' => '0.10.35',
-	'tbe_update_state'   => array( 'steps' => array( 'a', 'b', 'c' ), 'done' => array( 'a' ), 'tries' => array( 'a' => 1, 'b' => 2 ), 'from' => '0.10.35', 'started' => time() ),
-	'tbe_update_report'  => array( 'rows' => array(), 'changes' => 0, 'errors' => 0, 'started' => time() ),
+	'tbe_update_state'   => array(
+		'steps'   => array( 'a', 'b', 'c' ),
+		'done'    => array( 'a' ),
+		'tries'   => array(
+			'a' => 1,
+			'b' => 2,
+		),
+		'from'    => '0.10.35',
+		'started' => time(),
+	),
+	'tbe_update_report'  => array(
+		'rows'    => array(),
+		'changes' => 0,
+		'errors'  => 0,
+		'started' => time(),
+	),
 );
 check( 'done' === tbe_update_run() && array( 'c' ) === $GLOBALS['ran'], 'a step started twice without finishing is not started a third time; the run goes on and ends' );
 $report = get_option( 'tbe_update_report' );
@@ -184,7 +276,14 @@ check( array( 'a', 'b', 'c' ) === $GLOBALS['ran'] && 1 === $report['errors'] && 
 $GLOBALS['throw'] = array();
 
 // Progress inside a step, at most every two seconds.
-update_option( 'tbe_update_progress', array( 'index' => 0, 'total' => 3, 'sub' => 0 ) );
+update_option(
+	'tbe_update_progress',
+	array(
+		'index' => 0,
+		'total' => 3,
+		'sub'   => 0,
+	)
+);
 $ctx = new TBE_Update_Context( 'a' );
 $ctx->progress( 1, 10 );
 $first = get_option( 'tbe_update_progress' )['sub'];
@@ -219,7 +318,10 @@ try {
 $GLOBALS['nonce_ok'] = true;
 
 // "Run again" asks for the repeatable steps.
-$GLOBALS['opts'] = array( 'tbe_update_version' => TBE_VERSION, 'tbe_update_force' => array( 'a', 'c' ) );
+$GLOBALS['opts'] = array(
+	'tbe_update_version' => TBE_VERSION,
+	'tbe_update_force'   => array( 'a', 'c' ),
+);
 $GLOBALS['ran']  = array();
 check( tbe_update_pending() && array( 'a', 'c' ) === tbe_update_planned_steps(), '"Run again" makes the repeatable steps pending' );
 tbe_update_run();

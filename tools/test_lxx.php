@@ -21,16 +21,26 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function __( $s ) { return $s; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses_post( $s ) { return (string) $s; }
-function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function tbe_setting( $key ) { return 'verse_numbers' === $key ? true : 'verse'; }
+function __( $s ) {
+	return $s; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function _n( $one, $many, $n ) {
+	return 1 === (int) $n ? $one : $many; }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function tbe_setting( $key ) {
+	return 'verse_numbers' === $key ? true : 'verse'; }
 final class TBE_Bible { // phpcs:ignore
 	public static function url( ?string $slug = null, ?int $chapter = null ): string {
 		return home_url( '/bible/' . ( $slug ? $slug . '/' . ( $chapter ? $chapter . '/' : '' ) : '' ) );
@@ -100,7 +110,7 @@ $schema    = (string) file_get_contents( TBE_DIR . '/inc/schema.php' ); // phpcs
 $functions = (string) file_get_contents( TBE_DIR . '/functions.php' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 $js        = (string) file_get_contents( TBE_DIR . '/assets/js/reader.js' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 check( str_contains( $routes, "'^septuagint/([a-z0-9-]+)/([0-9]+)/?$'" ) && str_contains( $routes, "'lxx-chapter'" ), 'the routes answer at /septuagint/' );
-check( str_contains( $reader, 'tbe_view_lxx_chapter(' ) && str_contains( $reader, 'tbe_lxx_chapter_link( $slug, $chapter )' ) && str_contains( $reader, "id=grcbrent" ), 'the reader shows the views, links each ESV chapter and credits Brenton on the Sources page' );
+check( str_contains( $reader, 'tbe_view_lxx_chapter(' ) && str_contains( $reader, 'tbe_lxx_chapter_link( $slug, $chapter )' ) && str_contains( $reader, 'id=grcbrent' ), 'the reader shows the views, links each ESV chapter and credits Brenton on the Sources page' );
 check( str_contains( $schema, "'lxx-chapter'" ) && str_contains( $functions, "'septuagint'" ) && str_contains( $js, 'data-tbe-view-store' ), 'structured data, the theme file list and the language switch know the Septuagint' );
 
 echo $fail ? "\n$fail failed\n" : "\nall passed\n";

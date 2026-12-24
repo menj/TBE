@@ -32,9 +32,18 @@ TITLE_FIXES = {
     'What Defiles a Person - Traditional and Real': 'What Defiles a Person, Traditional and Real',
 }
 
+# A slip put right in the title only: the passage's address was published with it and does not change (0.10.64).
+SHOWN_FIXES = {'Capernaurn': 'Capernaum'}
+
 
 def clean(text):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', text))).strip()
+
+
+def shown(title):
+    for slip, right in SHOWN_FIXES.items():
+        title = title.replace(slip, right)
+    return title
 
 
 def slug(text):
@@ -122,7 +131,7 @@ def main():
                 sections.append({'n': int(m[1]), 'title': m[2]})
             title = TITLE_FIXES.get(cells[0], cells[0])
             n = len(passages) + 1
-            item = {'id': f'{n}-{slug(title)}', 'n': n, 'section': int(m[1]), 'title': title, 'refs': {}}
+            item = {'id': f'{n}-{slug(title)}', 'n': n, 'section': int(m[1]), 'title': shown(title), 'refs': {}}
             for book, cell in zip(BOOKS, cells[1:]):
                 if cell:
                     item['refs'][book] = {'label': cell, 'ranges': parse_cell(cell, book, counts, title)}
@@ -136,7 +145,7 @@ def main():
             seen.setdefault(slug(title), []).append(item['id'])
             passages.append(item)
     for item in passages:
-        others = [i for i in seen[slug(item['title'])] if i != item['id']]
+        others = [i for i in seen[item['id'].split('-', 1)[1]] if i != item['id']]
         if others:
             item['also'] = others
     out = {

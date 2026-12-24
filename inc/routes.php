@@ -23,11 +23,14 @@ add_action(
 		add_rewrite_rule( '^manuscripts/([a-z0-9-]+)/?$', 'index.php?tbe_view=manuscript&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^parallels/?$', 'index.php?tbe_view=gospels', 'top' );
 		add_rewrite_rule( '^parallels/([a-z0-9-]+)/?$', 'index.php?tbe_view=gospel&tbe_ms=$matches[1]', 'top' );
+		// The Words of Jesus and its pages (0.10.64).
+		add_rewrite_rule( '^words-of-jesus/?$', 'index.php?tbe_view=words', 'top' );
+		add_rewrite_rule( '^words-of-jesus/([a-z-]+)/?$', 'index.php?tbe_view=words-page&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
 		// The subject hubs, and the other spelling of the second one (0.10.62).
 		add_rewrite_rule( '^(peccatism|saviourism)/?$', 'index.php?tbe_view=hub&tbe_ms=$matches[1]', 'top' );
-		add_rewrite_rule( '^(peccatism|saviourism)/([a-z0-9-]+)/?$', 'index.php?tbe_view=hub-topic&tbe_book=$matches[1]&tbe_ms=$matches[2]', 'top' );
+		add_rewrite_rule( '^(peccatism|saviourism|biblical-ethics)/([a-z0-9-]+)/?$', 'index.php?tbe_view=hub-topic&tbe_book=$matches[1]&tbe_ms=$matches[2]', 'top' );
 		// Theological Studies: the landing page and its ten one-page subjects (0.10.63).
 		add_rewrite_rule( '^theological-studies/?$', 'index.php?tbe_view=theology', 'top' );
 		add_rewrite_rule( '^(theology-proper|christology|pneumatology|biblical-anthropology|biblical-ethics|biblical-law|ecclesiology|bibliology|prophetology|eschatology)/?$', 'index.php?tbe_view=theology-section&tbe_ms=$matches[1]', 'top' );
@@ -62,7 +65,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'lexicon-entry' === $view ) {
@@ -110,12 +113,19 @@ function tbe_request(): ?array {
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'hub-topic' === $view ) {
-		$hub            = TBE_Hubs::hub( sanitize_key( (string) get_query_var( 'tbe_book' ) ) );
+		$hub            = TBE_Hubs::parent( sanitize_key( (string) get_query_var( 'tbe_book' ) ) );
 		$topic          = $hub ? TBE_Hubs::topic( (string) $hub['id'], sanitize_key( (string) get_query_var( 'tbe_ms' ) ) ) : null;
 		return $request = $topic ? array(
 			'view'  => 'hub-topic',
 			'hub'   => $hub,
 			'topic' => $topic,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'words-page' === $view ) {
+		$page           = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
+		return $request = TBE_Words::units( $page ) ? array(
+			'view' => 'words-page',
+			'page' => $page,
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'gospel' === $view ) {
@@ -370,6 +380,13 @@ add_filter(
 				break;
 			case 'gospels':
 				$parts['title'] = __( 'Gospel parallels', 'tbe-child' );
+				break;
+			case 'words':
+				$parts['title'] = __( 'The Words of Jesus', 'tbe-child' );
+				break;
+			case 'words-page':
+				/* translators: %s: book */
+				$parts['title'] = sprintf( __( 'Words of Jesus: %s', 'tbe-child' ), TBE_Words::name( (string) $request['page'] ) );
 				break;
 			case 'gospel':
 				// The site name follows, so the passage keeps 38 characters (0.10.49).

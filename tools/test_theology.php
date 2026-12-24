@@ -19,23 +19,37 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function __( $s ) { return $s; }
-function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES, 'UTF-8', false ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses( $s ) { return (string) $s; }
-function wp_strip_all_tags( $s ) { return strip_tags( (string) $s ); }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function number_format_i18n( $n ) { return number_format( $n ); }
+function __( $s ) {
+	return $s; }
+function _n( $one, $many, $n ) {
+	return 1 === (int) $n ? $one : $many; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES, 'UTF-8', false ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses( $s ) {
+	return (string) $s; }
+function wp_strip_all_tags( $s ) {
+	return strip_tags( (string) $s ); }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function number_format_i18n( $n ) {
+	return number_format( $n ); }
 function add_filter() {}
 function add_action() {}
 function add_shortcode() {}
-function apply_filters( $hook, $value ) { return $value; }
-function tbe_linkify_references( $html ) { return $html; }
-function tbe_commentary_for_chapter() { return array(); }
+function apply_filters( $hook, $value ) {
+	return $value; }
+function tbe_linkify_references( $html ) {
+	return $html; }
+function tbe_commentary_for_chapter() {
+	return array(); }
 require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/search.php';
@@ -50,7 +64,21 @@ function check( bool $ok, string $what ): void {
 		echo "FAIL  $what\n";
 	}
 }
-$plain = static fn( string $s ): string => trim( (string) preg_replace( '/\s+/u', ' ', strtr( strip_tags( $s ), array( '’' => "'", '‘' => "'", '“' => '"', '”' => '"' ) ) ) );
+$plain = static fn( string $s ): string => trim(
+	(string) preg_replace(
+		'/\s+/u',
+		' ',
+		strtr(
+			strip_tags( $s ),
+			array(
+				'’' => "'",
+				'‘' => "'",
+				'“' => '"',
+				'”' => '"',
+			)
+		)
+	)
+);
 $esv   = static function ( string $ref ) use ( $plain ): string {
 	$p    = TBE_Bible::parse_reference( $ref );
 	$text = '';
@@ -89,7 +117,7 @@ foreach ( TBE_Theology::sections() as $id => $s ) {
 		check( isset( $all[ $path ] ) || ( str_contains( $path, '/' ) && null !== TBE_Hubs::topic( ...explode( '/', $path ) ) ), "$id: related $path" );
 	}
 	foreach ( $s['links'] as $l ) {
-		check( in_array( explode( '/', $l[0] )[1], array( 'bible', 'manuscripts', 'parallels', 'septuagint', 'which-bible' ), true ), "$id: link $l[0]" );
+		check( in_array( explode( '/', $l[0] )[1], array( 'bible', 'manuscripts', 'parallels', 'septuagint', 'which-bible', 'words-of-jesus' ), true ), "$id: link $l[0]" );
 	}
 	foreach ( $s['questions'] as $q ) {
 		$at = "$id#{$q['id']}";
@@ -109,6 +137,7 @@ foreach ( TBE_Theology::sections() as $id => $s ) {
 	$view = tbe_view_theology_section( $s );
 	check( 1 === substr_count( $view, '<h1' ) && substr_count( $view, 'class="tbe-hub__assessment"' ) === count( $s['questions'] ), "$id: renders every question" );
 	check( substr_count( $view, 'tbe-hub__passage' ) === count( array_merge( ...array_column( $s['questions'], 'passages' ) ) ), "$id: every passage is quoted on the page" );
+	check( substr_count( $view, 'class="tbe-hub__card"' ) === count( TBE_Hubs::topics( $id ) ) && 1 === preg_match_all( '/id="related"/', $view ) && 1 === preg_match_all( '/<ul class="tbe-hub__list">/', (string) strstr( (string) strstr( $view, 'id="related"' ), 'id="sources"', true ) ), "$id: a card for each study, and one list of related pages" );
 	check( ! preg_match( '/Mohd|Elfie|Juferi|\bMENJ\b/i', $view ), "$id: no name of the owner" );
 	$raw = $read( "data/hubs/$id.json" );
 	check( ! str_contains( $raw, '—' ), "$id: no em dash" );

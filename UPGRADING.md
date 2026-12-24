@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.64
+
+Read the 20 studies at `/biblical-ethics/` and the notes on 30 passages at `/words-of-jesus/` before you point readers to them. The studies are in `data/hubs/biblical-ethics.json` and the notes in `data/gospels/words.json`, both marked `"review": "pending"`; the mark does not show on the pages. The addresses answer once the update has run. A WordPress page with the address `/words-of-jesus/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, add the link to the Words of Jesus there by hand.
+
 ### To 0.10.63
 
 Read the ten new subjects under `/theological-studies/` before you point readers to them: forty questions, written for the site and marked `"review": "pending"` in `data/hubs/`. The mark does not show on the pages. The addresses answer once the update has run. WordPress pages with one of these addresses (for example `/christology/`) would be hidden by them: rename such a page first. If the header, the footer or the home page has been edited in the Site Editor, add the new links there by hand.
@@ -267,6 +271,7 @@ These are plans, not promises. An item leaves this list when it ships, and CHANG
 - Test the Nginx lines in README.md on a real Nginx. Why: they are written from the Apache rules and marked untested.
 - Settle the Qur'an cross-references. Why: the owner's rule that nothing Islamic goes on the site for now (restated 7 November 2026) meets references still shown on entry pages, in the reader, in the structured data and in link tips, and SSOT.md still calls the position "Islamic-leaning". The owner decides whether the public pages hide them; the admin field keeps what is saved.
 - Remove the ReOrder Posts within Categories plugin from the live site. Why: 0.10.48 does its work and reads its orders. Delete it from Plugins once the orders look right on the site. Its uninstall leaves its data in place; before that, do not save its own settings page, which deletes the orders of every taxonomy left unticked there, and never tick its "delete data" box.
+- The owner reads the 20 studies of Biblical Ethics and the notes in the Words of Jesus. Why: 0.10.64 adds them; every scripture quotation is checked against the ESV, but the readings, history and assessments are the site's own words and need the owner's eye.
 - The owner reads the ten subjects of Theological Studies. Why: 0.10.63 adds forty questions with an assessment each; the quotations are checked by a test, but the argument is the owner's to approve.
 - The owner reads the Peccatism and Saviourism studies. Why: 0.10.62 adds 32, written for the site; every scripture quotation is checked by a test, but the argument is the owner's to approve. The Talmud and Abelard are paraphrased, not quoted, because their texts could not be reached to check.
 - The owner reads the notes on the Gospel parallels. Why: 0.10.49 adds seventeen notes, written for the site, on where the Gospels differ; each quotation is checked against the ESV, but the argument is the owner's to approve. More notes can follow in the same file.

@@ -21,30 +21,53 @@ define( 'TBE_VERSION', 'test' );
 define( 'TBE_URI', 'https://tbe.test/t' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
 
-$GLOBALS['t_set']    = array( 'login_design' => 1, 'login_logo' => '', 'login_message' => '' );
+$GLOBALS['t_set']    = array(
+	'login_design'  => 1,
+	'login_logo'    => '',
+	'login_message' => '',
+);
 $GLOBALS['t_plugin'] = false;
 $GLOBALS['t_name']   = 'The Bible Exposed';
 $GLOBALS['t_enq']    = array();
 $GLOBALS['t_hooks']  = array();
 
-function add_action( $h, $f ) { $GLOBALS['t_hooks'][ $h ][] = $f; }
-function add_filter( $h, $f ) { $GLOBALS['t_hooks'][ $h ][] = $f; }
-function apply_filters( $h, $v ) { return 'tbe_login_plugin_active' === $h ? ( $v || $GLOBALS['t_plugin'] ) : $v; }
-function tbe_setting( $k ) { return $GLOBALS['t_set'][ $k ] ?? null; }
-function tbe_scheme_css() { return ':root{--tbe-accent:#6e1f2e;}'; }
-function tbe_brandmark_svg() { return '<span class="tbe-brandmark" aria-hidden="true"><svg></svg></span>'; }
-function home_url( $p = '' ) { return 'https://tbe.test' . $p; }
-function get_bloginfo() { return $GLOBALS['t_name']; }
-function wp_strip_all_tags( $s ) { return trim( strip_tags( (string) $s ) ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function sanitize_key( $s ) { return strtolower( preg_replace( '/[^a-z0-9_\-]/i', '', (string) $s ) ); }
-function wp_unslash( $s ) { return $s; }
-function __( $s ) { return $s; }
-function wp_enqueue_style( $h, $src = '', $deps = array(), $ver = false ) { $GLOBALS['t_enq'][] = $h; $GLOBALS['t_ver'][ $h ] = $ver; }
-function wp_enqueue_script( $h, $src = '', $deps = array(), $ver = false ) { $GLOBALS['t_enq'][] = $h; $GLOBALS['t_ver'][ $h ] = $ver; }
+function add_action( $h, $f ) {
+	$GLOBALS['t_hooks'][ $h ][] = $f; }
+function add_filter( $h, $f ) {
+	$GLOBALS['t_hooks'][ $h ][] = $f; }
+function apply_filters( $h, $v ) {
+	return 'tbe_login_plugin_active' === $h ? ( $v || $GLOBALS['t_plugin'] ) : $v; }
+function tbe_setting( $k ) {
+	return $GLOBALS['t_set'][ $k ] ?? null; }
+function tbe_scheme_css() {
+	return ':root{--tbe-accent:#6e1f2e;}'; }
+function tbe_brandmark_svg() {
+	return '<span class="tbe-brandmark" aria-hidden="true"><svg></svg></span>'; }
+function home_url( $p = '' ) {
+	return 'https://tbe.test' . $p; }
+function get_bloginfo() {
+	return $GLOBALS['t_name']; }
+function wp_strip_all_tags( $s ) {
+	return trim( strip_tags( (string) $s ) ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function sanitize_key( $s ) {
+	return strtolower( preg_replace( '/[^a-z0-9_\-]/i', '', (string) $s ) ); }
+function wp_unslash( $s ) {
+	return $s; }
+function __( $s ) {
+	return $s; }
+function wp_enqueue_style( $h, $src = '', $deps = array(), $ver = false ) {
+	$GLOBALS['t_enq'][]     = $h;
+	$GLOBALS['t_ver'][ $h ] = $ver; }
+function wp_enqueue_script( $h, $src = '', $deps = array(), $ver = false ) {
+	$GLOBALS['t_enq'][]     = $h;
+	$GLOBALS['t_ver'][ $h ] = $ver; }
 require dirname( __DIR__ ) . '/inc/enqueue.php';
-function wp_add_inline_style( $h, $css ) { $GLOBALS['t_inline'] = $css; }
+function wp_add_inline_style( $h, $css ) {
+	$GLOBALS['t_inline'] = $css; }
 require dirname( __DIR__ ) . '/inc/login.php';
 
 $fail = 0;
@@ -64,7 +87,7 @@ ok( 'https://tbe.test/' === tbe_login_header_url( 'https://wordpress.org/' ), 'm
 $h = tbe_login_header_text( 'Powered by WordPress' );
 ok( str_contains( $h, 'tbe-brandmark' ) && str_contains( $h, '<span class="tbe-login-name">The Bible Exposed</span>' ), 'mark and name' );
 $GLOBALS['t_set']['login_logo'] = 'https://tbe.test/logo.png';
-$h = tbe_login_header_text( '' );
+$h                              = tbe_login_header_text( '' );
 ok( str_contains( $h, 'src="https://tbe.test/logo.png"' ) && ! str_contains( $h, 'tbe-brandmark' ), 'logo setting replaces the mark' );
 $GLOBALS['t_set']['login_logo'] = '';
 ok( in_array( 'tbe-login', tbe_login_body_class( array( 'login' ) ), true ), 'body class' );

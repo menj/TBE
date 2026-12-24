@@ -21,14 +21,22 @@ if ( 'cli' !== PHP_SAPI ) {
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
 $GLOBALS['t_filters'] = array();
-function add_filter( $hook, $cb, $prio = 10, $args = 1 ) { $GLOBALS['t_filters'][ $hook ][] = $cb; }
-function add_action( $hook, $cb, $prio = 10, $args = 1 ) { $GLOBALS['t_filters'][ $hook ][] = $cb; }
-function apply_filters( $hook, $value ) { return $value; }
-function __( $s ) { return $s; }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function wp_strip_all_tags( $s ) { return trim( strip_tags( (string) $s ) ); }
-function wp_json_encode( $v ) { return json_encode( $v ); }
+function add_filter( $hook, $cb, $prio = 10, $args = 1 ) {
+	$GLOBALS['t_filters'][ $hook ][] = $cb; }
+function add_action( $hook, $cb, $prio = 10, $args = 1 ) {
+	$GLOBALS['t_filters'][ $hook ][] = $cb; }
+function apply_filters( $hook, $value ) {
+	return $value; }
+function __( $s ) {
+	return $s; }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function wp_strip_all_tags( $s ) {
+	return trim( strip_tags( (string) $s ) ); }
+function wp_json_encode( $v ) {
+	return json_encode( $v ); }
 function sanitize_title( $s ) {
 	$out = '';
 	foreach ( preg_split( '//u', strtolower( (string) $s ), -1, PREG_SPLIT_NO_EMPTY ) as $ch ) {
@@ -36,25 +44,38 @@ function sanitize_title( $s ) {
 	}
 	return trim( (string) preg_replace( '/-+/', '-', $out ), '-' );
 }
-function tbe_setting( $k ) { return $GLOBALS['t_set'][ $k ] ?? null; }
+function tbe_setting( $k ) {
+	return $GLOBALS['t_set'][ $k ] ?? null; }
 // The page being viewed, for the content filter: a single page, its main text, not password-protected.
-function is_singular() { return true; }
-function is_main_query() { return true; }
-function is_admin() { return false; }
-function is_feed() { return false; }
-function doing_filter( $hook ) { return false; }
-function get_the_ID() { return 5; }
-function get_queried_object_id() { return 5; }
-function post_password_required( $post = null ) { return false; }
-function get_post() { return $GLOBALS['t_post']; }
-function tbe_enqueue_theme_style() { $GLOBALS['t_enqueued'] = true; }
+function is_singular() {
+	return true; }
+function is_main_query() {
+	return true; }
+function is_admin() {
+	return false; }
+function is_feed() {
+	return false; }
+function doing_filter( $hook ) {
+	return false; }
+function get_the_ID() {
+	return 5; }
+function get_queried_object_id() {
+	return 5; }
+function post_password_required( $post = null ) {
+	return false; }
+function get_post() {
+	return $GLOBALS['t_post']; }
+function tbe_enqueue_theme_style() {
+	$GLOBALS['t_enqueued'] = true; }
 class WP_Post { public $post_type = 'page'; public $post_content = ''; } // phpcs:ignore
-function has_shortcode( $content, $tag ) { return false !== strpos( (string) $content, '[' . $tag ); }
+function has_shortcode( $content, $tag ) {
+	return false !== strpos( (string) $content, '[' . $tag ); }
 function shortcode_parse_atts( $text ) {
 	preg_match_all( '/(\w+)="([^"]*)"/', (string) $text, $m, PREG_SET_ORDER );
 	return array_column( $m, 2, 1 );
 }
-function get_post_type( $id ) { return $GLOBALS['t_types'][ (int) $id ] ?? 'page'; }
+function get_post_type( $id ) {
+	return $GLOBALS['t_types'][ (int) $id ] ?? 'page'; }
 require __DIR__ . '/../inc/article.php';
 require __DIR__ . '/../inc/toc.php';
 
@@ -91,7 +112,16 @@ $skip = tbe_toc_items( '<h2 class="wp-block-heading no-toc">Hidden</h2><h2 data-
 check( array( 'Shown' ) === array_column( $skip, 'text' ), 'no-toc and data-no-toc leave a heading out, and only those' );
 
 // Shortcode attributes.
-$a = tbe_toc_atts( array( 'tags' => 'h2, H4 ,p', 'title' => '', 'depth' => '2', 'min' => '0', 'collapsible' => 'true', 'collapsed' => 'yes' ) );
+$a = tbe_toc_atts(
+	array(
+		'tags'        => 'h2, H4 ,p',
+		'title'       => '',
+		'depth'       => '2',
+		'min'         => '0',
+		'collapsible' => 'true',
+		'collapsed'   => 'yes',
+	)
+);
 check( array( 2, 4 ) === $a['levels'] && 2 === $a['depth'] && 1 === $a['min'] && $a['collapsible'] && $a['collapsed'], 'shortcode attributes are read as WP TOC reads them' );
 check( array( 2, 3 ) === tbe_toc_atts( array() )['levels'] && 'Contents' === tbe_toc_atts( array() )['title'], 'defaults: h2,h3 and the title Contents' );
 
@@ -108,21 +138,27 @@ check( false === strpos( $bare, '<h2' ) && false !== strpos( $bare, 'aria-label=
 $init_hooks = array_slice( $GLOBALS['t_filters']['init'], -1 ); // inc/toc.php's own init hook, added last
 foreach ( $init_hooks as $cb ) {
 	if ( ! function_exists( 'add_shortcode' ) ) {
-		function add_shortcode( $tag, $cb ) { $GLOBALS['t_short'][ $tag ] = $cb; }
+		function add_shortcode( $tag, $cb ) {
+			$GLOBALS['t_short'][ $tag ] = $cb; }
 	}
 	$cb();
 }
 check( isset( $GLOBALS['t_short']['wp_toc'], $GLOBALS['t_short']['auto_toc'] ), 'both [wp_toc] and [auto_toc] are registered' );
-$mark = $GLOBALS['t_short']['wp_toc']( array( 'title' => 'On this page', 'min' => '2' ) );
+$mark = $GLOBALS['t_short']['wp_toc'](
+	array(
+		'title' => 'On this page',
+		'min'   => '2',
+	)
+);
 check( 1 === preg_match( TBE_TOC_PLACEHOLDER, $mark ), 'the shortcode leaves a mark for the content filter' );
 check( 1 === preg_match( TBE_TOC_PLACEHOLDER, "<p>$mark</p>", $pm ) && "<p>$mark</p>" === $pm[0], 'a mark wrapped in a paragraph takes the paragraph with it, so the box never sits inside a <p>' );
 
 // The content filter itself (the_content at 13), end to end.
-$filter              = end( $GLOBALS['t_filters']['the_content'] );
-$GLOBALS['t_set']    = array( 'toc' => 1 );
-$GLOBALS['t_post']   = new WP_Post();
-$page                = '<p>Intro</p><h2>One</h2><p>a</p><h3>One a</h3><h2>Two</h2><h2>Three</h2>';
-$out                 = $filter( $page );
+$filter            = end( $GLOBALS['t_filters']['the_content'] );
+$GLOBALS['t_set']  = array( 'toc' => 1 );
+$GLOBALS['t_post'] = new WP_Post();
+$page              = '<p>Intro</p><h2>One</h2><p>a</p><h3>One a</h3><h2>Two</h2><h2>Three</h2>';
+$out               = $filter( $page );
 check( 0 === strpos( $out, '<p>Intro</p><nav class="tbe-contents tbe-contents--inline"' ) && false !== strpos( $out, '<a href="#one-a">' ) && ! empty( $GLOBALS['t_enqueued'] ), 'a page with three sections gets the box before its first heading, nested, with its styles' );
 $two = '<h2>A</h2><h2>B</h2>';
 check( $filter( $two ) === tbe_toc_apply_ids( $two ), 'fewer than three sections: anchors only, no box' );
@@ -139,8 +175,8 @@ $GLOBALS['t_set'] = array( 'toc' => 0 );
 check( "<p>x</p>$two" === $filter( "<p>x</p><p>$mark</p>$two" ), 'contents switched off: the shortcode leaves nothing behind' );
 
 // The structured data lists exactly what the box shows.
-$GLOBALS['t_set'] = array( 'toc' => 1 );
-$doc = new WP_Post();
+$GLOBALS['t_set']  = array( 'toc' => 1 );
+$doc               = new WP_Post();
 $doc->post_content = '<h2>One</h2><h3>One a</h3><h2>Two</h2><h4>Two deep</h4><h2>Three</h2>';
 check( array( 'One', 'One a', 'Two', 'Three' ) === array_column( tbe_toc_sections( $doc ), 1 ), 'sections: the default entries, nested order' );
 $doc->post_content = '[wp_toc tags="h2,h4" depth="1"]' . $doc->post_content;
@@ -154,11 +190,14 @@ $GLOBALS['t_filters'] = array();
 foreach ( $init_hooks as $cb ) {
 	$cb();
 }
-$enabled = $GLOBALS['t_filters']['wp_toc_enabled'][0] ?? null;
-$GLOBALS['t_types'] = array( 7 => 'tbe_commentary', 8 => 'page' );
+$enabled            = $GLOBALS['t_filters']['wp_toc_enabled'][0] ?? null;
+$GLOBALS['t_types'] = array(
+	7 => 'tbe_commentary',
+	8 => 'page',
+);
 check( is_callable( $enabled ) && false === $enabled( true, 7 ) && true === $enabled( true, 8 ), 'plugin active: it stays off commentary entries and runs on pages' );
 $GLOBALS['t_post']->post_type = 'page';
-check( $page === $filter( $page ) && "<p>x</p>" === $filter( "<p>x</p><p>$mark</p>" ), 'plugin active: the theme adds no box and no anchors, and strips any mark of its own' );
+check( $page === $filter( $page ) && '<p>x</p>' === $filter( "<p>x</p><p>$mark</p>" ), 'plugin active: the theme adds no box and no anchors, and strips any mark of its own' );
 $fn = (string) file_get_contents( TBE_DIR . '/functions.php' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 check( false !== strpos( $fn, "'toc'" ), 'functions.php loads inc/toc.php' );
 

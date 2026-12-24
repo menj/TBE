@@ -108,8 +108,8 @@ function tbe_view_theology( array $data ): string {
 			foreach ( $subject ? array_column( $subject['questions'], 'question' ) : array_column( $hub['questions'], 'q' ) as $question ) {
 				$lines .= '<li>' . esc_html( (string) $question ) . '</li>';
 			}
-			/* translators: %d: number of studies */
-			$note  = $hub ? '<span class="tbe-hub__cardnote">' . esc_html( sprintf( __( '%d studies', 'tbe-child' ), count( $hub['topics'] ) ) ) . '</span>' : '';
+			$count = count( TBE_Hubs::topics( (string) $id ) );
+			$note  = $count ? '<span class="tbe-hub__cardnote">' . esc_html( sprintf( /* translators: %d: number of studies */ __( '%d studies', 'tbe-child' ), $count ) ) . '</span>' : '';
 			$body .= '<li class="tbe-hub__subject"><h3><a href="' . esc_url( TBE_Theology::url( (string) $id ) ) . '">' . esc_html( (string) ( $subject['name'] ?? $hub['name'] ) ) . '</a>' . $note . '</h3><p>' . esc_html( (string) ( $subject['subtitle'] ?? $hub['subtitle'] ) ) . '</p><ul>' . $lines . '</ul></li>';
 		}
 		$body .= '</ul>';
@@ -141,6 +141,9 @@ function tbe_view_theology_section( array $section ): string {
 	$id   = (string) $section['id'];
 	$all  = TBE_Theology::all();
 	$body = implode( '', array_map( 'tbe_theology_question', (array) $section['questions'] ) );
+	if ( TBE_Hubs::topics( $id ) ) {
+		$body .= tbe_hub_cards( $section );
+	}
 
 	$body .= '<h2 class="tbe-ornament" id="words">' . esc_html__( 'Hebrew and Greek words', 'tbe-child' ) . '</h2>' . tbe_hub_words( (array) $section['words'] );
 	if ( $section['timeline'] ) {
@@ -161,7 +164,10 @@ function tbe_view_theology_section( array $section ): string {
 	foreach ( (array) $section['links'] as [ $path, $text ] ) {
 		$related .= '<li><a href="' . esc_url( home_url( (string) $path ) ) . '">' . esc_html( (string) $text ) . '</a></li>';
 	}
-	$body .= '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related pages', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">' . $related . '</ul>' . tbe_hub_related( (array) $section['related'] );
+	$related .= tbe_hub_related_items( (array) $section['related'] );
+	if ( '' !== $related ) {
+		$body .= '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related pages', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">' . $related . '</ul>';
+	}
 	$body .= '<h2 class="tbe-ornament" id="sources">' . esc_html__( 'Sources', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $section['sources'] );
 
 	$out  = '<div class="tbe-reader tbe-hub tbe-hub--study">' . tbe_theology_eyebrow();

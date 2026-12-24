@@ -62,7 +62,7 @@ class TBE_Test_PO_DB {
 	}
 	public function get_var( $sql ) {
 		$this->log[] = $sql;
-		$v = $this->pdo->query( $sql )->fetchColumn();
+		$v           = $this->pdo->query( $sql )->fetchColumn();
 		return false === $v ? null : $v;
 	}
 	public function get_results( $sql ) {
@@ -129,14 +129,14 @@ $GLOBALS['po_settings'] = array(
 	),
 	'order_new_first' => 0,
 );
-$GLOBALS['po_options'] = array();
-$GLOBALS['po_hooks']   = array();
-$GLOBALS['po_admin']   = true;
-$GLOBALS['po_filter']  = '';
-$GLOBALS['po_can']     = true;
-$GLOBALS['po_nonce']   = true;
-$GLOBALS['po_terms']   = array();
-$GLOBALS['po_types']   = array(
+$GLOBALS['po_options']  = array();
+$GLOBALS['po_hooks']    = array();
+$GLOBALS['po_admin']    = true;
+$GLOBALS['po_filter']   = '';
+$GLOBALS['po_can']      = true;
+$GLOBALS['po_nonce']    = true;
+$GLOBALS['po_terms']    = array();
+$GLOBALS['po_types']    = array(
 	'post'           => array( 'category', 'post_tag' ),
 	'tbe_commentary' => array( 'tbe_section', 'post_tag' ),
 	'page'           => array(),
@@ -273,7 +273,7 @@ function wp_get_object_terms( $id, $tax, $args = array() ) {
 }
 /** The tax_query and post__in cases the theme uses, on SQLite. */
 function get_posts( $args ) {
-	$where = array( 'p.post_type = ' . $GLOBALS['wpdb']->pdo->quote( $args['post_type'] ) );
+	$where   = array( 'p.post_type = ' . $GLOBALS['wpdb']->pdo->quote( $args['post_type'] ) );
 	$where[] = 'p.post_status IN ( ' . implode( ', ', array_map( array( $GLOBALS['wpdb']->pdo, 'quote' ), (array) $args['post_status'] ) ) . ' )';
 	$join    = '';
 	if ( ! empty( $args['tax_query'] ) ) {
@@ -294,7 +294,7 @@ $GLOBALS['po_terms'] = array(
 	6 => new WP_Term( 6, 'category', 'Other' ),
 	9 => new WP_Term( 9, 'tbe_section', 'Torah' ),
 );
-$posts = array(
+$posts               = array(
 	// ID, type, status, title, date, term_taxonomy_id.
 	array( 1, 'post', 'publish', 'Charlie', '2026-01-01', 105 ),
 	array( 2, 'post', 'publish', 'Alpha', '2026-02-01', 105 ),
@@ -336,13 +336,25 @@ function page_ids( WP_Query $q ): array {
 /* Settings and switches ----------------------------------------------------------------------------------- */
 
 check( 'the theme runs while the plugin is not active', tbe_order_on() );
-check( 'the types come from the setting, each with its taxonomies', array( 'post' => array( 'category' ), 'tbe_commentary' => array( 'tbe_section', 'post_tag' ) ) === tbe_order_types() );
+check(
+	'the types come from the setting, each with its taxonomies',
+	array(
+		'post'           => array( 'category' ),
+		'tbe_commentary' => array( 'tbe_section', 'post_tag' ),
+	) === tbe_order_types()
+);
 $GLOBALS['po_settings']['post_order']['page'] = array( 'category' );
 check( 'a taxonomy a type does not have is left out', ! isset( tbe_order_types()['page'] ) );
 unset( $GLOBALS['po_settings']['post_order']['page'] );
 check( 'a term not set up has no switches', null === tbe_order_term_state( 'post', 5 ) );
 tbe_order_set_term_state( 'post', 5, true, false );
-check( 'switches are stored and read back', array( 'order' => 1, 'override' => 0 ) === tbe_order_term_state( 'post', 5 ) );
+check(
+	'switches are stored and read back',
+	array(
+		'order'    => 1,
+		'override' => 0,
+	) === tbe_order_term_state( 'post', 5 )
+);
 
 /* Writing an order ---------------------------------------------------------------------------------------- */
 
@@ -354,7 +366,17 @@ check( 'saving keeps only the term\'s own posts of the type, in a ranked status,
 check( 'no row is left for a post outside the term', '0' === (string) $db->get_var( "SELECT COUNT(*) FROM wp_postmeta WHERE meta_key = '_rpwc2' AND post_id IN ( 4, 7, 99 )" ) );
 check( 'a hostile value in the posted order becomes a plain number', array( 3, 1, 2 ) === ( tbe_order_save( 'post', 'category', 5, array_map( 'absint', array( '3) OR 1=1 --', '1', '2' ) ) ) ? tbe_post_order( 'post', 5 ) : array() ) );
 check( 'the posts table survives', '6' === (string) $db->get_var( 'SELECT COUNT(*) FROM wp_posts' ) );
-check( 'positions sort the cards, ties keep their order', array( 3, 1, 2 ) === tbe_order_by_positions( array( 1, 2, 3 ), array( 1 => '2', 2 => '2', 3 => '1' ) ) );
+check(
+	'positions sort the cards, ties keep their order',
+	array( 3, 1, 2 ) === tbe_order_by_positions(
+		array( 1, 2, 3 ),
+		array(
+			1 => '2',
+			2 => '2',
+			3 => '1',
+		)
+	)
+);
 check( 'a missing or bad position keeps the card where it was', array( 1, 2, 3 ) === tbe_order_by_positions( array( 1, 2, 3 ), array( 2 => 'x' ) ) );
 
 /* The term's page ----------------------------------------------------------------------------------------- */
@@ -423,9 +445,21 @@ check( 'a deleted term takes its places and switches with it', array() === tbe_p
 /* The admin side ------------------------------------------------------------------------------------------ */
 
 $GLOBALS['po_settings']['post_order'] = array( 'post' => array( 'category' ) );
-check( 'the tab keeps only real post type and taxonomy pairs', array( 'post' => array( 'category' ) ) === tbe_order_sanitize_types( array( 'post' => array( 'category', 'tbe_section', '<x>' ), 'nope' => array( 'category' ), 'page' => 'category' ) ) );
+check(
+	'the tab keeps only real post type and taxonomy pairs',
+	array( 'post' => array( 'category' ) ) === tbe_order_sanitize_types(
+		array(
+			'post' => array( 'category', 'tbe_section', '<x>' ),
+			'nope' => array( 'category' ),
+			'page' => 'category',
+		)
+	)
+);
 check( 'Editors and Administrators may reorder by default', 'manage_categories' === tbe_order_capability( 'post' ) );
-$_POST = array( 'post_type' => 'post', 'term' => '5' );
+$_POST = array(
+	'post_type' => 'post',
+	'term'      => '5',
+);
 check( 'a good request names the type, taxonomy and term', array( 'post', 'category', 5 ) === tbe_order_request() );
 $GLOBALS['po_can'] = false;
 try {
@@ -443,14 +477,20 @@ try {
 	check( 'a request without a good nonce is refused', 'nonce' === $e->getMessage() );
 }
 $GLOBALS['po_nonce'] = true;
-$_POST               = array( 'post_type' => 'post', 'term' => '9' );
+$_POST               = array(
+	'post_type' => 'post',
+	'term'      => '9',
+);
 try {
 	tbe_order_request();
 	check( 'a term of a taxonomy not set up for the type is refused', false );
 } catch ( TBE_Test_Die $e ) {
 	check( 'a term of a taxonomy not set up for the type is refused', '400' === $e->getMessage() );
 }
-$_POST = array( 'post_type' => 'page', 'term' => '5' );
+$_POST = array(
+	'post_type' => 'page',
+	'term'      => '5',
+);
 try {
 	tbe_order_request();
 	check( 'a post type not set up is refused', false );

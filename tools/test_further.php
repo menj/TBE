@@ -20,16 +20,26 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function __( $s ) { return $s; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses_post( $s ) { return (string) $s; }
-function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function tbe_setting( $key ) { return 'verse_numbers' === $key ? true : 'verse'; }
+function __( $s ) {
+	return $s; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function _n( $one, $many, $n ) {
+	return 1 === (int) $n ? $one : $many; }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function tbe_setting( $key ) {
+	return 'verse_numbers' === $key ? true : 'verse'; }
 final class TBE_Bible { // phpcs:ignore
 	public static function url( ?string $slug = null, ?int $chapter = null ): string {
 		return home_url( '/bible/' . ( $slug ? $slug . '/' . ( $chapter ? $chapter . '/' : '' ) : '' ) );

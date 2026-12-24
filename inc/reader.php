@@ -57,6 +57,10 @@ function tbe_render_reader(): string {
 			return tbe_view_theology_section( $request['section'] );
 		case 'hub-topic':
 			return tbe_view_hub_topic( $request['hub'], $request['topic'] );
+		case 'words':
+			return tbe_view_words( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_words_query().
+		case 'words-page':
+			return tbe_view_words_page( (string) $request['page'] );
 		case 'gospels':
 			return tbe_view_gospels();
 		case 'gospel':
@@ -135,6 +139,9 @@ function tbe_view_credits(): string {
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link to the Gospel parallels on this site */ __( 'The text of the %s is the ESV, and the count of Greek words two Gospels share is made on this site from the STEPBible interlinear.', 'tbe-child' ), '<a href="' . esc_url( TBE_Gospels::url() ) . '">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</a>' ) ) . '</p>';
+
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Words of Jesus', 'tbe-child' ) . '</h2><p>'
+		. wp_kses_post( sprintf( /* translators: 1: link to the Words of Jesus on this site, 2: link to the World English Bible */ __( 'In the %1$s the text is the ESV. Where he speaks was marked with the help of the public-domain %2$s, which marks the speaker in its text, and then read through by hand.', 'tbe-child' ), '<a href="' . esc_url( TBE_Words::url() ) . '">' . esc_html__( 'Words of Jesus', 'tbe-child' ) . '</a>', '<a href="https://ebible.org/web/" rel="noopener">World English Bible</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to STEP Bible, 2: link to Metzger */ __( 'The lexicon’s definitions come from the Translators Brief lexicons of Extended Strongs by %1$s (CC BY 4.0): the Greek after G. Abbott-Smith’s Manual Greek Lexicon of the New Testament, the Hebrew after the abridged Brown-Driver-Briggs. The list of Greek words by frequency, and the frequency note on each Greek word, come from %2$s by Bruce M. Metzger (new edition, 1969), read from the scan by machine.', 'tbe-child' ), '<a href="https://www.STEPBible.org" rel="noopener">STEP Bible</a>', '<a href="' . esc_url( home_url( '/pdf/lexical-aids.pdf' ) ) . '"><cite>Lexical Aids for Students of New Testament Greek</cite></a>' ) ) . '</p>';
@@ -321,6 +328,7 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	}
 	$out .= tbe_manuscripts_chapter_note( $slug, $chapter );
 	$out .= tbe_gospels_chapter_note( $slug, $chapter );
+	$out .= tbe_words_chapter_note( $slug, $chapter );
 	$out .= tbe_hub_chapter_note( $slug, $chapter );
 	$out .= tbe_polyglot_note( $slug, $chapter );
 	$out .= tbe_lxx_chapter_link( $slug, $chapter );

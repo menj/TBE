@@ -19,20 +19,30 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function __( $s ) { return $s; }
-function _n( $a, $b, $n ) { return 1 === $n ? $a : $b; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses_post( $s ) { return (string) $s; }
-function wp_kses( $s, $allowed ) { return strip_tags( (string) $s, '<' . implode( '><', array_keys( $allowed ) ) . '>' ); }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
+function __( $s ) {
+	return $s; }
+function _n( $a, $b, $n ) {
+	return 1 === $n ? $a : $b; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function wp_kses( $s, $allowed ) {
+	return strip_tags( (string) $s, '<' . implode( '><', array_keys( $allowed ) ) . '>' ); }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
 final class TBE_Bible { // phpcs:ignore
 	public static function book( string $slug ): ?array {
 		static $books = null;
-		$books = $books ?? array_column( json_decode( (string) file_get_contents( TBE_DIR . '/data/books.json' ), true ), null, 'slug' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		$books        = $books ?? array_column( json_decode( (string) file_get_contents( TBE_DIR . '/data/books.json' ), true ), null, 'slug' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 		return $books[ $slug ] ?? null;
 	}
 	public static function url( ?string $slug = null, ?int $chapter = null, ?int $verse = null ): string {

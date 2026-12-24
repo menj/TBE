@@ -123,6 +123,9 @@ function tbe_seo_route_description( array $request ): string {
 			return (string) $request['section']['description'];
 		case 'hub-topic':
 			return (string) $request['topic']['summary'];
+		case 'words-page':
+			/* translators: 1: book, 2: counts, such as 143 passages, 583 verses, 11,821 words */
+			return tbe_seo_clip( sprintf( __( 'What Jesus says in %1$s, passage by passage, and to whom: %2$s, with notes where the speaker or the text is in question.', 'tbe-child' ), TBE_Words::name( (string) $request['page'] ), tbe_words_count( TBE_Words::units( (string) $request['page'] ) ) ) );
 		case 'gospel':
 			$p     = (array) $request['passage'];
 			$where = array_map( static fn( $b ) => TBE_Gospels::label( $p, $b ), TBE_Gospels::books_of( $p ) );
@@ -139,6 +142,7 @@ function tbe_seo_route_description( array $request ): string {
 		'interlinear-index'  => __( 'Hebrew and Greek interlinear for every chapter of the Bible: each word with transliteration, gloss, grammar and Strong\'s number.', 'tbe-child' ),
 		'manuscripts'        => __( 'Passages where the ancient manuscripts disagree, with the witnesses, their dates, page images and the readings compared.', 'tbe-child' ),
 		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where they agree word for word, where a later Gospel changes an earlier one, and where they disagree.', 'tbe-child' ),
+		'words'              => __( 'Every passage in which Jesus speaks in the New Testament, by book and by audience, with his words set apart from the narrator and notes on open questions.', 'tbe-child' ),
 		'manuscripts-hebrew' => __( 'Places where the Hebrew Bible is written one way and read another (ketiv and qere), with what each reading means.', 'tbe-child' ),
 		'which-bible'        => __( 'Which Bible? How the canons of the Jewish, Protestant, Catholic, Orthodox and Ethiopian churches differ, book by book.', 'tbe-child' ),
 		'lexicon'            => __( 'A Hebrew and Greek lexicon of the Bible: every Strong\'s number with its meaning, grammar and the verses where the word is used.', 'tbe-child' ),

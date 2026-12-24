@@ -434,7 +434,7 @@ function tbe_ld_graph(): array {
 			'@type'         => 'DefinedTerm',
 			'@id'           => $home . '#term',
 			'name'          => (string) $hub['name'],
-			'alternateName' => array_values( array_filter( array( (string) $hub['academic'], (string) ( $hub['also'] ?? '' ) ) ) ),
+			'alternateName' => array_values( array_filter( array( (string) ( $hub['academic'] ?? '' ), (string) ( $hub['also'] ?? '' ) ) ) ),
 			'description'   => (string) $hub['subtitle'],
 			'url'           => $home,
 		);
@@ -485,6 +485,17 @@ function tbe_ld_graph(): array {
 				'mainEntityOfPage'    => tbe_ld_ref( $page_id ),
 			);
 			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
+		}
+	} elseif ( $request && in_array( $request['view'], array( 'words', 'words-page' ), true ) ) {
+		$page['@type'] = 'CollectionPage';
+		$trail[]       = array( __( 'The Words of Jesus', 'tbe-child' ), TBE_Words::url() );
+		if ( 'words-page' === $request['view'] ) {
+			$trail[]       = array( TBE_Words::name( (string) $request['page'] ), TBE_Words::url( (string) $request['page'] ) );
+			$page['about'] = array();
+			foreach ( TBE_Words::units( (string) $request['page'] ) as [ $book, $unit ] ) {
+				$page['about'][ $book . $unit['c'] ] = tbe_ld_ref( tbe_ld_chapter_id( $book, (int) $unit['c'] ) );
+			}
+			$page['about'] = array_values( $page['about'] );
 		}
 	} elseif ( $request && 'gospels' === $request['view'] ) {
 		$page['@type'] = 'CollectionPage';

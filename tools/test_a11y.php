@@ -11,8 +11,8 @@ if ( 'cli' !== PHP_SAPI ) {
 	exit;
 }
 
-$root = dirname( __DIR__ );
-$fail = 0;
+$root  = dirname( __DIR__ );
+$fail  = 0;
 $check = static function ( $name, $ok ) use ( &$fail ) {
 	if ( ! $ok ) {
 		++$fail;

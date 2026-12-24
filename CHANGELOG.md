@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.10.64
+
+Owner request, 24 December 2026: biblical ethics and the teachings of Jesus. Nothing removed, nothing renamed.
+
+### Added
+- **Twenty studies in Biblical Ethics**, at `/biblical-ethics/{study}/` (`data/hubs/biblical-ethics.json`), in four groups: the Hebrew Bible and its world, the teaching of Jesus, law, worship and institutions, and Paul and the churches. They have the same parts as the studies of the two hubs. `/biblical-ethics/` keeps its four questions and their anchors and lists the studies under them.
+- **The Words of Jesus** at `/words-of-jesus/` (`inc/words.php`, `assets/css/words.css`, `data/gospels/words.json`): 437 passages and 2,017 verses in which Jesus speaks, on six pages (each Gospel, Acts and the letters, Revelation). His words are set apart from everyone else's. Each passage gives whom he speaks to, the Gospels that have it with a link to the Gospel parallels, and 30 of them carry notes on the speaker, the text or the other accounts. The landing page filters by words, book, audience, number of Gospels and notes, with plain GET fields and no script.
+- `data/hubs/sources.json` gains 38 sources the studies cite.
+- The chapter note "Jesus speaks in N verses of this chapter", a line on the search page, both sitemaps, titles, descriptions, canonicals, breadcrumbs, structured data, the footer and the home page cover the new pages. A filtered list names the landing page as its canonical address.
+- The Sources page names the World English Bible (public domain), whose speaker marks were used.
+- `tools/test_words.php`; `tools/test_hubs.php`, `test_theology.php` and `test_site_map.php` cover the new studies.
+
+### Changed
+- `TBE_Hubs::parent()`, `parents()` and `SUBJECTS`: a one-page subject of Theological Studies can have studies under it.
+- Related pages on the one-page subjects are one list, with no empty list when there are none.
+- "Studies by subject" on the home page has four cards; the class `tbe-tiles--trio` is gone.
+
+### Fixed
+- The Gospel parallels passage "Jesus Departs from Capernaum" had a typing slip in its title. Its address is unchanged.
+
 ## 0.10.63
 
 Owner request, 24 December 2026: the rest of the core theological sections. Nothing removed, nothing renamed.

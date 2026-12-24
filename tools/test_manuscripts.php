@@ -19,18 +19,37 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function __( $s ) { return $s; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses_post( $s ) { return (string) $s; }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
+function __( $s ) {
+	return $s; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
 final class TBE_Bible { // phpcs:ignore
 	public static function book( string $slug ): ?array {
-		$names = array( 'matthew' => 'Matthew', 'mark' => 'Mark', 'luke' => 'Luke', 'john' => 'John', 'acts' => 'Acts', 'romans' => 'Romans', '1-john' => '1 John' );
-		return isset( $names[ $slug ] ) ? array( 'slug' => $slug, 'name' => $names[ $slug ] ) : null;
+		$names = array(
+			'matthew' => 'Matthew',
+			'mark'    => 'Mark',
+			'luke'    => 'Luke',
+			'john'    => 'John',
+			'acts'    => 'Acts',
+			'romans'  => 'Romans',
+			'1-john'  => '1 John',
+		);
+		return isset( $names[ $slug ] ) ? array(
+			'slug' => $slug,
+			'name' => $names[ $slug ],
+		) : null;
 	}
 	public static function url( ?string $slug = null, ?int $chapter = null, ?int $verse = null ): string {
 		return home_url( '/bible/' . ( $slug ? $slug . '/' . ( $chapter ? $chapter . '/' . ( $verse ? '#v' . $verse : '' ) : '' ) : '' ) );
@@ -66,7 +85,7 @@ $index = tbe_view_manuscripts();
 check( false !== strpos( $index, '<h1 class="tbe-title">Manuscripts</h1>' ) && substr_count( $index, 'https://thebible.exposed/manuscripts/' ) >= 20, 'the index lists every passage' );
 check( false !== strpos( $index, 'Center for New Testament Restoration' ) && false !== strpos( $index, 'CC BY-SA 4.0' ), 'the index carries the CNTR credit and licence' );
 foreach ( $all as $id => $p ) {
-	$html = tbe_view_manuscript_passage( $p );
+	$html      = tbe_view_manuscript_passage( $p );
 	[ $title ] = TBE_Manuscripts::about( $id );
 	if ( $title === $id || false === strpos( $html, esc_html( $title ) ) || false === strpos( $html, '<table class="tbe-table tbe-ms__table">' ) || false === strpos( $html, 'CC BY-SA 4.0' ) ) {
 		check( false, 'passage page renders: ' . $id );
@@ -114,7 +133,8 @@ check( false !== strpos( $functions, "'manuscripts'" ), 'functions.php loads inc
 check( is_readable( TBE_DIR . '/data/manuscripts/README.txt' ), 'the data folder says where the data comes from' );
 
 // The Hebrew page (0.10.29): written one way, read another.
-function number_format_i18n( $n ) { return number_format( (float) $n ); }
+function number_format_i18n( $n ) {
+	return number_format( (float) $n ); }
 final class TBE_Interlinear { public static function url( string $s, int $c ): string { return home_url( "/bible/$s/$c/interlinear/" ); } } // phpcs:ignore
 $he = tbe_hebrew_variants();
 check( count( $he ) > 1500 && count( array_filter( $he, static fn( $i ) => 'Q' === $i['k'] ) ) > 1300, 'the Hebrew variants read (' . count( $he ) . ')' );

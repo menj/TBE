@@ -705,5 +705,286 @@
 		"pages": "113–132",
 		"year": "1967",
 		"doi": "10.1017/S0028688500018221"
+	},
+	"justin-apology-1": {
+		"kind": "primary",
+		"author": "Justin Martyr",
+		"title": "First Apology",
+		"year": "mid second century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0126.htm"
+	},
+	"diognetus": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "Letter to Diognetus",
+		"year": "second or third century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0101.htm"
+	},
+	"tertullian-idolatry": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "On Idolatry",
+		"year": "about 200",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0302.htm"
+	},
+	"tertullian-apology": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "Apology",
+		"year": "about 197",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0301.htm"
+	},
+	"clement-rich-man": {
+		"kind": "primary",
+		"author": "Clement of Alexandria",
+		"title": "Who Is the Rich Man That Shall Be Saved?",
+		"year": "about 200",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0207.htm"
+	},
+	"lactantius-6": {
+		"kind": "primary",
+		"author": "Lactantius",
+		"title": "The Divine Institutes, book 6",
+		"year": "early fourth century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/07016.htm"
+	},
+	"basil-188": {
+		"kind": "primary",
+		"author": "Basil of Caesarea",
+		"title": "Letter 188",
+		"year": "fourth century",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3202188.htm"
+	},
+	"athanasius-antony": {
+		"kind": "primary",
+		"author": "Athanasius",
+		"title": "Life of Antony",
+		"year": "about 360",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2811.htm"
+	},
+	"augustine-sermon": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Our Lord’s Sermon on the Mount, book 1",
+		"year": "about 394",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/16011.htm"
+	},
+	"augustine-faustus-22": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Against Faustus, book 22",
+		"year": "about 400",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/140622.htm"
+	},
+	"augustine-city-19": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "The City of God, book 19",
+		"year": "early fifth century",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/120119.htm"
+	},
+	"chrysostom-matthew-15": {
+		"kind": "primary",
+		"author": "John Chrysostom",
+		"title": "Homily 15 on Matthew",
+		"year": "about 390",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/200115.htm"
+	},
+	"testaments": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "Testaments of the Twelve Patriarchs",
+		"year": "second century BCE to second century CE",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0801.htm"
+	},
+	"philo-hypothetica": {
+		"kind": "primary",
+		"author": "Philo of Alexandria",
+		"title": "Hypothetica",
+		"year": "first century",
+		"publisher": "translated by C. D. Yonge, Early Christian Writings",
+		"url": "https://www.earlychristianwritings.com/yonge/book37.html"
+	},
+	"philo-good-person": {
+		"kind": "primary",
+		"author": "Philo of Alexandria",
+		"title": "Every Good Man Is Free",
+		"year": "first century",
+		"publisher": "translated by C. D. Yonge, Early Christian Writings",
+		"url": "https://www.earlychristianwritings.com/yonge/book33.html"
+	},
+	"avot": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Pirke Avot",
+		"year": "about 200",
+		"publisher": "translated by Joseph I. Gorfinkle, Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/8547"
+	},
+	"mishnah-gittin": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Gittin 9:10",
+		"year": "about 200",
+		"url": "https://www.sefaria.org/Mishnah_Gittin.9.10"
+	},
+	"mishnah-yoma": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Yoma 8:9",
+		"year": "about 200",
+		"url": "https://www.sefaria.org/Mishnah_Yoma.8.9"
+	},
+	"talmud-shabbat-31": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Shabbat 31a",
+		"url": "https://www.sefaria.org/Shabbat.31a"
+	},
+	"talmud-sotah": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Sotah 22b",
+		"url": "https://www.sefaria.org/Sotah.22b"
+	},
+	"talmud-yoma-85": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Yoma 85b",
+		"url": "https://www.sefaria.org/Yoma.85b"
+	},
+	"benedict-rule": {
+		"kind": "primary",
+		"author": "Benedict of Nursia",
+		"title": "Rule for Monasteries",
+		"year": "sixth century",
+		"publisher": "Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/50040"
+	},
+	"barmen": {
+		"kind": "primary",
+		"author": "German Evangelical Church",
+		"title": "The Barmen Declaration",
+		"year": "1934",
+		"publisher": "Evangelische Kirche in Deutschland",
+		"url": "https://www.ekd.de/en/The-Barmen-Declaration-303.htm"
+	},
+	"betz": {
+		"kind": "study",
+		"author": "Hans Dieter Betz",
+		"title": "The Sermon on the Mount",
+		"publisher": "Fortress Press",
+		"year": "1995"
+	},
+	"davies": {
+		"kind": "study",
+		"author": "W. D. Davies",
+		"title": "The Setting of the Sermon on the Mount",
+		"publisher": "Cambridge University Press",
+		"year": "1964"
+	},
+	"klawans": {
+		"kind": "study",
+		"author": "Jonathan Klawans",
+		"title": "Impurity and Sin in Ancient Judaism",
+		"publisher": "Oxford University Press",
+		"year": "2000"
+	},
+	"furnish": {
+		"kind": "study",
+		"author": "Victor Paul Furnish",
+		"title": "Theology and Ethics in Paul",
+		"publisher": "Abingdon Press",
+		"year": "1968"
+	},
+	"wenham": {
+		"kind": "study",
+		"author": "David Wenham",
+		"title": "Paul: Follower of Jesus or Founder of Christianity?",
+		"publisher": "Eerdmans",
+		"year": "1995"
+	},
+	"brown-body": {
+		"kind": "study",
+		"author": "Peter Brown",
+		"title": "The Body and Society",
+		"publisher": "Columbia University Press",
+		"year": "1988"
+	},
+	"cadoux": {
+		"kind": "study",
+		"author": "C. John Cadoux",
+		"title": "The Early Christian Attitude to War",
+		"publisher": "Headley Bros.",
+		"year": "1919"
+	},
+	"anderson-charity": {
+		"kind": "study",
+		"author": "Gary A. Anderson",
+		"title": "Charity: The Place of the Poor in the Biblical Tradition",
+		"publisher": "Yale University Press",
+		"year": "2013"
+	},
+	"sanders-practice": {
+		"kind": "study",
+		"author": "E. P. Sanders",
+		"title": "Judaism: Practice and Belief, 63 BCE–66 CE",
+		"publisher": "SCM Press",
+		"year": "1992"
+	},
+	"glancy": {
+		"kind": "study",
+		"author": "Jennifer A. Glancy",
+		"title": "Slavery in Early Christianity",
+		"publisher": "Oxford University Press",
+		"year": "2002"
+	},
+	"weiss": {
+		"kind": "study",
+		"author": "Johannes Weiss",
+		"title": "Jesus’ Proclamation of the Kingdom of God",
+		"publisher": "Fortress Press",
+		"year": "1971"
+	},
+	"dodd": {
+		"kind": "study",
+		"author": "C. H. Dodd",
+		"title": "The Parables of the Kingdom",
+		"publisher": "Nisbet",
+		"year": "1935"
+	},
+	"meier": {
+		"kind": "study",
+		"author": "John P. Meier",
+		"title": "A Marginal Jew, volume 4: Law and Love",
+		"publisher": "Yale University Press",
+		"year": "2009"
+	},
+	"houston": {
+		"kind": "study",
+		"author": "Walter J. Houston",
+		"title": "Contending for Justice",
+		"publisher": "T&T Clark",
+		"year": "2006"
+	},
+	"rhee": {
+		"kind": "study",
+		"author": "Helen Rhee",
+		"title": "Loving the Poor, Saving the Rich",
+		"publisher": "Baker Academic",
+		"year": "2012"
 	}
 }

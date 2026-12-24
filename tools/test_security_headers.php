@@ -15,8 +15,10 @@ define( 'TBE_DIR', dirname( __DIR__ ) );
 $GLOBALS['tbe_ssl'] = false;
 function add_filter() {}
 function add_action() {}
-function apply_filters( $tag, $value ) { return $value; }
-function is_ssl() { return $GLOBALS['tbe_ssl']; }
+function apply_filters( $tag, $value ) {
+	return $value; }
+function is_ssl() {
+	return $GLOBALS['tbe_ssl']; }
 foreach ( array( 'get_option', 'is_admin', 'wp_doing_ajax', 'home_url', 'is_user_logged_in' ) as $stub ) {
 	if ( ! function_exists( $stub ) ) {
 		eval( "function {$stub}() { return ''; }" ); // phpcs:ignore Squiz.PHP.Eval -- test stubs only.
