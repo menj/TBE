@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.67
+
+The upload is larger: `data/en/` adds 198 files, about 13 MB. Open an admin screen once, so the new addresses work. If you have saved Appearance, TBE, Citations before, tick SBL there to offer it on articles.
+
 ### To 0.10.66
 
 Nothing to do by hand. If you have quoted the site's Samaritan differences for Genesis 31 or 32, Exodus 8 or 22, Leviticus 6, Numbers 16, 17, 26 or 30, or Deuteronomy 12, 13, 23 or 29, check them again: some were compared with the wrong verse before this version. The same goes for the old totals (3,300 of meaning, 4,535 of spelling), which are now 3,007 and 4,676.

@@ -130,6 +130,8 @@ require TBE_DIR . '/inc/gospels.php';
 require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
+require TBE_DIR . '/inc/passages.php';
+require TBE_DIR . '/inc/compare.php';
 require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/questions.php';
 require TBE_DIR . '/inc/words.php';

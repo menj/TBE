@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.10.67
+
+Verse pages, a passage comparison and three more translations, 24 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Three English translations in the public domain** (`data/en/`, `inc/translations.php`, `tools/build_english.py`): the King James Version (1769), the American Standard Version (1901) and the World English Bible Updated (2020), from eBible.org.
+- **A page for every verse and passage** (`inc/passages.php`, `inc/passage-page.php`): `/bible/john/3/16/`, `/bible/john/3/16-18/` and, across chapters, `/bible/mark/1/40-2.12/`. It shows the translations verse by verse, the Hebrew or Greek of up to five verses, links to the other texts, the commentary and the studies that read the passage, how to cite it, and a picture to share. A verse a translation leaves out, such as Acts 8:37, says so. Each chapter links to its passages.
+- **The passage comparison** at `/compare/` (`inc/compare.php`): one passage in up to five translations, or up to four passages side by side. The choice is in the address, so it can be shared. It works without script and prints or saves as a PDF.
+- **Citations of a passage** (`inc/passage-cite.php`) in SBL, Chicago, MLA and APA style, with copy buttons and BibTeX and RIS files.
+- **Verse cards**: a picture of a short passage drawn in the browser in the colours of the scheme, only in translations that are in the public domain.
+- The citation box of articles offers SBL style.
+- `tools/test_passages.php`; `test_site_map.php` and `test_publishing.php` cover the changes.
+
+### Changed
+- The search box opens a passage that crosses chapters, such as Mark 1:40-2:12, instead of searching for its words.
+- A verse page names its chapter as the address to index, and is in no sitemap.
+
 ## 0.10.66
 
 Owner request, 24 December 2026: "Shouldnt it be: Christian, Jewish, Samaritan?" Nothing removed, nothing renamed.

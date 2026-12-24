@@ -532,6 +532,17 @@ function tbe_ld_graph(): array {
 			);
 			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
 		}
+	} elseif ( $request && 'compare' === $request['view'] ) {
+		$trail[] = array( __( 'Compare passages', 'tbe-child' ), tbe_compare_url() );
+	} elseif ( $request && 'passage' === $request['view'] ) {
+		$slug    = (string) $request['book']['slug'];
+		$chapter = (int) $request['chapter'];
+		$trail[] = array( __( 'Books', 'tbe-child' ), home_url( '/bible/' ) );
+		$trail[] = array( (string) $request['book']['name'], TBE_Bible::url( $slug ) );
+		$trail[] = array( TBE_Bible::label( $slug, $chapter ), TBE_Bible::url( $slug, $chapter ) );
+		$trail[] = array( TBE_Passage::label( $request['passage'] ), TBE_Passage::url( $request['passage'] ) );
+
+		$page['about'] = tbe_ld_ref( tbe_ld_chapter_id( $slug, $chapter ) );
 	} elseif ( $request && 'questions' === $request['view'] ) {
 		$page['@type'] = 'CollectionPage';
 		$trail[]       = array( __( 'Questions index', 'tbe-child' ), TBE_Questions::url() );

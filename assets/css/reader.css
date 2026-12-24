@@ -509,3 +509,8 @@
 	.tbe-sitemap__group--bible .tbe-sitemap__links { columns: 2; }
 	.tbe-sitemap__group--bible .tbe-sitemap__note { display: none; }
 }
+
+/* On a chapter page: compare its translations, or open one verse (0.10.67). */
+.tbe-passage__open { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.4rem 0.6rem; margin: 0 0 1.5rem; font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-passage__open input[type="text"] { width: 5.5rem; min-height: 2.5rem; padding: 0.3rem 0.6rem; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 8px); background: var(--tbe-surface); color: var(--tbe-ink); font: inherit; }
+@media print { .tbe-passage__open { display: none; } }

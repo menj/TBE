@@ -123,6 +123,9 @@ function tbe_seo_route_description( array $request ): string {
 			return (string) $request['section']['description'];
 		case 'hub-topic':
 			return (string) $request['topic']['summary'];
+		case 'passage':
+			/* translators: %s: passage, such as John 3:16 */
+			return tbe_seo_clip( sprintf( __( '%s in several translations, with the words of the original, the manuscripts, the notes and studies that read it, and how to cite it.', 'tbe-child' ), TBE_Passage::label( $request['passage'] ) ) );
 		case 'evidence-page':
 			return (string) $request['proposition']['summary'];
 		case 'words-page':
@@ -145,6 +148,7 @@ function tbe_seo_route_description( array $request ): string {
 		'manuscripts'        => __( 'Passages where the ancient manuscripts disagree, with the witnesses, their dates, page images and the readings compared.', 'tbe-child' ),
 		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where they agree word for word, where a later Gospel changes an earlier one, and where they disagree.', 'tbe-child' ),
 		'evidence'           => __( 'Propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, the words, the variants and an assessment.', 'tbe-child' ),
+		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'questions'          => __( 'Every question the studies answer, on God, Christ, sin, salvation, ethics, scripture and the end, by subject, book and strength of evidence.', 'tbe-child' ),
 		'words'              => __( 'Every passage in which Jesus speaks in the New Testament, by book and by audience, with his words set apart from the narrator and notes on open questions.', 'tbe-child' ),
 		'manuscripts-hebrew' => __( 'Places where the Hebrew Bible is written one way and read another (ketiv and qere), with what each reading means.', 'tbe-child' ),
@@ -205,8 +209,9 @@ function tbe_seo_meta( bool $fresh = false ): array {
 			$meta['noindex'] = true;
 		} else {
 			$meta['description'] = tbe_seo_route_description( $request );
-			$meta['canonical']   = tbe_seo_current_path_url();
-			$meta['type']        = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic', 'theology-section' ), true ) ? 'article' : 'website';
+			// A verse page repeats words of its chapter, so the chapter is the address to index (0.10.67).
+			$meta['canonical'] = 'passage' === $request['view'] ? TBE_Bible::url( (string) $request['book']['slug'], (int) $request['chapter'] ) : tbe_seo_current_path_url();
+			$meta['type']      = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic', 'theology-section' ), true ) ? 'article' : 'website';
 		}
 	} elseif ( is_404() || is_search() ) {
 		$meta['noindex'] = true;

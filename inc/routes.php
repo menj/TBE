@@ -48,6 +48,9 @@ add_action(
 		add_rewrite_rule( '^bible/interlinear/?$', 'index.php?tbe_view=interlinear-index', 'top' );
 		add_rewrite_rule( '^bible/([a-z0-9-]+)/?$', 'index.php?tbe_view=book&tbe_book=$matches[1]', 'top' );
 		add_rewrite_rule( '^bible/([a-z0-9-]+)/([0-9]+)/interlinear/?$', 'index.php?tbe_view=interlinear&tbe_book=$matches[1]&tbe_chapter=$matches[2]', 'top' );
+		// One verse or passage, and the comparison (0.10.67): 16, 16-18 or, across chapters, 40-2.12.
+		add_rewrite_rule( '^bible/([a-z0-9-]+)/([0-9]+)/([0-9]+(?:-(?:[0-9]+\.)?[0-9]+)?)/?$', 'index.php?tbe_view=passage&tbe_book=$matches[1]&tbe_chapter=$matches[2]&tbe_ms=$matches[3]', 'top' );
+		add_rewrite_rule( '^compare/?$', 'index.php?tbe_view=compare', 'top' );
 		add_rewrite_rule( '^bible/([a-z0-9-]+)/([0-9]+)/?$', 'index.php?tbe_view=chapter&tbe_book=$matches[1]&tbe_chapter=$matches[2]', 'top' );
 	}
 );
@@ -69,7 +72,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'questions' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'questions' === $view || 'compare' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'lexicon-entry' === $view ) {
@@ -179,7 +182,7 @@ function tbe_request(): ?array {
 	if ( ! $book ) {
 		// A further book, such as 1 Meqabyan, answers at the same addresses (0.10.26). It has no interlinear.
 		$further = TBE_Further::book( $slug );
-		if ( ! $further || 'interlinear' === $view ) {
+		if ( ! $further || 'interlinear' === $view || 'passage' === $view ) {
 			return $request = array( 'view' => 'missing' );
 		}
 		if ( 'book' === $view ) {
@@ -204,6 +207,15 @@ function tbe_request(): ?array {
 	$chapter = (int) get_query_var( 'tbe_chapter' );
 	if ( $chapter < 1 || $chapter > $book['chapters'] ) {
 		return $request = array( 'view' => 'missing' );
+	}
+	if ( 'passage' === $view ) {
+		$passage        = TBE_Passage::from_address( $slug, $chapter, (string) get_query_var( 'tbe_ms' ) );
+		return $request = $passage ? array(
+			'view'    => 'passage',
+			'book'    => $book,
+			'chapter' => $chapter,
+			'passage' => $passage,
+		) : array( 'view' => 'missing' );
 	}
 	return $request = array(
 		'view'    => 'interlinear' === $view ? 'interlinear' : 'chapter',
@@ -298,8 +310,13 @@ add_action(
 			return;
 		}
 		$input  = sanitize_text_field( wp_unslash( $_GET['tbe_ref'] ) ); // phpcs:ignore WordPress.Security.NonceVerification
+		$verses = isset( $_GET['tbe_verse'] ) && is_string( $_GET['tbe_verse'] ) ? preg_replace( '/[^0-9-]/', '', str_replace( '–', '-', sanitize_text_field( wp_unslash( $_GET['tbe_verse'] ) ) ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
 		$parsed = TBE_Bible::parse_reference( $input );
-		if ( $parsed ) {
+		// A verse asked for on a chapter page, or a passage across chapters, opens on its own page (0.10.67).
+		$passage = '' !== $verses && $parsed ? TBE_Passage::parse( TBE_Bible::label( $parsed['book'], $parsed['chapter'] ) . ':' . $verses ) : ( $parsed ? null : TBE_Passage::parse( $input ) );
+		if ( $passage ) {
+			wp_safe_redirect( TBE_Passage::url( $passage ), 302 );
+		} elseif ( $parsed ) {
 			wp_safe_redirect( TBE_Bible::url( $parsed['book'], $parsed['chapter'], $parsed['vstart'] ?: null ), 302 );
 		} else {
 			wp_safe_redirect( add_query_arg( 'q', $input, home_url( '/bible/search/' ) ), 302 );
@@ -397,6 +414,13 @@ add_filter(
 				break;
 			case 'evidence-page':
 				$parts['title'] = (string) $request['proposition']['title'];
+				break;
+			case 'compare':
+				$parts['title'] = __( 'Compare passages', 'tbe-child' );
+				break;
+			case 'passage':
+				/* translators: %s: passage, such as John 3:16 */
+				$parts['title'] = sprintf( __( '%s: translations and notes', 'tbe-child' ), TBE_Passage::label( $request['passage'] ) );
 				break;
 			case 'questions':
 				$parts['title'] = __( 'Questions index', 'tbe-child' );

@@ -301,6 +301,24 @@ add_action(
 			);
 		}
 
+		// The verse pages and the comparison (0.10.67). A chapter page has only their small form, in reader.css.
+		$passage = $request && in_array( $request['view'], array( 'passage', 'compare' ), true );
+		if ( $passage ) {
+			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
+			tbe_enqueue_theme_style( 'tbe-interlinear', 'assets/css/interlinear.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-passage', 'assets/css/passage.css', array( 'tbe-filters', 'tbe-interlinear' ) );
+			tbe_enqueue_theme_script(
+				'tbe-passage',
+				'assets/js/passage.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
+		}
+
 		// Shape and motion go last so they refine everything above.
 		$polish_deps = array( 'tbe-components', 'tbe-scripture' );
 		if ( $request && 'interlinear' === $request['view'] ) {
@@ -314,6 +332,9 @@ add_action(
 		}
 		if ( $words ) {
 			$polish_deps[] = 'tbe-words';
+		}
+		if ( $passage ) {
+			$polish_deps[] = 'tbe-passage';
 		}
 		if ( $evidence ) {
 			$polish_deps[] = 'tbe-evidence';
