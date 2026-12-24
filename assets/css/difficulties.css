@@ -1,0 +1,44 @@
+/*
+ * The Biblical Difficulties database and the pages that compare the ancient texts of the Old Testament (0.10.69):
+ * /difficulties/, its pages, /manuscripts/hebrew/{id}/ and, since 0.10.70, /manuscripts/witnesses/. Cards, labels and the summary are those of evidence.css.
+ */
+
+.tbe-difficulty__refs { font-family: var(--tbe-ui); font-size: 0.82rem; color: var(--tbe-muted); }
+.tbe-difficulty__passages { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.tbe-difficulty__passages li { display: flex; flex-direction: column; margin: 0; padding: 1rem 1.15rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); scroll-margin-top: 5rem; }
+.tbe-difficulty__passages .tbe-hub__passage { margin: 0 0 0.75rem; }
+.tbe-difficulty__passages li > p { margin: auto 0 0; }
+
+@media (min-width: 48rem) {
+	.tbe-difficulty__passages { grid-template-columns: 1fr 1fr; }
+	.tbe-difficulty__passages li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+.tbe-compared__list { display: grid; gap: 0.35rem 1.5rem; margin: 1rem 0; padding: 0; list-style: none; }
+.tbe-compared__list li { margin: 0; }
+.tbe-compared__table td { vertical-align: top; }
+.tbe-compared__table ul { margin: 0; padding: 0; list-style: none; }
+.tbe-compared__original { font-size: 1.2rem; }
+
+@media (min-width: 40rem) {
+	.tbe-compared__list { grid-template-columns: 1fr 1fr; }
+}
+
+@media print {
+	.tbe-difficulty__passages li { break-inside: avoid; }
+}
+
+/* The manuscripts themselves (0.10.70): /manuscripts/witnesses/ and its pages. */
+.tbe-witness__facts { margin: 1rem 0; padding: 0.25rem 1.15rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-witness__facts > div { padding: 0.65rem 0; border-top: 1px solid var(--tbe-line); }
+.tbe-witness__facts > div:first-child { border-top: 0; }
+.tbe-witness__facts dt { font-family: var(--tbe-ui); font-size: 0.82rem; color: var(--tbe-muted); }
+.tbe-witness__facts dd { margin: 0; }
+.tbe-witness__facts ul { margin: 0; padding: 0; list-style: none; }
+.tbe-ms__about { font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-witnesses__table { min-width: 40rem; }
+.tbe-witnesses__table th, .tbe-witnesses__table td, .tbe-witnesses__readings th, .tbe-witnesses__readings td { vertical-align: top; text-align: start; }
+
+@media (min-width: 40rem) {
+	.tbe-witness__facts > div { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; }
+}

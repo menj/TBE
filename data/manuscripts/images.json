@@ -571,6 +571,96 @@
    "author": "Facsimile of the Washington Manuscript of the Four Gospels in the Freer Collection, ed. Henry A. Sanders (University of Michigan, 1912)",
    "via": "Internet Archive",
    "page": "https://archive.org/details/facsimileofwashi02sand/page/n385/mode/1up"
+  },
+  {
+   "passage": "john-3-13",
+   "ms": "029",
+   "file": "File:Codex Borgianus Evangile selon Saint Jean 3,10-17.jpg",
+   "caption": "Codex Borgianus: John 3:10-17 in Greek."
+  },
+  {
+   "passage": "john-1-34",
+   "ms": "P106",
+   "file": "File:Oxford, Sackler Library Ms LXIV 4445 (Papyrus 106) verso John 1, 29-35.jpg",
+   "caption": "Papyrus 106: John 1:29-35."
+  },
+  {
+   "passage": "witness",
+   "ms": "P120",
+   "file": "File:Oxford, Sackler Library Ms P. Oxy. 4803 (Papyrus 120) verso John 1, 34-38; 42-44.jpg",
+   "caption": "Papyrus 120: John 1:34-38 and 42-44."
+  },
+  {
+   "passage": "witness",
+   "ms": "P66",
+   "file": "File:Geneva, Bodmer Lab Ms Papyrus 66 (P.Bodmer II - PB 2) fol. 1r.jpg",
+   "caption": "Papyrus 66: the first page of John."
+  },
+  {
+   "passage": "witness",
+   "ms": "P46",
+   "file": "File:Ann Arbor, University of Michigan P.Mich.inv. 6238 (Papyrus 46) fol. 142r - 2 Corinthians 11,33-12,9.jpg",
+   "caption": "Papyrus 46: 2 Corinthians 11:33-12:9."
+  },
+  {
+   "passage": "witness",
+   "ms": "P45",
+   "file": "File:Dublin, Chester Beatty Ms Papyrus 45 BP I ff.13-14 Luke 11.50-12.12; 12.18-37; 12.42-13.1; 13.jpg",
+   "caption": "Papyrus 45: leaves of Luke 11 to 13."
+  },
+  {
+   "passage": "witness",
+   "ms": "P64",
+   "file": "File:Barcelona, Fundación Sant Lluc Evangelista Ms P.Monts.Roca inv. 1 (Papyrus 64) recto Matt 3, 9; 5, 20-22.jpg",
+   "caption": "The Barcelona pieces, numbered Papyrus 67: Matthew 3:9 and 5:20-22."
+  },
+  {
+   "passage": "witness",
+   "ms": "P4",
+   "file": "File:Paris, BnF Ms Supplement Grec 1120 (Papyrus 4) - Fragment D Luke 6, 4–16.jpg",
+   "caption": "Papyrus 4: Luke 6:4-16."
+  },
+  {
+   "passage": "witness",
+   "ms": "P69",
+   "file": "File:Oxford, Sackler Library Ms P. Oxy 2383 (Papyrus 69) recto Luke 22, 41-48.jpg",
+   "caption": "Papyrus 69: Luke 22:41-48."
+  },
+  {
+   "passage": "witness",
+   "ms": "02",
+   "file": "File:Codex Alexandrinus f41v - Luke.jpg",
+   "caption": "Codex Alexandrinus: a page of Luke."
+  },
+  {
+   "passage": "witness",
+   "ms": "03",
+   "file": "File:Codex Vaticanus Matthew 1,22-2,18.jpg",
+   "caption": "Codex Vaticanus: Matthew 1:22-2:18."
+  },
+  {
+   "passage": "witness",
+   "ms": "04",
+   "file": "File:Codex Ephraemi Mt 26,52-69.JPG",
+   "caption": "Codex Ephraemi Rescriptus: Matthew 26:52-69 under the later writing."
+  },
+  {
+   "passage": "witness",
+   "ms": "leningrad",
+   "file": "File:Leningrad Codex Folio 040b.jpg",
+   "caption": "The Leningrad Codex: folio 40, verso."
+  },
+  {
+   "passage": "witness",
+   "ms": "aleppo",
+   "file": "File:Aleppo Codex (Deut).jpg",
+   "caption": "The Aleppo Codex: a page of Deuteronomy."
+  },
+  {
+   "passage": "witness",
+   "ms": "1qisaa",
+   "file": "File:Great Isaiah Scroll.jpg",
+   "caption": "The Great Isaiah Scroll."
   }
  ]
 }

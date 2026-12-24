@@ -92,6 +92,11 @@ function tbe_passage_links( array $p ): array {
 			$texts[] = array( TBE_Manuscripts::url( (string) $id ), TBE_Manuscripts::label( $m ), __( 'where the Greek manuscripts differ', 'tbe-child' ) );
 		}
 	}
+	foreach ( TBE_Comparisons::all() as $id => $each ) {
+		if ( TBE_Passage::touches( $p, array( (string) $each['ref'] ) ) ) {
+			$texts[] = array( TBE_Comparisons::url( (string) $id ), TBE_Comparisons::label( $each ), __( 'where the ancient texts differ', 'tbe-child' ) );
+		}
+	}
 	$places = array();
 	foreach ( tbe_hebrew_variants() as $item ) {
 		if ( $item['b'] === $slug && $over( (int) $item['c'], (int) $item['v'], (int) $item['c'], (int) $item['v'] ) ) {
@@ -129,6 +134,16 @@ function tbe_passage_links( array $p ): array {
 	foreach ( TBE_Evidence::all() as $id => $proposition ) {
 		if ( TBE_Passage::touches( $p, TBE_Evidence::refs( $proposition ) ) ) {
 			$study[] = array( TBE_Evidence::url( (string) $id ), (string) $proposition['statement'], __( 'Evidence', 'tbe-child' ) );
+		}
+	}
+	foreach ( TBE_Difficulties::all() as $id => $difficulty ) {
+		if ( TBE_Passage::touches( $p, TBE_Difficulties::refs( $difficulty ) ) ) {
+			$study[] = array( TBE_Difficulties::url( (string) $id ), (string) $difficulty['title'], __( 'Difficulties', 'tbe-child' ) );
+		}
+	}
+	foreach ( TBE_Gospel_Tools::narratives() as $id => $narrative ) {
+		if ( TBE_Passage::touches( $p, TBE_Gospel_Tools::refs( $narrative ) ) ) {
+			$study[] = array( TBE_Gospels::url( (string) $id ), (string) $narrative['title'], __( 'Gospel parallels', 'tbe-child' ) );
 		}
 	}
 	$names = array();

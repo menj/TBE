@@ -132,6 +132,15 @@ function tbe_seo_route_description( array $request ): string {
 		case 'encyclopedia-entry':
 			$text = TBE_Encyclopedia::description( (string) $request['entry']['slug'] );
 			return tbe_seo_clip( '' !== $text ? $text : $request['entry']['n'] . ': ' . tbe_encyclopedia_sentence( $request['entry'], TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) . ' ' . __( 'Every verse, the Hebrew and Greek, and the family.', 'tbe-child' ) );
+		case 'difficulty':
+			return (string) $request['difficulty']['summary'];
+		case 'narrative':
+			return (string) $request['narrative']['summary'];
+		case 'witness':
+			/* translators: 1: manuscript, 2: date and place, 3: what it has */
+			return tbe_seo_clip( sprintf( __( '%1$s: %2$s. %3$s.', 'tbe-child' ), $request['witness']['name'], $request['witness']['date'], $request['witness']['contents'] ), 155 );
+		case 'comparison':
+			return (string) $request['comparison']['summary'];
 		case 'evidence-page':
 			return (string) $request['proposition']['summary'];
 		case 'words-page':
@@ -154,6 +163,8 @@ function tbe_seo_route_description( array $request ): string {
 		'manuscripts'        => __( 'Passages where the ancient manuscripts disagree, with the witnesses, their dates, page images and the readings compared.', 'tbe-child' ),
 		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where they agree word for word, where a later Gospel changes an earlier one, and where they disagree.', 'tbe-child' ),
 		'evidence'           => __( 'Propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, the words, the variants and an assessment.', 'tbe-child' ),
+		'witnesses'          => __( 'The New Testament papyri, the great codices and the Hebrew manuscripts behind this site: their dates, where they were found, and where they are now.', 'tbe-child' ),
+		'difficulties'       => __( 'Places where two passages of the Bible do not seem to agree, with the proposed harmonies, the critical responses, the manuscripts and an assessment.', 'tbe-child' ),
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'concordance'        => __( 'Every place a Hebrew or Greek word of the Bible is used: search by meaning, Strong\'s number or grammar, and see the word, its form and the verse.', 'tbe-child' ),
 		'word-frequency'     => __( 'How often each Hebrew and Greek word is used in a testament, a book or a chapter of the Bible, and which words stand out there.', 'tbe-child' ),

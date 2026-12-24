@@ -89,6 +89,20 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Manuscripts::passages() ) as $id ) {
 				$urls[] = TBE_Manuscripts::url( (string) $id );
 			}
+			foreach ( array_keys( TBE_Comparisons::all() ) as $id ) {
+				$urls[] = TBE_Comparisons::url( (string) $id );
+			}
+			$urls[] = TBE_Witnesses::url();
+			foreach ( TBE_Witnesses::all() as $witness ) {
+				$urls[] = TBE_Witnesses::url( (string) $witness['id'] );
+			}
+			foreach ( array_keys( TBE_Gospel_Tools::narratives() ) as $id ) {
+				$urls[] = TBE_Gospels::url( (string) $id );
+			}
+			$urls[] = TBE_Difficulties::url();
+			foreach ( array_keys( TBE_Difficulties::all() ) as $id ) {
+				$urls[] = TBE_Difficulties::url( (string) $id );
+			}
 			$urls[] = TBE_Gospels::url();
 			foreach ( array_keys( TBE_Gospels::passages() ) as $id ) {
 				$urls[] = TBE_Gospels::url( (string) $id );
@@ -139,7 +153,7 @@ function tbe_sitemap_urls( string $part ): array {
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
-	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json' ), $hubs ) as $file ) {
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -417,6 +431,10 @@ function tbe_view_site_map(): string {
 		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),
 		array( tbe_compare_url(), __( 'Compare passages', 'tbe-child' ), __( 'Translations and passages side by side', 'tbe-child' ) ),
 		array( TBE_Evidence::url(), __( 'Evidence database', 'tbe-child' ), __( 'Passages for and against a proposition', 'tbe-child' ) ),
+		array( TBE_Witnesses::url(), __( 'The manuscripts themselves', 'tbe-child' ), __( 'Their dates, where they were found and where they are', 'tbe-child' ) ),
+		array( TBE_Gospels::url( 'crucifixion' ), __( 'The crucifixion in four Gospels', 'tbe-child' ), __( 'Point by point', 'tbe-child' ) ),
+		array( TBE_Gospels::url( 'resurrection' ), __( 'The resurrection narratives compared', 'tbe-child' ), __( 'Point by point', 'tbe-child' ) ),
+		array( TBE_Difficulties::url(), __( 'Biblical difficulties', 'tbe-child' ), __( 'Where two passages do not seem to agree', 'tbe-child' ) ),
 		array( TBE_Questions::url(), __( 'Questions index', 'tbe-child' ), __( 'Every question the studies answer', 'tbe-child' ) ),
 		array( TBE_Words::url(), __( 'The Words of Jesus', 'tbe-child' ), __( 'What he says, where, and to whom', 'tbe-child' ) ),
 		array( tbe_which_bible_url(), __( 'Which Bible?', 'tbe-child' ), __( 'The canons compared', 'tbe-child' ) ),
@@ -437,6 +455,9 @@ function tbe_view_site_map(): string {
 	$passages = array();
 	foreach ( TBE_Manuscripts::passages() as $id => $passage ) {
 		$passages[] = array( TBE_Manuscripts::url( (string) $id ), TBE_Manuscripts::label( $passage ), '' );
+	}
+	foreach ( TBE_Comparisons::all() as $id => $each ) {
+		$passages[] = array( TBE_Comparisons::url( (string) $id ), TBE_Comparisons::label( $each ), '' );
 	}
 	$study      = tbe_site_map_links( $tools, 'tbe-sitemap__links--described' ) . $letters
 		. ( $passages ? '<h3 class="tbe-sitemap__sub">' . esc_html__( 'Manuscript passages', 'tbe-child' ) . '</h3>' . tbe_site_map_links( $passages ) : '' );

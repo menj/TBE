@@ -70,6 +70,10 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/rate-limit.php` | The limit on costly searches |
 | `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
+| `inc/difficulties.php`, `data/difficulties/difficulties.json` | The biblical difficulties at `/difficulties/`: the entries, their filters and pages |
+| `inc/gospel-tools.php`, `data/gospels/narratives.json` | The tools of the Gospel parallels: translations, the Greek in line, files to download, and the comparisons at `/parallels/crucifixion/` and `/parallels/resurrection/` |
+| `inc/witnesses.php`, `data/manuscripts/witnesses.json` | The manuscripts themselves at `/manuscripts/witnesses/` |
+| `inc/text-comparisons.php`, `data/manuscripts/old-testament.json` | Verses of the Old Testament in four ancient texts, at `/manuscripts/hebrew/{id}/` |
 | `inc/questions.php` | The questions index at `/questions/` |
 | `inc/filters.php` | The filter form and the page links that the lists and study tools share |
 | `inc/note-types.php` | The types of commentary, the evidence and reception labels and their editor box |
@@ -78,7 +82,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
 | `inc/hubs.php`, `data/hubs/` | The subject hubs at `/peccatism/` and `/saviourism/`: landing pages, studies, sources, the chapter note and the search section |
 | `inc/theology.php`, `data/hubs/` | Theological Studies at `/theological-studies/` and its ten one-page subjects |
-| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `words.css` (the Words of Jesus), `passage.css` (the verse pages and the comparison), `filters.css` (the shared filter form), `evidence.css` (the evidence database and the questions index), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
+| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `words.css` (the Words of Jesus), `passage.css` (the verse pages and the comparison), `filters.css` (the shared filter form), `evidence.css` (the evidence database and the questions index), `difficulties.css` (the biblical difficulties and the comparisons of the ancient texts), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
 | `assets/js/` | `reader.js`, `tooltips.js`, `interlinear.js`, `audio.js`, `article.js` (the sticky contents bar), `progress.js`, `admin.js`, `admin-entry.js`, `unlist-admin.js` |
 | `assets/fonts/`, `assets/img/`, `assets/audio/` | Fonts with their licences, brand and social images, recordings |
 | `data/esv/{book}/{chapter}.json` | Bundled ESV text, one file per chapter (1,189) |
@@ -86,6 +90,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `data/interlinear/` | Hebrew Old Testament and Greek New Testament, word by word (STEP Bible, CC BY 4.0; see its README.txt) |
 | `data/jps/`, `data/jps-versification.json`, `data/dss/`, `data/audio/` | JPS 1917 text, Dead Sea Scroll comparisons, word timings |
 | `data/manuscripts/passages.json` | The manuscripts section: each passage, each early manuscript's reading and text, the editions and the English (CNTR, CC BY-SA 4.0; see its README.txt) |
+| `data/manuscripts/readings.json` | What is said of the places where the copies have different words: the reading counted, the later copies, the reasons and sources |
 | `data/commentary/` | The starter commentary packs |
 | `templates/`, `parts/` | Block templates (front page, reader, commentary and glossary single and archive, 404), header and footer |
 | `errors/` | The theme's own static error pages, built by `tools/build_error_pages.php` |
@@ -99,7 +104,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.68. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.70. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -176,7 +181,7 @@ npm run lint
 |---|---|---|
 | 1 | Hero: the broken cross, the name, the tagline | The claim: textual criticism, critical commentary and reflection on the Bible (the tagline, Appearance → TBE). |
 | 2 | Passage search, in the hero | The reader's question: go straight to any passage or word. |
-| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" follows with Theological Studies, the two subject hubs, the Words of Jesus, the evidence database and the questions index (0.10.62 to 0.10.65). |
+| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" follows with Theological Studies, the two subject hubs, the Words of Jesus, the evidence database, the biblical difficulties and the questions index (0.10.62 to 0.10.65). |
 | 2a+ | "Popular passages" chips (`.tbe-passages`) and "Listen" cards (`.tbe-tiles--pair`) | Quick entry points: ten well-read chapters, and the two recorded readings (0.10.57). |
 | 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, manuscripts first, with proposals labelled (0.10.55). |
 | 3 | "Latest commentary", the six latest notes | The evidence. Its line says each note is filed under the passage it reads, so it can be checked against the text. |
@@ -322,7 +327,7 @@ Since 0.10.26 a Hebrew page also gives the full Brown-Driver-Briggs article (190
 Commentary entries show it where the template puts `tbe/contents`; pages, posts and glossary terms (`tbe_toc_post_types`) get it before the first heading once they have three entries (the_content at 13). `[wp_toc]` and `[auto_toc]` leave a mark that the same filter replaces once the headings have anchors; a post with one shows no automatic contents. The structured data adds each section the box shows as a `WebPageElement` in the page's `hasPart` (`tbe_toc_sections()`), read with a shortcode's own `tags`, `min` and `depth` when the post has one. The styles are in `assets/css/article.css`, loaded where a box shows. When the plugin is active (`WP_TOC_VERSION`), the theme registers no shortcodes and inserts nothing outside commentary entries, and filters `wp_toc_enabled` to keep the plugin off them.
 
 ## Manuscripts (0.10.18)
-`/manuscripts/` lists twenty-two passages where the Greek manuscripts disagree, most of them words the King James Version prints and the earliest manuscripts leave out; `/manuscripts/{id}/` shows one (`inc/manuscripts.php`, routes in `inc/routes.php`, view names `manuscripts` and `manuscript`, query var `tbe_ms`). A passage page has the KJV wording and the WEB and BSB, a table of every CNTR "class 1" manuscript (papyri and parchment up to about AD 400) that covers the place, the four printed editions (Textus Receptus, Robinson-Pierpont, Westcott-Hort, CNTR's Statistical Restoration), and each manuscript's first-hand text line by line, with the verse either side. A chapter that holds a passage shows `tbe_manuscripts_chapter_note()` under its heading.
+`/manuscripts/` lists thirty-eight passages where the Greek manuscripts disagree, twenty-two of them words the King James Version prints and the earliest manuscripts leave out; `/manuscripts/{id}/` shows one (`inc/manuscripts.php`, routes in `inc/routes.php`, view names `manuscripts` and `manuscript`, query var `tbe_ms`). A passage page has the KJV wording and the WEB and BSB, a table of every CNTR "class 1" manuscript (papyri and parchment up to about AD 400) that covers the place, the four printed editions (Textus Receptus, Robinson-Pierpont, Westcott-Hort, CNTR's Statistical Restoration), and each manuscript's first-hand text line by line, with the verse either side. A chapter that holds a passage shows `tbe_manuscripts_chapter_note()` under its heading.
 
 The data is `data/manuscripts/passages.json`, built by `python3 tools/build_manuscripts.py` (or `--src DIR` for a local copy; `--no-translations` skips the English). It clones https://github.com/Center-for-New-Testament-Restoration/transcriptions into `tools/.cache/cntr` and fetches one translation page a second from `https://greekcntr.org/translation/data/{verse}.html` into `tools/.cache/cntr-translation`. A whole verse counts from CNTR's own marks (`-` absent; `-~`, `+~` or an empty line lost); a few words inside a verse count by their key words in the first scribe's text, and a damaged verse without them counts as lost. To add a passage, add a line to `PASSAGES` in the script and a title and sentence to `TBE_Manuscripts::about()`. The transcriptions are CC BY-SA 4.0, so `passages.json` and the pages built from it carry that licence and the credit to Alan Bunning and the CNTR (`tbe_manuscripts_credit()`). The NET Bible on CNTR's translation pages is left out: CNTR shows it by the publisher's permission, which does not pass on.
 
@@ -418,6 +423,23 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Addresses.** `/encyclopedia/mary/` lists everyone called Mary; each of them has an address with the first verse. `TBE_Encyclopedia::listed()` decides which entries search engines get.
 - **Search.** `tbe_search_bible( $query, $translation, $book )` reads one translation, `tbe_search_all()` all four, with the translations that have the words in `in`. Both keep their answer for six hours and stop at `TBE_SEARCH_MAX_HITS`.
 - **Rate limit.** `tbe_rate_allows()` counts only searches that have to read the texts. The visitor's address is kept as a hash, for two minutes.
+
+## Gospel tools and the manuscripts themselves (0.10.70)
+
+- **Choices in the address.** A page of the Gospel parallels takes `t` (`esv`, `kjv`, `asv`, `web`), `g` (two Gospels, such as `mark-luke`) and `export` (`csv` or `txt`). They work without script; a value that does not exist is ignored; the canonical address has none of them. `tbe_gospels_export()` sends the file on `template_redirect`, with `X-Robots-Tag: noindex` and the notice of the translation in it.
+- **The Greek in line.** `TBE_Gospel_Tools::align()` finds the longest run of the same dictionary forms in the same order, then the longest on either side of it, and so on. A run of one or two small words (articles, conjunctions, pronouns) is left out. Runs of `TBE_Gospel_Tools::RUN` (4) words or more are marked and the five longest listed. The Greek is read from `data/interlinear/` when the page is asked for; the slowest pair takes a few milliseconds.
+- **Comparisons of narratives.** `data/gospels/narratives.json`. A point has `id`, `title`, `kind` (`differ`, `three` for told alike, `one` for one writer only), `cells` (book => `ref`, `text`), a `note` and `see`, the id of a difficulty or empty. `section` is the section of the parallels whose passages the page lists.
+- **Manuscripts.** `data/manuscripts/witnesses.json`. `id` is the address, `ms` the number in the tables; `date` begins with the date `TBE_Manuscripts::witness()` gives; `compares` lists comparisons of the Old Testament's texts (`*mt` for all of them). What a manuscript has at each passage is read from `passages.json`, so a new passage appears by itself. A new manuscript in the tables needs an entry; the test says so.
+- **Pictures of manuscripts.** Add an entry to `data/manuscripts/images.json` with the `file` on Wikimedia Commons, `ms`, `passage` (`witness` for the manuscript's own page only) and `caption`, run `tools/fetch_manuscript_images.py`, and look at the result. An entry without a file is not shown.
+- `tools/test_gospel_tools.php` holds the quotations to the ESV and checks the alignment of every pair; `tools/test_witnesses.php` checks the manuscripts.
+
+## Biblical difficulties and compared texts (0.10.69)
+
+- **Difficulties.** `data/difficulties/difficulties.json`. An entry has `id`, `title`, `question`, `summary` (158 characters at most), `kinds` (`numerical`, `chronological`, `genealogical`, `narrative`; the first is the group it stands under), `passages` (`ref`, `note`), `harmonies` and `critics` (`name`, `text`), `variants` (`passage` is an id of the Manuscripts section, `hebrew/` and the id of a comparison, or empty), `assessment`, `sources` and `related`. Both sides are put as those who hold them would put them; the assessment is kept apart. The form, labels and styles are those of the evidence database.
+- **Readings.** A passage of `tools/build_manuscripts.py` with `kind` `words` and an entry in `data/manuscripts/readings.json` is a place where the copies have different words. `reading` is what the table looks for; `note` says what the translations have, `later` what the later copies have, `why` gives the reasons. `TBE_Manuscripts::reading()` returns it, and the page's wording follows.
+- **Comparisons.** `data/manuscripts/old-testament.json`: a verse, its `readings` (`text`, `original`, `lang`, `witnesses`), paragraphs, reasons and sources. The witnesses are in `TBE_Comparisons::witnesses()`.
+- **What a variant bears on.** `tbe_manuscripts_bearing()` lists the studies and notes that read its verses, from `tbe_passage_links()`, so a new study appears by itself.
+- `tools/test_difficulties.php` holds every quotation to the ESV and finds the Hebrew, Samaritan and Greek readings in the bundled texts. What the scrolls have, apart from Isaiah, is not in the theme and rests on the sources named.
 
 ## Evidence database and questions index (0.10.65)
 `/evidence/` (view `evidence`) lists the propositions, `/evidence/{id}/` (view `evidence-page`) is one of them, and `/questions/` (view `questions`) lists every question of Theological Studies and every study. The list pages work without script; `assets/js/evidence.js` only copies the summary.

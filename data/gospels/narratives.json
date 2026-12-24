@@ -1,0 +1,761 @@
+{
+	"review": "pending",
+	"narratives": [
+		{
+			"id": "crucifixion",
+			"title": "The crucifixion in four Gospels",
+			"summary": "The crucifixion as Matthew, Mark, Luke and John tell it, point by point: the day, the hour, the notice, the last words and the burial.",
+			"intro": [
+				"The four Gospels agree on the outline. Jesus is condemned by Pilate, crucified at Golgotha between two others, and buried by Joseph of Arimathea. This page sets the details side by side.",
+				"An empty place means that the Gospel does not mention the point. That is not the same as denying it."
+			],
+			"books": [
+				"matthew",
+				"mark",
+				"luke",
+				"john"
+			],
+			"section": 16,
+			"points": [
+				{
+					"id": "the-day",
+					"title": "The day",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "26:17",
+							"text": "He sends to prepare the Passover on “the first day of Unleavened Bread”. The trial follows that night."
+						},
+						"mark": {
+							"ref": "14:12",
+							"text": "The supper comes on the day “when they sacrificed the Passover lamb”. The trial follows that night."
+						},
+						"luke": {
+							"ref": "22:7-8",
+							"text": "The supper is the Passover, eaten on the day “on which the Passover lamb had to be sacrificed”."
+						},
+						"john": {
+							"ref": "19:14",
+							"text": "The trial is on “the day of Preparation of the Passover”."
+						}
+					},
+					"note": "In the first three Gospels the last supper is the Passover meal, so Jesus dies on the day of the feast. In John he dies while the lambs are still to be eaten.",
+					"see": "the-day-of-the-crucifixion"
+				},
+				{
+					"id": "the-hour",
+					"title": "The hour",
+					"kind": "differ",
+					"cells": {
+						"mark": {
+							"ref": "15:25",
+							"text": "“And it was the third hour when they crucified him.”"
+						},
+						"john": {
+							"ref": "19:14",
+							"text": "Jesus is still before Pilate at “about the sixth hour”."
+						}
+					},
+					"note": "The third hour is about nine in the morning, and the sixth is noon.",
+					"see": "the-hour-of-the-crucifixion"
+				},
+				{
+					"id": "the-cross",
+					"title": "Who carries the cross",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:32",
+							"text": "Simon of Cyrene. “They compelled this man to carry his cross.”"
+						},
+						"mark": {
+							"ref": "15:21",
+							"text": "Simon of Cyrene, “the father of Alexander and Rufus”."
+						},
+						"luke": {
+							"ref": "23:26",
+							"text": "Simon of Cyrene, who carries it “behind Jesus”."
+						},
+						"john": {
+							"ref": "19:17",
+							"text": "Jesus goes out “bearing his own cross”. Simon is not named."
+						}
+					},
+					"note": "A common answer is that Jesus began and Simon took over. No Gospel says so.",
+					"see": ""
+				},
+				{
+					"id": "the-drink",
+					"title": "The drink before",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:34",
+							"text": "“Wine to drink, mixed with gall”. He tastes it and will not drink."
+						},
+						"mark": {
+							"ref": "15:23",
+							"text": "“Wine mixed with myrrh, but he did not take it.”"
+						}
+					},
+					"note": "Matthew’s gall recalls Psalm 69:21. Myrrh and gall are different things, though both are bitter.",
+					"see": ""
+				},
+				{
+					"id": "the-notice",
+					"title": "The notice on the cross",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:37",
+							"text": "“This is Jesus, the King of the Jews.”"
+						},
+						"mark": {
+							"ref": "15:26",
+							"text": "“The King of the Jews.”"
+						},
+						"luke": {
+							"ref": "23:38",
+							"text": "“This is the King of the Jews.”"
+						},
+						"john": {
+							"ref": "19:19",
+							"text": "“Jesus of Nazareth, the King of the Jews.”"
+						}
+					},
+					"note": "All four have the words “the King of the Jews”. The full wording is different each time. John says that it stood in three languages (John 19:20).",
+					"see": ""
+				},
+				{
+					"id": "the-clothes",
+					"title": "The clothes",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:35",
+							"text": "“They divided his garments among them by casting lots.”"
+						},
+						"mark": {
+							"ref": "15:24",
+							"text": "They cast lots “to decide what each should take”."
+						},
+						"luke": {
+							"ref": "23:34",
+							"text": "“And they cast lots to divide his garments.”"
+						},
+						"john": {
+							"ref": "19:23-24",
+							"text": "They share the garments in four parts, and cast lots only for the tunic, which “was seamless”."
+						}
+					},
+					"note": "All four tell it in words like those of Psalm 22:18. John alone quotes the psalm, and finds two acts in its two lines.",
+					"see": ""
+				},
+				{
+					"id": "the-two",
+					"title": "The two beside him",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:44",
+							"text": "“The robbers who were crucified with him also reviled him in the same way.”"
+						},
+						"mark": {
+							"ref": "15:32",
+							"text": "“Those who were crucified with him also reviled him.”"
+						},
+						"luke": {
+							"ref": "23:39-43",
+							"text": "One rails at him. The other rebukes that one and is promised Paradise."
+						},
+						"john": {
+							"ref": "19:18",
+							"text": "“Two others, one on either side”. They do not speak."
+						}
+					},
+					"note": "Did both mock him, or one?",
+					"see": "the-two-criminals"
+				},
+				{
+					"id": "the-darkness",
+					"title": "The darkness",
+					"kind": "three",
+					"cells": {
+						"matthew": {
+							"ref": "27:45",
+							"text": "“There was darkness over all the land until the ninth hour.”"
+						},
+						"mark": {
+							"ref": "15:33",
+							"text": "“There was darkness over the whole land until the ninth hour.”"
+						},
+						"luke": {
+							"ref": "23:44-45",
+							"text": "Darkness until the ninth hour, “while the sun’s light failed”."
+						}
+					},
+					"note": "Three Gospels have darkness from the sixth hour to the ninth. Luke adds that the light of the sun failed.",
+					"see": ""
+				},
+				{
+					"id": "the-last-words",
+					"title": "The last words",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:46",
+							"text": "“My God, my God, why have you forsaken me?” Then a loud cry without words."
+						},
+						"mark": {
+							"ref": "15:34",
+							"text": "“My God, my God, why have you forsaken me?” Then a loud cry without words."
+						},
+						"luke": {
+							"ref": "23:46",
+							"text": "“Father, into your hands I commit my spirit!”"
+						},
+						"john": {
+							"ref": "19:30",
+							"text": "“It is finished.”"
+						}
+					},
+					"note": "Seven sayings from the cross are often listed together. No Gospel has more than three of them.",
+					"see": ""
+				},
+				{
+					"id": "the-curtain",
+					"title": "The curtain of the temple",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:51",
+							"text": "Torn after he dies, “in two, from top to bottom”."
+						},
+						"mark": {
+							"ref": "15:38",
+							"text": "Torn after he dies, “in two, from top to bottom”."
+						},
+						"luke": {
+							"ref": "23:45",
+							"text": "“The curtain of the temple was torn in two”, and then he dies."
+						}
+					},
+					"note": "Matthew and Mark place it just after the death, and Luke just before.",
+					"see": ""
+				},
+				{
+					"id": "the-saints",
+					"title": "The earthquake and the opened tombs",
+					"kind": "one",
+					"cells": {
+						"matthew": {
+							"ref": "27:51-53",
+							"text": "“Many bodies of the saints who had fallen asleep were raised”, and they “appeared to many”."
+						}
+					},
+					"note": "Only Matthew has this, and no other writer of the New Testament mentions it.",
+					"see": ""
+				},
+				{
+					"id": "the-centurion",
+					"title": "The centurion",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:54",
+							"text": "“Truly this was the Son of God!”"
+						},
+						"mark": {
+							"ref": "15:39",
+							"text": "“Truly this man was the Son of God!”"
+						},
+						"luke": {
+							"ref": "23:47",
+							"text": "“Certainly this man was innocent!”"
+						}
+					},
+					"note": "Luke’s officer calls Jesus innocent. In the other two the officer calls him the Son of God.",
+					"see": ""
+				},
+				{
+					"id": "the-friends",
+					"title": "Friends and family",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:55",
+							"text": "“Many women there, looking on from a distance”."
+						},
+						"mark": {
+							"ref": "15:40",
+							"text": "“Women looking on from a distance”, among them Mary Magdalene and Salome."
+						},
+						"luke": {
+							"ref": "23:49",
+							"text": "“All his acquaintances and the women” stand “at a distance”."
+						},
+						"john": {
+							"ref": "19:25-27",
+							"text": "His mother, her sister and two other Marys are “standing by the cross”, with the disciple whom he loved."
+						}
+					},
+					"note": "Those near him stand far off, or close enough to be spoken to.",
+					"see": ""
+				},
+				{
+					"id": "the-side",
+					"title": "The spear",
+					"kind": "one",
+					"cells": {
+						"john": {
+							"ref": "19:33-34",
+							"text": "“One of the soldiers pierced his side with a spear, and at once there came out blood and water.”"
+						}
+					},
+					"note": "Only John has the spear, the blood and water, and the legs that are not broken.",
+					"see": ""
+				},
+				{
+					"id": "the-burial",
+					"title": "The burial",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "27:59-60",
+							"text": "Joseph lays him “in his own new tomb”."
+						},
+						"mark": {
+							"ref": "15:46",
+							"text": "Joseph wraps him in linen and lays him in a tomb “cut out of the rock”."
+						},
+						"luke": {
+							"ref": "23:53",
+							"text": "A tomb “where no one had ever yet been laid”."
+						},
+						"john": {
+							"ref": "19:39-40",
+							"text": "Nicodemus brings myrrh and aloes, “about seventy-five pounds in weight”."
+						}
+					},
+					"note": "Joseph of Arimathea is in all four. In Mark the women buy spices after the sabbath. In John the body already has about seventy-five pounds.",
+					"see": ""
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Each tells a part",
+					"text": "No writer claims to tell everything. The four notices and the seven sayings can be added together, and the two criminals may both have mocked before one turned."
+				},
+				{
+					"name": "Simon took over",
+					"text": "Jesus carried the cross out of the city, as John says, until Simon was made to carry it."
+				},
+				{
+					"name": "Two ways to count",
+					"text": "John may count hours from midnight, or “the Passover” in John may mean the whole feast. Either would bring the times closer."
+				}
+			],
+			"critics": [
+				{
+					"name": "Adding makes a fifth story",
+					"text": "A Jesus who says all seven sayings is in no Gospel. Each writer chose the last words that suit the portrait he gives."
+				},
+				{
+					"name": "John’s day has a purpose",
+					"text": "In John, Jesus dies as the lambs are killed, and John calls him the Lamb of God (John 1:29). Many scholars think that one tradition moved the day."
+				},
+				{
+					"name": "The details follow scripture",
+					"text": "The drink, the clothes and the mocking echo Psalms 22 and 69. The psalms may have shaped how the scene was told."
+				}
+			],
+			"assessment": {
+				"text": "The outline is firm. Historians count a Roman crucifixion under Pilate among the best attested facts about Jesus. The day and the hour are true disagreements that no reading has settled. The notice, the curtain and the last words show writers who tell one event with different aims.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"sanders-historical",
+				"davies-allison",
+				"fitzmyer-luke",
+				"brown-john",
+				"archer",
+				"blomberg"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "resurrection",
+			"title": "The resurrection narratives compared",
+			"summary": "The empty tomb and the appearances in Matthew, Mark, Luke, John and Paul, point by point: who went, whom they saw, and where Jesus appeared.",
+			"intro": [
+				"The four Gospels and Paul all say that Jesus was raised, and that his followers saw him. They tell it in different ways. This page sets the details side by side.",
+				"The oldest copies of Mark end at 16:8. The verses after it are marked here as the long ending. Paul wrote before the Gospels, and gives a list and not a story."
+			],
+			"books": [
+				"matthew",
+				"mark",
+				"luke",
+				"john",
+				"1-corinthians"
+			],
+			"section": 17,
+			"points": [
+				{
+					"id": "the-women",
+					"title": "Who goes to the tomb",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:1",
+							"text": "“Mary Magdalene and the other Mary”."
+						},
+						"mark": {
+							"ref": "16:1",
+							"text": "“Mary Magdalene, Mary the mother of James, and Salome”."
+						},
+						"luke": {
+							"ref": "24:10",
+							"text": "Mary Magdalene, Joanna, Mary the mother of James “and the other women with them”."
+						},
+						"john": {
+							"ref": "20:1-2",
+							"text": "Mary Magdalene. She says, “we do not know where they have laid him”."
+						}
+					},
+					"note": "Mary Magdalene is the one name in all four. In John she says “we”, which may mean that others were with her.",
+					"see": "the-women-at-the-tomb"
+				},
+				{
+					"id": "the-time",
+					"title": "The time",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:1",
+							"text": "“Toward the dawn of the first day of the week”."
+						},
+						"mark": {
+							"ref": "16:2",
+							"text": "“Very early on the first day of the week, when the sun had risen”."
+						},
+						"luke": {
+							"ref": "24:1",
+							"text": "“On the first day of the week, at early dawn”."
+						},
+						"john": {
+							"ref": "20:1",
+							"text": "“Early, while it was still dark”."
+						}
+					},
+					"note": "All four have the first day of the week. Mark has the sun up, and John has it dark.",
+					"see": ""
+				},
+				{
+					"id": "the-stone",
+					"title": "The stone",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:2",
+							"text": "“There was a great earthquake”, and an angel “rolled back the stone and sat on it”."
+						},
+						"mark": {
+							"ref": "16:4",
+							"text": "“The stone had been rolled back”."
+						},
+						"luke": {
+							"ref": "24:2",
+							"text": "“They found the stone rolled away from the tomb”."
+						},
+						"john": {
+							"ref": "20:1",
+							"text": "She sees that it “had been taken away from the tomb”."
+						}
+					},
+					"note": "In three Gospels the stone is already away when the women come. Matthew tells how it was moved.",
+					"see": ""
+				},
+				{
+					"id": "the-guard",
+					"title": "The guard",
+					"kind": "one",
+					"cells": {
+						"matthew": {
+							"ref": "28:4",
+							"text": "“For fear of him the guards trembled and became like dead men.”"
+						}
+					},
+					"note": "Only Matthew has soldiers at the tomb. They are also the source of a rumour that he answers.",
+					"see": ""
+				},
+				{
+					"id": "the-messengers",
+					"title": "Who is at the tomb",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:2-5",
+							"text": "One angel, sitting on the stone outside."
+						},
+						"mark": {
+							"ref": "16:5",
+							"text": "“A young man sitting on the right side”, inside."
+						},
+						"luke": {
+							"ref": "24:4",
+							"text": "“Two men stood by them in dazzling apparel”."
+						},
+						"john": {
+							"ref": "20:12",
+							"text": "Nobody at first. Later, “two angels in white, sitting where the body of Jesus had lain”."
+						}
+					},
+					"note": "One or two, men or angels, outside or inside, sitting or standing.",
+					"see": "the-women-at-the-tomb"
+				},
+				{
+					"id": "the-message",
+					"title": "The message",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:7",
+							"text": "“He is going before you to Galilee; there you will see him.”"
+						},
+						"mark": {
+							"ref": "16:7",
+							"text": "“He is going before you to Galilee.”"
+						},
+						"luke": {
+							"ref": "24:6",
+							"text": "“Remember how he told you, while he was still in Galilee”."
+						},
+						"john": {
+							"ref": "20:13",
+							"text": "“Woman, why are you weeping?”"
+						}
+					},
+					"note": "Two Gospels point forward to Galilee. Luke has the word Galilee too, but as a place where Jesus spoke in the past.",
+					"see": "galilee-or-jerusalem"
+				},
+				{
+					"id": "the-report",
+					"title": "What the women do",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:8",
+							"text": "They “ran to tell his disciples”."
+						},
+						"mark": {
+							"ref": "16:8",
+							"text": "“They said nothing to anyone, for they were afraid.”"
+						},
+						"luke": {
+							"ref": "24:9",
+							"text": "They “told all these things to the eleven and to all the rest”."
+						},
+						"john": {
+							"ref": "20:2",
+							"text": "Mary runs to Simon Peter and the other disciple before she has seen anyone."
+						}
+					},
+					"note": "The oldest copies of Mark end with the silence of the women.",
+					"see": "the-women-at-the-tomb"
+				},
+				{
+					"id": "the-first",
+					"title": "Who sees him first",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:9",
+							"text": "The women, on the way. “Jesus met them and said, ‘Greetings!’”"
+						},
+						"mark": {
+							"ref": "16:9",
+							"text": "In the long ending: “he appeared first to Mary Magdalene”."
+						},
+						"luke": {
+							"ref": "24:34",
+							"text": "“The Lord has risen indeed, and has appeared to Simon!”"
+						},
+						"john": {
+							"ref": "20:14-16",
+							"text": "Mary Magdalene, who takes him for the gardener."
+						},
+						"1-corinthians": {
+							"ref": "15:5",
+							"text": "“He appeared to Cephas, then to the twelve.”"
+						}
+					},
+					"note": "Paul’s list has Peter first and does not name the women. The verse in Mark is from the long ending, which the oldest copies do not have.",
+					"see": ""
+				},
+				{
+					"id": "the-touch",
+					"title": "Touching him",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:9",
+							"text": "They “took hold of his feet and worshiped him”."
+						},
+						"luke": {
+							"ref": "24:39",
+							"text": "“Touch me, and see. For a spirit does not have flesh and bones as you see that I have.”"
+						},
+						"john": {
+							"ref": "20:17",
+							"text": "“Do not cling to me, for I have not yet ascended to the Father”."
+						}
+					},
+					"note": "The words to Mary in John may mean “do not hold on to me”.",
+					"see": ""
+				},
+				{
+					"id": "the-place",
+					"title": "Where the disciples see him",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:16-17",
+							"text": "“To Galilee, to the mountain to which Jesus had directed them.”"
+						},
+						"mark": {
+							"ref": "16:7",
+							"text": "Galilee is promised, but not told."
+						},
+						"luke": {
+							"ref": "24:49",
+							"text": "Jerusalem, and there they must “stay in the city”."
+						},
+						"john": {
+							"ref": "20:19",
+							"text": "Behind locked doors on the same day. Later, by the Sea of Tiberias (John 21:1)."
+						}
+					},
+					"note": "Matthew has only Galilee, Luke only Jerusalem and the places near it. John has both.",
+					"see": "galilee-or-jerusalem"
+				},
+				{
+					"id": "the-doubt",
+					"title": "Doubt",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:17",
+							"text": "“They worshiped him, but some doubted.”"
+						},
+						"mark": {
+							"ref": "16:14",
+							"text": "In the long ending he rebukes them “for their unbelief”."
+						},
+						"luke": {
+							"ref": "24:41",
+							"text": "“They still disbelieved for joy”."
+						},
+						"john": {
+							"ref": "20:25",
+							"text": "Thomas. “I will never believe.”"
+						}
+					},
+					"note": "Every Gospel has someone who does not believe at first.",
+					"see": ""
+				},
+				{
+					"id": "the-end",
+					"title": "How it ends",
+					"kind": "differ",
+					"cells": {
+						"matthew": {
+							"ref": "28:19-20",
+							"text": "On the mountain, with the command to “make disciples of all nations”. He is not said to leave."
+						},
+						"mark": {
+							"ref": "16:19",
+							"text": "In the long ending he “was taken up into heaven”."
+						},
+						"luke": {
+							"ref": "24:50-51",
+							"text": "Near Bethany he “was carried up into heaven”."
+						},
+						"john": {
+							"ref": "21:24-25",
+							"text": "By the sea, with no ascension told."
+						}
+					},
+					"note": "Luke’s Gospel seems to place the ascension on the same day. Acts 1:3 has forty days before it.",
+					"see": "the-day-of-the-ascension"
+				},
+				{
+					"id": "the-witnesses",
+					"title": "The list of witnesses",
+					"kind": "one",
+					"cells": {
+						"1-corinthians": {
+							"ref": "15:5-8",
+							"text": "Cephas, the twelve, “more than five hundred brothers at one time”, James, all the apostles, and last Paul."
+						}
+					},
+					"note": "Paul’s list is the oldest account in writing. The Gospels have no appearance to five hundred, or to James alone.",
+					"see": ""
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Two groups of women",
+					"text": "John Wenham proposes that the women came in more than one group and by different ways, so that each Gospel follows other people."
+				},
+				{
+					"name": "One speaks for two",
+					"text": "Where two angels were there, a writer may name only the one who spoke."
+				},
+				{
+					"name": "Jerusalem and then Galilee",
+					"text": "The appearances began in Jerusalem, went on in Galilee, and ended near Bethany forty days later, as Acts 1:3 allows. Luke shortens the time."
+				},
+				{
+					"name": "The silence did not last",
+					"text": "Mark’s women said nothing on the way, and told the disciples when they reached them."
+				}
+			],
+			"critics": [
+				{
+					"name": "The plan is in no Gospel",
+					"text": "To make the accounts fit, the harmony must add journeys that nobody reports. Mark’s last sentence has to mean less than it says."
+				},
+				{
+					"name": "Galilee and Jerusalem exclude each other",
+					"text": "In Luke the disciples are told to stay in the city on the first day. In Matthew they are sent to Galilee. Many scholars see two separate traditions."
+				},
+				{
+					"name": "The story grows",
+					"text": "A young man becomes an angel, or two. The guard and the earthquake are in Matthew only. Critics read this as growth from a shorter account."
+				},
+				{
+					"name": "Differences can be a good sign",
+					"text": "N. T. Wright answers that people who invent a story together would have made it agree, and that the accounts keep features older than the Gospels."
+				}
+			],
+			"assessment": {
+				"text": "That the first Christians were convinced they had seen Jesus alive is accepted by nearly all historians. The accounts of the first morning cannot be joined without adding to them. What lies behind the conviction is a question that the comparison of texts does not answer.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wright-resurrection",
+				"wenham-easter",
+				"brown-john",
+				"davies-allison",
+				"fitzmyer-luke",
+				"fee",
+				"sanders-historical",
+				"ehrman-god"
+			],
+			"updated": "2026-12-24"
+		}
+	]
+}

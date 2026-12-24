@@ -1,0 +1,888 @@
+{
+	"comparisons": [
+		{
+			"id": "genesis-2-2",
+			"ref": "Genesis 2:2",
+			"title": "Did God finish on the sixth day?",
+			"summary": "The Hebrew text has God finish his work on the seventh day. The Samaritan, Greek and Syriac texts have the sixth.",
+			"readings": [
+				{
+					"text": "on the seventh day God finished",
+					"original": "השביעי",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "on the sixth day God finished",
+					"original": "הששי",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "sp",
+							"note": ""
+						},
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "syriac",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"If God rested on the seventh day, he should have finished on the sixth. Three ancient texts say so."
+			],
+			"why": "The seventh day is the harder reading and very likely the older one. The sixth is a correction by readers who did not want God to work on the Sabbath. That three texts agree does not show that they are right: each may have seen the same difficulty.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"wenham-genesis"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "genesis-4-8",
+			"ref": "Genesis 4:8",
+			"title": "What Cain said to Abel",
+			"summary": "The Hebrew text says that Cain spoke to Abel and does not give his words. The other ancient texts have “Let us go out into the field”.",
+			"readings": [
+				{
+					"text": "Cain spoke to Abel his brother. And when they were in the field",
+					"original": "",
+					"lang": "",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": "No words of Cain follow."
+						}
+					]
+				},
+				{
+					"text": "Let us go out into the field",
+					"original": "נלכה השדה",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "sp",
+							"note": ""
+						},
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "syriac",
+							"note": ""
+						},
+						{
+							"w": "vulgate",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"The Hebrew verb is the usual one for “said”, which needs the words that were said. The ESV has “spoke”, which hides the gap."
+			],
+			"why": "Either the words were lost when a scribe’s eye passed from one mention of the field to the next, or the ancient translators and the Samaritan text filled a gap that they found. Many scholars think that the words were lost. A scroll from Qumran that has the verse agrees with the Hebrew text.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"wenham-genesis"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "genesis-5-3",
+			"ref": "Genesis 5:3",
+			"title": "How old was Adam when Seth was born?",
+			"summary": "130 years in the Hebrew text, 230 in the Greek. The two texts, and the Samaritan, count different spans from Adam to the flood.",
+			"readings": [
+				{
+					"text": "130 years",
+					"original": "שלשים ומאת",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "sp",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "230 years",
+					"original": "τριάκοντα καὶ διακόσια",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"The same thing happens down the whole list. In the Greek most of the fathers are a hundred years older when the named son is born. In the Samaritan text three of them are much younger than in the Hebrew.",
+				"Added up, the years from Adam to the flood come to 1,656 in the Hebrew text, 1,307 in the Samaritan and 2,242 in the Greek printed on this site. Other Greek copies have 2,262, because they give Methuselah 187 years and not 167."
+			],
+			"why": "The three texts follow three systems, and the differences are too regular to be accidents. Which of them is the oldest is not agreed. Every date for the creation or the flood that is worked out from Genesis depends on the text that was chosen.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"wenham-genesis"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "genesis-11-32",
+			"ref": "Genesis 11:32",
+			"title": "How long did Terah live?",
+			"summary": "205 years in the Hebrew and Greek texts, 145 in the Samaritan, which has him die in the year in which Abraham leaves Haran.",
+			"readings": [
+				{
+					"text": "205 years",
+					"original": "חמש שנים ומאתים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "145 years",
+					"original": "וארבעים ומאת",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "sp",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"Terah was 70 when Abram was born (Genesis 11:26), and Abram was 75 when he left Haran (Genesis 12:4). So Terah was then 145. By the longer number he lived on for sixty years. In Acts 7:4 Stephen says that Abraham left after his father had died, which fits the shorter one."
+			],
+			"why": "The Samaritan number takes away a difficulty, and that makes it suspect. But Stephen’s words show that this way of counting was known among Jews in the first century as well.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"wenham-genesis",
+				"fitzmyer-acts"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "exodus-1-5",
+			"ref": "Exodus 1:5",
+			"title": "Seventy, or seventy-five?",
+			"summary": "The family of Jacob in Egypt is seventy in the Hebrew text. In the Greek, and in Hebrew scrolls from Qumran, it is seventy-five.",
+			"readings": [
+				{
+					"text": "seventy persons",
+					"original": "שבעים נפש",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "sp",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "seventy-five",
+					"original": "πέντε καὶ ἑβδομήκοντα",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "dss",
+							"note": "4QExod-b, in Hebrew"
+						}
+					]
+				}
+			],
+			"paras": [
+				"Stephen has seventy-five in Acts 7:14, and he was once said to have made a mistake. The scroll shows that the number stood in Hebrew copies of Exodus before his time."
+			],
+			"why": "Both numbers are old. Seventy is a round number that stands in Deuteronomy 10:22 as well. Seventy-five seems to add the sons and grandsons of Manasseh and Ephraim. The scrolls show that Greek readings which differ from the usual Hebrew often go back to a Hebrew text.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"fitzmyer-acts"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "exodus-12-40",
+			"ref": "Exodus 12:40",
+			"title": "430 years, but where?",
+			"summary": "The Hebrew text gives Israel 430 years in Egypt. The Samaritan and Greek texts give 430 years in Canaan and Egypt together.",
+			"readings": [
+				{
+					"text": "in Egypt",
+					"original": "במצרים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "in the land of Canaan and in the land of Egypt",
+					"original": "בארץ כנען ובארץ מצרים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "sp",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "in the land of Egypt and the land of Canaan",
+					"original": "ἐν γῇ Αἰγύπτῳ καὶ ἐν γῇ Χαναὰν",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"By the longer text about half of the time falls before Jacob came to Egypt. The four generations from Levi to Moses in Exodus 6 fit that better. Paul counts in the same way in Galatians 3:17."
+			],
+			"why": "The words about Canaan look like an explanation, and the two texts have them in a different order, which is often a sign of an addition. The Hebrew is probably the older text here, and the other shows how early readers met the difficulty.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "deuteronomy-27-4",
+			"ref": "Deuteronomy 27:4",
+			"title": "Mount Ebal, or Mount Gerizim?",
+			"summary": "Where was Israel to set up the first altar in the land? The Hebrew and Greek texts have Mount Ebal, the Samaritan text Mount Gerizim.",
+			"readings": [
+				{
+					"text": "on Mount Ebal",
+					"original": "בהר עיבל",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "on Mount Gerizim",
+					"original": "בהרגריזים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "sp",
+							"note": ""
+						},
+						{
+							"w": "latin",
+							"note": "An Old Latin manuscript"
+						}
+					]
+				}
+			],
+			"paras": [
+				"Gerizim is the holy mountain of the Samaritans. It is also the mountain of the blessing in this very chapter (Deuteronomy 27:12), while Ebal is the mountain of the curse (27:13)."
+			],
+			"why": "For a long time the Samaritan reading was called a sectarian change. Today many scholars think that it is the older one, and that “Ebal” was put in by scribes who were against the temple on Gerizim. The Old Latin copy, which is not Samaritan, is the main reason. The question is still open.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "deuteronomy-32-8",
+			"ref": "Deuteronomy 32:8",
+			"title": "Sons of God, or sons of Israel?",
+			"summary": "God divides the nations “according to the number of the sons of God” in a Qumran scroll, and of the “sons of Israel” in the usual Hebrew text.",
+			"readings": [
+				{
+					"text": "sons of God",
+					"original": "בני אלוהים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "dss",
+							"note": "4QDeut-j"
+						}
+					]
+				},
+				{
+					"text": "angels of God",
+					"original": "ἀγγέλων Θεοῦ",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": "A few copies have “sons of God”."
+						}
+					]
+				},
+				{
+					"text": "sons of Israel",
+					"original": "בני ישראל",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "sp",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"The ESV follows the scroll. In the usual text the nations are divided by the number of the family of Jacob. In the older one each nation has its own heavenly being, and the LORD keeps Israel for himself (Deuteronomy 32:9)."
+			],
+			"why": "Nearly all scholars hold that “sons of God” is the older reading. “Sons of Israel” takes away the other heavenly beings, and there is no good reason for a change the other way. What the verse meant is another question: some read it as a trace of a time when the LORD was one of several gods, and others as a picture of God and his angels.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"smith-monotheism"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "deuteronomy-32-43",
+			"ref": "Deuteronomy 32:43",
+			"title": "“Bow down to him, all gods”",
+			"summary": "The end of the Song of Moses is short in the usual Hebrew text, longer in a Qumran scroll and longest in the Greek.",
+			"readings": [
+				{
+					"text": "Rejoice, O nations, with his people",
+					"original": "הרנינו גוים עמו",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "sp",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "Rejoice, O heavens, with him; bow down to him, all gods",
+					"original": "השתחוו לו כל אלהים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "dss",
+							"note": "4QDeut-q"
+						}
+					]
+				},
+				{
+					"text": "let all the angels of God worship him",
+					"original": "προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι Θεοῦ",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"Hebrews 1:6 quotes “Let all God’s angels worship him”. The words are not in the usual Hebrew text of this verse. They are close to the Greek of it, and to Psalm 97:7."
+			],
+			"why": "The scroll shows that a call to the gods, or the angels, stood in a Hebrew copy. It was probably removed for the same reason as the “sons of God” in verse 8. The Greek seems to join two forms of the line.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "1-samuel-10-27",
+			"ref": "1 Samuel 10:27",
+			"title": "The missing story of King Nahash",
+			"summary": "A Qumran scroll of Samuel has a paragraph that no other copy of the Bible has: how Nahash put out the right eyes of the Israelites east of the Jordan.",
+			"readings": [
+				{
+					"text": "But he held his peace",
+					"original": "ויהי כמחריש",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "about a month later",
+					"original": "",
+					"lang": "",
+					"witnesses": [
+						{
+							"w": "dss",
+							"note": "4QSam-a, after the added paragraph"
+						},
+						{
+							"w": "lxx",
+							"note": "At the start of 1 Samuel 11"
+						}
+					]
+				}
+			],
+			"paras": [
+				"In the usual text Nahash the Ammonite appears in chapter 11 without a word of who he is or why he makes his cruel offer. The scroll tells that he had already put out the right eye of everyone east of the Jordan, and that seven thousand men had escaped to Jabesh-gilead. Josephus knew the story too (Jewish Antiquities 6.68-71)."
+			],
+			"why": "Many scholars think that the paragraph was lost from the other copies by accident, and at least one English translation, the NRSV, prints it. Others think that it was made up later to explain chapter 11.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"josephus-6"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "1-samuel-14-41",
+			"ref": "1 Samuel 14:41",
+			"title": "Saul’s prayer for an answer",
+			"summary": "Saul asks God to show who is guilty. The usual Hebrew text has four words of the prayer, the Greek has the whole of it.",
+			"readings": [
+				{
+					"text": "Give Thummim",
+					"original": "הבה תמים",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": "“Give a perfect lot” is another way to read it."
+						}
+					]
+				},
+				{
+					"text": "why have you not answered your servant this day? If this guilt is in me or in Jonathan my son, O LORD, God of Israel, give Urim",
+					"original": "",
+					"lang": "",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": "The ESV translates the Hebrew that must lie behind it."
+						},
+						{
+							"w": "vulgate",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"The word “Israel” stands in the verse three times. A scribe’s eye went from the first to the last, and everything between was left out."
+			],
+			"why": "This is a textbook case of a long loss by accident, and the ESV restores the text. The full verse is also the best evidence for how the Urim and Thummim were used: as two lots, one for each answer.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "1-samuel-17-4",
+			"ref": "1 Samuel 17:4",
+			"title": "How tall was Goliath?",
+			"summary": "Six cubits and a span in the usual Hebrew text, almost three metres. Four cubits and a span in a Qumran scroll and the Greek, about two metres.",
+			"readings": [
+				{
+					"text": "six cubits and a span",
+					"original": "שש אמות וזרת",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "four cubits and a span",
+					"original": "τεσσάρων πήχεων καὶ σπιθαμῆς",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "dss",
+							"note": "4QSam-a, in Hebrew"
+						},
+						{
+							"w": "josephus",
+							"note": "Jewish Antiquities 6.171"
+						}
+					]
+				}
+			],
+			"paras": [
+				"A cubit is about 45 centimetres and a span is half a cubit."
+			],
+			"why": "The smaller number has the older witnesses, and stories of giants tend to grow. Most scholars prefer it. Goliath is then a very tall man of his day and not a figure beyond nature.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"josephus-6"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "psalm-22-16",
+			"ref": "Psalms 22:16",
+			"title": "“They have pierced”, or “like a lion”?",
+			"summary": "Verse 17 in the Hebrew numbering. The usual Hebrew text has “like a lion, my hands and my feet”. The Greek and a scroll have a verb.",
+			"readings": [
+				{
+					"text": "like a lion",
+					"original": "כארי",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "they have dug, or pierced",
+					"original": "כארו",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "dss",
+							"note": "A scroll from Nahal Hever"
+						},
+						{
+							"w": "hebrew",
+							"note": "A few medieval copies"
+						}
+					]
+				},
+				{
+					"text": "they dug",
+					"original": "ὤρυξαν",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"The two Hebrew words differ in their last letter, a yod or a waw, and in many hands these look almost the same. “Like a lion” leaves the line without a verb. The other word is a verb, but it is not spelled in the usual way, and its sense is not sure. The Greek has the ordinary word for digging.",
+				"No writer of the New Testament quotes this line, although the psalm is quoted at the cross (Psalms 22:1 and 22:18). The first to apply it to the nails is Justin Martyr, in the second century."
+			],
+			"why": "The verb has the older witnesses. “Pierced” is a possible translation of it and not a certain one. Other proposals are “they have bound” and “they have worn out”. An argument that rests on this one word, on either side, rests on a damaged line.",
+			"sources": [
+				"tov",
+				"ulrich",
+				"collins",
+				"justin-trypho-80"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "psalm-145-13",
+			"ref": "Psalms 145:13",
+			"title": "The missing line of the alphabet",
+			"summary": "Each verse of this psalm begins with the next letter of the Hebrew alphabet. In the usual text the letter nun is missing.",
+			"readings": [
+				{
+					"text": "no line for nun",
+					"original": "",
+					"lang": "",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "The LORD is faithful in all his words and kind in all his works",
+					"original": "נאמן",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "dss",
+							"note": "11QPs-a, with “God” for “the LORD”"
+						},
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "syriac",
+							"note": ""
+						},
+						{
+							"w": "hebrew",
+							"note": "One medieval copy"
+						}
+					]
+				}
+			],
+			"paras": [
+				"The ESV puts the line in brackets."
+			],
+			"why": "The poem asks for the line, and old witnesses in three languages have it. Most scholars think that it was lost. Some think that the gap was there from the start and that a reader filled it, since the line is close to verse 17.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "isaiah-7-14",
+			"ref": "Isaiah 7:14",
+			"title": "“Virgin” or “young woman”?",
+			"summary": "Here the Hebrew copies agree, and the question is one of translation. The Greek has a word that usually means a virgin.",
+			"readings": [
+				{
+					"text": "young woman",
+					"original": "העלמה",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "dss",
+							"note": "The Great Isaiah Scroll"
+						}
+					]
+				},
+				{
+					"text": "virgin",
+					"original": "ἡ παρθένος",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "young woman",
+					"original": "νεᾶνις",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "greek",
+							"note": "The later Jewish translations into Greek"
+						}
+					]
+				}
+			],
+			"paras": [
+				"The Hebrew word <em>almah</em> means a young woman of the age to marry. Hebrew has another word, <em>betulah</em>, that is closer to “virgin”. The Greek word was not always used in a strict sense: in Genesis 34:3 it stands for Dinah after she has been violated.",
+				"Matthew 1:23 quotes the Greek. In Isaiah the sign is for King Ahaz, and the child is to be small when the danger is past (Isaiah 7:16)."
+			],
+			"why": "No Hebrew manuscript has a word that must mean “virgin”. The ESV translates in the light of the Greek and of Matthew. Whether the verse can point beyond the days of Ahaz is a question of interpretation that the manuscripts do not settle.",
+			"sources": [
+				"tov",
+				"brown-birth",
+				"collins"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "isaiah-40-7-8",
+			"ref": "Isaiah 40:7-8",
+			"title": "A line lost and written in later",
+			"summary": "In the Great Isaiah Scroll the first scribe left out half of these two verses. A later hand put them in between the lines.",
+			"readings": [
+				{
+					"text": "The grass withers, the flower fades when the breath of the LORD blows on it; surely the people are grass",
+					"original": "",
+					"lang": "",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						},
+						{
+							"w": "dss",
+							"note": "The Great Isaiah Scroll, in a second hand"
+						}
+					]
+				},
+				{
+					"text": "The grass withers, and the flower fades: but the word of our God abides for ever",
+					"original": "Ἐξηράνθη ὁ χόρτος, καὶ τὸ ἄνθος ἐξέπεσε",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "dss",
+							"note": "The Great Isaiah Scroll, in its first hand"
+						}
+					]
+				}
+			],
+			"paras": [
+				"“The grass withers, the flower fades” stands twice in the usual text. The eye of a scribe could pass from the first to the second and lose what is between. The scroll lets us see this repaired."
+			],
+			"why": "Either the scroll and the Greek share an accident, or both keep a shorter text to which a note, “surely the people are grass”, was later added. Both views have good defenders.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "isaiah-53-11",
+			"ref": "Isaiah 53:11",
+			"title": "“He shall see light”",
+			"summary": "The servant shall see, and the usual Hebrew text does not say what. The Isaiah scrolls and the Greek have “light”.",
+			"readings": [
+				{
+					"text": "he shall see and be satisfied",
+					"original": "יראה ישבע",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "he shall see light and be satisfied",
+					"original": "יראה אור וישבע",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "dss",
+							"note": "Three scrolls of Isaiah"
+						}
+					]
+				},
+				{
+					"text": "to shew him light",
+					"original": "δεῖξαι αὐτῷ φῶς",
+					"lang": "grc",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						}
+					]
+				}
+			],
+			"paras": [
+				"The Great Isaiah Scroll has the word, and two other scrolls of Isaiah from Qumran have it as well."
+			],
+			"why": "The word is probably original: it has the oldest Hebrew copies and the Greek, and the verb needs an object. To see light can mean to live (Psalms 49:19), and some readers find a return to life here. Others take it as relief after suffering.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jeremiah-10-6-8",
+			"ref": "Jeremiah 10:6-8",
+			"title": "Verses that the shorter Jeremiah lacks",
+			"summary": "The lines that say there is none like the LORD are missing from the Greek Jeremiah and from a Hebrew scroll.",
+			"readings": [
+				{
+					"text": "There is none like you, O LORD",
+					"original": "מאין כמוך יהוה",
+					"lang": "he",
+					"witnesses": [
+						{
+							"w": "mt",
+							"note": ""
+						}
+					]
+				},
+				{
+					"text": "no verses 6 to 8",
+					"original": "",
+					"lang": "",
+					"witnesses": [
+						{
+							"w": "lxx",
+							"note": ""
+						},
+						{
+							"w": "dss",
+							"note": "4QJer-b"
+						}
+					]
+				}
+			],
+			"paras": [
+				"This is one place of very many. The Greek Jeremiah is much shorter than the Hebrew and puts the chapters against the nations in the middle of the book. The scroll shows that a short Hebrew text existed."
+			],
+			"why": "Most scholars hold that there were two editions of the book, and that the shorter one is the older. The longer grew by additions such as these. To ask for the original text of Jeremiah is then to ask which edition is meant.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24"
+		}
+	],
+	"review": "pending"
+}

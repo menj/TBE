@@ -1,0 +1,850 @@
+{
+	"review": "pending",
+	"witnesses": [
+		{
+			"id": "01",
+			"ms": "01",
+			"name": "Codex Sinaiticus",
+			"group": "codex",
+			"date": "4th century",
+			"material": "Parchment, a codex",
+			"contents": "The whole New Testament, about half of the Greek Old Testament, the Epistle of Barnabas and part of the Shepherd of Hermas",
+			"found": "Saint Catherine’s Monastery, Mount Sinai",
+			"kept": [
+				{
+					"place": "British Library, London",
+					"shelf": "Add. MS 43725"
+				},
+				{
+					"place": "University Library, Leipzig",
+					"shelf": ""
+				},
+				{
+					"place": "Saint Catherine’s Monastery, Sinai",
+					"shelf": ""
+				},
+				{
+					"place": "National Library of Russia, Saint Petersburg",
+					"shelf": ""
+				}
+			],
+			"about": [
+				"Constantin von Tischendorf saw leaves of it at the monastery in 1844, and the main part in 1859. How the leaves came to leave the monastery is still disputed. More were found there in 1975.",
+				"It is the oldest copy with the whole New Testament. Several correctors worked on it, some of them centuries after the first scribes, so a page can show two readings."
+			],
+			"dating": "The handwriting points to the 4th century. The margins have the section numbers of Eusebius of Caesarea, so it was not made before about 325.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "02",
+			"ms": "02",
+			"name": "Codex Alexandrinus",
+			"group": "codex",
+			"date": "5th century",
+			"material": "Parchment, a codex",
+			"contents": "Most of the Greek Bible, with the First and Second Letters of Clement. The first leaves of Matthew and two of John are lost",
+			"found": "Unknown. It was once in Alexandria",
+			"kept": [
+				{
+					"place": "British Library, London",
+					"shelf": "Royal MS 1 D V-VIII"
+				}
+			],
+			"about": [
+				"Cyril Lucar, patriarch of Constantinople, brought it from Alexandria and gave it to Charles I of England in the 17th century.",
+				"Its Gospels are close to the later Byzantine text. In the rest of the New Testament it agrees more often with the oldest copies."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "03",
+			"ms": "03",
+			"name": "Codex Vaticanus",
+			"group": "codex",
+			"date": "4th century",
+			"material": "Parchment, a codex",
+			"contents": "Most of the Greek Bible. The New Testament breaks off at Hebrews 9:14, so the letters to Timothy, Titus and Philemon and the Revelation are missing",
+			"found": "Unknown. It has been in the Vatican since the 15th century",
+			"kept": [
+				{
+					"place": "Vatican Library, Vatican City",
+					"shelf": "Vat. gr. 1209"
+				}
+			],
+			"about": [
+				"Many scholars count it as the best single witness to the text of the New Testament. Its Gospels of Luke and John are very close to Papyrus 75.",
+				"It ends Mark at 16:8 and leaves the next column empty, which it does nowhere else in the New Testament."
+			],
+			"dating": "The handwriting points to the 4th century. It does not have the section numbers of Eusebius, and some take that as a sign that it is a little older than Codex Sinaiticus.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste",
+				"nongbri-p75"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "04",
+			"ms": "04",
+			"name": "Codex Ephraemi Rescriptus",
+			"group": "codex",
+			"date": "5th century",
+			"material": "Parchment, a codex written over",
+			"contents": "Parts of nearly every book of the New Testament, and 64 leaves of the Greek Old Testament",
+			"found": "Unknown",
+			"kept": [
+				{
+					"place": "National Library of France, Paris",
+					"shelf": "Grec 9"
+				}
+			],
+			"about": [
+				"The first writing was washed off in the 12th century, and works of Ephrem the Syrian in Greek were written over it. Constantin von Tischendorf read the old text and published it in the 1840s.",
+				"Catherine de’ Medici brought the book to France. Some places are still hard to read."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "05",
+			"ms": "05",
+			"name": "Codex Bezae",
+			"group": "codex",
+			"date": "about 400",
+			"material": "Parchment, a codex with Greek and Latin on facing pages",
+			"contents": "Most of the four Gospels and Acts, and a few verses of 3 John in Latin. The Gospels stand in the order Matthew, John, Luke, Mark",
+			"found": "The monastery of Saint Irenaeus in Lyons, in 1562",
+			"kept": [
+				{
+					"place": "University Library, Cambridge",
+					"shelf": "MS Nn.2.41"
+				}
+			],
+			"about": [
+				"Theodore Beza had it from Lyons and gave it to the University of Cambridge in 1581.",
+				"Its text often goes its own way, with words that few others have. Acts is longer in it than in the other old copies."
+			],
+			"dating": "Proposals run from the late 4th century to the 6th. D. C. Parker argues for about 400, and for Berytus, now Beirut, as the place.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste",
+				"parker-bezae"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "029",
+			"ms": "029",
+			"name": "Codex Borgianus",
+			"group": "codex",
+			"date": "5th century",
+			"material": "Parchment, a codex in Greek and Coptic",
+			"contents": "Parts of Luke and John, in Greek with a Sahidic Coptic translation",
+			"found": "The White Monastery, near Sohag in Egypt",
+			"kept": [
+				{
+					"place": "Vatican Library, Vatican City",
+					"shelf": "Borg. copt. 109"
+				}
+			],
+			"about": [
+				"It is named after Cardinal Stefano Borgia, who owned it. Other leaves of the same book were once counted as manuscripts of their own, under the numbers 0113, 0125 and 0139."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "032",
+			"ms": "032",
+			"name": "Codex Washingtonianus",
+			"group": "codex",
+			"date": "about 400",
+			"material": "Parchment, a codex",
+			"contents": "The four Gospels, in the order Matthew, John, Luke, Mark",
+			"found": "Egypt. The place is unknown",
+			"kept": [
+				{
+					"place": "National Museum of Asian Art, Washington, D.C.",
+					"shelf": "F1906.274"
+				}
+			],
+			"about": [
+				"Charles Lang Freer bought it in Giza from the dealer Ali Arabi in December 1906.",
+				"Its text changes in kind from one part to the next, as if it was copied from several books. After Mark 16:14 it has a saying that no other Greek copy has."
+			],
+			"dating": "The handwriting has been placed in the 4th and in the 5th century.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "059",
+			"ms": "059",
+			"name": "Manuscript 059",
+			"group": "fragment",
+			"date": "4th or 5th century",
+			"material": "Parchment, a piece of a codex",
+			"contents": "Verses of Mark 15",
+			"found": "Egypt. The place is unknown",
+			"kept": [
+				{
+					"place": "Austrian National Library, Vienna",
+					"shelf": "Pap. G. 39779 and 36112"
+				}
+			],
+			"about": [
+				"Two pieces of one book. The second was once counted as a manuscript of its own, 0215."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "0171",
+			"ms": "0171",
+			"name": "Manuscript 0171",
+			"group": "fragment",
+			"date": "about 300",
+			"material": "Parchment, two leaves",
+			"contents": "Verses of Matthew 10 and Luke 22",
+			"found": "Hermopolis Magna, Egypt",
+			"kept": [
+				{
+					"place": "Laurentian Library, Florence",
+					"shelf": "PSI 1.2 and 2.124"
+				},
+				{
+					"place": "State Museums, Berlin",
+					"shelf": "P. 11863"
+				}
+			],
+			"about": [
+				"The two leaves are of one book. Its text is close to that of Codex Bezae, so it shows that such a text was read in Egypt early."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "0323",
+			"ms": "0323",
+			"name": "Manuscript 0323",
+			"group": "fragment",
+			"date": "4th or 5th century",
+			"material": "Parchment, four leaves written over",
+			"contents": "John 7:6 to 9:23, with gaps",
+			"found": "Saint Catherine’s Monastery, Mount Sinai",
+			"kept": [
+				{
+					"place": "Saint Catherine’s Monastery, Sinai",
+					"shelf": "Syriac 30"
+				}
+			],
+			"about": [
+				"The leaves were washed and used again in the same book as the Old Syriac Gospels. For a long time the lists of manuscripts left them out."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"guignard"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p4",
+			"ms": "P4",
+			"name": "Papyrus 4",
+			"group": "papyrus",
+			"date": "about 200",
+			"material": "Papyrus, pieces of a codex",
+			"contents": "Parts of Luke 1 to 6",
+			"found": "Coptos, Egypt, inside a book of Philo",
+			"kept": [
+				{
+					"place": "National Library of France, Paris",
+					"shelf": "Suppl. gr. 1120"
+				}
+			],
+			"about": [
+				"Some scholars think that Papyrus 4, Papyrus 64 and Papyrus 67 are from one book. Others think that one scribe wrote them for different books."
+			],
+			"dating": "The date rests on the handwriting alone. Proposals run from the late 2nd century to the 4th.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p5",
+			"ms": "P5",
+			"name": "Papyrus 5",
+			"group": "papyrus",
+			"date": "3rd century",
+			"material": "Papyrus, pieces of a codex",
+			"contents": "Parts of John 1, 16 and 20",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "British Library, London",
+					"shelf": "Papyrus 782 and 2484 (P.Oxy. 208 and 1781)"
+				}
+			],
+			"about": [
+				"Leaves from the beginning and the end of John, from the same book."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p45",
+			"ms": "P45",
+			"name": "Papyrus 45",
+			"group": "papyrus",
+			"date": "3rd century",
+			"material": "Papyrus, a codex of which 30 leaves are left",
+			"contents": "Parts of the four Gospels and Acts",
+			"found": "Egypt. The place is unknown",
+			"kept": [
+				{
+					"place": "Chester Beatty, Dublin",
+					"shelf": "BP I"
+				},
+				{
+					"place": "Austrian National Library, Vienna",
+					"shelf": "Pap. G. 31974"
+				}
+			],
+			"about": [
+				"Alfred Chester Beatty bought it from dealers around 1930. It is the oldest copy with parts of all four Gospels and Acts in one book.",
+				"The scribe often shortens the text."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p46",
+			"ms": "P46",
+			"name": "Papyrus 46",
+			"group": "papyrus",
+			"date": "about 200",
+			"material": "Papyrus, a codex of which 86 leaves are left",
+			"contents": "Most of the letters of Paul, with Hebrews after Romans",
+			"found": "Egypt. The place is unknown",
+			"kept": [
+				{
+					"place": "Chester Beatty, Dublin",
+					"shelf": "BP II"
+				},
+				{
+					"place": "University of Michigan, Ann Arbor",
+					"shelf": "P.Mich.inv. 6238"
+				}
+			],
+			"about": [
+				"It is the oldest large copy of the letters of Paul. The letters to Timothy and Titus are not in it. The last leaves are lost, and scholars disagree on whether there was room for them."
+			],
+			"dating": "The date rests on the handwriting alone. Proposals run from the 2nd century to the 3rd.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p64",
+			"ms": "P64",
+			"name": "Papyrus 64",
+			"group": "papyrus",
+			"date": "about 200",
+			"material": "Papyrus, pieces of a codex",
+			"contents": "Verses of Matthew 3, 5 and 26",
+			"found": "Bought in Luxor, Egypt, in 1901",
+			"kept": [
+				{
+					"place": "Magdalen College, Oxford",
+					"shelf": "P. Magdalen Greek 17"
+				},
+				{
+					"place": "Montserrat Abbey, near Barcelona",
+					"shelf": "P.Monts.Roca inv. 1"
+				}
+			],
+			"about": [
+				"The pieces in Montserrat were first numbered Papyrus 67. They are from the same book."
+			],
+			"dating": "The date rests on the handwriting alone. In 1994 Carsten Peter Thiede proposed the 1st century. Few specialists accept it.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p66",
+			"ms": "P66",
+			"name": "Papyrus 66",
+			"group": "papyrus",
+			"date": "about 200, or later",
+			"material": "Papyrus, a codex",
+			"contents": "Most of the Gospel of John",
+			"found": "Near Dishna in Upper Egypt, in 1952, by report",
+			"kept": [
+				{
+					"place": "Fondation Martin Bodmer, Cologny, near Geneva",
+					"shelf": "P. Bodmer II"
+				}
+			],
+			"about": [
+				"It is one of the fullest early copies of any Gospel. The scribe made many slips and corrected them."
+			],
+			"dating": "The date rests on the handwriting alone. It was first placed at about 200. Brent Nongbri argues that a date in the 4th century fits as well.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste",
+				"nongbri-p66"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p69",
+			"ms": "P69",
+			"name": "Papyrus 69",
+			"group": "papyrus",
+			"date": "3rd century",
+			"material": "Papyrus, a piece of a codex",
+			"contents": "Verses of Luke 22",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "Bodleian Art, Archaeology and Ancient World Library, Oxford",
+					"shelf": "P.Oxy. 2383"
+				}
+			],
+			"about": [
+				"A small piece, but it goes from Luke 22:42 to 22:45 with no angel and no sweat like blood."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p71",
+			"ms": "P71",
+			"name": "Papyrus 71",
+			"group": "papyrus",
+			"date": "4th century",
+			"material": "Papyrus, a piece of a codex",
+			"contents": "Verses of Matthew 19",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "Bodleian Art, Archaeology and Ancient World Library, Oxford",
+					"shelf": "P.Oxy. 2385"
+				}
+			],
+			"about": [
+				"One small piece of a leaf."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p72",
+			"ms": "P72",
+			"name": "Papyrus 72",
+			"group": "papyrus",
+			"date": "3rd or 4th century",
+			"material": "Papyrus, part of a codex of several works",
+			"contents": "1 Peter, 2 Peter and Jude",
+			"found": "Egypt. The place is unknown",
+			"kept": [
+				{
+					"place": "Vatican Library, Vatican City",
+					"shelf": "P. Bodmer VIII (1 and 2 Peter)"
+				},
+				{
+					"place": "Fondation Martin Bodmer, Cologny, near Geneva",
+					"shelf": "P. Bodmer VII (Jude)"
+				}
+			],
+			"about": [
+				"It is the oldest copy of these three letters. The book also held works that are not in the Bible. Martin Bodmer gave the letters of Peter to the Vatican in 1969."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p75",
+			"ms": "P75",
+			"name": "Papyrus 75",
+			"group": "papyrus",
+			"date": "3rd century, or later",
+			"material": "Papyrus, a codex",
+			"contents": "Most of Luke, and John 1 to 15",
+			"found": "Upper Egypt, in the 1950s, by report",
+			"kept": [
+				{
+					"place": "Vatican Library, Vatican City",
+					"shelf": "Hanna Papyrus 1 (P. Bodmer XIV-XV)"
+				}
+			],
+			"about": [
+				"Its text is very close to Codex Vaticanus. For many scholars that shows that the text of Vaticanus is much older than the book itself."
+			],
+			"dating": "The date rests on the handwriting alone. It was first placed between 175 and 225. Brent Nongbri argues that a date in the 4th century is as likely, which would weaken the argument from its likeness to Vaticanus.",
+			"sources": [
+				"metzger-text",
+				"parker-manuscripts",
+				"intf-liste",
+				"nongbri-p75"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p86",
+			"ms": "P86",
+			"name": "Papyrus 86",
+			"group": "papyrus",
+			"date": "4th century",
+			"material": "Papyrus, a piece of a codex",
+			"contents": "Verses of Matthew 5",
+			"found": "Egypt. The place is unknown",
+			"kept": [
+				{
+					"place": "University of Cologne",
+					"shelf": "Inv. 5516"
+				}
+			],
+			"about": [
+				"One small piece of a leaf."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p106",
+			"ms": "P106",
+			"name": "Papyrus 106",
+			"group": "papyrus",
+			"date": "3rd century",
+			"material": "Papyrus, a piece of a codex",
+			"contents": "John 1:29-35 and 1:40-46",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "Bodleian Art, Archaeology and Ancient World Library, Oxford",
+					"shelf": "P.Oxy. 4445"
+				}
+			],
+			"about": [
+				"One leaf from the start of John."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p120",
+			"ms": "P120",
+			"name": "Papyrus 120",
+			"group": "papyrus",
+			"date": "4th century",
+			"material": "Papyrus, pieces of a codex",
+			"contents": "Verses of John 1:25-44",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "Bodleian Art, Archaeology and Ancient World Library, Oxford",
+					"shelf": "P.Oxy. 4804"
+				}
+			],
+			"about": [
+				"Small pieces from the first chapter of John."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"aland-text",
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p133",
+			"ms": "P133",
+			"name": "Papyrus 133",
+			"group": "papyrus",
+			"date": "3rd century",
+			"material": "Papyrus, pieces of a codex",
+			"contents": "1 Timothy 3:13-4:8",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "Bodleian Art, Archaeology and Ancient World Library, Oxford",
+					"shelf": "P.Oxy. 5259"
+				}
+			],
+			"about": [
+				"Copies of 1 Timothy this old are rare. This one was published in the 21st century."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "p141",
+			"ms": "P141",
+			"name": "Papyrus 141",
+			"group": "papyrus",
+			"date": "3rd century",
+			"material": "Papyrus, pieces of a codex",
+			"contents": "Verses of Luke 2 and 24",
+			"found": "Oxyrhynchus, Egypt, in the excavations of the Egypt Exploration Society",
+			"kept": [
+				{
+					"place": "Bodleian Art, Archaeology and Ancient World Library, Oxford",
+					"shelf": "P.Oxy. 5478"
+				}
+			],
+			"about": [
+				"Small pieces from the beginning and the end of Luke."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"intf-liste"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "leningrad",
+			"ms": "leningrad",
+			"name": "The Leningrad Codex",
+			"group": "hebrew",
+			"date": "1008 or 1009",
+			"material": "Parchment, a codex",
+			"contents": "The whole Hebrew Bible, with vowels, accents and the notes of the Masoretes",
+			"found": "Written in Cairo",
+			"kept": [
+				{
+					"place": "National Library of Russia, Saint Petersburg",
+					"shelf": "Firkovich B 19 A"
+				}
+			],
+			"about": [
+				"It is the oldest complete copy of the Hebrew Bible, and the usual printed editions follow it. Samuel ben Jacob wrote the letters, the vowels and the notes."
+			],
+			"dating": "The scribe gives the date himself, in notes in the book.",
+			"sources": [
+				"tov"
+			],
+			"updated": "2026-12-24",
+			"compares": [
+				"*mt"
+			]
+		},
+		{
+			"id": "aleppo",
+			"ms": "aleppo",
+			"name": "The Aleppo Codex",
+			"group": "hebrew",
+			"date": "about 930",
+			"material": "Parchment, a codex",
+			"contents": "About three fifths of the Hebrew Bible. Nearly all of the five books of Moses is lost",
+			"found": "Written in Tiberias, and kept in Aleppo for centuries",
+			"kept": [
+				{
+					"place": "Israel Museum, Jerusalem",
+					"shelf": ""
+				}
+			],
+			"about": [
+				"Aaron ben Asher, the most respected of the Masoretes, is said to have added its vowels and accents. It was complete until the riots of 1947 in Aleppo. It reached Israel in 1958 without about two fifths of its leaves."
+			],
+			"dating": "The date rests on a note in the book, now lost, and on what is known of the scribe and of Aaron ben Asher.",
+			"sources": [
+				"tov"
+			],
+			"updated": "2026-12-24",
+			"compares": []
+		},
+		{
+			"id": "1qisaa",
+			"ms": "1qisaa",
+			"name": "The Great Isaiah Scroll",
+			"group": "hebrew",
+			"date": "about 125 to 100 BCE",
+			"material": "Leather, a scroll",
+			"contents": "The whole of Isaiah, with small gaps",
+			"found": "Cave 1 at Qumran, in 1947",
+			"kept": [
+				{
+					"place": "Israel Museum, Jerusalem",
+					"shelf": "1QIsa-a"
+				}
+			],
+			"about": [
+				"It is the only scroll of the Bible from Qumran that is almost complete. It is about a thousand years older than the oldest complete Hebrew Bible.",
+				"It mostly agrees with the traditional text. It also has fuller spellings, corrections, and some readings of its own."
+			],
+			"dating": "The handwriting points to the end of the second century BCE. Radiocarbon tests give wider ranges, between 356 and 103 BCE.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24",
+			"compares": [
+				"isaiah-7-14",
+				"isaiah-40-7-8",
+				"isaiah-53-11"
+			]
+		},
+		{
+			"id": "4qdeutj",
+			"ms": "4qdeutj",
+			"name": "4QDeut-j",
+			"group": "hebrew",
+			"date": "about 50 CE",
+			"material": "Leather, pieces of a scroll",
+			"contents": "Verses of Exodus and Deuteronomy, with 32:7-8",
+			"found": "Cave 4 at Qumran, in 1952",
+			"kept": [
+				{
+					"place": "Israel Antiquities Authority, Jerusalem",
+					"shelf": "4Q37"
+				}
+			],
+			"about": [
+				"A small piece of it has “sons of God” in Deuteronomy 32:8, where the traditional text has “sons of Israel”."
+			],
+			"dating": "The date rests on the handwriting alone.",
+			"sources": [
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24",
+			"compares": [
+				"deuteronomy-32-8"
+			]
+		},
+		{
+			"id": "4qsama",
+			"ms": "4qsama",
+			"name": "4QSam-a",
+			"group": "hebrew",
+			"date": "about 50 to 25 BCE",
+			"material": "Leather, pieces of a scroll",
+			"contents": "Parts of most chapters of 1 and 2 Samuel, about 15 percent of the text",
+			"found": "Cave 4 at Qumran, in 1952",
+			"kept": [
+				{
+					"place": "Israel Antiquities Authority, Jerusalem",
+					"shelf": "4Q51"
+				}
+			],
+			"about": [
+				"It agrees with the Greek translation against the traditional Hebrew in many places. That shows that the translators had a Hebrew text of this kind."
+			],
+			"dating": "Frank Moore Cross dated it by the handwriting.",
+			"sources": [
+				"cross-samuel",
+				"tov",
+				"ulrich"
+			],
+			"updated": "2026-12-24",
+			"compares": [
+				"1-samuel-10-27",
+				"1-samuel-17-4"
+			]
+		},
+		{
+			"id": "5-6hevps",
+			"ms": "5-6hevps",
+			"name": "The Nahal Hever Psalms",
+			"group": "hebrew",
+			"date": "1st century CE",
+			"material": "Leather, pieces of a scroll",
+			"contents": "Verses of the Psalms, with Psalm 22",
+			"found": "Nahal Hever, west of the Dead Sea",
+			"kept": [
+				{
+					"place": "Israel Antiquities Authority, Jerusalem",
+					"shelf": "5/6HevPs"
+				}
+			],
+			"about": [
+				"It has a verb in Psalm 22:16, where the usual Hebrew text has “like a lion”. The piece is worn, and the reading has been debated."
+			],
+			"dating": "The date rests on the handwriting alone. It has been reconsidered since the first edition.",
+			"sources": [
+				"charlesworth-desert",
+				"tov"
+			],
+			"updated": "2026-12-24",
+			"compares": [
+				"psalm-22-16"
+			]
+		}
+	]
+}

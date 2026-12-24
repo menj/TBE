@@ -1,0 +1,2809 @@
+{
+	"difficulties": [
+		{
+			"id": "davids-census-totals",
+			"title": "The totals of David’s census",
+			"question": "How many fighting men did David’s census count?",
+			"summary": "Samuel gives 800,000 and 500,000 men, Chronicles 1,100,000 and 470,000. The two totals, the ways they have been harmonised, and the critical answer.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "2 Samuel 24:9",
+					"note": "Israel has “800,000 valiant men” and Judah 500,000: 1,300,000 in all."
+				},
+				{
+					"ref": "1 Chronicles 21:5",
+					"note": "Israel has “1,100,000 men who drew the sword” and Judah 470,000: 1,570,000 in all."
+				},
+				{
+					"ref": "1 Chronicles 21:6",
+					"note": "Chronicles adds that two tribes were left out of the count."
+				},
+				{
+					"ref": "1 Chronicles 27:24",
+					"note": "Chronicles also says that the count was not finished and that “the number was not entered in the chronicles of King David”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Different groups were counted",
+					"text": "Samuel leaves out the standing army of nearly 300,000 that 1 Chronicles 27 describes, and Chronicles puts it in. For Judah, Samuel rounds the figure up."
+				},
+				{
+					"name": "Chronicles leaves two tribes out",
+					"text": "The smaller figure for Judah may reflect the missing count of Benjamin."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two forms of one number",
+					"text": "Neither book says that it counts a different group from the other. Numbers were easily changed in copying, and Chronicles often has a different figure from its source."
+				},
+				{
+					"name": "The size itself",
+					"text": "Both totals suppose a population of several million, far more than archaeologists think the land then held."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The totals differ, and neither text explains why. The harmony with the standing army is possible and rests on a figure from another chapter that the census accounts do not mention.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"mccarter-2",
+				"archer"
+			],
+			"related": [
+				"three-years-of-famine",
+				"who-incited-david",
+				"price-of-the-threshing-floor"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "price-of-the-threshing-floor",
+			"title": "The price of the threshing floor",
+			"question": "What did David pay for the threshing floor?",
+			"summary": "Fifty shekels of silver in Samuel, 600 shekels of gold in Chronicles. How the two prices have been explained, and what the difference may mean.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "2 Samuel 24:24",
+					"note": "David buys “the threshing floor and the oxen for fifty shekels of silver”."
+				},
+				{
+					"ref": "1 Chronicles 21:25",
+					"note": "David pays “600 shekels of gold by weight for the site”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "A small plot and the whole site",
+					"text": "Samuel gives the price of the floor and the oxen. Chronicles gives the price of the whole hill, on which the temple would stand."
+				},
+				{
+					"name": "Fifty for each tribe",
+					"text": "An old Jewish explanation is that David took fifty shekels from each of the twelve tribes, which makes 600."
+				}
+			],
+			"critics": [
+				{
+					"name": "A price fit for the temple",
+					"text": "The two accounts tell one purchase, in one scene, with nearly the same words. Chronicles, whose great concern is the temple, gives its site a royal price."
+				},
+				{
+					"name": "Abraham’s field",
+					"text": "Many readers compare Genesis 23, where Abraham insists on paying 400 shekels for a grave: Chronicles may want David to pay more."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The word for “site” leaves room for the first harmony, but nothing in Chronicles speaks of a second purchase. It is more likely that the price grew with the importance of the place.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"mccarter-2",
+				"archer"
+			],
+			"related": [
+				"davids-census-totals",
+				"who-incited-david"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "three-years-of-famine",
+			"title": "Three years of famine, or seven?",
+			"question": "How many years of famine was David offered?",
+			"summary": "The Hebrew text of 2 Samuel 24:13 has seven years, 1 Chronicles 21:12 has three. The Greek Samuel already has three, and most translations follow it.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "2 Samuel 24:13",
+					"note": "The ESV has “three years of famine”, which follows the Greek. The Hebrew text has seven."
+				},
+				{
+					"ref": "1 Chronicles 21:12",
+					"note": "“Three years of famine”, beside three months and three days."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Three more years",
+					"text": "Samuel counts the three years of famine of 2 Samuel 21:1 and the year then running, and adds three more. Chronicles counts only the new ones."
+				}
+			],
+			"critics": [
+				{
+					"name": "A slip of the pen",
+					"text": "Three years, three months and three days belong together. A copyist of Samuel wrote seven, perhaps with the seven years of famine in Joseph’s day in mind."
+				}
+			],
+			"variants": [
+				{
+					"ref": "2 Samuel 24:13",
+					"passage": "",
+					"note": "The traditional Hebrew text has seven years. The Greek translation has three, as Chronicles does."
+				}
+			],
+			"assessment": {
+				"text": "This is one of the clearest cases of a copying error: the Greek translation of Samuel and the Hebrew of Chronicles support each other. A reader of the ESV does not see the problem, because the translation has already corrected it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mccarter-2",
+				"tov"
+			],
+			"related": [
+				"davids-census-totals"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "solomons-stalls",
+			"title": "The stalls of Solomon’s horses",
+			"question": "Did Solomon have 40,000 stalls or 4,000?",
+			"summary": "1 Kings 4:26 has 40,000 stalls, 2 Chronicles 9:25 has 4,000. The second number fits the 1,400 chariots of 1 Kings 10:26.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "1 Kings 4:26",
+					"note": "“40,000 stalls of horses for his chariots”."
+				},
+				{
+					"ref": "2 Chronicles 9:25",
+					"note": "“4,000 stalls for horses and chariots”."
+				},
+				{
+					"ref": "1 Kings 10:26",
+					"note": "The same king has 1,400 chariots, which would not need 40,000 horses."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Stalls and teams",
+					"text": "Kings counts single stalls and Chronicles counts stables of ten horses."
+				},
+				{
+					"name": "Different times",
+					"text": "One figure belongs to the start of the reign and the other to its end."
+				}
+			],
+			"critics": [
+				{
+					"name": "A copying error",
+					"text": "Forty and four differ by one ending in Hebrew. The smaller number fits the chariots, so the larger one is taken as the mistake."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Neither harmony is suggested by the texts, which use nearly the same words. A copying error in Kings is the simplest explanation, and many who hold the Bible to be without error in its first form accept it too.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"archer"
+			],
+			"related": [
+				"davids-chariots",
+				"the-bronze-sea"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-bronze-sea",
+			"title": "How much the bronze sea held",
+			"question": "Did the bronze sea hold 2,000 baths or 3,000?",
+			"summary": "1 Kings 7:26 gives 2,000 baths, 2 Chronicles 4:5 gives 3,000, for one basin described in the same words.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "1 Kings 7:26",
+					"note": "“It held two thousand baths.”"
+				},
+				{
+					"ref": "2 Chronicles 4:5",
+					"note": "“It held 3,000 baths.”"
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Usual and full",
+					"text": "Kings gives what the basin usually held and Chronicles what it could hold when full."
+				},
+				{
+					"name": "Two sizes of bath",
+					"text": "The writers used a larger and a smaller measure of the same name."
+				}
+			],
+			"critics": [
+				{
+					"name": "A copying error or another source",
+					"text": "The two verses are otherwise the same almost word for word, so Chronicles copied Kings or a text like it. A changed numeral is more likely than a second way of measuring that is not mentioned."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The numbers differ, and no text says that they measure different things. What the first writer of Chronicles wrote cannot be recovered with certainty.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"archer"
+			],
+			"related": [
+				"solomons-stalls"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "davids-chariots",
+			"title": "Seven hundred chariots, or 7,000",
+			"question": "How many Syrian chariots did David destroy?",
+			"summary": "2 Samuel 10:18 has 700 chariots and 40,000 horsemen, 1 Chronicles 19:18 has 7,000 chariots and 40,000 foot soldiers.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "2 Samuel 10:18",
+					"note": "“700 chariots, and 40,000 horsemen”."
+				},
+				{
+					"ref": "1 Chronicles 19:18",
+					"note": "“7,000 chariots and 40,000 foot soldiers”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Chariots and crews",
+					"text": "Samuel counts chariots and Chronicles the men who fought in them, ten to each."
+				},
+				{
+					"name": "A mixed force",
+					"text": "The 40,000 fought both on horse and on foot."
+				}
+			],
+			"critics": [
+				{
+					"name": "One battle, two forms of the figures",
+					"text": "The verses tell one battle in the same words. Both the number of chariots and the kind of soldier have changed on the way from one text to the other."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The Hebrew has only “chariots” in both places, and the men are supplied by the reader. The figures cannot both be right as they stand.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"mccarter-2",
+				"archer"
+			],
+			"related": [
+				"solomons-stalls",
+				"davids-census-totals"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jehoiachins-age",
+			"title": "The age of King Jehoiachin",
+			"question": "Was Jehoiachin eighteen or eight when he became king?",
+			"summary": "2 Kings 24:8 has eighteen. Most Hebrew copies of 2 Chronicles 36:9 have eight, and the ESV prints eighteen in both places.",
+			"kinds": [
+				"numerical",
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "2 Kings 24:8",
+					"note": "“Jehoiachin was eighteen years old when he became king”."
+				},
+				{
+					"ref": "2 Chronicles 36:9",
+					"note": "The ESV has “eighteen” here too. The usual Hebrew text has eight."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "King beside his father",
+					"text": "He was named king at eight, while his father lived, and ruled alone at eighteen."
+				}
+			],
+			"critics": [
+				{
+					"name": "A dropped word",
+					"text": "Hebrew writes eighteen with two words, and one of them has fallen out. Kings speaks of his wives in the same chapter (2 Kings 24:15), and Chronicles says that he did evil, which fits a young man better than a child."
+				}
+			],
+			"variants": [
+				{
+					"ref": "2 Chronicles 36:9",
+					"passage": "",
+					"note": "Most Hebrew manuscripts have eight years. A few, with part of the Greek tradition, have eighteen."
+				}
+			],
+			"assessment": {
+				"text": "A copying error in Chronicles is nearly certain. Some Hebrew and Greek copies of Chronicles have eighteen, which is why translations can print it.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"archer"
+			],
+			"related": [
+				"ahaziahs-age"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "ahaziahs-age",
+			"title": "The age of King Ahaziah",
+			"question": "Was Ahaziah twenty-two or forty-two when he became king?",
+			"summary": "The Hebrew text of 2 Chronicles 22:2 makes Ahaziah forty-two, two years older than his father. 2 Kings 8:26 has twenty-two.",
+			"kinds": [
+				"numerical",
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "2 Kings 8:26",
+					"note": "“Ahaziah was twenty-two years old when he began to reign”."
+				},
+				{
+					"ref": "2 Chronicles 22:2",
+					"note": "The ESV has “twenty-two” here too. The Hebrew text has forty-two."
+				},
+				{
+					"ref": "2 Chronicles 21:20",
+					"note": "His father began at thirty-two and reigned eight years, so he died at forty."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Years of the dynasty",
+					"text": "The forty-two years are counted from the start of the house of Omri, from which his mother came."
+				}
+			],
+			"critics": [
+				{
+					"name": "A copying error",
+					"text": "A son cannot be older than his father. The number in Chronicles is a mistake of a copyist, and 2 Kings keeps the right one."
+				}
+			],
+			"variants": [
+				{
+					"ref": "2 Chronicles 22:2",
+					"passage": "",
+					"note": "The traditional Hebrew text has forty-two years. Some copies of the Greek and Syriac translations have twenty-two or another figure."
+				}
+			],
+			"assessment": {
+				"text": "The Hebrew of Chronicles is wrong as it stands, and few now defend it. The verse shows that errors entered the copies early, and that translations correct some of them, with or without a note.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"archer"
+			],
+			"related": [
+				"jehoiachins-age"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-list-of-the-return",
+			"title": "The list of those who returned",
+			"question": "Why does the list not add up to 42,360?",
+			"summary": "Ezra 2 and Nehemiah 7 give the same total, 42,360. The figures in Ezra add up to 29,818 and those in Nehemiah to 31,089.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "Ezra 2:64",
+					"note": "“The whole assembly together was 42,360”."
+				},
+				{
+					"ref": "Nehemiah 7:66",
+					"note": "The same total stands at the end of a list with different figures."
+				},
+				{
+					"ref": "Ezra 2:65",
+					"note": "Servants and singers are counted apart, so they do not make up the difference."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Not every group was listed",
+					"text": "The total takes in women, children or people from other tribes, whom the lists leave out."
+				},
+				{
+					"name": "Lists of different dates",
+					"text": "One list was made before the journey and the other after it, so some families changed in size."
+				}
+			],
+			"critics": [
+				{
+					"name": "Damage in copying",
+					"text": "The two lists were one. Long lists of names and numbers suffer in copying, and the same total at the end of both shows that the parts have changed and the sum has not."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "That the parts do not make the sum is a matter of arithmetic. Why is not known: the texts do not say that anyone was left out.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-ezra",
+				"archer"
+			],
+			"related": [
+				"davids-census-totals"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-plague-at-peor",
+			"title": "The dead at Baal-peor",
+			"question": "Did 24,000 die in the plague, or 23,000?",
+			"summary": "Numbers 25:9 has 24,000 dead. Paul writes that 23,000 fell in a single day. Rounding, a second event and a slip of memory are weighed.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "Numbers 25:9",
+					"note": "“Those who died by the plague were twenty-four thousand.”"
+				},
+				{
+					"ref": "1 Corinthians 10:8",
+					"note": "“Twenty-three thousand fell in a single day.”"
+				}
+			],
+			"harmonies": [
+				{
+					"name": "In a single day",
+					"text": "Paul counts those who died in one day, and Numbers all who died."
+				},
+				{
+					"name": "Rounding",
+					"text": "The true number lay between the two, and each writer rounded it in his own way."
+				}
+			],
+			"critics": [
+				{
+					"name": "A slip of memory",
+					"text": "Paul wrote from memory. Numbers 26:62 has 23,000 Levites in the next chapter, and he may have joined the two."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The words “in a single day” are in Paul and allow the first harmony. Nothing in Numbers, or in any other known source, gives a figure for one day.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"archer",
+				"fee"
+			],
+			"related": [
+				"seventy-or-seventy-five"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "seventy-or-seventy-five",
+			"title": "Jacob’s family in Egypt",
+			"question": "Were there seventy in Jacob’s family, or seventy-five?",
+			"summary": "Genesis and Exodus have seventy, Stephen in Acts 7:14 has seventy-five. The Greek Bible and a Hebrew scroll have seventy-five too.",
+			"kinds": [
+				"numerical",
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 46:26-27",
+					"note": "Sixty-six, with Joseph’s family and Jacob, make “seventy”."
+				},
+				{
+					"ref": "Exodus 1:5",
+					"note": "“All the descendants of Jacob were seventy persons”."
+				},
+				{
+					"ref": "Acts 7:14",
+					"note": "Stephen says “seventy-five persons in all”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Two ways of counting",
+					"text": "The larger number takes in the sons and grandsons of Manasseh and Ephraim, whom the Greek Genesis names."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two texts of Exodus",
+					"text": "Stephen, or Luke, used a Bible that had seventy-five. The difference is older than Acts: it was in Hebrew copies as well as in Greek."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Exodus 1:5",
+					"passage": "hebrew/exodus-1-5",
+					"note": "A Hebrew scroll of Exodus from Qumran and the Greek translation have seventy-five."
+				}
+			],
+			"assessment": {
+				"text": "Acts did not make a mistake of its own. It follows another form of the text, which shows that more than one form of the Law was read as scripture in the first century.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"tov",
+				"fitzmyer-acts"
+			],
+			"related": [
+				"four-hundred-and-thirty-years",
+				"abraham-leaves-haran"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "solomons-overseers",
+			"title": "The overseers of the temple works",
+			"question": "Did Solomon have 3,300 overseers or 3,600?",
+			"summary": "1 Kings 5:16 has 3,300 overseers, 2 Chronicles 2:18 has 3,600. With the officers named elsewhere, both books come to 3,850.",
+			"kinds": [
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "1 Kings 5:16",
+					"note": "“Solomon’s 3,300 chief officers who were over the work”."
+				},
+				{
+					"ref": "2 Chronicles 2:18",
+					"note": "“3,600 as overseers to make the people work”."
+				},
+				{
+					"ref": "1 Kings 9:23",
+					"note": "Kings has another 550 chief officers."
+				},
+				{
+					"ref": "2 Chronicles 8:10",
+					"note": "Chronicles has another 250."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "The same whole, divided in two ways",
+					"text": "In each book the two groups make 3,850. The writers drew the line between higher and lower officers in different places."
+				}
+			],
+			"critics": [
+				{
+					"name": "Chance or repair",
+					"text": "Neither book adds its figures or says that they belong together. The Greek of Kings has other numbers, so the text was not firm."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The matching sum is striking, and this harmony has more support in the texts than most. It remains an inference.",
+				"confidence": "probable",
+				"reception": "unknown"
+			},
+			"sources": [
+				"japhet",
+				"archer"
+			],
+			"related": [
+				"solomons-stalls"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-day-of-the-crucifixion",
+			"title": "The day of the crucifixion",
+			"question": "Was Jesus crucified after the Passover meal, or before it?",
+			"summary": "In Mark the last supper is the Passover meal. In John the priests have not yet eaten it when Jesus is tried. What each Gospel says, and the answers.",
+			"kinds": [
+				"chronological",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Mark 14:12",
+					"note": "The disciples prepare the meal “on the first day of Unleavened Bread, when they sacrificed the Passover lamb”."
+				},
+				{
+					"ref": "John 13:1",
+					"note": "The last supper is “before the Feast of the Passover”."
+				},
+				{
+					"ref": "John 18:28",
+					"note": "The accusers stay outside so that they “could eat the Passover”."
+				},
+				{
+					"ref": "John 19:14",
+					"note": "The trial is on “the day of Preparation of the Passover”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Friday of Passover week",
+					"text": "In John “the day of Preparation” means Friday, and to “eat the Passover” means to share in the other meals of the feast."
+				},
+				{
+					"name": "Two calendars",
+					"text": "Jesus and his disciples kept the feast by another calendar, a day or more before the priests."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two datings",
+					"text": "Mark and John place the death on different days of the feast. In John Jesus dies when the lambs are killed, which fits the title “Lamb of God” that only this Gospel gives him."
+				},
+				{
+					"name": "Which is right",
+					"text": "Scholars are divided over which date is the older. Some hold that Mark, or his source, made the supper a Passover meal."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Read as they stand, the two accounts disagree by a day. The first harmony gives the words in John a meaning that they can bear but do not suggest. No ancient text says that Jesus followed another calendar.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"blomberg",
+				"sanders-historical"
+			],
+			"related": [
+				"the-hour-of-the-crucifixion",
+				"the-temple-cleansing"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-hour-of-the-crucifixion",
+			"title": "The hour of the crucifixion",
+			"question": "Was Jesus on the cross at the third hour, or still before Pilate at the sixth?",
+			"summary": "Mark 15:25 has the third hour for the crucifixion. In John 19:14 the trial is still going on at about the sixth.",
+			"kinds": [
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "Mark 15:25",
+					"note": "“It was the third hour when they crucified him.” That is about nine in the morning."
+				},
+				{
+					"ref": "John 19:14",
+					"note": "Jesus is before Pilate when “it was about the sixth hour”. That is about noon."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Another way to count",
+					"text": "John counts from midnight, so that his sixth hour is six in the morning."
+				},
+				{
+					"name": "Rough times",
+					"text": "People told the time by the sun and spoke in quarters of the day, so late morning could be called by either hour."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two accounts",
+					"text": "No clear example shows hours being counted from midnight in this way, and John 4:6 and 4:52 read better by the usual count. Each Gospel shapes the day in its own way: Mark in periods of three hours, John by the killing of the lambs at noon and after."
+				}
+			],
+			"variants": [
+				{
+					"ref": "John 19:14",
+					"passage": "",
+					"note": "A few manuscripts have the third hour, to agree with Mark."
+				}
+			],
+			"assessment": {
+				"text": "The hours do not agree. That times were rough lessens the difference without removing it. A few manuscripts change one Gospel to fit the other, so early readers saw the problem.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"metzger-commentary",
+				"blomberg"
+			],
+			"related": [
+				"the-day-of-the-crucifixion"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-temple-cleansing",
+			"title": "The cleansing of the temple",
+			"question": "Did Jesus clear the temple at the start of his work, or at the end?",
+			"summary": "John puts the cleansing in his second chapter, the other Gospels in the last week. One event in two places, or two events?",
+			"kinds": [
+				"chronological",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "John 2:13-15",
+					"note": "At a Passover early in the Gospel, Jesus “drove them all out of the temple”."
+				},
+				{
+					"ref": "Mark 11:15",
+					"note": "In the last week he “began to drive out those who sold and those who bought in the temple”."
+				},
+				{
+					"ref": "Matthew 21:12",
+					"note": "Matthew places it in the last week too."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Two cleansings",
+					"text": "Jesus did this twice, at the start and at the end. The words spoken on the two occasions are different."
+				},
+				{
+					"name": "John is not in order of time",
+					"text": "John tells the event early for its meaning and does not claim that it came first."
+				}
+			],
+			"critics": [
+				{
+					"name": "One event, moved",
+					"text": "No Gospel tells of two. The scenes share the traders, the money-changers, the pigeons and the question of authority. John moved the event to the front, or the others put it in the only week in which they have Jesus in Jerusalem."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "One event told in two places is the simplest reading. Most scholars prefer the date in the last week. The second harmony accepts this and gives up the order of events in John.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-john",
+				"sanders-jesus",
+				"blomberg"
+			],
+			"related": [
+				"the-day-of-the-crucifixion",
+				"the-fig-tree"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-census-of-quirinius",
+			"title": "The census of Quirinius",
+			"question": "Was Jesus born under Herod, or at the census of Quirinius?",
+			"summary": "Herod died in 4 BCE. Josephus dates the census of Quirinius to 6 CE. Luke 2:2 joins the birth to the census, Matthew 2:1 to Herod.",
+			"kinds": [
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 2:1",
+					"note": "Jesus is born “in the days of Herod the king”."
+				},
+				{
+					"ref": "Luke 1:5",
+					"note": "Luke also begins “in the days of Herod, king of Judea”."
+				},
+				{
+					"ref": "Luke 2:1-2",
+					"note": "The census “was the first registration when Quirinius was governor of Syria”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Before Quirinius",
+					"text": "The Greek word for “first” can mean “before”: this registration came before the one that Quirinius held."
+				},
+				{
+					"name": "An earlier term",
+					"text": "Quirinius held a command in Syria earlier, and a first census took place then."
+				}
+			],
+			"critics": [
+				{
+					"name": "Luke misdates the census",
+					"text": "Josephus tells of a census in 6 CE, when Judea came under direct Roman rule. No source knows of one in the kingdom of Herod, or of a rule that sent people to the towns of their ancestors."
+				},
+				{
+					"name": "The point of the story",
+					"text": "The census brings the family from Nazareth to Bethlehem, which Matthew does in another way."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Luke’s date for the census and the date of Herod’s death are about ten years apart. The harmonies need an unusual sense of the Greek or an office that no source records.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-birth",
+				"josephus-18",
+				"fitzmyer-luke"
+			],
+			"related": [
+				"two-genealogies-of-jesus"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "four-hundred-and-thirty-years",
+			"title": "Four hundred and thirty years",
+			"question": "How long was Israel in Egypt?",
+			"summary": "Exodus 12:40 has 430 years in Egypt, Genesis 15:13 has 400, and Paul counts 430 years from the promise to the law.",
+			"kinds": [
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 15:13",
+					"note": "Abraham’s offspring “will be afflicted for four hundred years”."
+				},
+				{
+					"ref": "Exodus 12:40",
+					"note": "“The time that the people of Israel lived in Egypt was 430 years.”"
+				},
+				{
+					"ref": "Galatians 3:17",
+					"note": "The law “came 430 years afterward”, that is, after the promise to Abraham."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "A round number",
+					"text": "Four hundred is 430 rounded."
+				},
+				{
+					"name": "From the last promise",
+					"text": "Paul counts from the last time the promise was given, to Jacob, just before the family went to Egypt."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two texts of Exodus",
+					"text": "The Samaritan and the Greek texts have 430 years in Canaan and Egypt together, which leaves about 215 for Egypt. Paul’s count follows that text."
+				},
+				{
+					"name": "The generations",
+					"text": "Exodus 6 has only four generations from Levi to Moses, which do not fill 430 years."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Exodus 12:40",
+					"passage": "hebrew/exodus-12-40",
+					"note": "The Samaritan and the Greek texts add the years in the land of Canaan."
+				}
+			],
+			"assessment": {
+				"text": "Paul agrees with the Greek Exodus and not with the Hebrew that most Bibles translate. Both counts were known in his time.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"tov",
+				"fung"
+			],
+			"related": [
+				"seventy-or-seventy-five",
+				"from-the-exodus-to-the-temple"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "from-the-exodus-to-the-temple",
+			"title": "From the Exodus to the temple",
+			"question": "Were there 480 years from the Exodus to Solomon’s temple?",
+			"summary": "1 Kings 6:1 has 480 years. The periods in Judges and Samuel add up to more than 500, and Acts 13:20 adds a figure of its own.",
+			"kinds": [
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "1 Kings 6:1",
+					"note": "The temple is begun “in the four hundred and eightieth year after the people of Israel came out of the land of Egypt”."
+				},
+				{
+					"ref": "Judges 11:26",
+					"note": "Jephthah already counts “300 years” in the land."
+				},
+				{
+					"ref": "Acts 13:19-20",
+					"note": "Paul speaks of “about 450 years” before the judges."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Judges who overlapped",
+					"text": "Several judges ruled at the same time in different places, so their years must not be added up."
+				}
+			],
+			"critics": [
+				{
+					"name": "Twelve generations",
+					"text": "480 is twelve times forty, and forty is the usual length of a generation in these books. The number may be a pattern and not a count."
+				},
+				{
+					"name": "The date of the Exodus",
+					"text": "Counted back from Solomon, 480 years lead to the fifteenth century BCE. Many historians who accept an Exodus place it in the thirteenth."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Acts 13:20",
+					"passage": "",
+					"note": "Later manuscripts, and the King James Version, give the 450 years to the time of the judges. The oldest give them to the time before."
+				}
+			],
+			"assessment": {
+				"text": "That the judges overlapped is likely in any case. Whether 480 is a count or a pattern cannot be settled from the text, and dates built on it are uncertain.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"cogan",
+				"archer"
+			],
+			"related": [
+				"four-hundred-and-thirty-years"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "baasha-after-his-death",
+			"title": "Baasha builds after his death",
+			"question": "How could Baasha build Ramah in the thirty-sixth year of Asa?",
+			"summary": "By 1 Kings, Baasha died in Asa’s twenty-sixth year. 2 Chronicles 16:1 has him building Ramah in the thirty-sixth.",
+			"kinds": [
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "1 Kings 15:33",
+					"note": "Baasha begins “in the third year of Asa” and reigns twenty-four years."
+				},
+				{
+					"ref": "1 Kings 16:8",
+					"note": "His son follows him “in the twenty-sixth year of Asa”."
+				},
+				{
+					"ref": "2 Chronicles 16:1",
+					"note": "Baasha builds Ramah “in the thirty-sixth year of the reign of Asa”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Years of the kingdom",
+					"text": "The thirty-sixth year is counted from the division of the kingdom, which is the sixteenth year of Asa."
+				}
+			],
+			"critics": [
+				{
+					"name": "A changed date",
+					"text": "The Hebrew speaks of the reign of Asa and not of the kingdom. The date lets Asa’s fault and his illness come late, after long years of blessing. Others think of a copying error for sixteen."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Taken as they stand, the dates in the two books cannot both be right. The harmony gives the right year only by reading the verse against its own words.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"thiele",
+				"japhet"
+			],
+			"related": [
+				"ahaziahs-age"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "animals-before-man",
+			"title": "Animals before man, or man first?",
+			"question": "Were the animals made before the man or after him?",
+			"summary": "In Genesis 1 the animals come before humankind. In Genesis 2 the man is made first, and then the animals are formed for him.",
+			"kinds": [
+				"chronological",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 1:25-27",
+					"note": "God makes the beasts, and then says “Let us make man in our image”."
+				},
+				{
+					"ref": "Genesis 2:7",
+					"note": "God “formed the man of dust from the ground”, before any plant or animal is named."
+				},
+				{
+					"ref": "Genesis 2:18-19",
+					"note": "After God says that the man should not be alone, the animals are brought to him."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Had formed",
+					"text": "The ESV has “had formed” in Genesis 2:19, so that the animals were made earlier. Genesis 2 returns to the sixth day and tells it in detail."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two accounts",
+					"text": "The Hebrew verb is the usual form for the next event in a story, and most translations have “formed”. The chapters differ in the name of God, in style and in order, and most scholars take them as two accounts placed side by side."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The order differs in the plain sense of the Hebrew. “Had formed” is possible in grammar and is chosen here to remove the difference. Whoever joined the two accounts kept both.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wenham-genesis",
+				"friedman"
+			],
+			"related": [
+				"pairs-in-the-ark",
+				"the-name-of-the-lord"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "abraham-leaves-haran",
+			"title": "When Abraham left Haran",
+			"question": "Did Abraham leave Haran before his father died, or after?",
+			"summary": "Genesis makes Terah live 205 years, sixty of them after Abraham left. Stephen says that Abraham left after his father died.",
+			"kinds": [
+				"chronological",
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 11:26",
+					"note": "Terah is 70 when he “fathered Abram, Nahor, and Haran”."
+				},
+				{
+					"ref": "Genesis 11:32",
+					"note": "“The days of Terah were 205 years”."
+				},
+				{
+					"ref": "Genesis 12:4",
+					"note": "Abram is seventy-five when he leaves, which makes Terah 145."
+				},
+				{
+					"ref": "Acts 7:4",
+					"note": "“After his father died, God removed him from there”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Abram was not the eldest",
+					"text": "Terah was 70 when the first of his sons was born and 130 when Abram was born. Abram is named first for his importance."
+				}
+			],
+			"critics": [
+				{
+					"name": "Order of the story",
+					"text": "Genesis tells of Terah’s death before the call of Abram, and Stephen follows the order of the telling. The ages show that the two orders differ."
+				},
+				{
+					"name": "Another number",
+					"text": "The Samaritan text gives Terah 145 years, so that he dies in the year Abram leaves. Stephen agrees with that count."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Genesis 11:32",
+					"passage": "hebrew/genesis-11-32",
+					"note": "The Samaritan Pentateuch gives Terah 145 years."
+				}
+			],
+			"assessment": {
+				"text": "Stephen agrees with the Samaritan number and not with the Hebrew one. The harmony makes Terah father a son at 130, while Abraham finds it a wonder that he should do so at a hundred (Genesis 17:17).",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fitzmyer-acts",
+				"wenham-genesis",
+				"tov"
+			],
+			"related": [
+				"seventy-or-seventy-five",
+				"cainan-in-luke"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "two-genealogies-of-jesus",
+			"title": "Two family trees of Jesus",
+			"question": "Who was the father of Joseph?",
+			"summary": "Matthew traces Joseph through Solomon and Jacob, Luke through Nathan and Heli. The two lists, the harmonies from Africanus onward, and the critical view.",
+			"kinds": [
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 1:16",
+					"note": "“Jacob the father of Joseph the husband of Mary”."
+				},
+				{
+					"ref": "Luke 3:23",
+					"note": "Jesus is “the son (as was supposed) of Joseph, the son of Heli”."
+				},
+				{
+					"ref": "Matthew 1:6",
+					"note": "The line runs through Solomon."
+				},
+				{
+					"ref": "Luke 3:31",
+					"note": "The line runs through “Nathan, the son of David”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Brothers and the law of the widow",
+					"text": "Julius Africanus, in the third century, held that Jacob and Heli were half-brothers. One died without children, and the other married his widow, so Joseph had one father by birth and another by law."
+				},
+				{
+					"name": "Mary’s line",
+					"text": "Luke gives the family of Mary, and Heli is her father."
+				},
+				{
+					"name": "Throne and blood",
+					"text": "Matthew gives the line of the kings, and Luke the line of birth."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two lists made on their own",
+					"text": "Between David and Joseph the lists share only a few names. Each serves its Gospel: Matthew shows a king in three sets of fourteen, and Luke goes back to Adam."
+				},
+				{
+					"name": "The words of Luke",
+					"text": "Luke names Joseph and not Mary. To find her line there is to read in what the text does not say."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Both lists claim to be of Joseph and they cannot both be his father’s line in the plain sense. The harmonies are possible, and none has any evidence outside the wish to join the lists.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-birth",
+				"eusebius-he",
+				"blomberg"
+			],
+			"related": [
+				"fourteen-generations",
+				"cainan-in-luke",
+				"jeconiahs-line"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "fourteen-generations",
+			"title": "Three times fourteen",
+			"question": "Are there fourteen generations in each part of Matthew’s list?",
+			"summary": "Matthew 1:17 counts three sets of fourteen generations. The last set has thirteen names, and three kings are missing from the second.",
+			"kinds": [
+				"genealogical",
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 1:17",
+					"note": "“Fourteen generations” three times over."
+				},
+				{
+					"ref": "Matthew 1:8",
+					"note": "“Joram the father of Uzziah”."
+				},
+				{
+					"ref": "1 Chronicles 3:11-12",
+					"note": "Between Joram and Uzziah, called Azariah here, stand Ahaziah, Joash and Amaziah."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "A name counted twice",
+					"text": "David or Jechoniah ends one set and begins the next."
+				},
+				{
+					"name": "Fathers and forefathers",
+					"text": "“Father” can mean an ancestor, so a list may leave out names. Fourteen is the value of the name David in Hebrew letters."
+				}
+			],
+			"critics": [
+				{
+					"name": "A pattern laid on history",
+					"text": "The number comes first and the names are fitted to it: three kings are left out to reach fourteen, and even so the last set is one short."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Lists that skip names were usual, and Matthew’s readers knew that. But he says “all the generations”, and the count is not exact.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-birth",
+				"davies-allison"
+			],
+			"related": [
+				"two-genealogies-of-jesus",
+				"jeconiahs-line"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "cainan-in-luke",
+			"title": "Cainan, the extra name in Luke",
+			"question": "Was there a Cainan between Arpachshad and Shelah?",
+			"summary": "Luke 3:36 has a Cainan whom the Hebrew Genesis does not know. He stands in the Greek Genesis, and is missing from two early copies of Luke.",
+			"kinds": [
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 11:12",
+					"note": "Arpachshad “fathered Shelah”, with no one between them."
+				},
+				{
+					"ref": "Luke 3:35-36",
+					"note": "Shelah is “the son of Cainan, the son of Arphaxad”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "A gap in Genesis",
+					"text": "Genesis leaves out a generation, and Luke keeps it. “Fathered” may mean that he became the ancestor."
+				},
+				{
+					"name": "Added to Luke by copyists",
+					"text": "Papyrus 75 and Codex Bezae do not have the name here, so Luke may not have written it."
+				}
+			],
+			"critics": [
+				{
+					"name": "The Greek Bible",
+					"text": "Luke followed the Greek Genesis, where Cainan was added, perhaps to make ten generations. The name and the years there repeat those of his neighbours."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Luke 3:36",
+					"passage": "",
+					"note": "Papyrus 75 and Codex Bezae lack the name. Papyrus 4, Sinaiticus and Vaticanus have it."
+				}
+			],
+			"assessment": {
+				"text": "The name comes from the Greek text of Genesis. Whether Luke or an early copyist brought it into the Gospel is not certain. Read as years, Genesis 11 leaves no room for him.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fitzmyer-luke",
+				"wenham-genesis",
+				"tov"
+			],
+			"related": [
+				"two-genealogies-of-jesus",
+				"abraham-leaves-haran"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "michals-children",
+			"title": "Michal’s children",
+			"question": "Did Michal have five sons, or none?",
+			"summary": "2 Samuel 6:23 says that Michal had no child. Most Hebrew copies of 2 Samuel 21:8 give her five sons, whose father was Merab’s husband.",
+			"kinds": [
+				"genealogical",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "2 Samuel 6:23",
+					"note": "Michal “had no child to the day of her death”."
+				},
+				{
+					"ref": "2 Samuel 21:8",
+					"note": "The ESV has “the five sons of Merab”. Most Hebrew copies have Michal."
+				},
+				{
+					"ref": "1 Samuel 18:19",
+					"note": "Adriel, the father of the five, was married to Merab."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Michal brought them up",
+					"text": "The sons were Merab’s, and Michal raised them after her death. The King James Version adds this to the text. The rabbis had said it before."
+				}
+			],
+			"critics": [
+				{
+					"name": "A copying error",
+					"text": "The wife of Adriel was Merab. Two Hebrew manuscripts, and part of the Greek tradition, have her name here."
+				}
+			],
+			"variants": [
+				{
+					"ref": "2 Samuel 21:8",
+					"passage": "",
+					"note": "Most Hebrew manuscripts have Michal. Two, with part of the Greek tradition, have Merab."
+				}
+			],
+			"assessment": {
+				"text": "The name of the sister was miswritten. The Hebrew verb in 21:8 is to give birth, so the older harmony does not fit it.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mccarter-2",
+				"tov",
+				"archer"
+			],
+			"related": [
+				"who-killed-goliath"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "zerubbabels-father",
+			"title": "The father of Zerubbabel",
+			"question": "Was Zerubbabel the son of Shealtiel or of Pedaiah?",
+			"summary": "Ezra, Haggai and the Gospels call Zerubbabel the son of Shealtiel. 1 Chronicles 3:19 gives his father as Pedaiah.",
+			"kinds": [
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Ezra 3:2",
+					"note": "“Zerubbabel the son of Shealtiel”."
+				},
+				{
+					"ref": "Haggai 2:23",
+					"note": "“Zerubbabel my servant, the son of Shealtiel”."
+				},
+				{
+					"ref": "1 Chronicles 3:17-19",
+					"note": "“The sons of Pedaiah: Zerubbabel and Shimei”."
+				},
+				{
+					"ref": "Matthew 1:12",
+					"note": "“Shealtiel the father of Zerubbabel”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "The law of the widow",
+					"text": "Shealtiel died without a son, and his brother Pedaiah raised one for him."
+				},
+				{
+					"name": "Heir and son",
+					"text": "Zerubbabel was the son of Pedaiah and the heir of Shealtiel as head of the house."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two traditions",
+					"text": "Chronicles had a list that did not agree with the other books. The Greek of Chronicles has Shealtiel, which looks like a repair."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Either harmony is possible in the customs of the time. No text says that this happened, and the books simply give two fathers.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"blenkinsopp-ezra"
+			],
+			"related": [
+				"jeconiahs-line",
+				"two-genealogies-of-jesus"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jeconiahs-line",
+			"title": "The curse on Jeconiah",
+			"question": "Can a descendant of Jeconiah sit on the throne of David?",
+			"summary": "Jeremiah 22:30 bars the offspring of Jeconiah from David’s throne. Matthew traces the line of Jesus through him.",
+			"kinds": [
+				"genealogical",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Jeremiah 22:30",
+					"note": "“None of his offspring shall succeed in sitting on the throne of David”."
+				},
+				{
+					"ref": "Matthew 1:12",
+					"note": "“Jechoniah was the father of Shealtiel”, in the line of Jesus."
+				},
+				{
+					"ref": "Haggai 2:23",
+					"note": "God makes Jeconiah’s grandson “like a signet ring”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Legal but not natural",
+					"text": "Jesus had the right to the throne through Joseph and was not of his blood, so the curse did not touch him."
+				},
+				{
+					"name": "The curse was lifted",
+					"text": "Haggai turns round the words of Jeremiah 22:24 about the signet ring. Jewish tradition says that Jeconiah repented."
+				},
+				{
+					"name": "In his days",
+					"text": "The sentence is limited to his own lifetime and his own children."
+				}
+			],
+			"critics": [
+				{
+					"name": "A line with a judgement on it",
+					"text": "Matthew gives the list as the title of Jesus to be the son of David. If the line was barred, the title does not run through it; and if Joseph is not the father, the list does not give descent."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Haggai is good evidence inside the Bible that the judgement was not thought to stand for ever. That Matthew saw a difficulty and answered it cannot be shown from his text.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-birth",
+				"archer"
+			],
+			"related": [
+				"two-genealogies-of-jesus",
+				"zerubbabels-father"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "esaus-wives",
+			"title": "The wives of Esau",
+			"question": "Whom did Esau marry?",
+			"summary": "Genesis 26 and 28 name Judith, Basemath and Mahalath. Genesis 36 names Adah, Oholibamah and Basemath, with other fathers.",
+			"kinds": [
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 26:34",
+					"note": "Judith the daughter of Beeri, and “Basemath the daughter of Elon the Hittite”."
+				},
+				{
+					"ref": "Genesis 28:9",
+					"note": "“Mahalath the daughter of Ishmael”."
+				},
+				{
+					"ref": "Genesis 36:2-3",
+					"note": "“Adah the daughter of Elon the Hittite, Oholibamah the daughter of Anah”, and “Basemath, Ishmael’s daughter”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Two names each",
+					"text": "The women had more than one name, as many people in Genesis do."
+				},
+				{
+					"name": "More than three wives",
+					"text": "Esau married five or six women, and each list names some."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two lists",
+					"text": "Basemath is the daughter of Elon in one list and of Ishmael in the other. The writer of Genesis kept two traditions of the family of Edom without making them agree."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Both lists have three wives, one of them a daughter of Elon and one a daughter of Ishmael, so they describe the same marriages. The names do not agree, and the text does not explain it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wenham-genesis",
+				"archer"
+			],
+			"related": [
+				"moses-father-in-law"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "moses-father-in-law",
+			"title": "The father-in-law of Moses",
+			"question": "Was he Reuel, Jethro or Hobab?",
+			"summary": "Three names stand for the father-in-law of Moses: Reuel, Jethro and Hobab. Two names, a wide word for relatives, or separate traditions.",
+			"kinds": [
+				"genealogical"
+			],
+			"passages": [
+				{
+					"ref": "Exodus 2:18",
+					"note": "The women come home “to their father Reuel”."
+				},
+				{
+					"ref": "Exodus 3:1",
+					"note": "“His father-in-law, Jethro, the priest of Midian”."
+				},
+				{
+					"ref": "Numbers 10:29",
+					"note": "“Hobab the son of Reuel the Midianite, Moses’ father-in-law”."
+				},
+				{
+					"ref": "Judges 4:11",
+					"note": "“Hobab the father-in-law of Moses”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Reuel and Jethro are one man",
+					"text": "He had two names, or one was a title. Hobab was his son, and the word in Judges means a relative by marriage."
+				},
+				{
+					"name": "Reuel the grandfather",
+					"text": "The women’s “father” in Exodus 2 was the head of the family."
+				}
+			],
+			"critics": [
+				{
+					"name": "Different traditions",
+					"text": "The books were made from older accounts that did not use the same name. The changing names are one of the classic signs used to tell the accounts apart."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The Hebrew of Numbers can make either Hobab or Reuel the father-in-law. The word for a relative by marriage can be read more widely, but in Exodus it plainly means the wife’s father.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"friedman",
+				"archer"
+			],
+			"related": [
+				"esaus-wives",
+				"the-name-of-the-lord"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "who-killed-goliath",
+			"title": "Who killed Goliath?",
+			"question": "Was it David or Elhanan?",
+			"summary": "1 Samuel 17 has David kill Goliath. 2 Samuel 21:19 says that Elhanan did it, and 1 Chronicles 20:5 makes it Goliath’s brother.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "1 Samuel 17:50",
+					"note": "“David prevailed over the Philistine with a sling and with a stone”."
+				},
+				{
+					"ref": "2 Samuel 21:19",
+					"note": "“Elhanan the son of Jaare-oregim, the Bethlehemite, struck down Goliath the Gittite”."
+				},
+				{
+					"ref": "1 Chronicles 20:5",
+					"note": "“Elhanan the son of Jair struck down Lahmi the brother of Goliath”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Chronicles keeps the right text",
+					"text": "A copyist of Samuel damaged the verse and dropped the words “Lahmi the brother of”. In Hebrew the end of “Bethlehemite” looks like the name Lahmi."
+				},
+				{
+					"name": "Two names for one man",
+					"text": "Elhanan was another name of David."
+				}
+			],
+			"critics": [
+				{
+					"name": "Chronicles repairs the difficulty",
+					"text": "The verse in Samuel is the harder one, and Chronicles removes the clash. The name Lahmi was made out of the word “Bethlehemite”."
+				},
+				{
+					"name": "A deed moved to David",
+					"text": "A victory of one of his soldiers was later told of the king."
+				}
+			],
+			"variants": [
+				{
+					"ref": "1 Samuel 17:4",
+					"passage": "hebrew/1-samuel-17-4",
+					"note": "The height of Goliath also differs: six cubits in the Hebrew text, four in a Qumran scroll and the Greek."
+				}
+			],
+			"assessment": {
+				"text": "The same evidence is read in both directions. The text of Samuel is damaged in this verse, since “oregim” is the word for weavers written twice. That Chronicles corrected its source is the more common view.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mccarter-2",
+				"japhet",
+				"archer"
+			],
+			"related": [
+				"michals-children",
+				"who-killed-saul"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-death-of-judas",
+			"title": "The death of Judas",
+			"question": "How did Judas die, and who bought the field?",
+			"summary": "In Matthew Judas returns the money and hangs himself. In Acts he buys a field and dies there of a fall. The harmonies and their limits.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 27:5-7",
+					"note": "Judas throws down the silver, “went and hanged himself”, and the priests “bought with them the potter’s field”."
+				},
+				{
+					"ref": "Acts 1:18-19",
+					"note": "“This man acquired a field with the reward of his wickedness, and falling headlong he burst open in the middle”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "He hanged himself and then fell",
+					"text": "The rope or the branch broke. Augustine already joined the two accounts in this way."
+				},
+				{
+					"name": "Bought in his name",
+					"text": "The priests bought the field with his money, so he may be said to have acquired it."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two stories of one name",
+					"text": "Both writers explain the name Field of Blood, but in different ways: from the price of blood in Matthew, from the blood of Judas in Acts. The death, the buyer and the reason for the name all differ."
+				},
+				{
+					"name": "Scripture behind the stories",
+					"text": "Each account is told with older texts in mind, Zechariah and Jeremiah in Matthew and the Psalms in Acts."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The harmony is possible, and each step of it has to be supplied by the reader. Neither writer shows any knowledge of the other version.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"fitzmyer-acts",
+				"archer"
+			],
+			"related": [
+				"jeremiah-or-zechariah"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "who-killed-saul",
+			"title": "How Saul died",
+			"question": "Did Saul kill himself, or did an Amalekite kill him?",
+			"summary": "1 Samuel 31 has Saul fall on his sword. In 2 Samuel 1 an Amalekite says that he killed him. Other verses name the Philistines and God.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "1 Samuel 31:4",
+					"note": "“Saul took his own sword and fell upon it.”"
+				},
+				{
+					"ref": "2 Samuel 1:9-10",
+					"note": "The Amalekite says “I stood beside him and killed him”."
+				},
+				{
+					"ref": "2 Samuel 21:12",
+					"note": "“The Philistines killed Saul on Gilboa”."
+				},
+				{
+					"ref": "1 Chronicles 10:14",
+					"note": "“The LORD put him to death”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "The Amalekite lied",
+					"text": "He found the body, took the crown and hoped for a reward. The reader knows from the chapter before what really happened."
+				},
+				{
+					"name": "Four levels of cause",
+					"text": "The Philistines brought him to it, and God stood behind it."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two accounts",
+					"text": "Some scholars see two old reports of the death set side by side. Neither David nor the narrator says that the man was lying."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "That the Amalekite lied is a natural reading of the story as it stands, and many critical scholars accept it. This is one of the difficulties that a careful reading answers well.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mccarter-2",
+				"alter",
+				"archer"
+			],
+			"related": [
+				"who-incited-david",
+				"who-killed-goliath"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "who-incited-david",
+			"title": "Who moved David to count the people?",
+			"question": "Was it God or Satan?",
+			"summary": "2 Samuel 24:1 says that the LORD incited David, 1 Chronicles 21:1 that Satan did. A change of theology, or two sides of one act.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "2 Samuel 24:1",
+					"note": "“The anger of the LORD was kindled against Israel, and he incited David against them”."
+				},
+				{
+					"ref": "1 Chronicles 21:1",
+					"note": "“Satan stood against Israel and incited David to number Israel.”"
+				}
+			],
+			"harmonies": [
+				{
+					"name": "God allowed what Satan did",
+					"text": "As in the book of Job, Satan acts only by leave. One book names the last cause and the other the nearest."
+				}
+			],
+			"critics": [
+				{
+					"name": "A later writer softens the older text",
+					"text": "Samuel can say that God leads a man into the act for which he is then punished. Chronicles, written later, puts another figure in the place of God."
+				},
+				{
+					"name": "Satan, or an adversary",
+					"text": "The Hebrew has no article and may mean a human enemy, as in 1 Kings 11:14."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Chronicles changed its source at this point, and it is one of the clearest examples of a later book rewriting an earlier one. The harmony explains how both may be believed. It does not explain why the word was changed.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"japhet",
+				"mccarter-2",
+				"archer"
+			],
+			"related": [
+				"davids-census-totals",
+				"price-of-the-threshing-floor"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-women-at-the-tomb",
+			"title": "The women at the tomb",
+			"question": "Who went to the tomb, whom did they see, and whom did they tell?",
+			"summary": "The four Gospels differ over the women, the figures at the tomb and what the women did next. The accounts, the harmonies and the critical answer.",
+			"kinds": [
+				"narrative",
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "Mark 16:1",
+					"note": "Three women come: Mary Magdalene, Mary the mother of James, and Salome."
+				},
+				{
+					"ref": "Mark 16:5",
+					"note": "They see “a young man sitting on the right side”."
+				},
+				{
+					"ref": "Mark 16:8",
+					"note": "“They said nothing to anyone, for they were afraid.”"
+				},
+				{
+					"ref": "Matthew 28:1-2",
+					"note": "Two women come, and “an angel of the Lord” rolls back the stone."
+				},
+				{
+					"ref": "Matthew 28:8",
+					"note": "They “ran to tell his disciples”."
+				},
+				{
+					"ref": "Luke 24:4",
+					"note": "“Two men stood by them in dazzling apparel.”"
+				},
+				{
+					"ref": "John 20:1-2",
+					"note": "Mary Magdalene comes and finds the stone already moved."
+				},
+				{
+					"ref": "John 20:12",
+					"note": "She sees “two angels in white” on a second visit."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Each writer chose",
+					"text": "To name one woman is not to deny the others: in John Mary says “we”. Where two angels stood, a writer may tell of the one who spoke."
+				},
+				{
+					"name": "Silent for a time",
+					"text": "The women told no one on the way, and told the disciples later."
+				}
+			],
+			"critics": [
+				{
+					"name": "Four forms of one story",
+					"text": "The accounts agree on the first day of the week, Mary Magdalene and the empty tomb. The guard, the earthquake, the number of figures and their words change from one Gospel to the next."
+				},
+				{
+					"name": "How Mark ends",
+					"text": "Mark closes with silence, and the endings that follow were added. Matthew and Luke each change that silence into a report."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Mark 16:9-20",
+					"passage": "mark-16-9-20",
+					"note": "The oldest copies end at verse 8, with the silence of the women."
+				}
+			],
+			"assessment": {
+				"text": "Leaving a person out is not a contradiction, and several of the differences are of that kind. The silence in Mark and the time at which the stone was moved are harder. The core that all share is small and firm.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"allison",
+				"metzger-commentary",
+				"blomberg"
+			],
+			"related": [
+				"galilee-or-jerusalem",
+				"the-day-of-the-ascension"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "galilee-or-jerusalem",
+			"title": "Galilee or Jerusalem",
+			"question": "Where did the disciples see Jesus after his death?",
+			"summary": "Mark and Matthew send the disciples to Galilee. In Luke they are told to stay in Jerusalem. John has appearances in both places.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Mark 16:7",
+					"note": "“He is going before you to Galilee. There you will see him”."
+				},
+				{
+					"ref": "Matthew 28:16-17",
+					"note": "The eleven see him on a mountain in Galilee, and “some doubted”."
+				},
+				{
+					"ref": "Luke 24:49",
+					"note": "“Stay in the city until you are clothed with power from on high.”"
+				},
+				{
+					"ref": "John 20:19",
+					"note": "He comes to them in a closed room on the evening of the first day."
+				},
+				{
+					"ref": "John 21:1",
+					"note": "He shows himself again “by the Sea of Tiberias”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "First Jerusalem, then Galilee, then Jerusalem",
+					"text": "Over forty days there was time for all of it, and the command to stay in the city was given at the end."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two traditions of place",
+					"text": "Luke changes the word about Galilee into a memory of what Jesus said there (Luke 24:6), and leaves no room for the journey. His story runs from Jerusalem outward."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "With Acts and its forty days a sequence can be made, and John 20 and 21 already have one. Luke 24, read alone, has everything happen on one day in and near Jerusalem.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"allison",
+				"fitzmyer-luke",
+				"blomberg"
+			],
+			"related": [
+				"the-women-at-the-tomb",
+				"the-day-of-the-ascension"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-day-of-the-ascension",
+			"title": "The day of the ascension",
+			"question": "Did Jesus ascend on the day he rose, or forty days later?",
+			"summary": "Luke 24 seems to put the ascension on Easter Sunday. Acts, by the same writer, puts it forty days later.",
+			"kinds": [
+				"chronological",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Luke 24:13",
+					"note": "The chapter goes on from “that very day”, with no other date."
+				},
+				{
+					"ref": "Luke 24:50-51",
+					"note": "He leads them to Bethany and is “carried up into heaven”."
+				},
+				{
+					"ref": "Acts 1:3",
+					"note": "He appears “to them during forty days”."
+				},
+				{
+					"ref": "Acts 1:9",
+					"note": "“He was lifted up, and a cloud took him out of their sight.”"
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Luke shortens",
+					"text": "The Gospel ends with a summary that leaves out the time between, and Acts, the second volume, fills it in."
+				}
+			],
+			"critics": [
+				{
+					"name": "One event told twice",
+					"text": "The writer uses the scene to close one book and to open the next, and cares more for its place in the story than for its date."
+				},
+				{
+					"name": "A shorter text",
+					"text": "A few old copies lack the words “and was carried up into heaven” in Luke, which may show that readers felt the clash."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Luke 24:51",
+					"passage": "",
+					"note": "Codex Sinaiticus in its first form, Codex Bezae and the Old Latin lack “and was carried up into heaven”."
+				}
+			],
+			"assessment": {
+				"text": "One writer wrote both accounts, so he did not think them in conflict. The Gospel gives no sign that forty days have passed, and its readers could not have known it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fitzmyer-luke",
+				"fitzmyer-acts",
+				"metzger-commentary"
+			],
+			"related": [
+				"galilee-or-jerusalem",
+				"the-women-at-the-tomb"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "pauls-companions",
+			"title": "What Paul’s companions heard",
+			"question": "Did the men with Paul hear the voice?",
+			"summary": "Acts 9:7 says that Paul’s companions heard the voice, Acts 22:9 that they did not. The English often hides a real question of Greek.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Acts 9:7",
+					"note": "They “stood speechless, hearing the voice but seeing no one”."
+				},
+				{
+					"ref": "Acts 22:9",
+					"note": "They “saw the light but did not understand the voice”. The Greek is simply “did not hear”."
+				},
+				{
+					"ref": "Acts 26:14",
+					"note": "All fall to the ground, though in Acts 9:7 they stand."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "They heard a sound and not the words",
+					"text": "The Greek verb takes a different case in the two verses, which can mark the difference between hearing a sound and understanding what is said."
+				}
+			],
+			"critics": [
+				{
+					"name": "The rule does not hold",
+					"text": "Luke does not keep to that difference of case elsewhere. He tells the story three times, twice in speeches by Paul, and varies it freely."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The Greek allows the harmony without proving it. The translation “did not understand” is an interpretation. That one writer has all three accounts suggests that he did not see the variation as an error.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fitzmyer-acts",
+				"wallace",
+				"blomberg"
+			],
+			"related": [
+				"paul-after-damascus"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-centurion",
+			"title": "The centurion and his messengers",
+			"question": "Did the centurion come to Jesus himself?",
+			"summary": "In Matthew the centurion comes and speaks to Jesus. In Luke he sends elders and then friends, and never meets him.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 8:5-6",
+					"note": "“A centurion came forward to him, appealing to him”."
+				},
+				{
+					"ref": "Luke 7:3",
+					"note": "“He sent to him elders of the Jews”."
+				},
+				{
+					"ref": "Luke 7:6",
+					"note": "He sends friends, who say that he is not worthy to receive Jesus."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "To send is to act",
+					"text": "What a man does through others may be told as his own act. Matthew shortens the story, as he often does. Augustine answered in this way."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two shapes of one story",
+					"text": "Matthew leaves the reader with a talk between two men. Luke stresses the humility of the foreigner and the help of the Jewish elders. One of the writers has changed the scene."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Writers of the time did speak in this way: Mark 15:15 has Pilate scourge Jesus. The harmony is a fair one, although a reader of Matthew alone would not guess that the man was not there.",
+				"confidence": "probable",
+				"reception": "unknown"
+			},
+			"sources": [
+				"blomberg",
+				"fitzmyer-luke",
+				"davies-allison"
+			],
+			"related": [
+				"blind-men-at-jericho"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "blind-men-at-jericho",
+			"title": "The blind men at Jericho",
+			"question": "One blind man or two, and on which side of the town?",
+			"summary": "Mark has one blind man as Jesus leaves Jericho, Matthew two, and Luke one as Jesus comes near.",
+			"kinds": [
+				"narrative",
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "Mark 10:46",
+					"note": "“As he was leaving Jericho”, one man, Bartimaeus."
+				},
+				{
+					"ref": "Matthew 20:29-30",
+					"note": "“As they went out of Jericho”, “two blind men”."
+				},
+				{
+					"ref": "Luke 18:35",
+					"note": "“As he drew near to Jericho, a blind man was sitting by the roadside”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "One spoke for two",
+					"text": "Mark and Luke tell only of the man who was known by name."
+				},
+				{
+					"name": "Two towns",
+					"text": "Jesus was between the old Jericho and the new one built by Herod, leaving one and coming to the other."
+				}
+			],
+			"critics": [
+				{
+					"name": "Each writer shapes the story",
+					"text": "Matthew often has two where Mark has one (Matthew 8:28). Luke places the healing first to make room for Zacchaeus, whom Jesus meets while passing through the town."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The number is no contradiction, since two include one. The place is harder: no Gospel speaks of two towns, and Luke has Jesus enter Jericho after the healing.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blomberg",
+				"fitzmyer-luke",
+				"davies-allison"
+			],
+			"related": [
+				"the-demoniacs",
+				"the-centurion"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-staff",
+			"title": "A staff for the journey",
+			"question": "Were the twelve to take a staff or not?",
+			"summary": "Mark lets the twelve take a staff and sandals. In Matthew and Luke they are to take no staff. The harmonies and the critical view.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Mark 6:8",
+					"note": "“Nothing for their journey except a staff”."
+				},
+				{
+					"ref": "Matthew 10:9-10",
+					"note": "They are to acquire no “sandals or a staff”."
+				},
+				{
+					"ref": "Luke 9:3",
+					"note": "“Take nothing for your journey, no staff, nor bag, nor bread, nor money”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "No second staff",
+					"text": "In Matthew the verb is to acquire: they are to use the staff they have and not get another."
+				},
+				{
+					"name": "Two sendings",
+					"text": "Luke and Matthew may keep words from the sending of the seventy-two as well."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two forms of the saying",
+					"text": "The rule was handed down in a stricter and a milder form. Matthew and Luke agree against Mark, so they had another source beside him. Mark’s form suits longer journeys."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The first harmony can serve for Matthew. It fails for Luke, who uses the same verb as Mark and forbids what Mark allows.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fitzmyer-luke",
+				"davies-allison",
+				"blomberg"
+			],
+			"related": [
+				"the-centurion"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "pairs-in-the-ark",
+			"title": "Pairs in the ark",
+			"question": "Did Noah take two of each animal, or seven pairs of the clean ones?",
+			"summary": "Genesis 6 has two of every sort, Genesis 7:2 seven pairs of clean animals, and Genesis 7:9 two and two.",
+			"kinds": [
+				"numerical",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Genesis 6:19",
+					"note": "“You shall bring two of every sort into the ark”."
+				},
+				{
+					"ref": "Genesis 7:2",
+					"note": "“Take with you seven pairs of all clean animals”."
+				},
+				{
+					"ref": "Genesis 7:9",
+					"note": "“Two and two, male and female, went into the ark with Noah”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "A general rule and an exception",
+					"text": "The first command gives the rule, that they come in pairs. The second adds more of the clean animals for food and for the offering after the flood."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two flood stories woven together",
+					"text": "The chapters also differ over the name of God, the length of the flood and the bird that Noah sends. Taken apart, each strand makes a nearly complete story."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "Taken alone, the numbers can be harmonised without force. The case for two accounts rests on many differences together, and this is one of them.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"friedman",
+				"wenham-genesis",
+				"archer"
+			],
+			"related": [
+				"animals-before-man",
+				"the-name-of-the-lord"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "abiathar-the-high-priest",
+			"title": "Abiathar or Ahimelech",
+			"question": "Who was priest when David ate the holy bread?",
+			"summary": "Mark 2:26 names Abiathar the high priest. In 1 Samuel 21 it is his father Ahimelech. Matthew and Luke leave the name out.",
+			"kinds": [
+				"narrative",
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "Mark 2:26",
+					"note": "“In the time of Abiathar the high priest”."
+				},
+				{
+					"ref": "1 Samuel 21:1",
+					"note": "“David came to Nob, to Ahimelech the priest.”"
+				},
+				{
+					"ref": "1 Samuel 22:20",
+					"note": "Abiathar is a son of Ahimelech, who escapes when the priests are killed."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "In the days of",
+					"text": "Abiathar lived then and became the better known. The phrase need not mean that he was in office."
+				},
+				{
+					"name": "In the passage about",
+					"text": "The Greek can be read “in the passage about Abiathar”, as in Mark 12:26, where a part of scripture is named by its subject."
+				}
+			],
+			"critics": [
+				{
+					"name": "A mistaken name",
+					"text": "The natural sense is that Abiathar was the high priest. Matthew and Luke both leave the words out, and so do Codex Bezae and other copies of Mark, which shows that readers saw a mistake."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Mark 2:26",
+					"passage": "",
+					"note": "Codex Bezae, Codex Washingtonianus and others leave out the words about Abiathar."
+				}
+			],
+			"assessment": {
+				"text": "The Greek phrase is unusual enough to leave the question open. The second harmony is weak, because Abiathar comes into the story only a chapter later.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"metzger-commentary",
+				"marcus-mark",
+				"blomberg"
+			],
+			"related": [
+				"zechariah-son-of-barachiah",
+				"jeremiah-or-zechariah"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "zechariah-son-of-barachiah",
+			"title": "Zechariah, whose son?",
+			"question": "Which Zechariah was killed in the temple?",
+			"summary": "Matthew 23:35 calls the murdered Zechariah the son of Barachiah. 2 Chronicles 24 tells of a Zechariah son of Jehoiada, killed in the temple court.",
+			"kinds": [
+				"genealogical",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 23:35",
+					"note": "“Zechariah the son of Barachiah, whom you murdered between the sanctuary and the altar”."
+				},
+				{
+					"ref": "Luke 11:51",
+					"note": "Luke has the same saying without the father’s name."
+				},
+				{
+					"ref": "2 Chronicles 24:20-21",
+					"note": "“Zechariah the son of Jehoiada the priest” is stoned “in the court of the house of the LORD”."
+				},
+				{
+					"ref": "Zechariah 1:1",
+					"note": "The prophet of the book is “the son of Berechiah”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Two names in the family",
+					"text": "Barachiah was the father, and Jehoiada the grandfather or a second name."
+				},
+				{
+					"name": "The prophet himself",
+					"text": "The prophet Zechariah also died in the temple, though the Bible does not tell it."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two men joined",
+					"text": "Matthew, or his source, gave the murdered priest the father of the better known prophet. Jewish tradition mixes the two in the same way."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Matthew 23:35",
+					"passage": "",
+					"note": "The first hand of Codex Sinaiticus leaves out “the son of Barachiah”."
+				}
+			],
+			"assessment": {
+				"text": "The death described fits 2 Chronicles 24, and the father’s name fits the prophet. Codex Sinaiticus in its first form lacks the name in Matthew, as Luke does.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"davies-allison",
+				"archer"
+			],
+			"related": [
+				"abiathar-the-high-priest",
+				"jeremiah-or-zechariah"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jeremiah-or-zechariah",
+			"title": "A saying of Jeremiah, or of Zechariah?",
+			"question": "Which prophet spoke of the thirty pieces of silver?",
+			"summary": "Matthew 27:9 quotes Jeremiah for the thirty pieces of silver. The words are closest to Zechariah 11. The answers from Origen to today.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 27:9-10",
+					"note": "“What had been spoken by the prophet Jeremiah”."
+				},
+				{
+					"ref": "Zechariah 11:12-13",
+					"note": "“They weighed out as my wages thirty pieces of silver”, which are thrown “to the potter”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Two prophets under one name",
+					"text": "Matthew joins Zechariah with passages of Jeremiah about a potter and a field (Jeremiah 18, 19 and 32) and names the greater one, as Mark 1:2 names Isaiah."
+				},
+				{
+					"name": "The first book of the roll",
+					"text": "Jeremiah once stood first among the prophets, so his name could stand for all of them."
+				}
+			],
+			"critics": [
+				{
+					"name": "A slip",
+					"text": "The silver, the price, the throwing and the potter are all in Zechariah. The field is not, and that may have brought Jeremiah to mind. Some copies change the name to Zechariah or leave it out."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Matthew 27:9",
+					"passage": "",
+					"note": "A few manuscripts and versions have Zechariah, or no name."
+				}
+			],
+			"assessment": {
+				"text": "Matthew mixes texts here, and Jeremiah does have the purchase of a field. No passage of Jeremiah has the words that Matthew quotes.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"davies-allison",
+				"metzger-commentary"
+			],
+			"related": [
+				"the-death-of-judas",
+				"zechariah-son-of-barachiah"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-name-of-the-lord",
+			"title": "When the name was first known",
+			"question": "Did Abraham know the name YHWH?",
+			"summary": "Exodus 6:3 says that God was not known to the fathers by the name YHWH. In Genesis the name is used from Enosh onward.",
+			"kinds": [
+				"narrative",
+				"chronological"
+			],
+			"passages": [
+				{
+					"ref": "Exodus 6:3",
+					"note": "“By my name the LORD I did not make myself known to them.”"
+				},
+				{
+					"ref": "Genesis 4:26",
+					"note": "“At that time people began to call upon the name of the LORD.”"
+				},
+				{
+					"ref": "Genesis 15:7",
+					"note": "God says to Abram “I am the LORD”."
+				},
+				{
+					"ref": "Genesis 28:13",
+					"note": "He says the same to Jacob."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Known in name, not in meaning",
+					"text": "The fathers used the name but did not see what it stood for, the God who keeps his promise and brings out his people."
+				},
+				{
+					"name": "A question",
+					"text": "The Hebrew can be read as a question: “Did I not make myself known to them?”"
+				}
+			],
+			"critics": [
+				{
+					"name": "Different accounts",
+					"text": "One of the accounts behind the Law holds that the name was first told to Moses and avoids it before that. Another uses it from the start. This verse did more than any other to bring about the study of the sources."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The first harmony has old roots and gives the word “known” a deep sense that it can have in Hebrew. The plain sense clashes with Genesis, and the critical view explains why it does so.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"friedman",
+				"wenham-genesis",
+				"archer"
+			],
+			"related": [
+				"pairs-in-the-ark",
+				"animals-before-man",
+				"moses-father-in-law"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-two-criminals",
+			"title": "The men crucified beside Jesus",
+			"question": "Did both of them mock him?",
+			"summary": "Mark and Matthew say that those crucified with Jesus reviled him. In Luke one rails at him and the other speaks in his defence.",
+			"kinds": [
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Mark 15:32",
+					"note": "“Those who were crucified with him also reviled him.”"
+				},
+				{
+					"ref": "Matthew 27:44",
+					"note": "“The robbers who were crucified with him also reviled him in the same way.”"
+				},
+				{
+					"ref": "Luke 23:39-40",
+					"note": "One of them “railed at him”, and “the other rebuked him”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "A change of heart",
+					"text": "Both mocked at first, and then one repented as he saw how Jesus bore it."
+				},
+				{
+					"name": "The plural for one",
+					"text": "Mark speaks in general of a class of men, though only one spoke."
+				}
+			],
+			"critics": [
+				{
+					"name": "Luke’s own scene",
+					"text": "Mark leaves Jesus with no one on his side. Luke, who writes much about repentance and forgiveness, has him save a man on the cross."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "A change of heart would remove the clash, but Luke does not tell of one. The man he describes speaks as if he had never joined in.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"fitzmyer-luke",
+				"archer"
+			],
+			"related": [
+				"the-women-at-the-tomb"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "paul-after-damascus",
+			"title": "Where Paul went after Damascus",
+			"question": "Did Paul go to Jerusalem at once, or after three years?",
+			"summary": "Paul swears that he did not go up to Jerusalem for three years and saw only two apostles. Acts 9 reads as if he went soon and met them all.",
+			"kinds": [
+				"chronological",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Galatians 1:17-19",
+					"note": "He “went away into Arabia, and returned again to Damascus”, and went up “after three years”."
+				},
+				{
+					"ref": "Acts 9:23",
+					"note": "“When many days had passed” there is a plot, and he leaves Damascus."
+				},
+				{
+					"ref": "Acts 9:26-28",
+					"note": "He is brought “to the apostles” and preaches in Jerusalem."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Many days",
+					"text": "The phrase can cover three years. Luke leaves out Arabia because he did not know of it or did not need it."
+				},
+				{
+					"name": "A general word",
+					"text": "“The apostles” in Acts are the two whom Paul names."
+				}
+			],
+			"critics": [
+				{
+					"name": "Two aims",
+					"text": "Paul wants to show that he did not depend on Jerusalem. Acts wants to show that he was in step with it. Paul’s own letter, written nearer the time and under oath, is to be preferred."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "The two can be brought near each other. The fear of the disciples in Acts 9:26 fits an early visit better than one after three years, and Galatians 1:22 says that the churches of Judea did not know him by sight.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fung",
+				"fitzmyer-acts",
+				"blomberg"
+			],
+			"related": [
+				"pauls-companions"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-demoniacs",
+			"title": "The man among the tombs",
+			"question": "One man or two, and in whose country?",
+			"summary": "Mark has one possessed man in the country of the Gerasenes, Matthew two in that of the Gadarenes. The copies differ too.",
+			"kinds": [
+				"narrative",
+				"numerical"
+			],
+			"passages": [
+				{
+					"ref": "Mark 5:1-2",
+					"note": "“The country of the Gerasenes”, and “a man with an unclean spirit”."
+				},
+				{
+					"ref": "Matthew 8:28",
+					"note": "“The country of the Gadarenes”, and “two demon-possessed men”."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "One of the two",
+					"text": "Mark tells only of the man who wished to follow Jesus."
+				},
+				{
+					"name": "Town and district",
+					"text": "Gerasa and Gadara were cities of one region, and either could give it its name."
+				}
+			],
+			"critics": [
+				{
+					"name": "A place that does not fit",
+					"text": "Gerasa lies more than fifty kilometres from the lake, and Gadara about ten. Matthew chose a nearer city, and later copyists a third name, Gergesa, on the shore."
+				},
+				{
+					"name": "Matthew doubles",
+					"text": "He also has two blind men where Mark has one."
+				}
+			],
+			"variants": [
+				{
+					"ref": "Mark 5:1",
+					"passage": "",
+					"note": "Copies of Matthew, Mark and Luke have Gerasenes, Gadarenes or Gergesenes."
+				}
+			],
+			"assessment": {
+				"text": "The number can be harmonised simply. The names show that ancient writers and copyists already saw a difficulty in Mark’s geography.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"metzger-commentary",
+				"davies-allison",
+				"marcus-mark"
+			],
+			"related": [
+				"blind-men-at-jericho"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-fig-tree",
+			"title": "The fig tree",
+			"question": "Did the tree wither at once, or by the next day?",
+			"summary": "In Matthew the fig tree withers at once. In Mark the disciples see it withered the next morning, and the cleansing of the temple falls between.",
+			"kinds": [
+				"chronological",
+				"narrative"
+			],
+			"passages": [
+				{
+					"ref": "Matthew 21:18-19",
+					"note": "“The fig tree withered at once.”"
+				},
+				{
+					"ref": "Mark 11:12-14",
+					"note": "Jesus speaks to the tree on the way to the temple."
+				},
+				{
+					"ref": "Mark 11:20",
+					"note": "“As they passed by in the morning, they saw the fig tree withered away to its roots.”"
+				},
+				{
+					"ref": "Mark 11:15",
+					"note": "The traders are driven out between the two scenes."
+				}
+			],
+			"harmonies": [
+				{
+					"name": "Matthew tells it in one piece",
+					"text": "He puts together what happened on two mornings and leaves out the time between."
+				}
+			],
+			"critics": [
+				{
+					"name": "Mark sets one story inside another",
+					"text": "He places the temple between the two halves of the tree, so that each explains the other. Matthew undoes this, moves the cleansing to the day of arrival, and makes the wonder immediate."
+				}
+			],
+			"variants": [],
+			"assessment": {
+				"text": "That Matthew has shortened the story is agreed on all sides. “At once” is then a choice of the storyteller and not a report of the hour.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"davies-allison",
+				"sanders-jesus",
+				"blomberg"
+			],
+			"related": [
+				"the-temple-cleansing"
+			],
+			"updated": "2026-12-24"
+		}
+	],
+	"review": "pending"
+}

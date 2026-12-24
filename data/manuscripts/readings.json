@@ -1,0 +1,211 @@
+{
+	"readings": {
+		"john-1-18": {
+			"title": "“God” or “Son” in John 1:18",
+			"reading": "the only God",
+			"what": "Does the verse call Jesus the only “God” or the only “Son”? In the short forms that scribes used, the two words differ by one letter: ΘΣ and ΥΣ.",
+			"note": "The King James Version has “Son”, with most later copies. The ESV follows the oldest copies and puts both words in: “God the only Son”.",
+			"later": "Most later Greek copies, and the Latin, have “Son”.",
+			"why": "“God” has the oldest copies on its side, and it is the harder reading. “Son” is what John has elsewhere (John 3:16 and 3:18), so a scribe may have written it from habit. Other scholars think that “God” came from a slip between the two short forms, or from a scribe who wished to say more of Jesus. The reading matters to anyone who counts the verses that call Jesus God.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"ehrman-god",
+				"harris-god"
+			]
+		},
+		"matthew-27-16-17": {
+			"title": "Jesus Barabbas",
+			"reading": "Jesus Barabbas",
+			"what": "Was the man whom Pilate released also called Jesus? Some copies have “Jesus Barabbas” in both verses, so that Pilate offers the crowd one Jesus or the other.",
+			"note": "The translations here have “Barabbas” alone, as all the early copies on this page do.",
+			"later": "The name is in Codex Koridethi, in a small family of later Greek copies (f1) and in part of the Syriac tradition. Origen, in the third century, knew copies that had it and copies that did not, and he did not like it.",
+			"why": "Christians had good reason to take the name of Jesus away from a robber, and no clear reason to give it to him. For that reason many editors think that Matthew wrote it, although no surviving copy before the ninth century has it in Greek. In verse 17 Codex Vaticanus has “the Barabbas”, which some take as a trace of a lost name. The other view is that a scribe wrote the end of the word “to you”, which in Greek looks like the short form of “Jesus”, twice.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"brown-death"
+			]
+		},
+		"matthew-24-36": {
+			"title": "“Nor the Son”",
+			"reading": "nor the Son",
+			"what": "Does Jesus say that the Son does not know the day and the hour? Many copies of Matthew leave the words out.",
+			"note": "The King James Version leaves the words out, with most later copies. The ESV has them.",
+			"later": "Most later Greek copies lack the words. In Mark 13:32, the same saying, nearly every copy has them.",
+			"why": "The words were a difficulty for readers who held that the Son knows all things, so it is easy to see why they were dropped from Matthew, the Gospel most read. Those who think them an addition say that they were brought in from Mark. Since Mark has them in any case, the question of what the Son knows does not depend on this verse.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"ehrman-god"
+			]
+		},
+		"matthew-5-22": {
+			"title": "Angry “without cause”",
+			"reading": "without cause",
+			"what": "Does Jesus forbid all anger with a brother, or only anger “without cause”? One Greek word makes the difference.",
+			"note": "The King James Version has “without a cause”. The ESV leaves it out and has a note.",
+			"later": "The word is in most later Greek copies, in the Latin and in the Syriac, and it was known in the second century.",
+			"why": "It is much easier to see why a scribe would add the word, to make a hard saying bearable, than why one would take it out. That is the usual rule: the harder reading is the older one.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text"
+			]
+		},
+		"matthew-19-17": {
+			"title": "“Why do you ask me about what is good?”",
+			"reading": "Why do you ask me",
+			"what": "A man asks Jesus what good thing he must do. Does Jesus answer “Why do you ask me about what is good?” or “Why do you call me good?”",
+			"note": "The King James Version has “Why callest thou me good?”, with most later copies. The ESV has “Why do you ask me about what is good?”",
+			"later": "Most later Greek copies have “Why do you call me good?”, as Mark 10:18 and Luke 18:19 do.",
+			"why": "Scribes often made one Gospel agree with another, and here they brought in the words of Mark. The older text shows that Matthew himself had changed the question. In Mark Jesus seems to put a distance between himself and God, and Matthew words it so that he does not.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"davies-allison"
+			]
+		},
+		"mark-1-1": {
+			"title": "“Son of God” in Mark 1:1",
+			"reading": "Son of God",
+			"what": "Did Mark open his Gospel with the words “the Son of God”? One great codex does not have them.",
+			"note": "All three translations have the words, and the ESV has a note.",
+			"later": "Codex Koridethi and a few other copies lack the words too. Origen quotes the verse without them.",
+			"why": "The words may have been lost by accident: in Greek the line is a row of short forms that end alike. Or a scribe may have added them to a title, where such growth is common. Editors are divided. Mark calls Jesus the Son of God elsewhere (Mark 1:11 and 15:39), so his view does not hang on this verse.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text"
+			]
+		},
+		"mark-1-2": {
+			"title": "Isaiah, or the prophets?",
+			"reading": "Isaiah",
+			"what": "Mark opens with a quotation. Did he write that it stands “in Isaiah the prophet” or “in the prophets”?",
+			"note": "The King James Version has “in the prophets”. The ESV has “in Isaiah the prophet”.",
+			"later": "Most later Greek copies have “in the prophets”.",
+			"why": "The first words quoted are not from Isaiah: they are from Malachi 3:1, with a phrase from Exodus 23:20. Isaiah 40:3 comes after them. A scribe who knew this corrected Mark, and no scribe would have made the change the other way.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"marcus-mark"
+			]
+		},
+		"mark-1-41": {
+			"title": "Moved with pity, or angry?",
+			"reading": "angry",
+			"what": "When the leper asks to be made clean, is Jesus moved with pity or is he angry? Codex Bezae has “being angry”.",
+			"note": "All three translations have pity or compassion, with nearly every copy.",
+			"later": "“Angry” is in Codex Bezae and in a few Old Latin copies.",
+			"why": "Only a few copies have “angry”, yet many scholars think that Mark wrote it. It is hard to see why a scribe would make Jesus angry with a sick man, and easy to see why one would take the anger away. Matthew and Luke tell the story and leave out the feeling altogether, as they do elsewhere when Mark has Jesus angry. Against this stands the weight of all the other copies.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"marcus-mark"
+			]
+		},
+		"luke-2-33": {
+			"title": "“His father” or “Joseph”?",
+			"reading": "his father",
+			"what": "Does Luke call Joseph the father of Jesus? Later copies have “Joseph” in place of “his father”.",
+			"note": "The King James Version has “Joseph and his mother”. The ESV has “his father and his mother”.",
+			"later": "Most later Greek copies have “Joseph”, and scribes made changes of the same kind in Luke 2:41 and 2:43.",
+			"why": "Luke tells of the birth from a virgin and still says “his father”, as people would. Scribes changed it so that no one should misunderstand. This is one of the clearest cases of a change made for the sake of doctrine.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"brown-birth"
+			]
+		},
+		"luke-22-19-20": {
+			"title": "The longer words at the supper",
+			"reading": "given for you",
+			"what": "At the supper in Luke, does Jesus say that his body is given and his blood poured out “for you”? Codex Bezae stops after “This is my body”. The table is judged by the words “given for you” in verse 19.",
+			"note": "All three translations have the longer text.",
+			"later": "Bezae is joined by several Old Latin copies. All the other Greek copies have the longer text.",
+			"why": "Westcott and Hort thought that the longer words were added to Luke from 1 Corinthians 11:24-25. If they are right, Luke has no saying that the death was for others, here or in the mission speeches of Acts. Most editors now keep the words, on the strength of Papyrus 75 and nearly every other copy, and explain the short text by the two cups in Luke, which a scribe tried to make one.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"fitzmyer-luke"
+			]
+		},
+		"john-1-34": {
+			"title": "“Chosen One” or “Son”?",
+			"reading": "the Chosen One",
+			"what": "Does the Baptist call Jesus “the Son of God” or “the Chosen One of God”?",
+			"note": "All three translations have “the Son of God”, with most copies.",
+			"later": "“The Chosen One” is in the first hand of Codex Sinaiticus, in two early papyri and in some Old Latin and Syriac copies.",
+			"why": "John writes “Son of God” often and “Chosen One” nowhere else, so a scribe would more easily change the second into the first. Several modern translations now have “the Chosen One”. The older reading would echo Isaiah 42:1.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"brown-john"
+			]
+		},
+		"john-3-13": {
+			"title": "“Who is in heaven”",
+			"reading": "who is in heaven",
+			"what": "Is the Son of Man said to be in heaven while he speaks on earth? Some copies add the words “who is in heaven”.",
+			"note": "The King James Version has the words. The ESV leaves them out.",
+			"later": "Most later Greek copies, and the Latin, have the words.",
+			"why": "The words are missing from the oldest copies and from the papyri. Some scholars keep them all the same as the harder reading, for they are strange in the mouth of Jesus. Without them the verse says only that he came down from heaven.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"brown-john"
+			]
+		},
+		"john-7-8": {
+			"title": "“Not” or “not yet”?",
+			"reading": "not yet going up",
+			"what": "Jesus tells his brothers that he is not going up to the feast, and then goes up (John 7:10). Did he say “not” or “not yet”?",
+			"note": "The King James Version has “not up yet”. The ESV has “I am not going up to this feast”.",
+			"later": "Most later Greek copies have “not yet”, as the two papyri here do.",
+			"why": "This is a case where old and good copies have the easier reading. “Not yet” takes away the look of an untrue word, so most editors think that it was put in for that purpose, very early. The philosopher Porphyry used the verse against the Christians, and Jerome answered him.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"brown-john"
+			]
+		},
+		"acts-20-28": {
+			"title": "The church of God, or of the Lord",
+			"reading": "the church of God",
+			"what": "Paul speaks of a church bought “with his own blood”. Is it the church “of God” or “of the Lord”? The first would speak of the blood of God.",
+			"note": "The King James Version and the ESV have “the church of God”. The World English Bible joins the two readings.",
+			"later": "Most later Greek copies have “the church of the Lord and God”, which joins the two older readings.",
+			"why": "“God” is the harder reading and has the two oldest codices. “Church of the Lord” is found nowhere else in the New Testament. The Greek can also mean “with the blood of his own”, that is, of his own Son, which many translators put in a note.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text",
+				"harris-god",
+				"fitzmyer-acts"
+			]
+		},
+		"ephesians-1-1": {
+			"title": "“In Ephesus”",
+			"reading": "in Ephesus",
+			"what": "Was the letter to the Ephesians written to Ephesus? The oldest copies have no place in the first verse.",
+			"note": "All three translations have the name of the city, and the ESV has a note.",
+			"later": "Nearly all later Greek copies have the name. Marcion, in the second century, knew the letter as one to the Laodiceans.",
+			"why": "Without the place the Greek is awkward, and that is one reason why some keep it. But the letter greets no one by name and speaks as if writer and readers had never met (Ephesians 1:15 and 3:2), although Paul lived in Ephesus for years. It may have been a letter sent round several churches.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text"
+			]
+		},
+		"jude-5": {
+			"title": "Did Jesus lead Israel out of Egypt?",
+			"reading": "Jesus",
+			"what": "Who saved the people out of Egypt in Jude 5: “Jesus”, “the Lord” or “God Christ”?",
+			"note": "The King James Version and the World English Bible have “the Lord”. The ESV has “Jesus”.",
+			"later": "Most later Greek copies have “the Lord”.",
+			"why": "“Jesus” has the two best codices of this letter after the papyri, and the most recent critical editions print it. It is so hard that older editors thought it a slip between two short forms, ΙΣ and ΚΣ. Papyrus 72 has “God Christ”, found nowhere else. If Jude wrote “Jesus”, he placed him in the story of the Exodus.",
+			"sources": [
+				"metzger-commentary",
+				"metzger-text"
+			]
+		}
+	},
+	"review": "pending"
+}

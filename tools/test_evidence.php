@@ -63,10 +63,15 @@ require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/search.php';
 require TBE_DIR . '/inc/manuscripts.php';
+require TBE_DIR . '/inc/text-comparisons.php';
+require TBE_DIR . '/inc/witnesses.php';
+require TBE_DIR . '/inc/gospels.php';
+require TBE_DIR . '/inc/gospel-tools.php';
 require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
+require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/questions.php';
 require TBE_DIR . '/inc/note-types.php';
 
@@ -131,7 +136,7 @@ foreach ( $all as $id => $p ) {
 		check( null !== TBE_Lexicon::entry( $word ), "$id: word $word" );
 	}
 	foreach ( $p['variants'] as $variant ) {
-		check( '' === $variant['passage'] || null !== TBE_Manuscripts::passage( $variant['passage'] ), "$id: variant {$variant['passage']}" );
+		check( TBE_Manuscripts::has_page( $variant['passage'] ), "$id: variant {$variant['passage']}" );
 	}
 	foreach ( $p['questions'] as $key ) {
 		check( null !== TBE_Questions::get( $key ), "$id: question $key" );
@@ -204,7 +209,7 @@ check( 5 < count( array_unique( $types ) ), 'the packs use several types' );
 
 // The wiring.
 foreach ( array(
-	'functions.php'              => "'evidence', 'questions'",
+	'functions.php'              => "'evidence', 'difficulties', 'questions'",
 	'inc/routes.php'             => "'^evidence/([a-z0-9-]+)/?$'",
 	'inc/reader.php'             => 'tbe_view_questions(',
 	'inc/seo.php'                => "case 'evidence-page':",

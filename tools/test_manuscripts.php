@@ -64,7 +64,15 @@ final class TBE_Bible { // phpcs:ignore
 	}
 }
 require_once dirname( __DIR__ ) . '/inc/pictures.php';
+// tools/test_difficulties.php reads the comparisons, the reasons and the links with the real classes.
+final class TBE_Passage { public static function make(): ?array { return null; } } // phpcs:ignore
+final class TBE_Comparisons { public static function for_chapter(): array { return array(); } } // phpcs:ignore
+function tbe_comparisons_list() {
+	return ''; }
+function tbe_hub_sources() {
+	return ''; }
 require __DIR__ . '/../inc/manuscripts.php';
+require __DIR__ . '/../inc/witnesses.php';
 
 $fail = 0;
 function check( $ok, $label ) {
@@ -99,13 +107,13 @@ foreach ( $all as $id => $p ) {
 check( true, 'every passage page renders with its title, table and credit' );
 $mark = tbe_view_manuscript_passage( $all['mark-16-9-20'] );
 check( false !== strpos( $mark, 'Codex Vaticanus' ) && false !== strpos( $mark, 'Luke 1:1' ) && false !== strpos( $mark, 'runs straight from the verse before' ), 'Mark 16: Vaticanus runs from 16:8 straight to Luke 1:1' );
-check( '' !== tbe_manuscripts_chapter_note( 'mark', 16 ) && '' === tbe_manuscripts_chapter_note( 'mark', 1 ), 'the chapter note shows only where a passage is' );
+check( '' !== tbe_manuscripts_chapter_note( 'mark', 16 ) && '' === tbe_manuscripts_chapter_note( 'mark', 2 ), 'the chapter note shows only where a passage is' );
 check( 'John 7:53–8:11' === TBE_Manuscripts::label( $all['john-7-53-8-11'] ) && 'Mark 9:44, 46' === TBE_Manuscripts::label( $all['mark-9-44-46'] ), 'passage labels' );
 
 $imgs = json_decode( (string) file_get_contents( TBE_DIR . '/data/manuscripts/images.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 check( is_array( $imgs ) && ! empty( $imgs['images'] ), 'the photograph list reads' );
-$bad = array_filter( (array) $imgs['images'], static fn( $i ) => ! isset( $all[ $i['passage'] ?? '' ]['mss'][ $i['ms'] ?? '' ] ) || '' === trim( (string) ( $i['caption'] ?? '' ) ) );
-check( ! $bad, 'every photograph names a passage and a manuscript on it, with a caption' );
+$bad = array_filter( (array) $imgs['images'], static fn( $i ) => ( 'witness' === ( $i['passage'] ?? '' ) ? null === TBE_Witnesses::by_number( (string) $i['ms'] ) : ! isset( $all[ $i['passage'] ?? '' ]['mss'][ $i['ms'] ?? '' ] ) ) || '' === trim( (string) ( $i['caption'] ?? '' ) ) );
+check( ! $bad, 'every photograph names a manuscript, and a passage on it unless it is for the manuscript’s own page, with a caption' );
 $shown = TBE_Manuscripts::images( 'mark-16-9-20' );
 foreach ( $shown as $i ) {
 	check( preg_match( '/^(public domain|pd\b|cc0|cc by(-sa)? [0-9.]+)/i', (string) $i['license'] ) && preg_match( '#^https://(commons\.wikimedia\.org|archive\.org)/#', (string) $i['page'] ), 'photograph ' . $i['src'] . ' is free and links to its source' );
@@ -115,8 +123,8 @@ check( '' === tbe_manuscripts_gallery( 'romans-16-24' ), 'no gallery where there
 
 $app = TBE_Manuscripts::apparatus( 'mark-16-9-20' );
 check( 'A' === ( $app['ubs']['rating'] ?? '' ) && false !== strpos( (string) $app['ubs']['readings'][0][1], 'ℵ B' ), 'UBS: Mark 16:9-20 is rated {A} and ℵ B end at 16:8' );
-$every = array_filter( array_keys( $all ), static fn( $id ) => ! TBE_Manuscripts::apparatus( $id )['ubs'] );
-check( ! $every, 'every passage has its UBS evidence' );
+$every = array_filter( array_keys( $all ), static fn( $id ) => ! TBE_Manuscripts::apparatus( $id )['ubs'] && ! TBE_Manuscripts::reading( $id ) );
+check( ! $every, 'every passage has its UBS evidence, or its reasons and sources' );
 check( null !== TBE_Manuscripts::apparatus( 'matthew-6-13' )['swanson'] && null === TBE_Manuscripts::apparatus( 'mark-16-9-20' )['swanson'], 'Swanson covers the Matthew passages only' );
 foreach ( array( 'ubs', 'swanson' ) as $book ) {
 	foreach ( array_keys( $all ) as $id ) {

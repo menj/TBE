@@ -1028,5 +1028,254 @@
 		"title": "The Death of the Messiah",
 		"publisher": "Doubleday",
 		"year": "1994"
+	},
+	"eusebius-he": {
+		"kind": "primary",
+		"author": "Eusebius",
+		"title": "Church History, book 1, chapter 7 (on the letter of Africanus)",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "about 325",
+		"url": "https://www.newadvent.org/fathers/250101.htm"
+	},
+	"josephus-6": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Jewish Antiquities, book 6",
+		"publisher": "translated by William Whiston, Project Gutenberg",
+		"year": "about 94",
+		"url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm"
+	},
+	"josephus-18": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Jewish Antiquities, book 18, chapter 1",
+		"publisher": "translated by William Whiston, Project Gutenberg",
+		"year": "about 94",
+		"url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm"
+	},
+	"alter": {
+		"kind": "study",
+		"author": "Robert Alter",
+		"title": "The David Story",
+		"publisher": "W. W. Norton",
+		"year": "1999"
+	},
+	"archer": {
+		"kind": "study",
+		"author": "Gleason L. Archer",
+		"title": "Encyclopedia of Bible Difficulties",
+		"publisher": "Zondervan",
+		"year": "1982"
+	},
+	"blenkinsopp-ezra": {
+		"kind": "study",
+		"author": "Joseph Blenkinsopp",
+		"title": "Ezra-Nehemiah: A Commentary",
+		"publisher": "Westminster Press",
+		"year": "1988"
+	},
+	"blomberg": {
+		"kind": "study",
+		"author": "Craig L. Blomberg",
+		"title": "The Historical Reliability of the Gospels",
+		"publisher": "IVP Academic",
+		"year": "2nd edition, 2007"
+	},
+	"brown-birth": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "The Birth of the Messiah",
+		"publisher": "Doubleday",
+		"year": "1977"
+	},
+	"brown-john": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "The Gospel according to John",
+		"publisher": "Doubleday",
+		"year": "1966"
+	},
+	"cogan": {
+		"kind": "study",
+		"author": "Mordechai Cogan",
+		"title": "I Kings",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2001"
+	},
+	"davies-allison": {
+		"kind": "study",
+		"author": "W. D. Davies and Dale C. Allison",
+		"title": "A Critical and Exegetical Commentary on the Gospel according to Saint Matthew",
+		"publisher": "T. & T. Clark",
+		"year": "three volumes, to 1997"
+	},
+	"fee": {
+		"kind": "study",
+		"author": "Gordon D. Fee",
+		"title": "The First Epistle to the Corinthians",
+		"publisher": "Eerdmans",
+		"year": "1987"
+	},
+	"fitzmyer-acts": {
+		"kind": "study",
+		"author": "Joseph A. Fitzmyer",
+		"title": "The Acts of the Apostles",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "1998"
+	},
+	"fitzmyer-luke": {
+		"kind": "study",
+		"author": "Joseph A. Fitzmyer",
+		"title": "The Gospel According to Luke",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "two volumes, from 1981"
+	},
+	"friedman": {
+		"kind": "study",
+		"author": "Richard Elliott Friedman",
+		"title": "Who Wrote the Bible?",
+		"publisher": "Summit Books",
+		"year": "1987"
+	},
+	"fung": {
+		"kind": "study",
+		"author": "Ronald Y. K. Fung",
+		"title": "The Epistle to the Galatians",
+		"publisher": "Eerdmans",
+		"year": "1988"
+	},
+	"japhet": {
+		"kind": "study",
+		"author": "Sara Japhet",
+		"title": "I & II Chronicles: A Commentary",
+		"publisher": "Westminster/John Knox Press and SCM Press",
+		"year": "1993"
+	},
+	"marcus-mark": {
+		"kind": "study",
+		"author": "Joel Marcus",
+		"title": "Mark 1-8",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2000"
+	},
+	"mccarter-2": {
+		"kind": "study",
+		"author": "P. Kyle McCarter",
+		"title": "II Samuel",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "1984"
+	},
+	"sanders-historical": {
+		"kind": "study",
+		"author": "E. P. Sanders",
+		"title": "The Historical Figure of Jesus",
+		"publisher": "Allen Lane, Penguin Press",
+		"year": "1993"
+	},
+	"thiele": {
+		"kind": "study",
+		"author": "Edwin R. Thiele",
+		"title": "The Mysterious Numbers of the Hebrew Kings",
+		"publisher": "University of Chicago Press",
+		"year": "1951, later revised"
+	},
+	"ulrich": {
+		"kind": "study",
+		"author": "Eugene Ulrich",
+		"title": "The Biblical Qumran Scrolls",
+		"publisher": "Brill",
+		"year": "2010"
+	},
+	"wallace": {
+		"kind": "study",
+		"author": "Daniel B. Wallace",
+		"title": "Greek Grammar Beyond the Basics",
+		"publisher": "Zondervan",
+		"year": "1996"
+	},
+	"wenham-genesis": {
+		"kind": "study",
+		"author": "Gordon J. Wenham",
+		"title": "Genesis",
+		"publisher": "Word Biblical Commentary, Word Books",
+		"year": "two volumes, 1987 and 1994"
+	},
+	"aland-text": {
+		"kind": "study",
+		"author": "Kurt Aland and Barbara Aland",
+		"title": "The Text of the New Testament",
+		"publisher": "Eerdmans",
+		"year": "1995"
+	},
+	"parker-manuscripts": {
+		"kind": "study",
+		"author": "D. C. Parker",
+		"title": "An Introduction to the New Testament Manuscripts and Their Texts",
+		"publisher": "Cambridge University Press",
+		"year": "2008"
+	},
+	"parker-bezae": {
+		"kind": "study",
+		"author": "D. C. Parker",
+		"title": "Codex Bezae",
+		"publisher": "Cambridge University Press",
+		"year": "1992"
+	},
+	"nongbri-p66": {
+		"kind": "study",
+		"author": "Brent Nongbri",
+		"title": "The Limits of Palaeographic Dating of Literary Papyri",
+		"publisher": "Museum Helveticum",
+		"year": "2014"
+	},
+	"nongbri-p75": {
+		"kind": "study",
+		"author": "Brent Nongbri",
+		"title": "Reconsidering the Place of Papyrus Bodmer XIV-XV (P75) in the Textual Criticism of the New Testament",
+		"publisher": "Journal of Biblical Literature",
+		"year": "2016"
+	},
+	"cross-samuel": {
+		"kind": "study",
+		"author": "Frank Moore Cross, Donald W. Parry, Richard J. Saley and Eugene Ulrich",
+		"title": "Qumran Cave 4, XII: 1-2 Samuel",
+		"publisher": "Discoveries in the Judaean Desert 17, Clarendon Press",
+		"year": "2005"
+	},
+	"charlesworth-desert": {
+		"kind": "study",
+		"author": "James H. Charlesworth, James C. VanderKam and Monica Brady",
+		"title": "Miscellaneous Texts from the Judaean Desert",
+		"publisher": "Discoveries in the Judaean Desert 38, Clarendon Press",
+		"year": "2000"
+	},
+	"wenham-easter": {
+		"kind": "study",
+		"author": "John Wenham",
+		"title": "Easter Enigma",
+		"publisher": "Paternoster",
+		"year": "1984"
+	},
+	"wright-resurrection": {
+		"kind": "study",
+		"author": "N. T. Wright",
+		"title": "The Resurrection of the Son of God",
+		"publisher": "Fortress Press",
+		"year": "2003"
+	},
+	"guignard": {
+		"kind": "study",
+		"author": "Christophe Guignard",
+		"title": "0323: A Forgotten 4th or 5th Century Greek Fragment of the Gospel of John in the Syrus Sinaiticus",
+		"publisher": "Novum Testamentum 57",
+		"year": "2015"
+	},
+	"intf-liste": {
+		"kind": "reference",
+		"author": "Institute for New Testament Textual Research, Münster",
+		"title": "Kurzgefasste Liste (the register of Greek New Testament manuscripts)",
+		"publisher": "New Testament Virtual Manuscript Room",
+		"year": "online",
+		"url": "https://ntvmr.uni-muenster.de/liste"
 	}
 }

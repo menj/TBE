@@ -20,6 +20,14 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.70
+
+Open an admin screen once, so the new addresses work. If you come from a version before 0.10.69, read the note on it below as well. The two comparisons of the Gospel narratives and the 31 manuscripts are marked `review: pending` in their data files; read them before you point readers to them.
+
+### To 0.10.69
+
+Open an admin screen once, so the new addresses work. A WordPress page with the address `/difficulties/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, add the link there by hand. The difficulties, the readings and the comparisons are marked `review: pending` in their data files; read them before you point readers to them.
+
 ### To 0.10.68
 
 `data/concordance/` and `data/encyclopedia/` add 316 files, about 10 MB. Open an admin screen once, so the new addresses work. WordPress pages with the addresses `/concordance/`, `/word-frequency/` or `/encyclopedia/` would be hidden: rename them first. If the footer or the home page has been edited in the Site Editor, add the three links there by hand. The 224 descriptions in the encyclopedia are in `data/encyclopedia/descriptions.json`; read them before you point readers to them.

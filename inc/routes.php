@@ -20,6 +20,11 @@ add_action(
 		add_rewrite_rule( '^lexicon/([gh][0-9]{1,4})/?$', 'index.php?tbe_view=lexicon-entry&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^manuscripts/?$', 'index.php?tbe_view=manuscripts', 'top' );
 		add_rewrite_rule( '^manuscripts/hebrew/?$', 'index.php?tbe_view=manuscripts-hebrew', 'top' );
+		add_rewrite_rule( '^manuscripts/witnesses/?$', 'index.php?tbe_view=witnesses', 'top' );
+		add_rewrite_rule( '^manuscripts/witnesses/([a-z0-9-]+)/?$', 'index.php?tbe_view=witness&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^manuscripts/hebrew/([a-z0-9-]+)/?$', 'index.php?tbe_view=comparison&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^difficulties/?$', 'index.php?tbe_view=difficulties', 'top' );
+		add_rewrite_rule( '^difficulties/([a-z0-9-]+)/?$', 'index.php?tbe_view=difficulty&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^manuscripts/([a-z0-9-]+)/?$', 'index.php?tbe_view=manuscript&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^parallels/?$', 'index.php?tbe_view=gospels', 'top' );
 		add_rewrite_rule( '^parallels/([a-z0-9-]+)/?$', 'index.php?tbe_view=gospel&tbe_ms=$matches[1]', 'top' );
@@ -77,7 +82,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'encyclopedia-entry' === $view ) {
@@ -162,6 +167,27 @@ function tbe_request(): ?array {
 			'proposition' => $proposition,
 		) : array( 'view' => 'missing' );
 	}
+	if ( 'difficulty' === $view ) {
+		$difficulty     = TBE_Difficulties::get( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $difficulty ? array(
+			'view'       => 'difficulty',
+			'difficulty' => $difficulty,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'witness' === $view ) {
+		$witness        = TBE_Witnesses::get( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $witness ? array(
+			'view'    => 'witness',
+			'witness' => $witness,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'comparison' === $view ) {
+		$comparison     = TBE_Comparisons::get( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $comparison ? array(
+			'view'       => 'comparison',
+			'comparison' => $comparison,
+		) : array( 'view' => 'missing' );
+	}
 	if ( 'words-page' === $view ) {
 		$page           = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
 		return $request = TBE_Words::units( $page ) ? array(
@@ -170,6 +196,13 @@ function tbe_request(): ?array {
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'gospel' === $view ) {
+		$narrative = TBE_Gospel_Tools::narrative( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		if ( $narrative ) {
+			return $request = array(
+				'view'      => 'narrative',
+				'narrative' => $narrative,
+			);
+		}
 		$passage        = TBE_Gospels::passage( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
 		return $request = $passage ? array(
 			'view'    => 'gospel',
@@ -441,6 +474,25 @@ add_filter(
 				break;
 			case 'evidence-page':
 				$parts['title'] = (string) $request['proposition']['title'];
+				break;
+			case 'difficulties':
+				$parts['title'] = __( 'Biblical difficulties', 'tbe-child' );
+				break;
+			case 'difficulty':
+				$parts['title'] = (string) $request['difficulty']['title'];
+				break;
+			case 'witnesses':
+				$parts['title'] = __( 'The manuscripts themselves', 'tbe-child' );
+				break;
+			case 'witness':
+				$parts['title'] = (string) $request['witness']['name'];
+				break;
+			case 'narrative':
+				$parts['title'] = (string) $request['narrative']['title'];
+				break;
+			case 'comparison':
+				/* translators: 1: verse, 2: what the texts differ about */
+				$parts['title'] = tbe_seo_clip( sprintf( __( '%1$s: %2$s', 'tbe-child' ), TBE_Comparisons::label( $request['comparison'] ), (string) $request['comparison']['title'] ), 60 );
 				break;
 			case 'concordance':
 				$parts['title'] = __( 'Concordance', 'tbe-child' );

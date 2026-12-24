@@ -109,23 +109,25 @@ final class TBE_Gospels {
 	}
 
 	/**
-	 * The ESV verses of one Gospel's part of a passage, each range in turn.
+	 * The verses of one Gospel's part of a passage in a translation, the ESV unless another is asked for, each
+	 * range in turn.
 	 *
 	 * @return array<int,array<int,array{c:int,n:int,t:string}>> One list of verses per range.
 	 */
-	public static function verses( array $p, string $book ): array {
+	public static function verses( array $p, string $book, string $translation = 'esv' ): array {
 		$out = array();
 		foreach ( (array) ( $p['refs'][ $book ]['ranges'] ?? array() ) as $range ) {
 			[ $c1, $v1, $c2, $v2 ] = array_map( 'intval', $range );
 			$part                  = array();
 			for ( $c = $c1; $c <= $c2; $c++ ) {
-				foreach ( (array) TBE_Bible::chapter( $book, $c ) as $verse ) {
-					$n = (int) $verse['n'];
+				$text = 'esv' === $translation ? array_column( (array) TBE_Bible::chapter( $book, $c ), 't', 'n' ) : TBE_Translations::chapter( $translation, $book, $c );
+				foreach ( $text as $n => $words ) {
+					$n = (int) $n;
 					if ( ( $c > $c1 || $n >= $v1 ) && ( $c < $c2 || $n <= $v2 ) ) {
 						$part[] = array(
 							'c' => $c,
 							'n' => $n,
-							't' => trim( (string) preg_replace( '/\s+/', ' ', str_replace( array( '[[', ']]' ), '', (string) $verse['t'] ) ) ),
+							't' => trim( (string) preg_replace( '/\s+/', ' ', str_replace( array( '[[', ']]' ), '', (string) $words ) ) ),
 						);
 					}
 				}
@@ -187,12 +189,14 @@ function tbe_gospels_percent( int $part, int $whole ): string {
 }
 
 /** The credit under every page of the section: the text and the Greek. The tables name no source (18 December 2026). */
-function tbe_gospels_credit(): string {
+function tbe_gospels_credit( string $translation = 'esv' ): string {
+	$t = TBE_Translations::all()[ $translation ];
 	return '<p class="tbe-muted tbe-gospels__credit">' . wp_kses_post(
 		sprintf(
-			/* translators: %s: link to the Sources page */
-			__( 'Scripture is the ESV. The Greek words are counted from the STEPBible interlinear; see %s.', 'tbe-child' ),
-			'<a href="' . esc_url( home_url( '/sources/' ) ) . '">' . esc_html__( 'Sources', 'tbe-child' ) . '</a>'
+			/* translators: 1: link to the Sources page, 2: translation */
+			__( 'Scripture is the %2$s. The Greek words are counted from the STEPBible interlinear; see %1$s.', 'tbe-child' ),
+			'<a href="' . esc_url( home_url( '/sources/' ) ) . '">' . esc_html__( 'Sources', 'tbe-child' ) . '</a>',
+			esc_html( $t['short'] )
 		)
 	) . '</p>';
 }
@@ -201,7 +205,7 @@ function tbe_gospels_credit(): string {
 function tbe_gospels_method(): string {
 	return '<details class="tbe-gospels__method"><summary>' . esc_html__( 'How the shared words are counted', 'tbe-child' ) . '</summary>'
 		. '<p>' . esc_html__( 'Each Gospel’s part of the passage is taken in Greek, word by word, from the STEPBible interlinear. Words are compared by their dictionary form, so “said” and “says” count as the same word. A word counts as shared as many times as both Gospels use it: if Mark has a word four times and Matthew three, they share three. Small words such as “the” and “and” count like any other.', 'tbe-child' ) . '</p>'
-		. '<p>' . esc_html__( 'The count is a measure of wording, not of meaning. Jesus taught in Aramaic, and the Gospels were written in Greek; two writers who remember the same event in their own words do not share most of their Greek. A count alone does not show that one Gospel used another. What scholars weigh in that argument is long runs of the same words in the same order, which the columns let you read; the count points to where to look.', 'tbe-child' ) . '</p>'
+		. '<p>' . esc_html__( 'The count is a measure of wording, not of meaning. Jesus taught in Aramaic, and the Gospels were written in Greek; two writers who remember the same event in their own words do not share most of their Greek. A count alone does not show that one Gospel used another. What scholars weigh in that argument is long runs of the same words in the same order. The page of a passage sets those in line; the count points to where to look.', 'tbe-child' ) . '</p>'
 		. '<p>' . esc_html__( 'Because the small words count, two Gospels telling the same scene in their own words still share a good part of their Greek: John, whose account of the empty tomb is told in his own way, shares more than half of Mark’s words there. A figure means most beside the same pair elsewhere, and beside the text itself.', 'tbe-child' ) . '</p>'
 		. '<p>' . esc_html__( 'Where the table gives part of a verse (“9a”), the whole verse is counted and shown.', 'tbe-child' ) . '</p></details>';
 }
@@ -216,7 +220,7 @@ function tbe_view_gospels(): string {
 	if ( ! $passages ) {
 		return $out . '<p class="tbe-notice">' . esc_html__( 'The Gospel parallels have not been built yet.', 'tbe-child' ) . '</p></div>';
 	}
-	$out .= tbe_picture( 'gospels' ) . tbe_gospels_method();
+	$out .= tbe_picture( 'gospels' ) . tbe_gospels_narratives() . tbe_gospels_method();
 
 	$out .= '<nav class="tbe-gospels__toc" aria-label="' . esc_attr__( 'Sections', 'tbe-child' ) . '"><ol>';
 	foreach ( $sections as $n => $title ) {
@@ -245,8 +249,8 @@ function tbe_view_gospels(): string {
 	return $out . tbe_gospels_credit() . '</div>';
 }
 
-/** One Gospel's column: its reference, linked to the reader, and its ESV text. */
-function tbe_gospels_column( array $p, string $book ): string {
+/** One Gospel's column: its reference, linked to the reader, and its text. */
+function tbe_gospels_column( array $p, string $book, string $translation = 'esv' ): string {
 	$ranges = (array) ( $p['refs'][ $book ]['ranges'] ?? array() );
 	$head   = esc_html( TBE_Gospels::name( $book ) ) . ' <span class="tbe-gospels__ref">' . esc_html( TBE_Gospels::ref( $p, $book ) ) . '</span>';
 	if ( $ranges ) {
@@ -263,7 +267,7 @@ function tbe_gospels_column( array $p, string $book ): string {
 		) . '</p></section>';
 	}
 	$parts = array();
-	foreach ( TBE_Gospels::verses( $p, $book ) as $verses ) {
+	foreach ( TBE_Gospels::verses( $p, $book, $translation ) as $verses ) {
 		$text = '';
 		$last = 0;
 		foreach ( $verses as $v ) {
@@ -276,8 +280,13 @@ function tbe_gospels_column( array $p, string $book ): string {
 	return $out . implode( '<p class="tbe-gospels__gap" aria-hidden="true">…</p>', $parts ) . '</section>';
 }
 
-/** /parallels/{passage}/: the Gospels in columns, the notes on where they differ, and the shared words. */
-function tbe_view_gospel_passage( array $p ): string {
+/**
+ * /parallels/{passage}/: the Gospels in columns, the notes on where they differ, the shared words and the Greek in
+ * line. The translation and the pair of Gospels are in the address (inc/gospel-tools.php).
+ */
+function tbe_view_gospel_passage( array $p, array $get = array() ): string {
+	$chosen   = TBE_Gospel_Tools::translation( $get );
+	$pair     = TBE_Gospel_Tools::pair( $p, $get );
 	$books    = TBE_Gospels::books_of( $p );
 	$sections = TBE_Gospels::sections();
 	$out      = '<div class="tbe-reader tbe-gospels tbe-gospels--passage">';
@@ -302,9 +311,20 @@ function tbe_view_gospel_passage( array $p ): string {
 		$out .= '</section>';
 	}
 
+	foreach ( TBE_Gospel_Tools::narratives() as $id => $narrative ) {
+		if ( (int) $narrative['section'] === (int) $p['section'] ) {
+			$out .= '<p class="tbe-center"><a href="' . esc_url( TBE_Gospels::url( (string) $id ) ) . '">' . esc_html( (string) $narrative['title'] ) . '</a> <span class="tbe-muted">' . esc_html__( 'Point by point', 'tbe-child' ) . '</span></p>';
+		}
+	}
+	$versions = array();
+	$asked    = is_string( $get['g'] ?? null ) ? $pair : '';
+	foreach ( TBE_Gospel_Tools::translations() as $id ) {
+		$versions[ $id ] = array( TBE_Translations::all()[ $id ]['short'], TBE_Gospel_Tools::url( (string) $p['id'], $id, $asked ) . '#text' );
+	}
+	$out .= '<div class="tbe-gospels__tools" id="text">' . tbe_gospels_choice( __( 'Translation', 'tbe-child' ), $versions, $chosen ) . tbe_gospels_files( (string) $p['id'], $chosen ) . '</div>';
 	$out .= '<div class="tbe-gospels__cols tbe-gospels__cols--' . count( $books ) . '">';
 	foreach ( $books as $book ) {
-		$out .= tbe_gospels_column( $p, $book );
+		$out .= tbe_gospels_column( $p, $book, $chosen );
 	}
 	$out .= '</div>';
 
@@ -330,6 +350,8 @@ function tbe_view_gospel_passage( array $p ): string {
 		$out .= '</tbody></table></div>' . tbe_gospels_method();
 	}
 
+	$out .= tbe_gospels_greek( $p, $pair, $chosen );
+
 	$also = array_filter( array_map( array( 'TBE_Gospels', 'passage' ), (array) ( $p['also'] ?? array() ) ) );
 	if ( $also ) {
 		$out  .= '<p class="tbe-muted">' . esc_html__( 'The table lists this passage again, where another Gospel places it:', 'tbe-child' ) . ' ';
@@ -345,7 +367,7 @@ function tbe_view_gospel_passage( array $p ): string {
 		. ( $prev ? '<a class="tbe-pager__prev" rel="prev" href="' . esc_url( TBE_Gospels::url( (string) $prev['id'] ) ) . '"><span aria-hidden="true">←</span> ' . esc_html( (string) $prev['title'] ) . '</a>' : '<span></span>' )
 		. ( $next ? '<a class="tbe-pager__next" rel="next" href="' . esc_url( TBE_Gospels::url( (string) $next['id'] ) ) . '">' . esc_html( (string) $next['title'] ) . ' <span aria-hidden="true">→</span></a>' : '' )
 		. '</nav>';
-	return $out . tbe_gospels_credit() . '</div>';
+	return $out . tbe_gospels_credit( $chosen ) . '</div>';
 }
 
 /** Under a Gospel chapter in the reader: the parallel passages it takes part in. */
