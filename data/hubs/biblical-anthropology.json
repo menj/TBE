@@ -1,0 +1,249 @@
+{
+	"id": "biblical-anthropology",
+	"name": "Biblical Anthropology",
+	"subtitle": "What the Bible Says a Human Being Is",
+	"description": "Biblical anthropology studies the human being in the Bible: the image of God, soul and body, woman and man, and whether people are made good.",
+	"intro": [
+		"Biblical anthropology asks what the biblical writers thought a human being is. What went wrong with human beings is the subject of <a href=\"/peccatism/\">Peccatism</a>."
+	],
+	"questions": [
+		{
+			"id": "image",
+			"question": "What is the image of God?",
+			"passages": [
+				"Genesis 1:26-27",
+				"Genesis 9:6"
+			],
+			"see": [
+				"Genesis 5:1-3",
+				"Psalm 8:4-6",
+				"James 3:9"
+			],
+			"text": [
+				"Genesis says that God made man “in his own image” and does not explain the phrase. The next words are about rule over the animals. Genesis 5:3 says that Adam fathered a son “in his own likeness, after his image”.",
+				"The image is not lost after the garden: in Genesis 9:6 it is still the reason why human blood may not be shed."
+			],
+			"readings": [
+				{
+					"name": "Rule on God’s behalf",
+					"text": "Kings in Egypt and Mesopotamia were called the image of a god. Richard Middleton argues that Genesis gives this royal title to every human being."
+				},
+				{
+					"name": "Reason or soul",
+					"text": "Many Christian writers since antiquity have found the image in the mind."
+				},
+				{
+					"name": "Relation",
+					"text": "The image is male and female together, or the human being as one whom God addresses."
+				}
+			],
+			"assessment": {
+				"text": "The royal reading fits both the ancient setting and the next words of the verse. The verse gives the task and not a definition, so the others cannot be ruled out.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Genesis 1:27",
+					"in his own image"
+				],
+				[
+					"Genesis 5:3",
+					"in his own likeness, after his image"
+				]
+			]
+		},
+		{
+			"id": "soul",
+			"question": "Does the Bible teach an immortal soul?",
+			"passages": [
+				"Genesis 2:7",
+				"Matthew 10:28"
+			],
+			"see": [
+				"Genesis 1:20",
+				"1 Samuel 28:15",
+				"Luke 16:22-24",
+				"1 Corinthians 15:53"
+			],
+			"text": [
+				"In Genesis 2:7 man does not receive a soul: he “became a living creature”. The word is <a href=\"/lexicon/h5315/\"><em>nephesh</em></a>, used of animals in Genesis 1:20 as well. Ezekiel 18:4 says “the soul who sins shall die”.",
+				"Some New Testament texts separate soul and body. In Matthew 10:28 people can kill the body “but cannot kill the soul”, though God can destroy both. Only God “has immortality” in 1 Timothy 6:16."
+			],
+			"readings": [
+				{
+					"name": "A whole person",
+					"text": "Hans Walter Wolff and others read the Hebrew terms as names for the whole person seen from different sides: need, frailty, thought."
+				},
+				{
+					"name": "Soul and body",
+					"text": "The dead speak and are aware in 1 Samuel 28 and Luke 16, which suggests something that outlives the body. The Fifth Lateran Council declared the soul immortal in 1513."
+				}
+			],
+			"assessment": {
+				"text": "The Hebrew Bible has no doctrine of an immortal soul. The New Testament hopes for resurrection, and in a few places assumes that something survives until then.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Genesis 2:7",
+					"became a living creature"
+				],
+				[
+					"Ezekiel 18:4",
+					"the soul who sins shall die"
+				],
+				[
+					"Matthew 10:28",
+					"but cannot kill the soul"
+				],
+				[
+					"1 Timothy 6:16",
+					"has immortality"
+				]
+			]
+		},
+		{
+			"id": "woman-and-man",
+			"question": "Are woman and man equal in creation?",
+			"passages": [
+				"Genesis 1:27",
+				"Genesis 2:18",
+				"1 Corinthians 11:7-9"
+			],
+			"see": [
+				"Genesis 3:16",
+				"Psalm 121:2",
+				"1 Corinthians 11:11-12"
+			],
+			"text": [
+				"Genesis 1 makes male and female together, both in the image. Genesis 2 makes the man first and the woman as “a helper fit for him”. The word “helper” does not mean a lesser: Psalm 121 uses it of God.",
+				"Paul argues from the second account that man “is the image and glory of God, but woman is the glory of man”. In Galatians 3:28 he writes that in Christ “there is no male and female”."
+			],
+			"readings": [
+				{
+					"name": "Equal, with an order",
+					"text": "Both bear the image, and the order of creation gives the man a leading part."
+				},
+				{
+					"name": "Equal, and the order is the Fall",
+					"text": "The man’s rule first appears in Genesis 3:16, as a result of what went wrong."
+				}
+			],
+			"assessment": {
+				"text": "Genesis 1 states equality in the image. Paul’s argument in 1 Corinthians 11 does not repeat it. Readers divide on which passage should govern the other.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"quotes": [
+				[
+					"Genesis 2:18",
+					"a helper fit for him"
+				],
+				[
+					"1 Corinthians 11:7",
+					"is the image and glory of God, but woman is the glory of man"
+				],
+				[
+					"Galatians 3:28",
+					"there is no male and female"
+				]
+			]
+		},
+		{
+			"id": "good-or-evil",
+			"question": "Are human beings made good?",
+			"passages": [
+				"Genesis 1:31",
+				"Genesis 8:21"
+			],
+			"see": [
+				"Genesis 4:7",
+				"Psalm 8:5",
+				"Romans 5:12"
+			],
+			"text": [
+				"God sees everything he has made as “very good”. After the flood he says that “the intention of man’s heart is evil from his youth”. Ecclesiastes 7:29 joins the two: “God made man upright, but they have sought out many schemes”."
+			],
+			"readings": [
+				{
+					"name": "Good, and free to turn",
+					"text": "Each person has the inclination to evil and the power to master it, as God tells Cain in Genesis 4:7."
+				},
+				{
+					"name": "Good, then damaged",
+					"text": "The change came with Adam and passed to all. The studies under Peccatism follow this argument."
+				}
+			],
+			"assessment": {
+				"text": "The Hebrew Bible holds that people are God’s good work and that they regularly do evil. It does not explain the second by a change in nature.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Genesis 1:31",
+					"very good"
+				],
+				[
+					"Genesis 8:21",
+					"the intention of man’s heart is evil from his youth"
+				],
+				[
+					"Ecclesiastes 7:29",
+					"God made man upright, but they have sought out many schemes"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"H0120",
+			"Man, humankind, and the name Adam."
+		],
+		[
+			"H6754",
+			"Image, statue."
+		],
+		[
+			"H5315",
+			"Throat, life, person: often translated “soul”."
+		],
+		[
+			"G5590",
+			"Life, soul."
+		],
+		[
+			"G4561",
+			"Flesh."
+		]
+	],
+	"timeline": [
+		[
+			"Early third century",
+			"Tertullian writes On the Resurrection of the Flesh.",
+			""
+		],
+		[
+			"1513",
+			"The Fifth Lateran Council declares the soul immortal.",
+			""
+		]
+	],
+	"sources": [
+		"tertullian-flesh",
+		"lateran-5",
+		"middleton",
+		"wolff"
+	],
+	"related": [
+		"peccatism/origin-of-sin",
+		"peccatism/human-depravity",
+		"eschatology",
+		"biblical-ethics"
+	],
+	"links": [],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

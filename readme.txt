@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.62
+Stable tag: 0.10.63
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -26,6 +26,7 @@ What a visitor gets:
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
 * A Manuscripts section at /manuscripts/: twenty-two places where the Greek manuscripts disagree, most of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
+* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
 * Three colour schemes, or your own colours. The site is light only.
 
@@ -168,6 +169,10 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.63 =
+* Theological Studies, at /theological-studies/: twelve subjects in biblical theology. Ten are new pages, from God, Christ and the Spirit to law, prophets and the last things. Each asks four questions and answers them with the passages, the main readings, an assessment and the sources. Peccatism and Saviourism are the other two.
+* "Studies" in the menu, and links on the home page and in the footer. Bible chapters and the search page list the new questions.
 
 = 0.10.62 =
 * Two subject hubs. Peccatism, at /peccatism/, studies sin in 13 pages; Saviourism, at /saviourism/, studies salvation in 19. Each study quotes its passages, explains the Hebrew and Greek words, sets the different readings side by side with their history, gives the site's assessment and lists its sources.
@@ -376,6 +381,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.63 =
+Read the ten new subjects under /theological-studies/ before you share them.
 
 = 0.10.62 =
 Read the new studies at /peccatism/ and /saviourism/ before you share them.

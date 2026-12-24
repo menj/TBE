@@ -268,7 +268,7 @@ add_action(
 		}
 
 		// The subject hubs (0.10.62). A Bible chapter lists the studies that read it, in a box base styles cover.
-		$hubs = $request && in_array( $request['view'], array( 'hub', 'hub-topic' ), true );
+		$hubs = $request && in_array( $request['view'], array( 'hub', 'hub-topic', 'theology', 'theology-section' ), true );
 		if ( $hubs ) {
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );

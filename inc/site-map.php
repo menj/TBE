@@ -92,6 +92,12 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Gospels::passages() ) as $id ) {
 				$urls[] = TBE_Gospels::url( (string) $id );
 			}
+			if ( TBE_Theology::landing() ) {
+				$urls[] = TBE_Theology::url();
+			}
+			foreach ( array_keys( TBE_Theology::sections() ) as $id ) {
+				$urls[] = TBE_Theology::url( (string) $id );
+			}
 			foreach ( array_keys( TBE_Hubs::all() ) as $hub ) {
 				$urls[] = TBE_Hubs::url( (string) $hub );
 				foreach ( array_keys( TBE_Hubs::topics( (string) $hub ) ) as $id ) {
@@ -108,7 +114,8 @@ function tbe_sitemap_urls( string $part ): array {
 /** When the theme's pages last changed: the newest of its data index files and style.css, as W3C time. */
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
-	foreach ( array( 'books.json', 'canons.json', 'hubs/peccatism.json', 'hubs/saviourism.json', 'lxx/index.json', 'lexicon/g-index.json' ) as $file ) {
+	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -353,6 +360,16 @@ function tbe_view_site_map(): string {
 		$lxx[] = array( TBE_Septuagint::url( (string) $slug ), (string) $book['name'], (string) ( $book['greek'] ?? '' ) );
 	}
 	$sections[] = array( 'septuagint', __( 'The Septuagint', 'tbe-child' ), __( 'The Greek Old Testament, with Brenton\'s English.', 'tbe-child' ), tbe_site_map_links( $lxx ) );
+
+	// Theological Studies: the landing page and its one-page subjects (0.10.63).
+	$landing = TBE_Theology::landing();
+	if ( $landing ) {
+		$subjects = array( array( TBE_Theology::url(), __( 'All twelve subjects', 'tbe-child' ), '' ) );
+		foreach ( TBE_Theology::sections() as $id => $section ) {
+			$subjects[] = array( TBE_Theology::url( (string) $id ), (string) $section['name'], (string) $section['subtitle'] );
+		}
+		$sections[] = array( 'theology', (string) $landing['name'], (string) $landing['subtitle'], tbe_site_map_links( $subjects ) );
+	}
 
 	// The subject hubs, each with its studies (0.10.62).
 	foreach ( TBE_Hubs::all() as $id => $hub ) {

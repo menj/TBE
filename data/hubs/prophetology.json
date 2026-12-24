@@ -1,0 +1,236 @@
+{
+	"id": "prophetology",
+	"name": "Prophetology",
+	"subtitle": "Prophets, Their Calling and Their Words",
+	"description": "Prophetology studies prophets in the Bible: what a prophet is, how to tell a true one, whether Jesus was one, and who the prophet like Moses is.",
+	"intro": [
+		"Prophetology is the study of prophets: how they are called, what they say and how they were tested. The Hebrew Bible knows court prophets, bands of prophets, women prophets such as Deborah and Huldah, and prophets whose words fill whole books."
+	],
+	"questions": [
+		{
+			"id": "what-is",
+			"question": "What is a prophet?",
+			"passages": [
+				"Exodus 7:1",
+				"Jeremiah 1:9"
+			],
+			"see": [
+				"Amos 7:14-15",
+				"Isaiah 6:8-9",
+				"Judges 4:4",
+				"2 Kings 22:14"
+			],
+			"text": [
+				"Exodus explains the word by comparison: Moses will be like God to Pharaoh, “and your brother Aaron shall be your prophet”. A prophet speaks for another. To Jeremiah God says “I have put my words in your mouth”.",
+				"First Samuel notes that the word had changed: “today’s “prophet” was formerly called a seer”."
+			],
+			"readings": [
+				{
+					"name": "A messenger",
+					"text": "The prophet brings God’s word to the present: a charge, a warning, a promise. Prediction is part of this and not its purpose."
+				},
+				{
+					"name": "One who foretells",
+					"text": "Later readers, and the New Testament often, look to the prophets for what was to come."
+				}
+			],
+			"assessment": {
+				"text": "In the prophetic books most of the words are about the writer’s own time. Prediction is there, but usually near at hand and tied to a demand.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Exodus 7:1",
+					"and your brother Aaron shall be your prophet"
+				],
+				[
+					"Jeremiah 1:9",
+					"I have put my words in your mouth"
+				],
+				[
+					"1 Samuel 9:9",
+					"today’s “prophet” was formerly called a seer"
+				]
+			]
+		},
+		{
+			"id": "true-and-false",
+			"question": "How can a true prophet be known?",
+			"passages": [
+				"Deuteronomy 18:21-22",
+				"Deuteronomy 13:1-3"
+			],
+			"see": [
+				"Jeremiah 28:5-9",
+				"Jeremiah 18:7-8",
+				"Jonah 3:4-10",
+				"Matthew 7:15-16"
+			],
+			"text": [
+				"Deuteronomy gives two tests. A word that “does not come to pass or come true” was not from the LORD. But even a sign that comes true proves nothing if the prophet says “Let us go after other gods”.",
+				"Jonah announced that Nineveh would fall in forty days, and it did not, because the people repented. Jeremiah 18:7-8 explains that such warnings carry a condition."
+			],
+			"readings": [
+				{
+					"name": "The message decides",
+					"text": "Loyalty to God is the first test, and fulfilment the second."
+				},
+				{
+					"name": "Only time decides",
+					"text": "In Jeremiah 28 two prophets contradict each other in the same words, and the hearers cannot tell which is true until later."
+				}
+			],
+			"assessment": {
+				"text": "The tests are clear on paper and hard to use at the time, as Jeremiah 28 shows. The condition in Jeremiah 18 also means that a failed threat does not by itself show a false prophet.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Deuteronomy 18:22",
+					"does not come to pass or come true"
+				],
+				[
+					"Deuteronomy 13:2",
+					"Let us go after other gods"
+				]
+			]
+		},
+		{
+			"id": "jesus",
+			"question": "Was Jesus a prophet?",
+			"passages": [
+				"Matthew 21:11",
+				"Luke 24:19",
+				"Mark 6:4"
+			],
+			"see": [
+				"Luke 7:16",
+				"Luke 13:33",
+				"John 4:19",
+				"Mark 8:28-29"
+			],
+			"text": [
+				"The crowds call him “the prophet Jesus, from Nazareth of Galilee”, and two disciples describe him as “a man who was a prophet mighty in deed and word before God and all the people”. He speaks of himself as one: “A prophet is not without honor, except in his hometown”. In Luke 13:33 he expects to die as prophets do."
+			],
+			"readings": [
+				{
+					"name": "A prophet above all",
+					"text": "Many historians, among them E. P. Sanders and Dale Allison, describe Jesus as a prophet of Israel’s restoration or of the end."
+				},
+				{
+					"name": "A prophet and more",
+					"text": "The Gospels accept the title and go beyond it: in Mark 8:28-29 “one of the prophets” is what others say, and Peter answers “the Christ”."
+				}
+			],
+			"assessment": {
+				"text": "That Jesus was seen as a prophet, and spoke of himself in those terms, is among the better attested facts about him. The Gospels hold that the title is true and not sufficient.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Matthew 21:11",
+					"the prophet Jesus, from Nazareth of Galilee"
+				],
+				[
+					"Luke 24:19",
+					"a man who was a prophet mighty in deed and word before God and all the people"
+				],
+				[
+					"Mark 6:4",
+					"A prophet is not without honor, except in his hometown"
+				]
+			]
+		},
+		{
+			"id": "like-moses",
+			"question": "Who is the prophet like Moses?",
+			"passages": [
+				"Deuteronomy 18:15",
+				"Deuteronomy 18:18",
+				"Deuteronomy 34:10"
+			],
+			"see": [
+				"Deuteronomy 18:9-14",
+				"John 6:14",
+				"Acts 3:22",
+				"Acts 7:37"
+			],
+			"text": [
+				"Moses says that God will raise up “a prophet like me from among you, from your brothers”. The passage goes on to say how to test prophets, which suggests that more than one is meant. The end of the book looks back: “there has not arisen a prophet since in Israel like Moses”.",
+				"By the first century some expected one such person. People ask John the Baptist “Are you the Prophet?”, and Peter applies the text to Jesus in Acts 3:22."
+			],
+			"readings": [
+				{
+					"name": "A line of prophets",
+					"text": "God will send a prophet when one is needed, so that Israel does not turn to diviners, whom the verses just before forbid."
+				},
+				{
+					"name": "One who is to come",
+					"text": "The singular and the closing words of Deuteronomy point to a figure still awaited. The New Testament says that he is Jesus."
+				}
+			],
+			"assessment": {
+				"text": "In its own setting the promise most naturally covers a succession of prophets. The hope for one prophet is an early reading of it, and an old one by the time of the New Testament.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Deuteronomy 18:15",
+					"a prophet like me from among you, from your brothers"
+				],
+				[
+					"Deuteronomy 34:10",
+					"there has not arisen a prophet since in Israel like Moses"
+				],
+				[
+					"John 1:21",
+					"Are you the Prophet?"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"H5030",
+			"Prophet."
+		],
+		[
+			"H7203",
+			"Seer."
+		],
+		[
+			"H2374",
+			"Seer, one who has visions."
+		],
+		[
+			"G4396",
+			"Prophet."
+		]
+	],
+	"timeline": [],
+	"sources": [
+		"blenkinsopp",
+		"aune",
+		"sanders-jesus",
+		"allison",
+		"eusebius-5"
+	],
+	"related": [
+		"christology",
+		"pneumatology",
+		"eschatology",
+		"bibliology"
+	],
+	"links": [
+		[
+			"/parallels/",
+			"The Gospels side by side"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

@@ -349,5 +349,361 @@
 		"title": "Original Sin: Origins, Developments, Contemporary Meanings",
 		"publisher": "Paulist Press",
 		"year": "2002"
+	},
+	"theophilus": {
+		"kind": "primary",
+		"author": "Theophilus of Antioch",
+		"title": "To Autolycus, book 2",
+		"year": "second century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/02042.htm"
+	},
+	"tertullian-praxeas": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "Against Praxeas",
+		"year": "early third century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0317.htm"
+	},
+	"tertullian-flesh": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "On the Resurrection of the Flesh",
+		"year": "early third century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0316.htm"
+	},
+	"nicaea": {
+		"kind": "primary",
+		"author": "First Council of Nicaea",
+		"title": "Creed and Canons",
+		"year": "325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3801.htm"
+	},
+	"constantinople": {
+		"kind": "primary",
+		"author": "First Council of Constantinople",
+		"title": "Creed and Canons",
+		"year": "381",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3808.htm"
+	},
+	"chalcedon": {
+		"kind": "primary",
+		"author": "Council of Chalcedon",
+		"title": "Acts and Definition of Faith",
+		"year": "451",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3811.htm"
+	},
+	"arius": {
+		"kind": "primary",
+		"author": "Arius",
+		"title": "Letter to Eusebius of Nicomedia, in Theodoret, Ecclesiastical History, book 1",
+		"year": "about 320",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/27021.htm"
+	},
+	"basil-spirit": {
+		"kind": "primary",
+		"author": "Basil of Caesarea",
+		"title": "On the Holy Spirit",
+		"year": "late fourth century",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3203.htm"
+	},
+	"eusebius-5": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Church History, book 5",
+		"year": "early fourth century",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/250105.htm"
+	},
+	"clement-1": {
+		"kind": "primary",
+		"author": "Clement of Rome",
+		"title": "Letter to the Corinthians",
+		"year": "late first century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/1010.htm"
+	},
+	"didache": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "The Didache",
+		"year": "first or second century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0714.htm"
+	},
+	"ignatius-smyrna": {
+		"kind": "primary",
+		"author": "Ignatius of Antioch",
+		"title": "Letter to the Smyrnaeans",
+		"year": "early second century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0109.htm"
+	},
+	"irenaeus-3-3": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies, book 3, chapter 3",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103303.htm"
+	},
+	"cyprian-unity": {
+		"kind": "primary",
+		"author": "Cyprian",
+		"title": "On the Unity of the Church",
+		"year": "251",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/050701.htm"
+	},
+	"vatican-1": {
+		"kind": "primary",
+		"author": "First Vatican Council",
+		"title": "Decrees",
+		"year": "1869 to 1870",
+		"publisher": "Papal Encyclicals Online",
+		"url": "https://www.papalencyclicals.net/councils/ecum20.htm"
+	},
+	"lateran-5": {
+		"kind": "primary",
+		"author": "Fifth Lateran Council",
+		"title": "Decrees",
+		"year": "1512 to 1517",
+		"publisher": "Papal Encyclicals Online",
+		"url": "https://www.papalencyclicals.net/councils/ecum18.htm"
+	},
+	"athanasius-39": {
+		"kind": "primary",
+		"author": "Athanasius",
+		"title": "Letter 39, for Easter",
+		"year": "367",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2806039.htm"
+	},
+	"trent-4": {
+		"kind": "primary",
+		"author": "Council of Trent",
+		"title": "Decree on the Canonical Scriptures, fourth session",
+		"year": "1546",
+		"publisher": "Papal Encyclicals Online",
+		"url": "https://www.papalencyclicals.net/councils/trent/fourth-session.htm"
+	},
+	"dei-verbum": {
+		"kind": "primary",
+		"author": "Second Vatican Council",
+		"title": "Dei Verbum",
+		"year": "1965",
+		"publisher": "The Holy See",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+	},
+	"justin-trypho-80": {
+		"kind": "primary",
+		"author": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 69 to 88",
+		"year": "about 160",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/01286.htm"
+	},
+	"augustine-city-20": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "The City of God, book 20",
+		"year": "early fifth century",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/120120.htm"
+	},
+	"nyssa-soul": {
+		"kind": "primary",
+		"author": "Gregory of Nyssa",
+		"title": "On the Soul and the Resurrection",
+		"year": "late fourth century",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2915.htm"
+	},
+	"philo-decalogue": {
+		"kind": "primary",
+		"author": "Philo of Alexandria",
+		"title": "The Decalogue",
+		"year": "first century",
+		"publisher": "translated by C. D. Yonge, Early Christian Writings",
+		"url": "https://www.earlychristianwritings.com/yonge/book26.html"
+	},
+	"aquinas-law": {
+		"kind": "primary",
+		"author": "Thomas Aquinas",
+		"title": "Summa Theologiae, first part of the second part, question 99",
+		"year": "about 1271",
+		"publisher": "New Advent",
+		"url": "https://www.newadvent.org/summa/2099.htm"
+	},
+	"smith-monotheism": {
+		"kind": "study",
+		"author": "Mark S. Smith",
+		"title": "The Origins of Biblical Monotheism",
+		"publisher": "Oxford University Press",
+		"year": "2001"
+	},
+	"bauckham": {
+		"kind": "study",
+		"author": "Richard Bauckham",
+		"title": "Jesus and the God of Israel",
+		"publisher": "Eerdmans",
+		"year": "2008"
+	},
+	"hurtado": {
+		"kind": "study",
+		"author": "Larry W. Hurtado",
+		"title": "Lord Jesus Christ",
+		"publisher": "Eerdmans",
+		"year": "2003"
+	},
+	"dunn-christology": {
+		"kind": "study",
+		"author": "James D. G. Dunn",
+		"title": "Christology in the Making",
+		"publisher": "SCM Press",
+		"year": "1980"
+	},
+	"ehrman-god": {
+		"kind": "study",
+		"author": "Bart D. Ehrman",
+		"title": "How Jesus Became God",
+		"publisher": "HarperOne",
+		"year": "2014"
+	},
+	"levison": {
+		"kind": "study",
+		"author": "John R. Levison",
+		"title": "Filled with the Spirit",
+		"publisher": "Eerdmans",
+		"year": "2009"
+	},
+	"middleton": {
+		"kind": "study",
+		"author": "J. Richard Middleton",
+		"title": "The Liberating Image",
+		"publisher": "Brazos Press",
+		"year": "2005"
+	},
+	"wolff": {
+		"kind": "study",
+		"author": "Hans Walter Wolff",
+		"title": "Anthropology of the Old Testament",
+		"publisher": "SCM Press",
+		"year": "1974"
+	},
+	"barton-ethics": {
+		"kind": "study",
+		"author": "John Barton",
+		"title": "Ethics in Ancient Israel",
+		"publisher": "Oxford University Press",
+		"year": "2014"
+	},
+	"hays": {
+		"kind": "study",
+		"author": "Richard B. Hays",
+		"title": "The Moral Vision of the New Testament",
+		"publisher": "HarperSanFrancisco",
+		"year": "1996"
+	},
+	"brown-bishop": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "Priest and Bishop",
+		"publisher": "Paulist Press",
+		"year": "1970"
+	},
+	"sullivan": {
+		"kind": "study",
+		"author": "Francis A. Sullivan",
+		"title": "From Apostles to Bishops",
+		"publisher": "Paulist Press",
+		"year": "2001"
+	},
+	"sanders-jesus": {
+		"kind": "study",
+		"author": "E. P. Sanders",
+		"title": "Jesus and Judaism",
+		"publisher": "Fortress Press",
+		"year": "1985"
+	},
+	"sanders-law": {
+		"kind": "study",
+		"author": "E. P. Sanders",
+		"title": "Paul, the Law, and the Jewish People",
+		"publisher": "Fortress Press",
+		"year": "1983"
+	},
+	"metzger-canon": {
+		"kind": "study",
+		"author": "Bruce M. Metzger",
+		"title": "The Canon of the New Testament",
+		"publisher": "Clarendon Press",
+		"year": "1987"
+	},
+	"tov": {
+		"kind": "study",
+		"author": "Emanuel Tov",
+		"title": "Textual Criticism of the Hebrew Bible",
+		"publisher": "Fortress Press",
+		"year": "2011"
+	},
+	"blenkinsopp": {
+		"kind": "study",
+		"author": "Joseph Blenkinsopp",
+		"title": "A History of Prophecy in Israel",
+		"publisher": "Westminster Press",
+		"year": "1983"
+	},
+	"aune": {
+		"kind": "study",
+		"author": "David E. Aune",
+		"title": "Prophecy in Early Christianity and the Ancient Mediterranean World",
+		"publisher": "Eerdmans",
+		"year": "1983"
+	},
+	"allison": {
+		"kind": "study",
+		"author": "Dale C. Allison",
+		"title": "Constructing Jesus",
+		"publisher": "Baker Academic",
+		"year": "2010"
+	},
+	"collins": {
+		"kind": "study",
+		"author": "John J. Collins",
+		"title": "The Apocalyptic Imagination",
+		"publisher": "Crossroad",
+		"year": "1984"
+	},
+	"levenson": {
+		"kind": "study",
+		"author": "Jon D. Levenson",
+		"title": "Resurrection and the Restoration of Israel",
+		"publisher": "Yale University Press",
+		"year": "2006"
+	},
+	"bernstein": {
+		"kind": "study",
+		"author": "Alan E. Bernstein",
+		"title": "The Formation of Hell",
+		"publisher": "Cornell University Press",
+		"year": "1993"
+	},
+	"brown-paraclete": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "The Paraclete in the Fourth Gospel",
+		"journal": "New Testament Studies",
+		"volume": "13",
+		"pages": "113–132",
+		"year": "1967",
+		"doi": "10.1017/S0028688500018221"
 	}
 }

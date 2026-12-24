@@ -1,0 +1,256 @@
+{
+	"id": "bibliology",
+	"name": "Bibliology",
+	"subtitle": "How the Books Were Written, Copied and Gathered",
+	"description": "Bibliology studies the Bible itself: what it says of its own inspiration, when its books were fixed, how well they were copied, and claims of inerrancy.",
+	"intro": [
+		"Bibliology is the study of the Bible as a book, or as many books: how they came to be written, copied, collected and trusted. Much of this site belongs here, and the links below lead to it."
+	],
+	"questions": [
+		{
+			"id": "inspiration",
+			"question": "What does the Bible say about its own inspiration?",
+			"passages": [
+				"2 Timothy 3:15-16",
+				"Luke 1:1-4"
+			],
+			"see": [
+				"2 Peter 1:21",
+				"2 Peter 3:15-16",
+				"1 Corinthians 7:10-12"
+			],
+			"text": [
+				"The main text is “All Scripture is breathed out by God”. Its scripture is the “sacred writings” that Timothy had known from childhood, which were the Jewish scriptures. The New Testament did not yet exist as a collection.",
+				"The prophets often say “thus says the LORD”. Other writers describe ordinary work: Luke has “followed all things closely for some time past” and writes an orderly account, and Paul marks one ruling as his own: “I, not the Lord”."
+			],
+			"readings": [
+				{
+					"name": "Every word",
+					"text": "God so guided the writers that their words are his."
+				},
+				{
+					"name": "The message",
+					"text": "God speaks through human writers who remained people of their time."
+				},
+				{
+					"name": "A claim made for some parts",
+					"text": "The books differ in what they claim, and one verse cannot be applied to a collection made later."
+				}
+			],
+			"assessment": {
+				"text": "The verse applies first to the Jewish scriptures. Its extension to the New Testament is a judgement the church made, for which 2 Peter 3:16 is the earliest hint.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"2 Timothy 3:16",
+					"All Scripture is breathed out by God"
+				],
+				[
+					"2 Timothy 3:15",
+					"sacred writings"
+				],
+				[
+					"Luke 1:3",
+					"followed all things closely for some time past"
+				],
+				[
+					"1 Corinthians 7:12",
+					"I, not the Lord"
+				]
+			]
+		},
+		{
+			"id": "canon",
+			"question": "When was the list of books fixed?",
+			"passages": [
+				"Luke 24:44"
+			],
+			"see": [
+				"Jude 1:14-15",
+				"2 Peter 3:15-16"
+			],
+			"text": [
+				"Luke 24:44 names “the Law of Moses and the Prophets and the Psalms”, a collection in parts whose last part has only one name.",
+				"The first surviving list with exactly the twenty-seven books of the New Testament is the letter of Athanasius for Easter 367. He puts Esther outside the canon with Judith and Tobit, among books “appointed by the Fathers to be read” by new converts.",
+				"The Council of Trent fixed the Catholic list in 1546. Protestant, Orthodox and Ethiopian Bibles still differ from it and from one another."
+			],
+			"readings": [
+				{
+					"name": "Recognised",
+					"text": "The books had authority from the start, and the lists only record it."
+				},
+				{
+					"name": "Decided",
+					"text": "Communities chose over several centuries, and chose differently."
+				}
+			],
+			"assessment": {
+				"text": "There was no single moment. The core was settled early, the edges stayed open for centuries, and the churches do not agree on the Old Testament today.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Luke 24:44",
+					"the Law of Moses and the Prophets and the Psalms"
+				]
+			]
+		},
+		{
+			"id": "copying",
+			"question": "Has the text been preserved?",
+			"passages": [
+				"Isaiah 40:8",
+				"Jeremiah 8:8"
+			],
+			"see": [
+				"Mark 16:9-20",
+				"Deuteronomy 4:2"
+			],
+			"text": [
+				"Isaiah says that “the word of our God will stand forever”. Jeremiah accuses scribes of his own day: “the lying pen of the scribes has made it into a lie”.",
+				"No original survives, and the copies differ. Most differences are small. Some are whole passages: <a href=\"/manuscripts/mark-16-9-20/\">the long ending of Mark</a> and <a href=\"/manuscripts/john-7-53-8-11/\">the woman caught in adultery</a> are absent from the earliest Greek manuscripts."
+			],
+			"readings": [
+				{
+					"name": "Preserved in the whole tradition",
+					"text": "With so many copies the original wording is nearly always among them, and scholars can recover it."
+				},
+				{
+					"name": "Recovered in part",
+					"text": "The oldest form that can be reached is that of the copies we have, which may be some way from what the author wrote. Emanuel Tov shows that some Hebrew books circulated in more than one edition."
+				}
+			],
+			"assessment": {
+				"text": "The text can be established well for most verses, and the uncertain places are known. That is a strong claim about scholarship, and a different one from the claim that nothing was changed.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Isaiah 40:8",
+					"the word of our God will stand forever"
+				],
+				[
+					"Jeremiah 8:8",
+					"the lying pen of the scribes has made it into a lie"
+				]
+			]
+		},
+		{
+			"id": "inerrancy",
+			"question": "Is the Bible without error?",
+			"passages": [
+				"Matthew 27:9",
+				"Mark 2:25-26"
+			],
+			"see": [
+				"Zechariah 11:12-13",
+				"1 Samuel 21:1",
+				"Matthew 12:3-4",
+				"Luke 6:3-4"
+			],
+			"text": [
+				"Matthew 27:9 gives a prophecy to “the prophet Jeremiah” that is closest to Zechariah 11:12-13. Mark 2:26 puts David’s visit to the house of God “in the time of Abiathar the high priest”, where 1 Samuel 21:1 names Ahimelech. Matthew and Luke leave Abiathar out."
+			],
+			"readings": [
+				{
+					"name": "Without error in everything",
+					"text": "The apparent mistakes have explanations: Matthew joins two prophets and names the greater, and Mark means the part of the book about Abiathar."
+				},
+				{
+					"name": "Without error for salvation",
+					"text": "The Second Vatican Council says that the books teach “without error that truth which God wanted put into sacred writings” for the sake of salvation."
+				},
+				{
+					"name": "A human book",
+					"text": "The writers made ordinary mistakes, as other ancient writers did."
+				}
+			],
+			"assessment": {
+				"text": "The two cases are real difficulties, and the way Matthew and Luke handle Mark 2:26 suggests that early readers felt one of them. The claim of total inerrancy is a conclusion of faith that the examples have to be fitted to.",
+				"confidence": "probable",
+				"reception": "tradition_specific"
+			},
+			"quotes": [
+				[
+					"Matthew 27:9",
+					"the prophet Jeremiah"
+				],
+				[
+					"Mark 2:26",
+					"in the time of Abiathar the high priest"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"G1124",
+			"Writing, scripture."
+		],
+		[
+			"G2315",
+			"Breathed out by God: only in 2 Timothy 3:16."
+		],
+		[
+			"H8451",
+			"Teaching, law, Torah."
+		]
+	],
+	"timeline": [
+		[
+			"367",
+			"Athanasius lists the twenty-seven books of the New Testament.",
+			""
+		],
+		[
+			"1546",
+			"The Council of Trent fixes the Catholic list.",
+			""
+		],
+		[
+			"1965",
+			"The Second Vatican Council issues Dei Verbum.",
+			""
+		]
+	],
+	"sources": [
+		"athanasius-39",
+		"trent-4",
+		"dei-verbum",
+		"metzger-canon",
+		"tov"
+	],
+	"related": [
+		"ecclesiology",
+		"prophetology",
+		"theology-proper"
+	],
+	"links": [
+		[
+			"/which-bible/",
+			"Which Bible? How the canons differ"
+		],
+		[
+			"/manuscripts/",
+			"Passages where the manuscripts disagree"
+		],
+		[
+			"/manuscripts/hebrew/",
+			"Written and read in the Hebrew Bible"
+		],
+		[
+			"/septuagint/",
+			"The Septuagint"
+		],
+		[
+			"/bible/",
+			"The books, with those outside the 66"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

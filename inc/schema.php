@@ -373,9 +373,62 @@ function tbe_ld_graph(): array {
 		$page['license']   = 'https://creativecommons.org/licenses/by-sa/4.0/';
 		$extra[]           = tbe_ld_cntr_node();
 
+	} elseif ( $request && 'theology' === $request['view'] ) {
+		$home          = TBE_Theology::url();
+		$trail[]       = array( (string) $request['landing']['name'], $home );
+		$page['@type'] = 'CollectionPage';
+		$parts         = array();
+		foreach ( TBE_Theology::all() as $key => $subject ) {
+			$parts[] = array(
+				'@type'    => 'ListItem',
+				'position' => count( $parts ) + 1,
+				'url'      => TBE_Theology::url( (string) $key ),
+				'name'     => (string) $subject['name'],
+			);
+		}
+		$extra[]            = array(
+			'@type'           => 'ItemList',
+			'@id'             => $home . '#subjects-list',
+			'numberOfItems'   => count( $parts ),
+			'itemListElement' => $parts,
+		);
+		$page['mainEntity'] = tbe_ld_ref( $home . '#subjects-list' );
+
+	} elseif ( $request && 'theology-section' === $request['view'] ) {
+		$section = $request['section'];
+		$home    = TBE_Theology::url( (string) $section['id'] );
+		$trail[] = array( __( 'Theological Studies', 'tbe-child' ), TBE_Theology::url() );
+		$trail[] = array( (string) $section['name'], $home );
+		$extra[] = array(
+			'@type'       => 'DefinedTerm',
+			'@id'         => $home . '#term',
+			'name'        => (string) $section['name'],
+			'description' => (string) $section['subtitle'],
+			'url'         => $home,
+		);
+		$extra[] = array(
+			'@type'               => 'Article',
+			'@id'                 => $home . '#article',
+			'headline'            => (string) $section['name'],
+			'alternativeHeadline' => (string) $section['subtitle'],
+			'description'         => (string) $section['description'],
+			'articleSection'      => array_column( $section['questions'], 'question' ),
+			'url'                 => $home,
+			'inLanguage'          => 'en',
+			'datePublished'       => (string) $section['updated'],
+			'dateModified'        => (string) $section['updated'],
+			'author'              => tbe_ld_person( 0 ),
+			'publisher'           => tbe_ld_ref( tbe_ld_org_id() ),
+			'about'               => tbe_ld_ref( $home . '#term' ),
+			'mainEntityOfPage'    => tbe_ld_ref( $page_id ),
+		);
+
+		$page['mainEntity'] = tbe_ld_ref( $home . '#article' );
+
 	} elseif ( $request && in_array( $request['view'], array( 'hub', 'hub-topic' ), true ) ) {
 		$hub     = $request['hub'];
 		$home    = TBE_Hubs::url( (string) $hub['id'] );
+		$trail[] = array( __( 'Theological Studies', 'tbe-child' ), TBE_Theology::url() );
 		$trail[] = array( (string) $hub['name'], $home );
 		$term    = array(
 			'@type'         => 'DefinedTerm',

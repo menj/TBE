@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.63
+
+Owner request, 24 December 2026: the rest of the core theological sections. Nothing removed, nothing renamed.
+
+### Added
+- **Theological Studies** at `/theological-studies/` (`inc/theology.php`, `data/hubs/theological-studies.json`): the landing page of twelve subjects in four groups, each with its questions. Peccatism and Saviourism are two of them.
+- Ten subjects of one page each: `/theology-proper/`, `/christology/`, `/pneumatology/`, `/biblical-anthropology/`, `/biblical-ethics/`, `/biblical-law/`, `/ecclesiology/`, `/bibliology/`, `/prophetology/` and `/eschatology/`. Each asks four questions, and each question has its own anchor, the passages from the bundled ESV, the main readings, and the site's assessment with the strength of the evidence apart from its reception. A Hebrew and Greek word table, a timeline where there is one, related pages, sources and a citation box follow.
+- `data/hubs/sources.json` gains the 47 sources they cite.
+- "Studies" in the header menu; Theological Studies in the footer and on the home page.
+- The chapter note, the search section "In the studies", both sitemaps, titles, descriptions, canonicals, breadcrumbs and structured data cover the new pages. The breadcrumbs of the two hubs now pass through Theological Studies.
+- `tools/test_theology.php`.
+
+### Changed
+- The note on a Bible chapter reads "Read in 5 theological studies", since it now lists more than sin and salvation.
+
 ## 0.10.62
 
 Owner request, 24 December 2026: the Peccatism and Saviourism hubs. Nothing removed, nothing renamed.

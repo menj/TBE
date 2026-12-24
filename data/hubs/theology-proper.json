@@ -1,0 +1,245 @@
+{
+	"id": "theology-proper",
+	"name": "Theology Proper",
+	"subtitle": "The God of the Bible: Unity, Name and Character",
+	"description": "Theology proper studies God in the Bible: whether there is one God, what his name means, whether he changes his mind, and where the Trinity comes from.",
+	"intro": [
+		"Theology proper is the academic name for the study of God himself, apart from the study of Jesus, the Spirit or salvation.",
+		"The Bible was written over many centuries, and its writers do not all speak about God in the same way. The questions below set their statements side by side."
+	],
+	"questions": [
+		{
+			"id": "one-god",
+			"question": "Does the Bible teach that there is only one God?",
+			"passages": [
+				"Deuteronomy 6:4",
+				"Isaiah 45:5"
+			],
+			"see": [
+				"Psalm 82:1-7",
+				"Exodus 15:11",
+				"Mark 12:29"
+			],
+			"text": [
+				"Isaiah 45 says it without qualification: “besides me there is no God”. Deuteronomy 6:4 says that the LORD is one, and asks Israel to love him alone.",
+				"Other passages speak as if other gods exist. The song at the sea asks “Who is like you, O LORD, among the gods?”, and in Psalm 82:1 God gives judgement “in the midst of the gods”."
+			],
+			"readings": [
+				{
+					"name": "One God from the beginning",
+					"text": "The other “gods” are idols, angels or human judges, and the poets use the language of their neighbours without sharing the belief."
+				},
+				{
+					"name": "A belief that grew",
+					"text": "Mark S. Smith and others hold that Israel first worshipped one God among many, and that the denial of all others became explicit around the time of the exile."
+				}
+			],
+			"assessment": {
+				"text": "The denial that any other god exists is explicit in Isaiah 40 to 55. Earlier texts demand that Israel worship one God, which is not the same statement. The second reading explains more of the evidence.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Isaiah 45:5",
+					"besides me there is no God"
+				],
+				[
+					"Exodus 15:11",
+					"Who is like you, O LORD, among the gods?"
+				],
+				[
+					"Psalm 82:1",
+					"in the midst of the gods"
+				]
+			]
+		},
+		{
+			"id": "the-name",
+			"question": "When was the name of God first known?",
+			"passages": [
+				"Exodus 3:14-15",
+				"Exodus 6:2-3"
+			],
+			"see": [
+				"Genesis 15:7",
+				"Exodus 6:2-8"
+			],
+			"text": [
+				"In Exodus 6:3 God tells Moses that he appeared to Abraham, Isaac and Jacob as God Almighty, “but by my name the LORD I did not make myself known to them”. Genesis has people using the name long before: “At that time people began to call upon the name of the LORD”.",
+				"Where English Bibles print “the LORD”, the Hebrew has <a href=\"/lexicon/h3068/\"><em>the four letters YHWH</em></a>. Exodus 3:14 connects the name with the verb “to be”."
+			],
+			"readings": [
+				{
+					"name": "Two sources",
+					"text": "Many scholars see two accounts joined together: one in which the name was always known, and one in which it was first given to Moses."
+				},
+				{
+					"name": "The meaning was new, not the word",
+					"text": "The patriarchs knew the name but had not seen what it stood for, which was the rescue from Egypt."
+				}
+			],
+			"assessment": {
+				"text": "Read plainly, the two statements do not agree. The view that they come from different sources is the usual one in critical scholarship; the other keeps Exodus and Genesis consistent by giving “know” a fuller sense.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Exodus 6:3",
+					"but by my name the LORD I did not make myself known to them"
+				],
+				[
+					"Genesis 4:26",
+					"At that time people began to call upon the name of the LORD"
+				]
+			]
+		},
+		{
+			"id": "change-of-mind",
+			"question": "Does God change his mind?",
+			"passages": [
+				"1 Samuel 15:11",
+				"1 Samuel 15:29"
+			],
+			"see": [
+				"Exodus 32:14",
+				"Jonah 3:10",
+				"Jeremiah 18:7-8",
+				"Numbers 23:19"
+			],
+			"text": [
+				"One chapter says both. God tells Samuel “I regret that I have made Saul king”. Samuel then tells Saul that God “is not a man, that he should have regret”. The Hebrew verb is <a href=\"/lexicon/h5162/\"><em>the same</em></a> in both verses.",
+				"In Exodus 32:14 and Jonah 3:10 God relents of a punishment he had announced. Malachi has him say “For I the LORD do not change”."
+			],
+			"readings": [
+				{
+					"name": "A human way of speaking",
+					"text": "God does not change; the writers describe a new act of God as if it were a new decision, so that readers can understand it."
+				},
+				{
+					"name": "A God who responds",
+					"text": "God’s character is constant and for that reason he answers repentance. Jeremiah 18:7-8 states this as a rule."
+				}
+			],
+			"assessment": {
+				"text": "Both statements stand in the text, and the editor of 1 Samuel 15 kept them together. How to harmonise them is a question for theology; that both are there is not in doubt.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"1 Samuel 15:11",
+					"I regret that I have made Saul king"
+				],
+				[
+					"1 Samuel 15:29",
+					"is not a man, that he should have regret"
+				],
+				[
+					"Malachi 3:6",
+					"For I the LORD do not change"
+				]
+			]
+		},
+		{
+			"id": "trinity",
+			"question": "Does the Bible teach the Trinity?",
+			"passages": [
+				"Matthew 28:19",
+				"2 Corinthians 13:14"
+			],
+			"see": [
+				"Mark 12:29",
+				"John 17:3",
+				"1 Corinthians 8:6"
+			],
+			"text": [
+				"Some New Testament passages name the Father, the Son and the Spirit together. None says that the three are one being, and the word Trinity is not in the Bible.",
+				"The one verse that did say it, in the longer form of 1 John 5:7, is missing from the early Greek manuscripts, and the ESV leaves it out: see <a href=\"/manuscripts/1-john-5-7-8/\">the manuscripts of 1 John 5:7</a>. Jesus himself repeats the confession of Deuteronomy in Mark 12:29.",
+				"Theophilus of Antioch, in the second century, speaks of a triad of “God, and His Word, and His wisdom”. The Council of Nicaea in 325 called the Son “of one substance” with the Father."
+			],
+			"readings": [
+				{
+					"name": "Implied, then stated",
+					"text": "The New Testament treats the Father, the Son and the Spirit as divine and holds to one God. The councils gave this a precise form."
+				},
+				{
+					"name": "A later doctrine",
+					"text": "The passages list three names without explaining how they are related. The explanation belongs to the third and fourth centuries."
+				}
+			],
+			"assessment": {
+				"text": "The doctrine as the creeds state it is not found in any biblical text. Whether it follows from the texts taken together is what the two readings dispute.",
+				"confidence": "probable",
+				"reception": "tradition_specific"
+			},
+			"quotes": []
+		}
+	],
+	"words": [
+		[
+			"H0430",
+			"God, or gods: a plural form that usually takes a singular verb when it means the God of Israel."
+		],
+		[
+			"H3068",
+			"The name of God, printed as “the LORD”."
+		],
+		[
+			"H0259",
+			"One: the word in Deuteronomy 6:4."
+		],
+		[
+			"H5162",
+			"To regret, to relent, to be comforted."
+		],
+		[
+			"G2316",
+			"God."
+		]
+	],
+	"timeline": [
+		[
+			"Second century",
+			"Theophilus writes of a triad of God, his Word and his wisdom.",
+			""
+		],
+		[
+			"Early third century",
+			"Tertullian writes Against Praxeas.",
+			""
+		],
+		[
+			"325",
+			"The Council of Nicaea declares the Son of one substance with the Father.",
+			""
+		],
+		[
+			"381",
+			"The Council of Constantinople extends the creed on the Holy Spirit.",
+			""
+		]
+	],
+	"sources": [
+		"theophilus",
+		"tertullian-praxeas",
+		"nicaea",
+		"constantinople",
+		"smith-monotheism",
+		"bauckham"
+	],
+	"related": [
+		"christology",
+		"pneumatology",
+		"saviourism/god-as-saviour"
+	],
+	"links": [
+		[
+			"/manuscripts/1-john-5-7-8/",
+			"The manuscripts of 1 John 5:7-8"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

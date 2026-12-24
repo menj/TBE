@@ -51,6 +51,10 @@ function tbe_render_reader(): string {
 			return tbe_view_manuscript_passage( $request['passage'] );
 		case 'hub':
 			return tbe_view_hub( $request['hub'] );
+		case 'theology':
+			return tbe_view_theology( $request['landing'] );
+		case 'theology-section':
+			return tbe_view_theology_section( $request['section'] );
 		case 'hub-topic':
 			return tbe_view_hub_topic( $request['hub'], $request['topic'] );
 		case 'gospels':

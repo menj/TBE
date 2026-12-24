@@ -40,6 +40,7 @@ require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/search.php';
 require TBE_DIR . '/inc/hubs.php';
+require TBE_DIR . '/inc/theology.php';
 
 $failures = 0;
 function check( bool $ok, string $what ): void {
@@ -68,8 +69,12 @@ $expect = array(
 $quoted   = 0;
 $titles   = array();
 $labels   = tbe_hub_labels();
+$cited_by = array();
+foreach ( TBE_Theology::sections() as $section ) {
+	$cited_by = array_merge( $cited_by, $section['sources'] );
+}
 $sources  = json_decode( (string) file_get_contents( TBE_DIR . '/data/hubs/sources.json' ), true );
-$used     = array();
+$used     = $cited_by;
 check( array_keys( $expect ) === array_keys( TBE_Hubs::all() ), 'both hubs load' );
 check( null === TBE_Hubs::hub( 'saviorism' ) && null === TBE_Hubs::hub( '../canons' ), 'no other name is a hub' );
 

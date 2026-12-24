@@ -1,0 +1,259 @@
+{
+	"id": "ecclesiology",
+	"name": "Ecclesiology",
+	"subtitle": "The Church in the New Testament and After",
+	"description": "Ecclesiology studies the church: whether Jesus founded one, how bishops began, what was promised to Peter, and what women did in the first churches.",
+	"intro": [
+		"Ecclesiology is the study of the church: what it is, who leads it and where its authority comes from. The name comes from the Greek <a href=\"/lexicon/g1577/\"><em>ekklesia</em></a>, an assembly of people called together."
+	],
+	"questions": [
+		{
+			"id": "founded",
+			"question": "Did Jesus found a church?",
+			"passages": [
+				"Matthew 16:18",
+				"Matthew 18:17"
+			],
+			"see": [
+				"Mark 8:27-30",
+				"Luke 9:18-21",
+				"Matthew 10:5-6"
+			],
+			"text": [
+				"The word “church” is in the Gospels in two verses only, both in Matthew. Mark and Luke tell the scene of Peter’s confession without the promise about the church: compare Mark 8:29-30 and Luke 9:20-21.",
+				"What Jesus announces everywhere is the kingdom of God. He does choose twelve, who are to judge “the twelve tribes of Israel”."
+			],
+			"readings": [
+				{
+					"name": "He founded it",
+					"text": "The promise to Peter, the choice of the Twelve and the last supper together show an intention to leave a community."
+				},
+				{
+					"name": "It grew from his movement",
+					"text": "Jesus sought to restore Israel. The church is what his followers became after Easter, and Matthew’s wording is that of a later community."
+				}
+			],
+			"assessment": {
+				"text": "That the Twelve go back to Jesus is widely accepted, and E. P. Sanders took them as a sign of hope for Israel restored. That he used the word “church” is much less certain.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Matthew 19:28",
+					"the twelve tribes of Israel"
+				]
+			]
+		},
+		{
+			"id": "bishops",
+			"question": "Were there bishops in the first churches?",
+			"passages": [
+				"Acts 20:17",
+				"Acts 20:28",
+				"Titus 1:5-7"
+			],
+			"see": [
+				"Philippians 1:1",
+				"1 Timothy 3:1-2",
+				"1 Peter 5:1-2"
+			],
+			"text": [
+				"In Acts 20 Paul sends for the “elders of the church” and tells the same men that the Holy Spirit has made them “overseers”. Titus 1 moves from “elders” to “overseer” in the same way. The second word, <a href=\"/lexicon/g1985/\"><em>episkopos</em></a>, later became “bishop”.",
+				"The Didache tells a community to “appoint for yourselves bishops and deacons”. Ignatius of Antioch, in the early second century, knows one bishop over the elders: “See that you all follow the bishop, even as Jesus Christ does the Father”."
+			],
+			"readings": [
+				{
+					"name": "One office, later two",
+					"text": "Elders and overseers were the same people. A single bishop over each city came later, and not everywhere at once."
+				},
+				{
+					"name": "A line from the apostles",
+					"text": "The apostles left successors, as Clement of Rome says and Irenaeus lists for Rome."
+				}
+			],
+			"assessment": {
+				"text": "In the New Testament the two titles overlap. Catholic scholars such as Raymond Brown and Francis Sullivan also describe the single bishop as a development, and hold that it was a legitimate one.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Acts 20:17",
+					"elders of the church"
+				],
+				[
+					"Acts 20:28",
+					"overseers"
+				]
+			]
+		},
+		{
+			"id": "peter",
+			"question": "What did Jesus promise to Peter?",
+			"passages": [
+				"Matthew 16:18-19",
+				"Galatians 2:11"
+			],
+			"see": [
+				"John 21:15-17",
+				"Matthew 18:18",
+				"Acts 15:13-19"
+			],
+			"text": [
+				"Jesus gives Peter “the keys of the kingdom of heaven” and the power to bind and loose. In Matthew 18:18 the disciples together receive the same power. In Galatians Paul writes of Peter: “I opposed him to his face, because he stood condemned”.",
+				"Irenaeus, about 180, says that the apostles committed the church of Rome “into the hands of Linus”. The First Vatican Council in 1870 defined that the pope is infallible when he speaks <em>ex cathedra</em> on faith or morals."
+			],
+			"readings": [
+				{
+					"name": "An office that continues",
+					"text": "The Catholic reading: the promise is to Peter and to those who follow him in Rome."
+				},
+				{
+					"name": "A first among equals",
+					"text": "The Orthodox reading: honour for Rome, without rule over the other churches."
+				},
+				{
+					"name": "The faith he confessed",
+					"text": "A common Protestant reading: the rock is Peter’s confession, or Peter himself and no one after him."
+				}
+			],
+			"assessment": {
+				"text": "Peter leads the Twelve in every Gospel, and most scholars now take the rock to be Peter. The verse says nothing of successors or of Rome; that step rests on later tradition.",
+				"confidence": "probable",
+				"reception": "tradition_specific"
+			},
+			"quotes": [
+				[
+					"Matthew 16:19",
+					"the keys of the kingdom of heaven"
+				],
+				[
+					"Galatians 2:11",
+					"I opposed him to his face, because he stood condemned"
+				]
+			]
+		},
+		{
+			"id": "women",
+			"question": "Did women lead in the first churches?",
+			"passages": [
+				"Romans 16:1-2",
+				"1 Timothy 2:11-12"
+			],
+			"see": [
+				"1 Corinthians 11:5",
+				"1 Corinthians 14:33-35",
+				"Acts 18:26",
+				"Romans 16:7"
+			],
+			"text": [
+				"Paul commends Phoebe, “a servant of the church at Cenchreae”. The word is <a href=\"/lexicon/g1249/\"><em>diakonos</em></a>, which is “deacon” elsewhere. He greets Junia with Andronicus: the ESV has “well known to the apostles”, while others translate “outstanding among the apostles”. Women pray and prophesy aloud in 1 Corinthians 11:5.",
+				"First Timothy does not permit a woman “to teach or to exercise authority over a man”, and 1 Corinthians 14:34 tells women to keep silent."
+			],
+			"readings": [
+				{
+					"name": "Early freedom, later limits",
+					"text": "Paul’s own letters show women at work. First Timothy, which most critical scholars date after Paul, narrows this."
+				},
+				{
+					"name": "A constant rule",
+					"text": "Women served in many ways, but teaching with authority over the assembly was kept for men from the start."
+				}
+			],
+			"assessment": {
+				"text": "Women held recognised roles in Paul’s churches. Whether the limits are Paul’s own depends on who wrote 1 Timothy and on whether 1 Corinthians 14:34-35 belongs to the letter.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"quotes": [
+				[
+					"Romans 16:1",
+					"a servant of the church at Cenchreae"
+				],
+				[
+					"Romans 16:7",
+					"well known to the apostles"
+				],
+				[
+					"1 Timothy 2:12",
+					"to teach or to exercise authority over a man"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"G1577",
+			"Assembly, church."
+		],
+		[
+			"H6951",
+			"Assembly, congregation."
+		],
+		[
+			"G1985",
+			"Overseer, later bishop."
+		],
+		[
+			"G4245",
+			"Elder."
+		],
+		[
+			"G1249",
+			"Servant, minister, deacon."
+		]
+	],
+	"timeline": [
+		[
+			"Early second century",
+			"Ignatius of Antioch writes to the church at Smyrna.",
+			""
+		],
+		[
+			"About 180",
+			"Irenaeus lists the bishops of Rome.",
+			""
+		],
+		[
+			"251",
+			"Cyprian writes On the Unity of the Church.",
+			""
+		],
+		[
+			"1530",
+			"The Augsburg Confession defines the church by gospel and sacraments.",
+			""
+		],
+		[
+			"1870",
+			"The First Vatican Council defines papal infallibility.",
+			""
+		]
+	],
+	"sources": [
+		"clement-1",
+		"didache",
+		"ignatius-smyrna",
+		"irenaeus-3-3",
+		"cyprian-unity",
+		"augsburg",
+		"vatican-1",
+		"brown-bishop",
+		"sullivan",
+		"sanders-jesus"
+	],
+	"related": [
+		"saviourism/exclusivism-inclusivism",
+		"peccatism/denominations",
+		"bibliology"
+	],
+	"links": [
+		[
+			"/parallels/",
+			"The Gospels side by side"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

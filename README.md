@@ -64,6 +64,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
 | `inc/hubs.php`, `data/hubs/` | The subject hubs at `/peccatism/` and `/saviourism/`: landing pages, studies, sources, the chapter note and the search section |
+| `inc/theology.php`, `data/hubs/` | Theological Studies at `/theological-studies/` and its ten one-page subjects |
 | `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
 | `assets/js/` | `reader.js`, `tooltips.js`, `interlinear.js`, `audio.js`, `article.js` (the sticky contents bar), `progress.js`, `admin.js`, `admin-entry.js`, `unlist-admin.js` |
 | `assets/fonts/`, `assets/img/`, `assets/audio/` | Fonts with their licences, brand and social images, recordings |
@@ -85,7 +86,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.62. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.63. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -162,7 +163,7 @@ npm run lint
 |---|---|---|
 | 1 | Hero: the broken cross, the name, the tagline | The claim: textual criticism, critical commentary and reflection on the Bible (the tagline, Appearance → TBE). |
 | 2 | Passage search, in the hero | The reader's question: go straight to any passage or word. |
-| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" (`.tbe-tiles--pair`) follows with the two subject hubs (0.10.62). |
+| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" (`.tbe-tiles--trio`) follows with Theological Studies and the two subject hubs (0.10.62, 0.10.63). |
 | 2a+ | "Popular passages" chips (`.tbe-passages`) and "Listen" cards (`.tbe-tiles--pair`) | Quick entry points: ten well-read chapters, and the two recorded readings (0.10.57). |
 | 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, manuscripts first, with proposals labelled (0.10.55). |
 | 3 | "Latest commentary", the six latest notes | The evidence. Its line says each note is filed under the passage it reads, so it can be checked against the text. |
@@ -352,6 +353,13 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - The manuscript gallery (set `manuscripts`, caption with its credit), each page scan (with a separate link to the book's PDF at that page) and the Which Bible? graphic open in it too.
 - The script and stylesheet load only on a page with such a picture: the views and the content are built before the head is printed. Options: wrap around, plain-text captions (`sanitizeTitle`), the label "Picture %1 of %2", shorter fades; filter `tbe_lightbox_options`. The colours follow the scheme. Filter `tbe_lightbox` returning false turns it off.
 - `.gitignore` now ignores only the root `vendor/` (Composer), so `assets/vendor/` is kept.
+
+## Theological Studies (0.10.63)
+`/theological-studies/` lists twelve subjects; ten are one page each at the root (`/christology/`), and two are the subject hubs below. Views `theology` and `theology-section`, drawn by `inc/theology.php` with the helpers of `inc/hubs.php`.
+
+- **Data.** `data/hubs/theological-studies.json` holds the intro and the `groups` that order the twelve. `data/hubs/{subject}.json` holds `name`, `subtitle`, `description` (158 characters at most), `intro`, `questions`, `words`, `timeline`, `sources` (ids in `sources.json`), `related` (a subject, or `hub/study`), `links` (path and text), `review` and `updated`. A question has `id` (its anchor), `question`, `passages`, `see`, `text`, `readings`, `assessment` and `quotes`.
+- **A new question.** Add it to `questions` with an `id` of its own. The page, the contents box, search, the chapter notes and the landing page read the data.
+- **A new subject.** Add its id to `TBE_Theology::IDS`, to the rewrite rule in `inc/routes.php` and to a group; `tools/test_theology.php` checks that they agree.
 
 ## Subject hubs (0.10.62)
 `/peccatism/` (sin) and `/saviourism/` (salvation) are landing pages; `/{hub}/{study}/` is one study. Views `hub` and `hub-topic` in `tbe_request()`, drawn by `tbe_view_hub()` and `tbe_view_hub_topic()` in `inc/hubs.php`.

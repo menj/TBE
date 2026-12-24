@@ -28,6 +28,9 @@ add_action(
 		// The subject hubs, and the other spelling of the second one (0.10.62).
 		add_rewrite_rule( '^(peccatism|saviourism)/?$', 'index.php?tbe_view=hub&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^(peccatism|saviourism)/([a-z0-9-]+)/?$', 'index.php?tbe_view=hub-topic&tbe_book=$matches[1]&tbe_ms=$matches[2]', 'top' );
+		// Theological Studies: the landing page and its ten one-page subjects (0.10.63).
+		add_rewrite_rule( '^theological-studies/?$', 'index.php?tbe_view=theology', 'top' );
+		add_rewrite_rule( '^(theology-proper|christology|pneumatology|biblical-anthropology|biblical-ethics|biblical-law|ecclesiology|bibliology|prophetology|eschatology)/?$', 'index.php?tbe_view=theology-section&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^saviorism(?:/([a-z0-9-]+))?/?$', 'index.php?tbe_view=saviorism&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sitemap/?$', 'index.php?tbe_view=sitemap', 'top' );
 		add_rewrite_rule( '^credits/?$', 'index.php?tbe_view=credits-old', 'top' );
@@ -90,6 +93,20 @@ function tbe_request(): ?array {
 		return $request = $hub ? array(
 			'view' => 'hub',
 			'hub'  => $hub,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'theology' === $view ) {
+		$landing        = TBE_Theology::landing();
+		return $request = $landing ? array(
+			'view'    => 'theology',
+			'landing' => $landing,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'theology-section' === $view ) {
+		$section        = TBE_Theology::section( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $section ? array(
+			'view'    => 'theology-section',
+			'section' => $section,
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'hub-topic' === $view ) {
@@ -341,6 +358,12 @@ add_filter(
 			case 'hub':
 				/* translators: 1: hub name, 2: its academic name */
 				$parts['title'] = sprintf( __( '%1$s (%2$s)', 'tbe-child' ), (string) $request['hub']['name'], (string) $request['hub']['academic'] );
+				break;
+			case 'theology':
+				$parts['title'] = (string) $request['landing']['name'];
+				break;
+			case 'theology-section':
+				$parts['title'] = (string) $request['section']['name'];
 				break;
 			case 'hub-topic':
 				$parts['title'] = tbe_seo_clip( (string) $request['topic']['title'], 38 );

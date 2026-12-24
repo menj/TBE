@@ -1,0 +1,44 @@
+{
+	"name": "Theological Studies",
+	"subtitle": "Twelve Subjects in Biblical Theology",
+	"description": "Theological Studies: twelve subjects in biblical theology, from God, Christ and the Spirit to sin, salvation, law and the last things, with the texts.",
+	"intro": [
+		"These twelve sections ask the questions of theology and answer them from the texts. Each gives the passages, the main readings, and the site’s own assessment, with the strength of the evidence kept apart from how widely a view is held.",
+		"Two of them are larger: <a href=\"/peccatism/\">Peccatism</a>, the study of sin, and <a href=\"/saviourism/\">Saviourism</a>, the study of salvation, have a page for each study."
+	],
+	"groups": [
+		{
+			"title": "God, Christ and the Spirit",
+			"sections": [
+				"theology-proper",
+				"christology",
+				"pneumatology"
+			]
+		},
+		{
+			"title": "Humanity, sin and salvation",
+			"sections": [
+				"biblical-anthropology",
+				"peccatism",
+				"saviourism"
+			]
+		},
+		{
+			"title": "Life and community",
+			"sections": [
+				"biblical-ethics",
+				"biblical-law",
+				"ecclesiology"
+			]
+		},
+		{
+			"title": "Scripture, prophecy and the end",
+			"sections": [
+				"bibliology",
+				"prophetology",
+				"eschatology"
+			]
+		}
+	],
+	"updated": "2026-12-24"
+}

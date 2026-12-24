@@ -1,0 +1,244 @@
+{
+	"id": "biblical-ethics",
+	"name": "Biblical Ethics",
+	"subtitle": "Right and Wrong, Justice and Mercy",
+	"description": "Biblical ethics studies how the Bible tells people to live: the greatest commandment, the Sermon on the Mount, slavery, and the commands of war.",
+	"intro": [
+		"Biblical ethics studies what the Bible asks people to do and the reasons it gives. It includes what is hard to defend as well as what is admired."
+	],
+	"questions": [
+		{
+			"id": "greatest-commandment",
+			"question": "What is the greatest commandment?",
+			"passages": [
+				"Mark 12:28-31",
+				"Leviticus 19:17-18"
+			],
+			"see": [
+				"Deuteronomy 6:4-5",
+				"Luke 10:25-37",
+				"Romans 13:9"
+			],
+			"text": [
+				"Asked for one commandment, Jesus gives two, and both are from the Torah: love God, from Deuteronomy 6:5, and “you shall love your neighbor as yourself”, from Leviticus 19:18. The scribe agrees with him, and adds that this is “much more than all whole burnt offerings and sacrifices”.",
+				"Leviticus extends the rule to the foreigner a few verses later: “you shall love him as yourself”."
+			],
+			"readings": [
+				{
+					"name": "A summary of the Torah",
+					"text": "Jesus takes a side in a Jewish discussion about what the whole Torah comes to."
+				},
+				{
+					"name": "A new centre",
+					"text": "By joining the two, and in Luke 10 by making a Samaritan the example, Jesus gives the old words a new reach."
+				}
+			],
+			"assessment": {
+				"text": "Both commandments are quotations, and the scribe in Mark agrees with the answer. The two readings differ on how much is new in putting them together.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Leviticus 19:18",
+					"you shall love your neighbor as yourself"
+				],
+				[
+					"Mark 12:33",
+					"much more than all whole burnt offerings and sacrifices"
+				],
+				[
+					"Leviticus 19:34",
+					"you shall love him as yourself"
+				]
+			]
+		},
+		{
+			"id": "sermon",
+			"question": "Is the Sermon on the Mount meant to be kept?",
+			"passages": [
+				"Matthew 5:38-39",
+				"Matthew 5:48"
+			],
+			"see": [
+				"Matthew 5:43-45",
+				"Matthew 7:24-27",
+				"Luke 6:27-31"
+			],
+			"text": [
+				"The Sermon asks people not to resist an evil person, to love enemies and to be perfect. It ends with a warning to anyone who “hears these words of mine and does not do them”."
+			],
+			"readings": [
+				{
+					"name": "For everyone, as written",
+					"text": "Peace churches such as the Mennonites take it as a rule of life."
+				},
+				{
+					"name": "For some",
+					"text": "Medieval Catholic teaching distinguished commands for all from counsels for those who seek perfection."
+				},
+				{
+					"name": "To show the need for grace",
+					"text": "A common Lutheran reading: no one can keep it, so it sends the hearer to God’s mercy."
+				},
+				{
+					"name": "For a short time",
+					"text": "Albert Schweitzer read it as a rule for the brief time before the kingdom came."
+				}
+			],
+			"assessment": {
+				"text": "The ending in Matthew 7:24-27 assumes hearers who will do it. The other readings answer a real difficulty, but they do not come from the Sermon.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Matthew 7:26",
+					"hears these words of mine and does not do them"
+				]
+			]
+		},
+		{
+			"id": "slavery",
+			"question": "Does the Bible condemn slavery?",
+			"passages": [
+				"Exodus 21:20-21",
+				"Leviticus 25:44-46",
+				"Ephesians 6:5"
+			],
+			"see": [
+				"Exodus 21:2",
+				"Exodus 21:16",
+				"Deuteronomy 23:15-16",
+				"1 Timothy 6:1-2"
+			],
+			"text": [
+				"No text calls for its end. The law regulates it: a Hebrew servant goes free in the seventh year, but foreign slaves may be left to one’s children “to inherit as a possession forever”. A master who beats a slave is not punished if the slave survives a day or two, “for the slave is his money”.",
+				"Other texts pull against this. Kidnapping a person to sell is a capital crime in Exodus 21:16, and Deuteronomy 23:15 forbids returning a slave who has escaped. Paul sends Onesimus back “no longer as a bondservant but more than a bondservant, as a beloved brother”."
+			],
+			"readings": [
+				{
+					"name": "Accepted and limited",
+					"text": "The Bible takes the institution of its time for granted and softens it in places."
+				},
+				{
+					"name": "A principle that undoes it",
+					"text": "Abolitionists argued from the image of God, the exodus and Galatians 3:28 against the practice the same Bible allows."
+				}
+			],
+			"assessment": {
+				"text": "The biblical writers permitted slavery. The arguments against it also drew on the Bible, but they had to set some of its texts above others.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Leviticus 25:46",
+					"to inherit as a possession forever"
+				],
+				[
+					"Exodus 21:21",
+					"for the slave is his money"
+				],
+				[
+					"Philemon 1:16",
+					"no longer as a bondservant but more than a bondservant, as a beloved brother"
+				]
+			]
+		},
+		{
+			"id": "war",
+			"question": "What should be made of the commands to destroy whole peoples?",
+			"passages": [
+				"Deuteronomy 20:16-18",
+				"1 Samuel 15:3"
+			],
+			"see": [
+				"Joshua 10:40",
+				"Judges 1:27-33",
+				"Deuteronomy 24:16",
+				"Leviticus 18:24-25"
+			],
+			"text": [
+				"Deuteronomy orders that in the cities of Canaan Israel “shall save alive nothing that breathes”. Samuel tells Saul to kill the Amalekites, “both man and woman, child and infant”. The same Torah says that children shall not be put to death for their fathers, in Deuteronomy 24:16.",
+				"Joshua 10:40 reports that Joshua left no one alive in the south. Judges 1 has Canaanites still living across the land."
+			],
+			"readings": [
+				{
+					"name": "Judgement by God",
+					"text": "The nations are punished for their wickedness, as Leviticus 18:24-25 says, at one time and place only."
+				},
+				{
+					"name": "The language of victory",
+					"text": "Ancient kings claimed total destruction as a matter of style. Judges 1 shows that it did not happen as described."
+				},
+				{
+					"name": "A later writer’s view of the past",
+					"text": "The commands were written down long after, to warn Israel against foreign worship."
+				}
+			],
+			"assessment": {
+				"text": "Judges 1 is good evidence that the destruction was not complete. None of the readings removes the moral problem, because the text presents the command as God’s and praises obedience to it.",
+				"confidence": "disputed",
+				"reception": "unknown"
+			},
+			"quotes": [
+				[
+					"Deuteronomy 20:16",
+					"shall save alive nothing that breathes"
+				],
+				[
+					"1 Samuel 15:3",
+					"both man and woman, child and infant"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"H2617",
+			"Steadfast love, loyalty, kindness."
+		],
+		[
+			"H4941",
+			"Justice, judgement, a legal rule."
+		],
+		[
+			"H6666",
+			"Righteousness, right conduct."
+		],
+		[
+			"G0026",
+			"Love."
+		],
+		[
+			"H5650",
+			"Servant, slave."
+		],
+		[
+			"H2763",
+			"To devote to destruction."
+		]
+	],
+	"timeline": [],
+	"sources": [
+		"barton-ethics",
+		"hays",
+		"philo-decalogue",
+		"augsburg"
+	],
+	"related": [
+		"biblical-law",
+		"biblical-anthropology",
+		"saviourism/salvation-according-to-jesus",
+		"peccatism/inherited-guilt"
+	],
+	"links": [
+		[
+			"/parallels/",
+			"The Gospels side by side"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}
