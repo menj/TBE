@@ -279,7 +279,7 @@ function tbe_view_search( array $request ): string {
 	$total = count( $found['hits'] );
 	$slice = array_slice( $found['hits'], ( $page - 1 ) * TBE_SEARCH_PER_PAGE, TBE_SEARCH_PER_PAGE );
 	$count = $found['capped'] ? sprintf( /* translators: %d: number of verses */ __( '%d+ verses', 'tbe-child' ), $total ) : sprintf( _n( '%d verse', '%d verses', $total, 'tbe-child' ), $total );
-	$out  .= '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the text', 'tbe-child' ) . '</h2><p class="tbe-muted">' . esc_html( $count ) . '</p>';
+	$out  .= '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the text', 'tbe-child' ) . '</h2>' . ( empty( $found['limited'] ) ? '<p class="tbe-muted">' . esc_html( $count ) . '</p>' : '' );
 	if ( ! empty( $found['limited'] ) ) {
 		$out .= tbe_rate_notice();
 	} elseif ( $slice ) {

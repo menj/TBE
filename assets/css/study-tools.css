@@ -55,7 +55,8 @@
 /* The encyclopedia. */
 .tbe-study__az, .tbe-study__chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.25rem 0; padding: 0; list-style: none; font-family: var(--tbe-ui); }
 .tbe-study__az { justify-content: center; }
-.tbe-study__az a, .tbe-study__az span { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--tbe-line); border-radius: calc(var(--tbe-radius, 10px) * 0.6); text-decoration: none; }
+.tbe-study__az a, .tbe-study__az span { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; }
+.tbe-study__az a { border: 1px solid var(--tbe-line); border-radius: calc(var(--tbe-radius, 10px) * 0.6); text-decoration: none; }
 .tbe-study__az a[aria-current] { color: var(--tbe-paper); background: var(--tbe-accent); border-color: var(--tbe-accent); }
 .tbe-study__az a:hover, .tbe-study__az a:focus-visible, .tbe-study__chips a:hover, .tbe-study__chips a:focus-visible { border-color: var(--tbe-gold); }
 .tbe-study__chips { margin-top: 0; }
@@ -83,4 +84,6 @@
 @media print {
 	.tbe-study__az { display: none; }
 	.tbe-study details:not([open]) > *:not(summary) { display: block; }
+	.tbe-study details::details-content { content-visibility: visible; block-size: auto; }
+	.tbe-study details > summary::before { content: none; }
 }
