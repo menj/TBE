@@ -277,7 +277,7 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
 		// The evidence database and the questions index (0.10.65) share the filter form with the Words of Jesus.
-		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions' ), true );
+		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty' ), true );
 		if ( $words || $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
@@ -288,7 +288,16 @@ add_action(
 		if ( $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-evidence', 'assets/css/evidence.css', array( 'tbe-filters' ) );
 		}
-		if ( $evidence && 'evidence-page' === $request['view'] ) {
+		// The difficulties database and the comparisons of the ancient texts (0.10.69).
+		$compared = $request && in_array( $request['view'], array( 'difficulties', 'difficulty', 'comparison', 'manuscripts', 'manuscripts-hebrew', 'manuscript' ), true );
+		if ( $compared ) {
+			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-difficulties', 'assets/css/difficulties.css', array( $evidence ? 'tbe-evidence' : 'tbe-hubs' ) );
+		}
+		if ( $compared && 'comparison' === $request['view'] ) {
+			tbe_toc_enqueue();
+		}
+		if ( $evidence && in_array( $request['view'], array( 'evidence-page', 'difficulty' ), true ) ) {
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_script(
 				'tbe-evidence',
@@ -345,6 +354,9 @@ add_action(
 		}
 		if ( $evidence ) {
 			$polish_deps[] = 'tbe-evidence';
+		}
+		if ( $compared ) {
+			$polish_deps[] = 'tbe-difficulties';
 		}
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 

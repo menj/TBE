@@ -10,3 +10,7 @@ Built by tools/build_manuscripts.py from:
   shared under the same licence, with this credit: Alan Bunning and the Center for New Testament Restoration.
 - The English translations on CNTR's translation pages (https://greekcntr.org/translation/), public domain only:
   King James Version 1769 (Pure Cambridge Edition), World English Bible 2020, Berean Standard Bible 2023 (CC0).
+
+readings.json and old-testament.json (0.10.69) are written for the site: what is said of the places where the
+Greek copies have different words, and the verses of the Old Testament compared in the Hebrew, Samaritan, Greek and
+Dead Sea texts. Their sources are ids of data/hubs/sources.json. tools/test_difficulties.php checks both.

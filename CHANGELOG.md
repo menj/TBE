@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.69
+
+Sixteen more New Testament variants, eighteen comparisons of the Old Testament's ancient texts and a database of biblical difficulties, 24 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **The Biblical Difficulties database** at `/difficulties/` (`inc/difficulties.php`, `data/difficulties/`): 49 places where two passages do not seem to agree, as numerical, chronological, genealogical or narrative. Each page gives the passages from the ESV, the proposed harmonies, the critical responses, the manuscripts, an assessment, a summary to quote and the sources. It filters by kind, book, words, evidence and reception.
+- **Sixteen passages in the Manuscripts section where the copies have different words**, not only verses that some leave out: Matthew 5:22, 19:17, 24:36 and 27:16-17 (Jesus Barabbas), Mark 1:1, 1:2 and 1:41, Luke 2:33 and 22:19-20, John 1:18, 1:34, 3:13 and 7:8, Acts 20:28, Ephesians 1:1 and Jude 5. Each names the reading that is counted, what the later copies have, the reasons for and against, and its sources (`data/manuscripts/readings.json`).
+- **The Old Testament in four ancient texts** at `/manuscripts/hebrew/{id}/` (`inc/text-comparisons.php`, `data/manuscripts/old-testament.json`): eighteen verses where the traditional Hebrew, the Samaritan, the Greek and the Dead Sea Scrolls differ, among them Deuteronomy 32:8 and Psalm 22:16.
+- Every variant page lists the studies and notes that read its verses. Chapters, verse pages, the Bible search, the site map, the footer and the home page link to the new pages.
+- Names and dates of nine more early manuscripts, and 24 sources.
+- `tools/test_difficulties.php`, which checks the readings against the Hebrew, Samaritan and Greek texts in the theme.
+
+### Fixed
+- `tools/build_manuscripts.py` read a word divided at the end of a line as two words. The twenty-two earlier passages come out the same. It also reads the new layout of the CNTR translation pages.
+
 ## 0.10.68
 
 A concordance, word frequency, an encyclopedia and a search of four translations, 24 December 2026. Nothing removed, nothing renamed.

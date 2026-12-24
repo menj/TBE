@@ -75,6 +75,12 @@ function tbe_render_reader(): string {
 			return tbe_view_encyclopedia_entry( (array) $request['entry'] );
 		case 'passage':
 			return tbe_view_passage( $request['passage'], $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the translations to show, checked in TBE_Translations::asked().
+		case 'difficulties':
+			return tbe_view_difficulties( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_difficulties_query().
+		case 'difficulty':
+			return tbe_view_difficulty( $request['difficulty'] );
+		case 'comparison':
+			return tbe_view_comparison( $request['comparison'] );
 		case 'evidence-page':
 			return tbe_view_evidence_page( $request['proposition'] );
 		case 'questions':

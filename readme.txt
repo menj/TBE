@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.68
+Stable tag: 0.10.69
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -24,7 +24,7 @@ What a visitor gets:
 * Recorded readings of Genesis 1 (Hebrew) and Matthew 1 (Greek), with each word lit as it is read.
 * Christian, Jewish and Samaritan texts for Genesis to Deuteronomy (ESV, JPS 1917 and the Samaritan Hebrew, with what differs explained), and Dead Sea Scroll readings for the whole of Isaiah.
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
-* A Manuscripts section at /manuscripts/: twenty-two places where the Greek manuscripts disagree, most of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
+* A Manuscripts section at /manuscripts/: thirty-eight places where the Greek manuscripts disagree, many of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
 * Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
@@ -32,6 +32,8 @@ What a visitor gets:
 * A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
 * A Biblical Encyclopedia at /encyclopedia/: 4,188 people, places, peoples and feasts, with every verse that names them.
 * An evidence database at /evidence/: 25 propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, and an index of every question the studies answer at /questions/.
+* A database of biblical difficulties at /difficulties/: 49 places where two passages do not seem to agree, with both sides of each question.
+* Eighteen verses of the Old Testament compared in the Hebrew, Samaritan, Greek and Dead Sea texts, at /manuscripts/hebrew/.
 * Commentary notes marked by type, such as textual or historical, with separate labels for the strength of the evidence and how widely a reading is held.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
 * Three colour schemes, or your own colours. The site is light only.
@@ -176,6 +178,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.69 =
+* Biblical difficulties, at /difficulties/: 49 places where two passages do not seem to agree, with the proposed harmonies, the critical responses, the manuscripts and an assessment.
+* Sixteen more places in the Manuscripts section, such as John 1:18, Jesus Barabbas, "nor the Son" in Matthew 24:36 and Jude 5, each with the reasons for and against the readings.
+* The Old Testament in four ancient texts: eighteen verses where the Hebrew, the Samaritan, the Greek and the Dead Sea Scrolls differ, such as Deuteronomy 32:8 and Psalm 22:16.
+* Every page on a variant lists the studies and notes that read its verses.
 
 = 0.10.68 =
 * A concordance, at /concordance/: every place a Hebrew or Greek word is used, found by its meaning, Strong's number or spelling, with filters for its grammar.
@@ -419,6 +427,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.69 =
+New pages at /difficulties/ and /manuscripts/hebrew/. Open an admin screen once after the upload.
 
 = 0.10.68 =
 Adds 316 data files, about 10 MB. Open an admin screen once after the upload.

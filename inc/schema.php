@@ -486,6 +486,52 @@ function tbe_ld_graph(): array {
 			);
 			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
 		}
+	} elseif ( $request && 'difficulties' === $request['view'] ) {
+		$trail[] = array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );
+		$parts   = array();
+		foreach ( array_values( TBE_Difficulties::all() ) as $i => $each ) {
+			$parts[] = array(
+				'@type'    => 'ListItem',
+				'position' => $i + 1,
+				'name'     => (string) $each['title'],
+				'url'      => TBE_Difficulties::url( (string) $each['id'] ),
+			);
+		}
+		$page['@type']      = 'CollectionPage';
+		$page['mainEntity'] = array(
+			'@type'           => 'ItemList',
+			'numberOfItems'   => count( $parts ),
+			'itemListElement' => $parts,
+		);
+	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison' ), true ) ) {
+		// One article on several passages, or on one verse in several texts.
+		$is_one   = 'comparison' === $request['view'];
+		$each     = $request[ $request['view'] ];
+		$address  = $is_one ? TBE_Comparisons::url( (string) $each['id'] ) : TBE_Difficulties::url( (string) $each['id'] );
+		$trail[]  = $is_one ? array( __( 'Manuscripts', 'tbe-child' ), TBE_Manuscripts::url() ) : array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );
+		$trail[]  = array( $is_one ? TBE_Comparisons::label( $each ) : (string) $each['title'], $address );
+		$chapters = array();
+		foreach ( $is_one ? array( $each['ref'] ) : TBE_Difficulties::refs( $each ) as $ref ) {
+			$p = TBE_Bible::parse_reference( (string) $ref );
+			if ( $p ) {
+				$chapters[ $p['book'] . $p['chapter'] ] = tbe_ld_ref( tbe_ld_chapter_id( $p['book'], $p['chapter'] ) );
+			}
+		}
+		$extra[]            = array(
+			'@type'            => 'Article',
+			'@id'              => $address . '#article',
+			'headline'         => (string) $each['title'],
+			'description'      => (string) $each['summary'],
+			'url'              => $address,
+			'inLanguage'       => 'en',
+			'datePublished'    => (string) $each['updated'],
+			'dateModified'     => (string) $each['updated'],
+			'author'           => tbe_ld_person( 0 ),
+			'publisher'        => tbe_ld_ref( tbe_ld_org_id() ),
+			'about'            => array_values( $chapters ),
+			'mainEntityOfPage' => tbe_ld_ref( $page_id ),
+		);
+		$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
 	} elseif ( $request && in_array( $request['view'], array( 'evidence', 'evidence-page' ), true ) ) {
 		$trail[] = array( __( 'Evidence database', 'tbe-child' ), TBE_Evidence::url() );
 		if ( 'evidence' === $request['view'] ) {

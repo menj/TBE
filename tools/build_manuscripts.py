@@ -25,7 +25,7 @@ OUT = os.path.join(ROOT, "data", "manuscripts", "passages.json")
 REPO = "https://github.com/Center-for-New-Testament-Restoration/transcriptions"
 
 # Book numbers in CNTR's verse ids (40 = Matthew ... 66 = Revelation) and our slugs.
-BOOKS = {40: "matthew", 41: "mark", 42: "luke", 43: "john", 44: "acts", 45: "romans", 54: "1-timothy", 62: "1-john"}
+BOOKS = {40: "matthew", 41: "mark", 42: "luke", 43: "john", 44: "acts", 45: "romans", 54: "1-timothy", 62: "1-john", 49: "ephesians", 65: "jude"}
 
 # The passages. "verses": whole verses, judged from CNTR's own marks. "words": key words inside one verse.
 PASSAGES = [
@@ -52,6 +52,24 @@ PASSAGES = [
     {"id": "acts-15-34", "kind": "verses", "ref": [44, 15, 34, 15, 34]},
     {"id": "acts-28-29", "kind": "verses", "ref": [44, 28, 29, 28, 29]},
     {"id": "romans-16-24", "kind": "verses", "ref": [45, 16, 24, 16, 24]},
+    # Places where the copies have different words (0.10.69). "words" is one of the readings; about() in
+    # inc/manuscripts.php says which. In 27:16-17 the name stands in both verses, and the first is judged.
+    {"id": "matthew-5-22", "kind": "words", "ref": [40, 5, 22, 5, 22], "words": "εικη"},
+    {"id": "matthew-19-17", "kind": "words", "ref": [40, 19, 17, 19, 17], "words": "τι με ερωτασ"},
+    {"id": "matthew-24-36", "kind": "words", "ref": [40, 24, 36, 24, 36], "words": "ουδε ο υιοσ|ουδε ο υσ"},
+    {"id": "matthew-27-16-17", "kind": "words", "ref": [40, 27, 16, 27, 17], "words": "ιησουν βαραββαν|ιν βαραββαν|ιν τον βαραββαν|ιησουν τον βαραββαν"},
+    {"id": "mark-1-1", "kind": "words", "ref": [41, 1, 1, 1, 1], "words": "υυ θυ|υυ του θυ|υιου θυ|υιου του θυ|υιου θεου|υιου του θεου"},
+    {"id": "mark-1-2", "kind": "words", "ref": [41, 1, 2, 1, 2], "words": "ησαια|ησαια τω προφητη"},
+    {"id": "mark-1-41", "kind": "words", "ref": [41, 1, 41, 1, 41], "words": "οργισθεισ"},
+    {"id": "luke-2-33", "kind": "words", "ref": [42, 2, 33, 2, 33], "words": "ο πατηρ αυτου|ο πηρ αυτου"},
+    {"id": "luke-22-19-20", "kind": "words", "ref": [42, 22, 19, 22, 20], "words": "το υπερ υμων διδομενον|υπερ υμων διδομενον"},
+    {"id": "john-1-18", "kind": "words", "ref": [43, 1, 18, 1, 18], "words": "μονογενησ θσ|μονογενησ θεοσ"},
+    {"id": "john-1-34", "kind": "words", "ref": [43, 1, 34, 1, 34], "words": "ο εκλεκτοσ"},
+    {"id": "john-3-13", "kind": "words", "ref": [43, 3, 13, 3, 13], "words": "ο ων εν τω ουρανω|ο ων εν τω ουνω|ο εν τω ουνω"},
+    {"id": "john-7-8", "kind": "words", "ref": [43, 7, 8, 7, 8], "words": "εγω ουπω αναβαινω"},
+    {"id": "acts-20-28", "kind": "words", "ref": [44, 20, 28, 20, 28], "words": "εκκλησιαν του θυ|εκκλησιαν του θεου"},
+    {"id": "ephesians-1-1", "kind": "words", "ref": [49, 1, 1, 1, 1], "words": "εν εφεσω"},
+    {"id": "jude-5", "kind": "words", "ref": [65, 1, 5, 1, 5], "words": "ισ|ιησουσ"},
 ]
 
 # English translations from CNTR's translation pages (https://greekcntr.org/translation/), public domain only:
@@ -88,10 +106,10 @@ def translation(vid):
         time.sleep(1)
     body = open(path, encoding="utf8").read()
     out = {}
-    for name, text in re.findall(r"<tr><td>([A-Z]+)</td><td>\d+</td><td>(.*?)</td></tr>", body, re.S):
+    for name, text in re.findall(r"<tr><td[^>]*>([A-Z]+)</td><td>\d+</td><td>(.*?)</td></tr>", body, re.S):
         if name in TRANSLATIONS:
             text = html.unescape(re.sub(r"<[^>]+>", "", text)).replace("¶", "").strip()
-            out[name] = "" if text == "-" else text
+            out[name] = "" if text in ("-", "'-") else text
     return out
 
 
@@ -133,9 +151,10 @@ def marks(text):
 
 
 def clean(raw):
-    """Plain letters for comparing: page, column and line marks become spaces, other marks go."""
+    """Plain letters for comparing: page, column, line and other marks go. A mark inside a word divides it at the end
+    of a line, so nothing takes its place; between words the transcription has a space as well."""
     text = first_hand(raw).replace("¯", "ν")
-    text = re.sub(r"[\\|/]\d*", " ", text)
+    text = re.sub(r"[\\|/]\d*", "", text)
     return re.sub(r"\s+", " ", marks(text)).strip()
 
 
@@ -224,7 +243,7 @@ def judge(p, text):
             state = "p"
         else:
             state = "l" if damaged(raw) else "a"
-        states = {have[0]: state}
+        states = {v: state for v in have}
     else:
         states = {v: verse_state(text[v]) for v in have}
     known = [s for s in states.values() if s != "l"]

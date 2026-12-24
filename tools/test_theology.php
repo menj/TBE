@@ -61,6 +61,7 @@ require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
+require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/questions.php';
 
 $failures = 0;

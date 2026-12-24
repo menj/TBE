@@ -61,6 +61,7 @@ require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
+require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/questions.php';
 
 $failures = 0;
@@ -192,6 +193,11 @@ foreach ( TBE_Hubs::parents() as $id => $hub ) {
 	$raw  = (string) file_get_contents( TBE_DIR . "/data/hubs/$id.json" );
 	check( ! str_contains( $raw, '—' ), "$id: no em dash" );
 	check( ! preg_match( "/\\b(?:don|doesn|didn|isn|wasn|can|won|couldn|wouldn|aren|weren|hasn|haven)['’]t\\b|\\b(?:it|that|there)['’]s\\b/iu", $raw ), "$id: no contraction" );
+}
+// The difficulties and the pages on variants draw on the same list (0.10.69).
+foreach ( array( 'difficulties/difficulties.json', 'manuscripts/old-testament.json', 'manuscripts/readings.json' ) as $file ) {
+	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
+	$used = array_merge( $used, ...array_column( array_values( (array) reset( $data ) ), 'sources' ) );
 }
 check( ! array_diff( array_keys( $sources ), $used ), 'no source is listed without use: ' . implode( ', ', array_diff( array_keys( $sources ), $used ) ) );
 check( $quoted > 50, "quotations checked ($quoted)" );

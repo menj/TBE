@@ -11,7 +11,7 @@ defined( 'ABSPATH' ) || exit;
 
 /** The root paths the theme's templates link to: the first segment of each. */
 function tbe_site_link_sections(): array {
-	return array( 'bible', 'commentary', 'compare', 'concordance', 'glossary', 'credits', 'encyclopedia', 'evidence', 'questions', 'sources', 'lexicon', 'manuscripts', 'parallels', 'peccatism', 'saviourism', 'septuagint', 'theological-studies', 'word-frequency', 'words-of-jesus' );
+	return array( 'bible', 'commentary', 'compare', 'concordance', 'glossary', 'credits', 'difficulties', 'encyclopedia', 'evidence', 'questions', 'sources', 'lexicon', 'manuscripts', 'parallels', 'peccatism', 'saviourism', 'septuagint', 'theological-studies', 'word-frequency', 'words-of-jesus' );
 }
 
 /**
