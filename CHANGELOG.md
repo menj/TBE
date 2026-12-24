@@ -11,7 +11,7 @@ Verse pages, a passage comparison and three more translations, 24 December 2026.
 - **Citations of a passage** (`inc/passage-cite.php`) in SBL, Chicago, MLA and APA style, with copy buttons and BibTeX and RIS files.
 - **Verse cards**: a picture of a short passage drawn in the browser in the colours of the scheme, only in translations that are in the public domain.
 - The citation box of articles offers SBL style.
-- **Pictures** on the Gospel parallels, the comparison, the manuscripts, the Septuagint and "Which Bible?" (`inc/pictures.php`, `data/pictures.json`, `assets/img/pages/`), in the public domain, from Wikimedia Commons, each with its caption and credit. `tools/build_pictures.py` puts them in the theme from a folder that commons-image-dl filled.
+- **Pictures** on the manuscripts page and "Which Bible?", with places ready on the Gospel parallels, the comparison and the Septuagint (`inc/pictures.php`, `data/pictures.json`, `assets/img/pages/`), in the public domain, from Wikimedia Commons, each with its caption and credit. `tools/build_pictures.py` puts them in the theme from a folder that commons-image-dl filled.
 - `tools/test_passages.php` and `tools/test_pictures.php`; `test_site_map.php` and `test_publishing.php` cover the changes.
 
 ### Changed

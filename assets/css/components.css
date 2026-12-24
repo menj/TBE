@@ -104,6 +104,9 @@ a.tbe-ref--quran::after { content: " ↗"; font-size: 0.75em; }
 .tbe-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; }
 .tbe-tags a { display: inline-block; padding: 0.15rem 0.7rem; border: 1px solid var(--tbe-line); border-radius: 999px; text-decoration: none; font-family: var(--tbe-ui); font-size: 0.85rem; }
 
+/* A long button that wraps keeps one outline. */
+.tbe-center > .tbe-btn { display: inline-block; }
+
 /* A page's picture (inc/pictures.php): its whole height fits a phone screen, and a click opens it large. */
 .tbe-picture { margin: 0 auto 2rem; text-align: center; }
 .tbe-picture img { display: block; width: auto; max-width: 100%; height: auto; max-height: min(26rem, 70vh); margin-inline: auto; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); }

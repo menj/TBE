@@ -45,8 +45,7 @@ def main():
         path, data = found[name(entry["file"])]
         if not commons_api.is_free(data["license"]):
             sys.exit("%s: the licence %r is not one the theme uses" % (key, data["license"]))
-        image = next(p for p in glob.glob(glob.escape(path[:-5]) + ".*") if not p.endswith((".json", ".txt")))
-        img = Image.open(image).convert("RGB")
+        img = Image.open(path[: -len(".json")]).convert("RGB")
         img.thumbnail((LONGEST, LONGEST), Image.LANCZOS)
         src = "assets/img/pages/%s.jpg" % key
         os.makedirs(os.path.join(ROOT, os.path.dirname(src)), exist_ok=True)

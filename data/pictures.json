@@ -1,1 +1,24 @@
-{}
+{
+ "manuscripts": {
+  "file": "Codex Alexandrinus f41v - Luke.jpg",
+  "author": "",
+  "caption": "The end of Luke in Codex Alexandrinus, a Greek Bible of the fifth century, now in the British Library. The scribe closed the book with a drawn border and small plants.",
+  "alt": "A parchment page with two columns of Greek capitals in brown ink; the second column stops halfway down, above a dotted border in red and brown and three small plants.",
+  "src": "assets/img/pages/manuscripts.jpg",
+  "width": 931,
+  "height": 1200,
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Codex_Alexandrinus_f41v_-_Luke.jpg"
+ },
+ "isaiah": {
+  "file": "Great Isaiah Scroll Ch53.jpg",
+  "author": "Photograph by Ardon Bar Hama",
+  "caption": "Isaiah 53 in the Great Isaiah Scroll, copied in the second century BCE, found at Qumran and now in the Israel Museum, Jerusalem.",
+  "alt": "Lines of Hebrew in black ink on light brown leather, with worn holes along the right edge.",
+  "src": "assets/img/pages/isaiah.jpg",
+  "width": 1056,
+  "height": 1200,
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
+ }
+}
