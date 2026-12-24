@@ -159,6 +159,7 @@ $john = tbe_frequency_rows( TBE_Concordance::counts( 'john' ), TBE_Concordance::
 check( in_array( 'G2889', array_column( array_slice( $john, 0, 15 ), 0 ), true ), '"world" stands out in John' );
 check( ! array_filter( $john, static fn( $r ) => $r[4] <= 1 || $r[1] < 3 ), 'a word that stands out is used three times and more often than elsewhere' );
 check( tbe_frequency_keyness( 10, 1000, 100, 10000 ) < 0.0001 && tbe_frequency_keyness( 50, 1000, 100, 10000 ) > 100, 'an even share does not stand out, five times the share does' );
+check( abs( tbe_frequency_keyness( 50, 1000, 100, 10000 ) - 103.9828 ) < 0.001, 'the log-likelihood ratio takes in all four cells of the table' );
 check( ! array_filter( tbe_frequency_rows( TBE_Concordance::counts( 'john' ), TBE_Concordance::counts( 'greek' ), 'once', '' ), static fn( $r ) => 1 !== $r[2] ), 'words used once are used once' );
 foreach ( array(
 	array(),

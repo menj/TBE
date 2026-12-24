@@ -51,12 +51,17 @@ function tbe_frequency_chapter( string $book, int $chapter ): array {
  * the testament. It weighs a small count less than a large one, which a plain ratio does not.
  */
 function tbe_frequency_keyness( int $here, int $total_here, int $whole, int $total ): float {
-	$rest       = $whole - $here;
-	$total_rest = max( 1, $total - $total_here );
-	$share      = $whole / max( 1, $total );
-	$sum        = $here * log( $here / ( $total_here * $share ) );
-	if ( $rest > 0 ) {
-		$sum += $rest * log( $rest / ( $total_rest * $share ) );
+	$share = $whole / max( 1, $total );
+	$rest  = $total - $total_here;
+	$sum   = 0.0;
+	// The word and all other words, here and in the rest: what was counted, and what an even spread would give.
+	foreach ( array(
+		array( $here, $total_here * $share ),
+		array( $whole - $here, $rest * $share ),
+		array( $total_here - $here, $total_here * ( 1 - $share ) ),
+		array( $rest - $whole + $here, $rest * ( 1 - $share ) ),
+	) as [ $seen, $expected ] ) {
+		$sum += $seen > 0 && $expected > 0 ? $seen * log( $seen / $expected ) : 0;
 	}
 	return 2 * $sum;
 }
