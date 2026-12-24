@@ -166,7 +166,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 == Changelog ==
 
 = 0.10.61 =
-* Live editing for signed-in editors, without the dashboard. On a Bible chapter, select verses to keep a private note on them, seen only by you, or to start a commentary note in the drawer. A private note can be edited, deleted or made public as a commentary draft, and each commentary note has a pencil that opens it in the drawer.
+* Live editing for signed-in editors, without the dashboard. On a Bible chapter, select a block of verses to highlight it in one of four colours, to keep a private note on it, seen only by you, or to start a commentary note in the drawer. A private note can be edited, deleted or made public as a commentary draft, and each commentary note has a pencil that opens it in the drawer.
 * On the home page, a "New article" form saves a post as a draft or publishes it, with its tags in lower case, six at most.
 * Keyboard shortcuts for both; press ? on the page for the list. All three can be turned off under Appearance, TBE, Live editing.
 * No page shows the owner's name or an account's name any more: citations, feeds and embeds name the site, posts no longer say "Written by", and author archives go to the home page. The structured data is unchanged.

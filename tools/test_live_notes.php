@@ -58,7 +58,10 @@ check( str_contains( $php, "is_front_page() && ! ( function_exists( 'tbe_request
 // The browser side never writes HTML from data.
 check( ! preg_match( '/innerHTML|outerHTML|insertAdjacentHTML|document\.write/', $js ), 'live-notes.js sets text with textContent, never as HTML' );
 check( str_contains( $js, "'tbe-edit:open'" ) && str_contains( $fejs, "'tbe-edit:open'" ), 'the verse bar and the pencils open the front-end drawer' );
-foreach ( array( "key === 'n'", "key === 'c'", "key === 'e'", "key === 'j'", "key === 'k'", "key === 'a'", "key === '?'" ) as $key ) {
+check( str_contains( $php, "array( 'gold', 'rose', 'sage', 'sky' )" ) && str_contains( $php, "'' === trim( \$text ) && '' === \$color" ), 'highlights: four colours, and a note needs text or a colour' );
+check( str_contains( $php, 'A highlight has no text to publish.' ), 'a bare highlight cannot be made public' );
+check( str_contains( $js, 'function paint()' ) && str_contains( $js, "'tbe-hl--' + note.color" ), 'highlighted verses are coloured in place' );
+foreach ( array( "key === 'h'", "key === 'n'", "key === 'c'", "key === 'e'", "key === 'j'", "key === 'k'", "key === 'a'", "key === '?'" ) as $key ) {
 	check( str_contains( $js, $key ), 'shortcut ' . $key );
 }
 check( str_contains( $js, 'e.metaKey || e.ctrlKey || e.altKey || typing( e )' ), 'shortcuts never fire while typing or with a modifier' );
@@ -75,6 +78,6 @@ foreach ( array( 'live_notes', 'article_box', 'live_shortcuts' ) as $key ) {
 // Colours come from the scheme.
 preg_match_all( '/#[0-9a-f]{3,6}\b/i', preg_replace( '/url\("data:[^"]+"\)/', '', $css ), $hex );
 check( array( '#fff', '#fff' ) === $hex[0], 'the stylesheet uses the scheme\'s colours (white text on the accent only)' );
-check( str_contains( $css, '@media print' ), 'nothing of it prints' );
+check( str_contains( $css, '@media print' ) && str_contains( $css, '.tbe-verse.tbe-hl { background: none; }' ), 'nothing of it prints, highlights included' );
 
 exit( $fail ? 1 : 0 );

@@ -1,8 +1,8 @@
 /**
  * Live editing (0.10.61), for signed-in editors only (inc/live-notes.php).
  *
- * On a chapter: select verses, then keep a private note on them or start a commentary entry in the front-end
- * drawer; private notes show in place, with edit, delete and "make public"; each commentary box gets a pencil.
+ * On a chapter: select a block of verses, then highlight it in one of four colours, keep a private note on it, or
+ * start a commentary entry for it in the front-end drawer; private notes show in place, with edit, delete and "make public"; each commentary box gets a pencil.
  * On the home page: a form for a new article. Shortcuts for both; "?" lists them. Text is always set with
  * textContent, never as HTML.
  */
@@ -47,6 +47,99 @@
 	var last = verses.length ? parseInt( verses[ verses.length - 1 ].getAttribute( 'data-v' ), 10 ) : 0;
 	var toolbar = null;
 	var picked = null;
+	var store = {};
+	var COLORS = [ 'gold', 'rose', 'sage', 'sky' ];
+	var lastColor = 'gold';
+
+	/* Colour the verses of every highlighted note; a later note wins where two overlap. */
+	function paint() {
+		verses.forEach( function ( v ) {
+			COLORS.forEach( function ( c ) { v.classList.remove( 'tbe-hl--' + c ); } );
+			v.classList.remove( 'tbe-hl' );
+		} );
+		Object.keys( store ).map( Number ).sort( function ( a, b ) { return a - b; } ).forEach( function ( id ) {
+			var note = store[ id ];
+			if ( ! note.color ) {
+				return;
+			}
+			for ( var v = note.vs; v <= note.ve; v++ ) {
+				var el = document.getElementById( 'v' + v );
+				if ( el ) {
+					COLORS.forEach( function ( c ) { el.classList.remove( 'tbe-hl--' + c ); } );
+					el.classList.add( 'tbe-hl', 'tbe-hl--' + note.color );
+				}
+			}
+		} );
+	}
+
+	function overlaps( note, range ) {
+		return note.vs <= range.ve && note.ve >= range.vs;
+	}
+
+	/* Highlight a block of verses, or clear it (color ''). Bare highlights under it are replaced; a note with
+	   text under it keeps its text and loses its colour when the block is cleared. */
+	function highlight( range, color ) {
+		hideToolbar();
+		var jobs = [];
+		Object.keys( store ).forEach( function ( id ) {
+			var note = store[ id ];
+			if ( ! overlaps( note, range ) ) {
+				return;
+			}
+			if ( ! note.text.trim() ) {
+				/* The parts of a bare highlight outside the block keep their colour. */
+				var keep = [];
+				if ( note.vs < range.vs ) {
+					keep.push( [ note.vs, range.vs - 1 ] );
+				}
+				if ( note.ve > range.ve ) {
+					keep.push( [ range.ve + 1, note.ve ] );
+				}
+				jobs.push( wp.apiFetch( { path: '/tbe/v1/notes/' + note.id, method: 'DELETE' } ).then( function () {
+					delete store[ note.id ];
+					return Promise.all( keep.map( function ( part ) {
+						return wp.apiFetch( { path: '/tbe/v1/notes', method: 'POST', data: { book: cfg.chapter.book, chapter: cfg.chapter.chapter, vs: part[ 0 ], ve: part[ 1 ], text: '', color: note.color } } ).then( function ( saved ) { store[ saved.id ] = saved; } );
+					} ) );
+				} ) );
+			} else if ( ! color && note.color ) {
+				jobs.push( wp.apiFetch( { path: '/tbe/v1/notes/' + note.id, method: 'POST', data: { text: note.text, color: '' } } ).then( function ( saved ) { drawNote( saved, document.getElementById( 'ann-' + saved.id ) ); } ) );
+			}
+		} );
+		Promise.all( jobs ).then( function () {
+			if ( ! color ) {
+				paint();
+				return null;
+			}
+			lastColor = color;
+			return wp.apiFetch( { path: '/tbe/v1/notes', method: 'POST', data: { book: cfg.chapter.book, chapter: cfg.chapter.chapter, vs: range.vs, ve: range.ve, text: '', color: color } } ).then( function ( saved ) {
+				drawNote( saved );
+			} );
+		} ).then( function () {
+			var sel = window.getSelection();
+			if ( sel ) {
+				sel.removeAllRanges();
+			}
+		} ).catch( function () { flash( t.failed ); } );
+	}
+
+	function swatches( current, onPick, withClear ) {
+		var row = make( 'span', 'tbe-live__swatches' );
+		row.setAttribute( 'role', 'group' );
+		row.setAttribute( 'aria-label', t.highlight );
+		COLORS.forEach( function ( c ) {
+			var b = button( '', 'tbe-live__swatch tbe-live__swatch--' + c + ( current === c ? ' is-on' : '' ), function () { onPick( c, b ); } );
+			b.setAttribute( 'aria-label', t.highlight + ': ' + t.colors[ c ] );
+			b.title = t.colors[ c ];
+			b.setAttribute( 'data-color', c );
+			row.appendChild( b );
+		} );
+		var none = button( '', 'tbe-live__swatch tbe-live__swatch--none' + ( withClear || current ? '' : ' is-on' ), function () { onPick( '', none ); } );
+		none.setAttribute( 'aria-label', withClear ? t.clear : t.noColor );
+		none.title = withClear ? t.clear : t.noColor;
+		none.setAttribute( 'data-color', '' );
+		row.appendChild( none );
+		return row;
+	}
 
 	function verseOf( node ) {
 		var el = node && ( node.nodeType === 1 ? node : node.parentElement );
@@ -84,6 +177,7 @@
 			toolbar.setAttribute( 'role', 'toolbar' );
 			toolbar.setAttribute( 'aria-label', t.noteOn );
 			toolbar.appendChild( make( 'span', 'tbe-live__range' ) );
+			toolbar.appendChild( swatches( '', function ( c ) { highlight( picked, c ); }, true ) );
 			toolbar.appendChild( button( t.private, 'tbe-live__btn--primary', function () { noteForm( picked ); } ) );
 			if ( cfg.commentary ) {
 				toolbar.appendChild( button( t.commentary, '', function () { commentaryFor( picked ); } ) );
@@ -115,7 +209,15 @@
 
 	/* A private note, drawn just before its first verse. */
 	function drawNote( note, replace ) {
-		var box = make( 'aside', 'tbe-ann' );
+		store[ note.id ] = note;
+		paint();
+		if ( ! note.text.trim() ) {
+			if ( replace ) {
+				replace.remove();
+			}
+			return null;
+		}
+		var box = make( 'aside', 'tbe-ann' + ( note.color ? ' tbe-ann--' + note.color : '' ) );
 		box.id = 'ann-' + note.id;
 		box.tabIndex = -1;
 		box.setAttribute( 'data-vs', note.vs );
@@ -177,6 +279,14 @@
 		range.appendChild( make( 'span', '', ' ' + t.to + ' ' ) );
 		range.appendChild( to );
 		form.appendChild( range );
+		var color = note.color || '';
+		var colorRow = make( 'p', 'tbe-ann__range' );
+		colorRow.appendChild( make( 'span', '', t.highlight + ' ' ) );
+		colorRow.appendChild( swatches( color, function ( c, b ) {
+			color = c;
+			colorRow.querySelectorAll( '.tbe-live__swatch' ).forEach( function ( s ) { s.classList.toggle( 'is-on', s === b ); } );
+		}, false ) );
+		form.appendChild( colorRow );
 		var text = make( 'textarea' );
 		text.rows = 4;
 		text.placeholder = t.placeholder;
@@ -211,13 +321,13 @@
 		} );
 		form.addEventListener( 'submit', function ( e ) {
 			e.preventDefault();
-			if ( ! text.value.trim() ) {
+			if ( ! text.value.trim() && ! color ) {
 				status.textContent = t.empty;
 				return;
 			}
 			save.disabled = true;
 			status.textContent = t.saving;
-			var data = { text: text.value, vs: parseInt( from.value, 10 ), ve: parseInt( to.value, 10 ) };
+			var data = { text: text.value, color: color, vs: parseInt( from.value, 10 ), ve: parseInt( to.value, 10 ) };
 			var req = note.id
 				? { path: '/tbe/v1/notes/' + note.id, method: 'POST', data: data }
 				: { path: '/tbe/v1/notes', method: 'POST', data: Object.assign( { book: cfg.chapter.book, chapter: cfg.chapter.chapter }, data ) };
@@ -226,7 +336,10 @@
 				if ( box ) {
 					box.remove();
 				}
-				drawNote( saved ).focus();
+				var drawn = drawNote( saved );
+				if ( drawn ) {
+					drawn.focus();
+				}
 			} ).catch( function ( err ) {
 				save.disabled = false;
 				status.textContent = ( err && err.message ) || t.failed;
@@ -251,6 +364,8 @@
 		}
 		wp.apiFetch( { path: '/tbe/v1/notes/' + note.id, method: 'DELETE' } ).then( function () {
 			mark( note.vs, note.ve, false );
+			delete store[ note.id ];
+			paint();
 			box.remove();
 		} ).catch( function () { window.alert( t.failed ); } );
 	}
@@ -550,7 +665,7 @@
 		help.setAttribute( 'aria-label', t.keys );
 		help.appendChild( make( 'strong', 'tbe-article__heading', t.keys ) );
 		var rows = cfg.chapter
-			? [ [ 'n', t.kNote ], [ 'c', t.kComm ], [ 'e', t.kEdit ], [ 'j', t.kNext ], [ 'k', t.kPrev ] ]
+			? [ [ 'h', t.kHigh ], [ 'n', t.kNote ], [ 'c', t.kComm ], [ 'e', t.kEdit ], [ 'j', t.kNext ], [ 'k', t.kPrev ] ]
 			: [ [ 'a', t.kArticle ] ];
 		rows.push( [ 'Esc', t.kEsc ], [ '?', t.kHelp ] );
 		var dl = make( 'dl' );
@@ -583,6 +698,8 @@
 					help.hidden = true;
 				}
 				done = false;
+			} else if ( cfg.chapter && key === 'h' ) {
+				fromSelection( function ( range ) { highlight( range, lastColor ); } );
 			} else if ( cfg.chapter && key === 'n' ) {
 				fromSelection( noteForm );
 			} else if ( cfg.chapter && key === 'c' && cfg.commentary ) {

@@ -9,7 +9,8 @@
  *   lower case, six at most (tbe_tags_clean()).
  * - Keyboard shortcuts for both, listed by pressing "?".
  *
- * Private notes are the tbe_annotation post type: never public, always status "private", read and written only
+ * Highlights are private notes with a colour (tbe_ann_color: gold, rose, sage or sky) and no text; a note with text
+ * may carry a colour too. Private notes are the tbe_annotation post type: never public, always status "private", read and written only
  * through the tbe/v1 routes below, which return the current user's own notes and nobody else's.
  *
  * @package TBE
@@ -83,6 +84,17 @@ function tbe_live_range( string $book, int $chapter, int $vs, int $ve ) {
 	);
 }
 
+/** The highlight colours, as stored. */
+function tbe_live_colors(): array {
+	return array( 'gold', 'rose', 'sage', 'sky' );
+}
+
+/** A colour from a request: one of the four, or none. */
+function tbe_live_color( $value ): string {
+	$value = sanitize_key( (string) $value );
+	return in_array( $value, tbe_live_colors(), true ) ? $value : '';
+}
+
 /** A private note as the browser receives it. */
 function tbe_live_note_out( WP_Post $post ): array {
 	$book    = (string) get_post_meta( $post->ID, 'tbe_ann_book', true );
@@ -97,6 +109,7 @@ function tbe_live_note_out( WP_Post $post ): array {
 		'text'     => $post->post_content,
 		'modified' => get_post_modified_time( 'c', true, $post ),
 		'promoted' => (int) get_post_meta( $post->ID, 'tbe_ann_promoted', true ),
+		'color'    => tbe_live_color( get_post_meta( $post->ID, 'tbe_ann_color', true ) ),
 	);
 }
 
@@ -178,10 +191,11 @@ add_action(
 					'callback'            => static function ( WP_REST_Request $r ) {
 						$range = tbe_live_range( sanitize_key( (string) $r['book'] ), (int) $r['chapter'], (int) $r['vs'], (int) $r['ve'] );
 						$text  = sanitize_textarea_field( (string) $r['text'] );
+						$color = tbe_live_color( $r['color'] );
 						if ( is_wp_error( $range ) ) {
 							return $range;
 						}
-						if ( '' === trim( $text ) ) {
+						if ( '' === trim( $text ) && '' === $color ) {
 							return new WP_Error( 'tbe_empty', __( 'The note is empty.', 'tbe-child' ), array( 'status' => 400 ) );
 						}
 						$id = wp_insert_post(
@@ -196,6 +210,7 @@ add_action(
 									'tbe_ann_chapter' => $range['chapter'],
 									'tbe_ann_vs'      => $range['vs'],
 									'tbe_ann_ve'      => $range['ve'],
+									'tbe_ann_color'   => $color,
 								),
 							),
 							true
@@ -214,12 +229,13 @@ add_action(
 					'permission_callback' => $can,
 					'args'                => $id,
 					'callback'            => static function ( WP_REST_Request $r ) {
-						$post = tbe_live_own_note( (int) $r['id'] );
-						$text = sanitize_textarea_field( (string) $r['text'] );
+						$post  = tbe_live_own_note( (int) $r['id'] );
+						$text  = sanitize_textarea_field( (string) $r['text'] );
+						$color = $r->has_param( 'color' ) ? tbe_live_color( $r['color'] ) : (string) get_post_meta( (int) $r['id'], 'tbe_ann_color', true );
 						if ( ! $post ) {
 							return new WP_Error( 'tbe_not_yours', __( 'That note was not found.', 'tbe-child' ), array( 'status' => 404 ) );
 						}
-						if ( '' === trim( $text ) ) {
+						if ( '' === trim( $text ) && '' === $color ) {
 							return new WP_Error( 'tbe_empty', __( 'The note is empty.', 'tbe-child' ), array( 'status' => 400 ) );
 						}
 						if ( $r->has_param( 'vs' ) ) {
@@ -230,6 +246,7 @@ add_action(
 							update_post_meta( $post->ID, 'tbe_ann_vs', $range['vs'] );
 							update_post_meta( $post->ID, 'tbe_ann_ve', $range['ve'] );
 						}
+						update_post_meta( $post->ID, 'tbe_ann_color', $color );
 						wp_update_post(
 							array(
 								'ID'           => $post->ID,
@@ -267,7 +284,10 @@ add_action(
 					if ( ! $post ) {
 						return new WP_Error( 'tbe_not_yours', __( 'That note was not found.', 'tbe-child' ), array( 'status' => 404 ) );
 					}
-					$note  = tbe_live_note_out( $post );
+					$note = tbe_live_note_out( $post );
+					if ( '' === trim( $post->post_content ) ) {
+						return new WP_Error( 'tbe_empty', __( 'A highlight has no text to publish.', 'tbe-child' ), array( 'status' => 400 ) );
+					}
 					$draft = wp_insert_post(
 						array(
 							'post_type'    => 'tbe_commentary',
@@ -354,6 +374,16 @@ add_action(
 					'publish'    => current_user_can( 'publish_posts' ),
 					'i18n'       => array(
 						'private'     => __( 'Private note', 'tbe-child' ),
+						'highlight'   => __( 'Highlight', 'tbe-child' ),
+						'colors'      => array(
+							'gold' => __( 'Gold', 'tbe-child' ),
+							'rose' => __( 'Rose', 'tbe-child' ),
+							'sage' => __( 'Sage', 'tbe-child' ),
+							'sky'  => __( 'Sky', 'tbe-child' ),
+						),
+						'noColor'     => __( 'No colour', 'tbe-child' ),
+						'clear'       => __( 'Clear highlight', 'tbe-child' ),
+						'kHigh'       => __( 'Highlight the selected verses', 'tbe-child' ),
 						'onlyYou'     => __( 'Only you can see this note.', 'tbe-child' ),
 						'commentary'  => __( 'Commentary', 'tbe-child' ),
 						'noteOn'      => __( 'Note on', 'tbe-child' ),

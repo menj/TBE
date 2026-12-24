@@ -12,12 +12,31 @@
 
 /* The bar that appears over selected verses. */
 .tbe-live__toolbar {
-	position: absolute; z-index: 99980; display: flex; gap: .4rem; align-items: center;
+	position: absolute; z-index: 99980; display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; max-width: calc(100vw - 1rem); box-sizing: border-box;
 	padding: .35rem .45rem .35rem .8rem; border: 1px solid var(--tbe-line); border-radius: 999px;
 	background: var(--tbe-surface); box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
 }
 .tbe-live__toolbar[hidden] { display: none; }
 .tbe-live__range { color: var(--tbe-muted); font: 600 .75rem var(--tbe-ui); white-space: nowrap; }
+
+/* Highlights: private, so they never print. Two of the four colours follow the scheme. */
+.tbe-verse.tbe-hl { border-radius: .2em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.tbe-hl--gold, .tbe-live__swatch--gold { --tbe-hl: color-mix(in srgb, var(--tbe-gold) 32%, transparent); }
+.tbe-hl--rose, .tbe-live__swatch--rose { --tbe-hl: color-mix(in srgb, var(--tbe-accent) 20%, transparent); }
+.tbe-hl--sage, .tbe-live__swatch--sage { --tbe-hl: rgb(111 143 90 / 28%); }
+.tbe-hl--sky, .tbe-live__swatch--sky { --tbe-hl: rgb(79 118 160 / 24%); }
+.tbe-verse.tbe-hl { background: var(--tbe-hl); }
+.tbe-live__swatches { display: inline-flex; gap: .3rem; align-items: center; }
+.tbe-live__swatch {
+	inline-size: 1.5rem; block-size: 1.5rem; padding: 0; border-radius: 50%;
+	background: linear-gradient(var(--tbe-hl), var(--tbe-hl)), var(--tbe-surface);
+}
+.tbe-live__swatch.is-on { border-color: var(--tbe-ink); box-shadow: 0 0 0 2px var(--tbe-surface), 0 0 0 3px var(--tbe-ink); }
+.tbe-live__swatch--none { background: linear-gradient(135deg, transparent 45%, var(--tbe-muted) 45%, var(--tbe-muted) 55%, transparent 55%), var(--tbe-surface); }
+.tbe-ann--gold { border-inline-start-color: var(--tbe-gold); }
+.tbe-ann--rose { border-inline-start-color: var(--tbe-accent); }
+.tbe-ann--sage { border-inline-start-color: rgb(111 143 90); }
+.tbe-ann--sky { border-inline-start-color: rgb(79 118 160); }
 
 /* A private note, in the text before its first verse. */
 .tbe-ann {
@@ -91,5 +110,6 @@
 	.tbe-live__dialog { right: .5rem; bottom: .5rem; width: calc(100vw - 1rem); }
 }
 @media print {
+	.tbe-verse.tbe-hl { background: none; }
 	.tbe-ann, .tbe-live__toolbar, .tbe-live__pen, .tbe-live__open, .tbe-live__dialog, .tbe-live__flash { display: none !important; }
 }
