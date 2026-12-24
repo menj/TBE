@@ -1,0 +1,50 @@
+/*
+ * The filter form shared by the Words of Jesus, the evidence database and the questions index (0.10.65,
+ * inc/filters.php). Colours come from the scheme's tokens, so a custom scheme carries through.
+ */
+
+.tbe-filter {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.25rem), 1fr));
+	gap: 0.9rem 1rem;
+	align-items: end;
+	margin: 1.75rem 0;
+	padding: 1.1rem 1.25rem 1.25rem;
+	background: var(--tbe-surface);
+	border: 1px solid var(--tbe-line);
+	border-radius: var(--tbe-radius, 10px);
+	font-family: var(--tbe-ui);
+}
+.tbe-filter p { margin: 0; }
+.tbe-filter__field { display: grid; gap: 0.3rem; min-width: 0; }
+.tbe-filter__field--wide { grid-column: 1 / -1; }
+.tbe-filter__field label { font-size: 0.85rem; color: var(--tbe-muted); }
+.tbe-filter__field input, .tbe-filter__field select {
+	width: 100%;
+	min-height: 2.75rem;
+	box-sizing: border-box;
+	padding: 0.5rem 0.7rem;
+	font: inherit;
+	font-size: 1rem;
+	color: var(--tbe-ink);
+	background: var(--tbe-paper);
+	border: 1px solid color-mix(in srgb, var(--tbe-ink) 55%, var(--tbe-paper));
+	border-radius: calc(var(--tbe-radius, 10px) * 0.6);
+}
+.tbe-filter__field select {
+	appearance: none;
+	padding-inline-end: 2.2rem;
+	background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+	background-position: right 1.15rem center, right 0.8rem center;
+	background-size: 0.36rem 0.36rem;
+	background-repeat: no-repeat;
+}
+.tbe-filter__field input:focus-visible, .tbe-filter__field select:focus-visible { outline: 2px solid var(--tbe-accent); outline-offset: 1px; }
+.tbe-filter__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
+.tbe-filter__check { display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-size: 0.95rem; }
+.tbe-filter__check input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--tbe-accent); }
+.tbe-filter__go .tbe-btn { min-height: 2.75rem; }
+
+@media (max-width: 30rem) { .tbe-filter__go, .tbe-filter__go .tbe-btn { width: 100%; } }
+
+@media print { .tbe-filter { display: none; } }

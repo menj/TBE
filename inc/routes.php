@@ -26,6 +26,10 @@ add_action(
 		// The Words of Jesus and its pages (0.10.64).
 		add_rewrite_rule( '^words-of-jesus/?$', 'index.php?tbe_view=words', 'top' );
 		add_rewrite_rule( '^words-of-jesus/([a-z-]+)/?$', 'index.php?tbe_view=words-page&tbe_ms=$matches[1]', 'top' );
+		// The evidence database, its propositions, and the questions index (0.10.65).
+		add_rewrite_rule( '^evidence/?$', 'index.php?tbe_view=evidence', 'top' );
+		add_rewrite_rule( '^evidence/([a-z0-9-]+)/?$', 'index.php?tbe_view=evidence-page&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^questions/?$', 'index.php?tbe_view=questions', 'top' );
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
 		// The subject hubs, and the other spelling of the second one (0.10.62).
@@ -65,7 +69,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'questions' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'lexicon-entry' === $view ) {
@@ -119,6 +123,13 @@ function tbe_request(): ?array {
 			'view'  => 'hub-topic',
 			'hub'   => $hub,
 			'topic' => $topic,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'evidence-page' === $view ) {
+		$proposition    = TBE_Evidence::get( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $proposition ? array(
+			'view'        => 'evidence-page',
+			'proposition' => $proposition,
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'words-page' === $view ) {
@@ -380,6 +391,15 @@ add_filter(
 				break;
 			case 'gospels':
 				$parts['title'] = __( 'Gospel parallels', 'tbe-child' );
+				break;
+			case 'evidence':
+				$parts['title'] = __( 'Evidence database', 'tbe-child' );
+				break;
+			case 'evidence-page':
+				$parts['title'] = (string) $request['proposition']['title'];
+				break;
+			case 'questions':
+				$parts['title'] = __( 'Questions index', 'tbe-child' );
 				break;
 			case 'words':
 				$parts['title'] = __( 'The Words of Jesus', 'tbe-child' );

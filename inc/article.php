@@ -241,6 +241,7 @@ function tbe_render_article_meta(): string {
 	$minutes = tbe_article_minutes( $post );
 	/* translators: %d: minutes of reading. */
 	$items[] = '<span class="tbe-meta__item">' . esc_html( sprintf( _n( '%d minute to read', '%d minutes to read', $minutes, 'tbe-child' ), $minutes ) ) . '</span>';
+	$items   = array_merge( $items, tbe_note_meta_items( $post->ID ) );
 	return '<p class="tbe-meta">' . implode( '', $items ) . '</p>';
 }
 

@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.65
+
+Owner request, 24 December 2026: an evidence database, an index of questions and types for the commentary. Nothing removed, nothing renamed.
+
+### Added
+- **The evidence database** at `/evidence/` (`inc/evidence.php`, `assets/css/evidence.css`, `assets/js/evidence.js`, `data/evidence/propositions.json`): 25 propositions about the Bible, each at `/evidence/{id}/` with the passages that support it, qualify it or appear to conflict with it, the Hebrew and Greek words, the variants in the manuscripts, the ways it has been read, an assessment and the sources. A summary with its address can be copied.
+- **The questions index** at `/questions/` (`inc/questions.php`): all 92 questions and studies of Theological Studies and the subject hubs.
+- Both lists filter by words, subject, book, strength of evidence and reception, with plain GET fields and no script, so a filtered list has an address to share.
+- **Types of commentary** (`inc/note-types.php`): nine fixed kinds of note (taxonomy `tbe_type`), each with an archive at `/commentary-type/{kind}/`, and two separate labels on an entry, how well the texts bear it out and how widely the reading is held. They show on the note and are chosen in the editor. The entries that come with the theme get their types on import; an update step types the ones already on the site and leaves a type chosen by hand alone. No entry is given a label automatically.
+- Links to the propositions from Bible chapters, the search page, the studies and the subjects; both sitemaps, titles, descriptions, canonicals, breadcrumbs, structured data, the footer and the home page cover the new pages.
+- `data/hubs/sources.json` gains six sources.
+- `tools/test_evidence.php`; `test_hubs.php`, `test_theology.php`, `test_words.php` and `test_site_map.php` cover the changes.
+
+### Changed
+- The filter form of the Words of Jesus is shared (`inc/filters.php`, `assets/css/filters.css`).
+
 ## 0.10.64
 
 Owner request, 24 December 2026: biblical ethics and the teachings of Jesus. Nothing removed, nothing renamed.

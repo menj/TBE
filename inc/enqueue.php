@@ -276,9 +276,29 @@ add_action(
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
-		if ( $words ) {
+		// The evidence database and the questions index (0.10.65) share the filter form with the Words of Jesus.
+		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions' ), true );
+		if ( $words || $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
-			tbe_enqueue_theme_style( 'tbe-words', 'assets/css/words.css', array( 'tbe-hubs' ) );
+			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
+		}
+		if ( $words ) {
+			tbe_enqueue_theme_style( 'tbe-words', 'assets/css/words.css', array( 'tbe-filters' ) );
+		}
+		if ( $evidence ) {
+			tbe_enqueue_theme_style( 'tbe-evidence', 'assets/css/evidence.css', array( 'tbe-filters' ) );
+		}
+		if ( $evidence && 'evidence-page' === $request['view'] ) {
+			tbe_toc_enqueue();
+			tbe_enqueue_theme_script(
+				'tbe-evidence',
+				'assets/js/evidence.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
 		}
 
 		// Shape and motion go last so they refine everything above.
@@ -294,6 +314,9 @@ add_action(
 		}
 		if ( $words ) {
 			$polish_deps[] = 'tbe-words';
+		}
+		if ( $evidence ) {
+			$polish_deps[] = 'tbe-evidence';
 		}
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 

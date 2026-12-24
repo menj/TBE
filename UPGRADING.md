@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.65
+
+Read the 25 propositions at `/evidence/` before you point readers to them; they are in `data/evidence/propositions.json`, marked `"review": "pending"`, which does not show on the pages. The addresses answer once the update has run. WordPress pages with the addresses `/evidence/` or `/questions/` would be hidden: rename them first. The update gives the commentary entries that come with the theme their types; choose the types of your own entries in the editor, and the evidence and reception labels wherever you want them. If the footer or the home page has been edited in the Site Editor, add the two links there by hand.
+
 ### To 0.10.64
 
 Read the 20 studies at `/biblical-ethics/` and the notes on 30 passages at `/words-of-jesus/` before you point readers to them. The studies are in `data/hubs/biblical-ethics.json` and the notes in `data/gospels/words.json`, both marked `"review": "pending"`; the mark does not show on the pages. The addresses answer once the update has run. A WordPress page with the address `/words-of-jesus/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, add the link to the Words of Jesus there by hand.
@@ -271,6 +275,7 @@ These are plans, not promises. An item leaves this list when it ships, and CHANG
 - Test the Nginx lines in README.md on a real Nginx. Why: they are written from the Apache rules and marked untested.
 - Settle the Qur'an cross-references. Why: the owner's rule that nothing Islamic goes on the site for now (restated 7 November 2026) meets references still shown on entry pages, in the reader, in the structured data and in link tips, and SSOT.md still calls the position "Islamic-leaning". The owner decides whether the public pages hide them; the admin field keeps what is saved.
 - Remove the ReOrder Posts within Categories plugin from the live site. Why: 0.10.48 does its work and reads its orders. Delete it from Plugins once the orders look right on the site. Its uninstall leaves its data in place; before that, do not save its own settings page, which deletes the orders of every taxonomy left unticked there, and never tick its "delete data" box.
+- The owner reads the 25 propositions of the evidence database. Why: 0.10.65 adds them; the quotations and links are checked by a test, but which side a passage stands on and the assessments are the site's own judgement.
 - The owner reads the 20 studies of Biblical Ethics and the notes in the Words of Jesus. Why: 0.10.64 adds them; every scripture quotation is checked against the ESV, but the readings, history and assessments are the site's own words and need the owner's eye.
 - The owner reads the ten subjects of Theological Studies. Why: 0.10.63 adds forty questions with an assessment each; the quotations are checked by a test, but the argument is the owner's to approve.
 - The owner reads the Peccatism and Saviourism studies. Why: 0.10.62 adds 32, written for the site; every scripture quotation is checked by a test, but the argument is the owner's to approve. The Talmud and Abelard are paraphrased, not quoted, because their texts could not be reached to check.

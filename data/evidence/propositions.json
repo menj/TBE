@@ -1,0 +1,2179 @@
+{
+	"note": "Propositions of the evidence database (inc/evidence.php). The text of every passage is read from the bundled ESV when a page is drawn. tools/test_evidence.php checks every quotation and link.",
+	"version": 1,
+	"review": "pending",
+	"propositions": [
+		{
+			"id": "the-lord-alone-is-god",
+			"title": "The Lord alone is God",
+			"statement": "The Hebrew Bible teaches that the Lord alone is God.",
+			"summary": "Deuteronomy and Isaiah say there is no other God. Older poems place the Lord among gods. The passages on each side, with the variant in Deuteronomy 32:8.",
+			"subjects": [
+				"theology-proper"
+			],
+			"evidence": [
+				{
+					"ref": "Deuteronomy 4:35",
+					"side": "supports",
+					"note": "A plain denial of any rival: “there is no other besides him”."
+				},
+				{
+					"ref": "Isaiah 45:5",
+					"side": "supports",
+					"note": "The strongest form of the claim, in the voice of God: “besides me there is no God”."
+				},
+				{
+					"ref": "Deuteronomy 6:4",
+					"side": "qualifies",
+					"note": "The verse says that the Lord is one. On its own it can mean that Israel has one God, or that there is only one."
+				},
+				{
+					"ref": "Exodus 15:11",
+					"side": "qualifies",
+					"note": "The song praises the Lord as beyond compare “among the gods”, which ranks him above others and does not say that they are nothing."
+				},
+				{
+					"ref": "Psalm 82:1",
+					"side": "conflicts",
+					"note": "God stands “in the divine council” and judges “in the midst of the gods”."
+				},
+				{
+					"ref": "Deuteronomy 32:8-9",
+					"side": "conflicts",
+					"note": "The nations are divided “according to the number of the sons of God”, and the Lord receives Jacob as his share."
+				}
+			],
+			"words": [
+				"H430",
+				"H259"
+			],
+			"language": [
+				"The Hebrew word for God, <em>elohim</em>, is plural in form. It can mean the one God, the gods of the nations, or other beings of heaven, so each verse has to show which is meant."
+			],
+			"variants": [
+				{
+					"ref": "Deuteronomy 32:8",
+					"passage": "",
+					"note": "The traditional Hebrew text has “sons of Israel”. A Dead Sea scroll of Deuteronomy from Cave 4 has “sons of God”, and the old Greek translation has “angels of God”. The ESV follows the scroll."
+				}
+			],
+			"readings": [
+				{
+					"name": "One God from the start",
+					"text": "Jewish and Christian tradition reads the gods of the poems as angels, human judges or idols, and takes the denials in Deuteronomy and Isaiah as the rule for all the rest."
+				},
+				{
+					"name": "A belief that grew",
+					"text": "Many historians think that Israel first worshipped one God among others, and that the denial that others exist became plain only around the time of the exile."
+				}
+			],
+			"assessment": {
+				"text": "Deuteronomy 4 and Isaiah 45 teach it without doubt. The poems show that not every writer spoke that way, so the claim holds for the Hebrew Bible in its finished form and not for each text in it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"theology-proper#one-god"
+			],
+			"related": [
+				"names-of-three-without-doctrine",
+				"no-one-has-seen-god"
+			],
+			"sources": [
+				"smith-monotheism",
+				"tov",
+				"bauckham"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "no-one-has-seen-god",
+			"title": "No one has seen God",
+			"statement": "No human being has seen God.",
+			"summary": "John and 1 Timothy say that no one has ever seen God. Jacob, the elders of Israel and Isaiah say that they did. The passages compared.",
+			"subjects": [
+				"theology-proper",
+				"bibliology"
+			],
+			"evidence": [
+				{
+					"ref": "John 1:18",
+					"side": "supports",
+					"note": "A statement without exception: “No one has ever seen God”."
+				},
+				{
+					"ref": "Exodus 33:20",
+					"side": "supports",
+					"note": "God tells Moses “man shall not see me and live”."
+				},
+				{
+					"ref": "1 Timothy 6:16",
+					"side": "supports",
+					"note": "God is the one “whom no one has ever seen or can see”."
+				},
+				{
+					"ref": "Numbers 12:8",
+					"side": "qualifies",
+					"note": "Moses is the exception among prophets, and what he sees is “the form of the LORD”."
+				},
+				{
+					"ref": "Genesis 32:30",
+					"side": "conflicts",
+					"note": "Jacob says “I have seen God face to face, and yet my life has been delivered”."
+				},
+				{
+					"ref": "Exodus 24:9-11",
+					"side": "conflicts",
+					"note": "More than seventy people “saw the God of Israel”, and the text adds that he did not harm them."
+				},
+				{
+					"ref": "Isaiah 6:1",
+					"side": "conflicts",
+					"note": "The prophet says “I saw the Lord sitting upon a throne”."
+				}
+			],
+			"words": [
+				"H7200",
+				"G3708"
+			],
+			"language": [
+				"The Hebrew uses its everyday verb for seeing, <em>raah</em>, in Exodus 24:10 and Isaiah 6:1. Exodus 24:11 has a second verb, <em>chazah</em>, which is often used of visions."
+			],
+			"variants": [
+				{
+					"ref": "John 1:18",
+					"passage": "",
+					"note": "The oldest copies read “God” in the second half of the verse where most later copies read “Son”: “the only God” or “the only Son”. The first half, that no one has seen God, is the same in all of them."
+				}
+			],
+			"readings": [
+				{
+					"name": "Seen in part",
+					"text": "A common Jewish and Christian answer is that people saw a glory, a form or an angel, and never God as he is."
+				},
+				{
+					"name": "Different voices",
+					"text": "Many scholars think that the older stories did not share the later belief that God cannot be seen, and that the Bible keeps both."
+				}
+			],
+			"assessment": {
+				"text": "The New Testament states the rule plainly, and Exodus 33 has it too. Genesis 32 and Exodus 24 are told as real sights of God, and Exodus 24 stands only nine chapters before the rule. The Bible holds both.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"theology-proper#one-god"
+			],
+			"related": [
+				"the-lord-alone-is-god",
+				"gospels-differ"
+			],
+			"sources": [
+				"smith-monotheism",
+				"bauckham",
+				"tov"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-is-called-god",
+			"title": "The New Testament calls Jesus God",
+			"statement": "Some New Testament writers call Jesus God.",
+			"summary": "John, Hebrews and Titus use the word God of Jesus. Other verses keep it for the Father. The passages, the grammar and the variants.",
+			"subjects": [
+				"christology"
+			],
+			"evidence": [
+				{
+					"ref": "John 20:28",
+					"side": "supports",
+					"note": "Thomas says to the risen Jesus “My Lord and my God!”, and is not corrected."
+				},
+				{
+					"ref": "John 1:1",
+					"side": "supports",
+					"note": "The Word, who becomes flesh later in the chapter, is with God and “was God”."
+				},
+				{
+					"ref": "Hebrews 1:8",
+					"side": "supports",
+					"note": "A royal psalm is spoken to the Son: “Your throne, O God, is forever and ever”."
+				},
+				{
+					"ref": "Titus 2:13",
+					"side": "qualifies",
+					"note": "“Our great God and Savior Jesus Christ” is most naturally one person in Greek, but some translate it as two."
+				},
+				{
+					"ref": "Romans 9:5",
+					"side": "qualifies",
+					"note": "The first copies had little or no punctuation. The last words can describe Christ, as in the ESV, or be a separate blessing of God."
+				},
+				{
+					"ref": "Mark 10:18",
+					"side": "conflicts",
+					"note": "Jesus asks “Why do you call me good? No one is good except God alone”."
+				},
+				{
+					"ref": "John 17:3",
+					"side": "conflicts",
+					"note": "Jesus prays to the Father as “the only true God”."
+				},
+				{
+					"ref": "1 Corinthians 8:6",
+					"side": "conflicts",
+					"note": "Paul keeps the two words apart: “one God, the Father” and “one Lord, Jesus Christ”."
+				}
+			],
+			"words": [
+				"G2316",
+				"G2962"
+			],
+			"language": [
+				"In John 1:1 the word for God, <em>theos</em>, stands without the article where it speaks of the Word. Most grammarians take it to say what the Word is, and not that the Word is the same person as the God he is with."
+			],
+			"variants": [
+				{
+					"ref": "1 Timothy 3:16",
+					"passage": "1-timothy-3-16",
+					"note": "Later copies say that God was shown in the flesh. The oldest have “who” or “which” and do not use the word God."
+				},
+				{
+					"ref": "John 1:18",
+					"passage": "",
+					"note": "Copies are divided between “the only God” and “the only Son”."
+				}
+			],
+			"readings": [
+				{
+					"name": "Shared by all the first believers",
+					"text": "Some historians argue that Jesus was given divine honour within a few years of his death, and that John only says it most openly."
+				},
+				{
+					"name": "A later step",
+					"text": "Others think that the title came late in the first century, and that Mark and Paul did not use it."
+				}
+			],
+			"assessment": {
+				"text": "John and Hebrews use the word of Jesus, and that is as certain as such things can be. The clear cases are few and mostly late, and the same Gospel that has them also calls the Father the only true God.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"christology#claim",
+				"christology#before-birth"
+			],
+			"related": [
+				"son-under-the-father",
+				"names-of-three-without-doctrine"
+			],
+			"sources": [
+				"harris-god",
+				"hurtado",
+				"ehrman-god",
+				"metzger-commentary"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "son-under-the-father",
+			"title": "The Son is under the Father",
+			"statement": "The New Testament places the Son under the Father.",
+			"summary": "Jesus says the Father is greater, and Paul says the Son will be subjected to him. John also speaks of equality. The passages side by side.",
+			"subjects": [
+				"christology"
+			],
+			"evidence": [
+				{
+					"ref": "John 14:28",
+					"side": "supports",
+					"note": "Jesus says “the Father is greater than I”."
+				},
+				{
+					"ref": "1 Corinthians 15:27-28",
+					"side": "supports",
+					"note": "At the end “the Son himself will also be subjected” to God."
+				},
+				{
+					"ref": "1 Corinthians 11:3",
+					"side": "supports",
+					"note": "Paul puts God over Christ in a chain of headship: “the head of Christ is God”."
+				},
+				{
+					"ref": "Mark 13:32",
+					"side": "supports",
+					"note": "The Son is named among those who do not know the day, which “only the Father” knows."
+				},
+				{
+					"ref": "Philippians 2:6-7",
+					"side": "qualifies",
+					"note": "Christ was “in the form of God” and took “the form of a servant”. The low place is one that he accepted."
+				},
+				{
+					"ref": "John 10:30",
+					"side": "conflicts",
+					"note": "Jesus says “I and the Father are one”."
+				},
+				{
+					"ref": "John 5:18",
+					"side": "conflicts",
+					"note": "John explains that Jesus was “making himself equal with God”, though it can be asked whether this is the view of John or of the opponents."
+				}
+			],
+			"words": [
+				"G5293"
+			],
+			"language": [
+				"The verb in 1 Corinthians 15, <em>hypotasso</em>, means to place under. It is the word used of soldiers under an officer and of citizens under a government."
+			],
+			"variants": [
+				{
+					"ref": "Matthew 24:36",
+					"passage": "",
+					"note": "Many later copies leave out “nor the Son” here. In Mark 13:32 almost all copies have the words."
+				}
+			],
+			"readings": [
+				{
+					"name": "Lower only as a man",
+					"text": "Since the fourth century most churches have taught that the Son is equal in being, and lower in the human life that he took on."
+				},
+				{
+					"name": "Lower in himself",
+					"text": "Arius taught that the Son was made, and many Christian writers before him ranked the Son second."
+				}
+			],
+			"assessment": {
+				"text": "The passages that place the Son under the Father come from several writers and are not in doubt. What is disputed is whether they speak of his being or only of his task, and the texts do not put the question in that way.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"christology#claim",
+				"christology#knowledge"
+			],
+			"related": [
+				"jesus-is-called-god"
+			],
+			"sources": [
+				"arius",
+				"nicaea",
+				"dunn-christology",
+				"bauckham"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "names-of-three-without-doctrine",
+			"title": "Three names, no stated doctrine",
+			"statement": "The New Testament names Father, Son and Spirit together but does not state the doctrine of the Trinity.",
+			"summary": "Matthew and Paul name Father, Son and Spirit side by side. No verse says that the three are one God. The one that did is a later addition.",
+			"subjects": [
+				"pneumatology",
+				"theology-proper"
+			],
+			"evidence": [
+				{
+					"ref": "Matthew 28:19",
+					"side": "supports",
+					"note": "The three stand together in the command to baptise. Nothing is said about how they are related."
+				},
+				{
+					"ref": "2 Corinthians 13:14",
+					"side": "supports",
+					"note": "Paul closes with a blessing in which “God” is named beside Christ and the Spirit, and not as the name of all three."
+				},
+				{
+					"ref": "1 Corinthians 12:4-6",
+					"side": "supports",
+					"note": "“The same Spirit”, “the same Lord” and “the same God” stand behind the gifts."
+				},
+				{
+					"ref": "Acts 2:38",
+					"side": "qualifies",
+					"note": "Baptism in Acts is “in the name of Jesus Christ”, without the three names."
+				},
+				{
+					"ref": "John 1:1",
+					"side": "conflicts",
+					"note": "The Word is with God and is God, which is more than a list of names."
+				},
+				{
+					"ref": "John 10:30",
+					"side": "conflicts",
+					"note": "Father and Son are called “one”. The Spirit is not mentioned."
+				}
+			],
+			"words": [
+				"G4151",
+				"G2316"
+			],
+			"language": [
+				"The Greek word for “one” in John 10:30 is neuter: one thing, and not one person. The New Testament has no word for Trinity. The first known writer to use one is Theophilus of Antioch, in the second century."
+			],
+			"variants": [
+				{
+					"ref": "1 John 5:7-8",
+					"passage": "1-john-5-7-8",
+					"note": "Later Latin copies, and a few very late Greek ones, add that Father, Word and Spirit are one in heaven. No early Greek copy has these words."
+				}
+			],
+			"readings": [
+				{
+					"name": "Taught in substance",
+					"text": "Most churches hold that the doctrine sums up what the New Testament says in many places, even if no single verse says it."
+				},
+				{
+					"name": "A later answer",
+					"text": "Many historians see it as the answer that the church gave in the fourth century to questions that the first writers did not ask."
+				}
+			],
+			"assessment": {
+				"text": "That the three are named together is certain, and so is the absence of a statement that they are one God in three persons. Whether the doctrine follows from the texts is a question of interpretation, on which the traditions differ.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"theology-proper#trinity",
+				"pneumatology#person-or-power"
+			],
+			"related": [
+				"jesus-is-called-god",
+				"spirit-as-someone"
+			],
+			"sources": [
+				"theophilus",
+				"nicaea",
+				"constantinople",
+				"metzger-commentary"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "spirit-as-someone",
+			"title": "The Spirit speaks and grieves",
+			"statement": "The New Testament can speak of the Spirit as someone who acts, speaks and feels.",
+			"summary": "The Spirit speaks, helps and can be grieved. The Spirit is also poured out and quenched. What the two kinds of language show.",
+			"subjects": [
+				"pneumatology"
+			],
+			"evidence": [
+				{
+					"ref": "Acts 13:2",
+					"side": "supports",
+					"note": "“The Holy Spirit said” introduces an order in the first person."
+				},
+				{
+					"ref": "Romans 8:26",
+					"side": "supports",
+					"note": "“The Spirit himself intercedes for us”."
+				},
+				{
+					"ref": "Ephesians 4:30",
+					"side": "supports",
+					"note": "The readers are told not to “grieve the Holy Spirit of God”."
+				},
+				{
+					"ref": "Acts 2:17",
+					"side": "qualifies",
+					"note": "The Spirit is something that God will “pour out”."
+				},
+				{
+					"ref": "Acts 10:38",
+					"side": "qualifies",
+					"note": "The Spirit is named beside power: God anointed Jesus “with the Holy Spirit and with power”."
+				},
+				{
+					"ref": "1 Thessalonians 5:19",
+					"side": "conflicts",
+					"note": "“Do not quench the Spirit” uses the word for putting out a fire."
+				}
+			],
+			"words": [
+				"G4151",
+				"H7307",
+				"G3076"
+			],
+			"language": [
+				"The Greek word <em>pneuma</em> and the Hebrew <em>ruach</em> both mean breath, wind and spirit. <em>Pneuma</em> is neuter, so the grammar does not decide whether a person is meant."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "A person",
+					"text": "From the fourth century the main churches have taught that the Spirit is a person, equal to the Father and the Son."
+				},
+				{
+					"name": "A way of speaking",
+					"text": "Others compare the way that Wisdom speaks and acts in Proverbs 8, and take the Spirit as the power and presence of God."
+				}
+			],
+			"assessment": {
+				"text": "Personal language is used, and more than once. Impersonal language is used too, sometimes by the same writer. The claim is about how the texts speak, and at that level it is secure.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"pneumatology#person-or-power",
+				"pneumatology#paraclete"
+			],
+			"related": [
+				"names-of-three-without-doctrine"
+			],
+			"sources": [
+				"basil-spirit",
+				"levison",
+				"brown-paraclete"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-dead-do-not-praise",
+			"title": "The dead do not praise God",
+			"statement": "In most of the Hebrew Bible the dead are cut off from knowledge and praise.",
+			"summary": "Psalms and Ecclesiastes say that the dead know nothing and do not praise God. Samuel speaks after death, and Daniel promises waking. The texts compared.",
+			"subjects": [
+				"biblical-anthropology",
+				"eschatology"
+			],
+			"evidence": [
+				{
+					"ref": "Ecclesiastes 9:5",
+					"side": "supports",
+					"note": "“The dead know nothing, and they have no more reward”."
+				},
+				{
+					"ref": "Psalm 6:5",
+					"side": "supports",
+					"note": "“In death there is no remembrance of you”."
+				},
+				{
+					"ref": "Psalm 115:17",
+					"side": "supports",
+					"note": "“The dead do not praise the LORD”."
+				},
+				{
+					"ref": "Psalm 88:10-12",
+					"side": "supports",
+					"note": "A row of questions that expect the answer no. The grave is “the land of forgetfulness”."
+				},
+				{
+					"ref": "Isaiah 14:9-10",
+					"side": "qualifies",
+					"note": "The shades wake and speak to the king of Babylon. The passage is a taunt song, and they say that they are weak."
+				},
+				{
+					"ref": "1 Samuel 28:15",
+					"side": "conflicts",
+					"note": "Samuel is brought up, speaks, and knows what will happen to Saul."
+				},
+				{
+					"ref": "Daniel 12:2",
+					"side": "conflicts",
+					"note": "Many of the dead “shall awake, some to everlasting life”."
+				}
+			],
+			"words": [
+				"H7585",
+				"H7496"
+			],
+			"language": [
+				"The place of the dead is <em>sheol</em>. Good and bad go there alike. Those who are there are called <em>rephaim</em>, which the ESV renders “shades”."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "Shadow and silence",
+					"text": "Most scholars take the Psalms and Ecclesiastes at their word: death ends the life that a person has with God, and Daniel is something new."
+				},
+				{
+					"name": "Hope in hints",
+					"text": "Others see more continuity, and find the hope of life with God already in some psalms."
+				}
+			],
+			"assessment": {
+				"text": "The passages are many and come from different kinds of writing. Daniel 12 is the clear exception, and it is among the latest texts in the collection. The story of Samuel shows that people did think the dead could be reached.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"biblical-anthropology#soul",
+				"eschatology#resurrection"
+			],
+			"related": [
+				"punished-without-end"
+			],
+			"sources": [
+				"johnston",
+				"levenson",
+				"wolff"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "people-can-obey",
+			"title": "People can do what God asks",
+			"statement": "People are able to do what God asks of them.",
+			"summary": "Moses says the commandment is not too hard. Paul says that the flesh cannot submit to it. The verses behind the debate on free will.",
+			"subjects": [
+				"peccatism",
+				"biblical-anthropology"
+			],
+			"evidence": [
+				{
+					"ref": "Deuteronomy 30:11-14",
+					"side": "supports",
+					"note": "The commandment “is not too hard for you”, and “you can do it”."
+				},
+				{
+					"ref": "Genesis 4:7",
+					"side": "supports",
+					"note": "God tells Cain of sin that “you must rule over it”."
+				},
+				{
+					"ref": "Joshua 24:15",
+					"side": "supports",
+					"note": "“Choose this day whom you will serve” treats the choice as open."
+				},
+				{
+					"ref": "Jeremiah 13:23",
+					"side": "qualifies",
+					"note": "People who are “accustomed to do evil” can no more change than a leopard its spots. The cause named is habit."
+				},
+				{
+					"ref": "Romans 7:18",
+					"side": "conflicts",
+					"note": "“I have the desire to do what is right, but not the ability to carry it out”."
+				},
+				{
+					"ref": "Romans 8:7-8",
+					"side": "conflicts",
+					"note": "The mind set on the flesh does not submit to the law of God: “indeed, it cannot”."
+				}
+			],
+			"words": [
+				"H977",
+				"H3201"
+			],
+			"language": [
+				"The Hebrew of Genesis 4:7 can be read as a command, a promise or a permission: you must, you shall or you may rule over it."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "Free to choose",
+					"text": "Rabbinic Judaism, most early Greek Christian writers and many churches since have taught that people can choose the good."
+				},
+				{
+					"name": "Bound without grace",
+					"text": "Augustine and the Reformers taught that people since Adam cannot turn to God unless he moves them first."
+				}
+			],
+			"assessment": {
+				"text": "The Hebrew Bible speaks to people as able to obey, and says so in as many words in Deuteronomy 30. Paul says the opposite of life in the flesh. The two cannot be made to say the same thing without a theory that neither gives.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"questions": [
+				"peccatism/free-will",
+				"peccatism/human-depravity"
+			],
+			"related": [
+				"everyone-sins",
+				"each-for-their-own-sin"
+			],
+			"sources": [
+				"augustine-predestination",
+				"dort",
+				"chrysostom-romans-10",
+				"boda"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "each-for-their-own-sin",
+			"title": "Each answers for their own sin",
+			"statement": "A person answers for their own sin and not for the sin of a parent.",
+			"summary": "Ezekiel says that the son shall not suffer for the father. Exodus speaks of guilt visited on children. The passages on both sides.",
+			"subjects": [
+				"peccatism",
+				"biblical-law"
+			],
+			"evidence": [
+				{
+					"ref": "Deuteronomy 24:16",
+					"side": "supports",
+					"note": "A rule for courts: “Each one shall be put to death for his own sin”."
+				},
+				{
+					"ref": "Ezekiel 18:20",
+					"side": "supports",
+					"note": "A rule for God: “The son shall not suffer for the iniquity of the father”."
+				},
+				{
+					"ref": "Jeremiah 31:29-30",
+					"side": "supports",
+					"note": "The proverb about sour grapes will be heard no more, for “everyone shall die for his own iniquity”."
+				},
+				{
+					"ref": "Exodus 20:5-6",
+					"side": "qualifies",
+					"note": "God visits the fault of the fathers on children “of those who hate me”. Some take this to mean children who go on in it."
+				},
+				{
+					"ref": "Lamentations 5:7",
+					"side": "conflicts",
+					"note": "“Our fathers sinned, and are no more; and we bear their iniquities”."
+				},
+				{
+					"ref": "Joshua 7:24-25",
+					"side": "conflicts",
+					"note": "The sons and daughters of Achan are taken to the valley with him."
+				},
+				{
+					"ref": "Romans 5:18-19",
+					"side": "conflicts",
+					"note": "“One trespass led to condemnation for all men”."
+				}
+			],
+			"words": [
+				"H5771"
+			],
+			"language": [
+				"The noun <em>avon</em> can mean the wrong, the guilt or the punishment. To bear the <em>avon</em> of another can therefore mean to suffer from what they did, without being guilty of it."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "A rule that was corrected",
+					"text": "Many scholars think that Ezekiel and Deuteronomy 24 answer the older idea in Exodus 20 and set it aside."
+				},
+				{
+					"name": "Guilt and results",
+					"text": "Others keep both: children may suffer the results of what parents did, but guilt is each person’s own."
+				}
+			],
+			"assessment": {
+				"text": "Ezekiel 18 is a whole chapter on this one point and leaves no room for doubt about its own view. Other passages show that the older idea did not vanish. Paul is speaking of Adam and not of parents in general.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"peccatism/inherited-guilt",
+				"peccatism/innocence-of-children",
+				"peccatism/original-sin"
+			],
+			"related": [
+				"everyone-sins",
+				"people-can-obey"
+			],
+			"sources": [
+				"levinson",
+				"boda",
+				"anderson"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "everyone-sins",
+			"title": "Everyone sins",
+			"statement": "There is no one who does not sin.",
+			"summary": "Kings, Ecclesiastes and Paul say that everyone sins. Noah, Job and the parents of John are called blameless. What each text claims.",
+			"subjects": [
+				"peccatism"
+			],
+			"evidence": [
+				{
+					"ref": "1 Kings 8:46",
+					"side": "supports",
+					"note": "Solomon says it in passing, as something known: “there is no one who does not sin”."
+				},
+				{
+					"ref": "Ecclesiastes 7:20",
+					"side": "supports",
+					"note": "“There is not a righteous man on earth who does good and never sins”."
+				},
+				{
+					"ref": "Romans 3:23",
+					"side": "supports",
+					"note": "Paul makes it a step in his argument: “all have sinned”."
+				},
+				{
+					"ref": "1 John 1:8",
+					"side": "supports",
+					"note": "“If we say we have no sin, we deceive ourselves”."
+				},
+				{
+					"ref": "Genesis 6:9",
+					"side": "qualifies",
+					"note": "Noah was “a righteous man, blameless in his generation”."
+				},
+				{
+					"ref": "Luke 1:6",
+					"side": "qualifies",
+					"note": "Zechariah and Elizabeth were “walking blamelessly in all the commandments”."
+				},
+				{
+					"ref": "1 John 3:9",
+					"side": "conflicts",
+					"note": "The one born of God “cannot keep on sinning”. The letter has said the opposite two chapters earlier."
+				}
+			],
+			"words": [
+				"H2398",
+				"G264"
+			],
+			"language": [
+				"Hebrew <em>chata</em> and Greek <em>hamartano</em> both mean to miss a mark as well as to sin. In 1 John 3:9 the ESV brings out the present tense with “keep on sinning”. The Greek says only that he is not able to sin."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "Everyone, at some time",
+					"text": "The common view is that all people sin at some time, and that a righteous person is one who turns back."
+				},
+				{
+					"name": "Everyone, by nature",
+					"text": "Churches that follow Augustine add that people sin because they are born with a fallen nature. The verses above do not say that."
+				}
+			],
+			"assessment": {
+				"text": "Four writers in both Testaments say it outright. The people called blameless are praised for their way of life, and it is not said of them that they never sinned. The claim is about what people do, and it says nothing of the cause.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"peccatism/human-depravity",
+				"peccatism/righteous-before-christ"
+			],
+			"related": [
+				"each-for-their-own-sin",
+				"people-can-obey"
+			],
+			"sources": [
+				"boda",
+				"anderson",
+				"sanders"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "forgiveness-without-sacrifice",
+			"title": "God forgives without a sacrifice",
+			"statement": "God forgives people who turn back, also where no sacrifice is made.",
+			"summary": "Nineveh, David and the tax collector are forgiven with no sacrifice named. Hebrews says there is none without blood. The passages compared.",
+			"subjects": [
+				"saviourism",
+				"peccatism"
+			],
+			"evidence": [
+				{
+					"ref": "Jonah 3:10",
+					"side": "supports",
+					"note": "God relents when he sees “how they turned from their evil way”. Nineveh offers nothing at an altar."
+				},
+				{
+					"ref": "2 Samuel 12:13",
+					"side": "supports",
+					"note": "David confesses, and at once hears “The LORD also has put away your sin”."
+				},
+				{
+					"ref": "Psalm 51:16-17",
+					"side": "supports",
+					"note": "“The sacrifices of God are a broken spirit”."
+				},
+				{
+					"ref": "Isaiah 55:7",
+					"side": "supports",
+					"note": "Whoever returns finds that God “will abundantly pardon”."
+				},
+				{
+					"ref": "Luke 18:13-14",
+					"side": "supports",
+					"note": "The tax collector asks for mercy and “went down to his house justified”."
+				},
+				{
+					"ref": "Leviticus 5:11",
+					"side": "qualifies",
+					"note": "A person too poor for birds brings flour, and “it is a sin offering”. It is an offering without blood."
+				},
+				{
+					"ref": "Leviticus 17:11",
+					"side": "conflicts",
+					"note": "“It is the blood that makes atonement by the life”."
+				},
+				{
+					"ref": "Hebrews 9:22",
+					"side": "conflicts",
+					"note": "“Without the shedding of blood there is no forgiveness of sins”."
+				}
+			],
+			"words": [
+				"H5545",
+				"H7725",
+				"H3722"
+			],
+			"language": [
+				"The verb <em>salach</em>, to forgive, has only God as its subject in the Hebrew Bible. To repent is <em>shuv</em>, the plain word for turning back."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "Repentance is enough",
+					"text": "The rabbis taught, after the Temple was gone, that repentance atones, and pointed to texts such as Hosea 6:6."
+				},
+				{
+					"name": "Forgiven ahead of the cross",
+					"text": "Many Christian writers hold that God forgave in earlier times because of the death of Jesus that was still to come."
+				}
+			],
+			"assessment": {
+				"text": "The stories and prophets are plain, and Leviticus itself allows flour. Hebrews 9:22 opens with “almost everything” and speaks of what holds “under the law”. As a general rule its last words go further than the Law does.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"saviourism/forgiveness-without-blood",
+				"saviourism/blood-atonement",
+				"peccatism/repentance-and-forgiveness"
+			],
+			"related": [
+				"warnings-can-be-withdrawn",
+				"justified-by-faith"
+			],
+			"sources": [
+				"milgrom",
+				"talmud-yoma",
+				"anderson",
+				"finlan"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "justified-by-faith",
+			"title": "Justified by faith apart from works",
+			"statement": "A person is justified by faith apart from works of the law.",
+			"summary": "Paul says justified by faith apart from works of the law. James says by works and not by faith alone. The verses and how they have been read.",
+			"subjects": [
+				"saviourism",
+				"biblical-ethics"
+			],
+			"evidence": [
+				{
+					"ref": "Romans 3:28",
+					"side": "supports",
+					"note": "“One is justified by faith apart from works of the law”."
+				},
+				{
+					"ref": "Galatians 2:16",
+					"side": "supports",
+					"note": "Paul says it three times in one sentence, and ends with “by works of the law no one will be justified”."
+				},
+				{
+					"ref": "Galatians 5:6",
+					"side": "qualifies",
+					"note": "What counts is “faith working through love”."
+				},
+				{
+					"ref": "Romans 2:13",
+					"side": "qualifies",
+					"note": "In the same letter it is “the doers of the law who will be justified”."
+				},
+				{
+					"ref": "James 2:24",
+					"side": "conflicts",
+					"note": "“A person is justified by works and not by faith alone”."
+				},
+				{
+					"ref": "Matthew 7:21",
+					"side": "conflicts",
+					"note": "The one who enters the kingdom is “the one who does the will of my Father”."
+				}
+			],
+			"words": [
+				"G1344",
+				"G4102",
+				"G2041"
+			],
+			"language": [
+				"Paul and James use the same verb, <em>dikaioo</em>, to declare or count as righteous. The words “faith alone” stand together in the New Testament only in James 2:24, where they are denied."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "Works of the law",
+					"text": "Many scholars since the 1970s think that Paul has in mind the marks of being Jewish, such as circumcision, and not good deeds in general."
+				},
+				{
+					"name": "Any works at all",
+					"text": "The Reformers read Paul as shutting out every human deed. The Council of Trent rejected faith alone as they taught it."
+				}
+			],
+			"assessment": {
+				"text": "It is certain that Paul teaches it and that James says something that sounds like the reverse. They may mean different things by faith and by works. As a statement of what the whole New Testament teaches it stays in dispute.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"questions": [
+				"saviourism/faith-and-works",
+				"saviourism/pauline-soteriology",
+				"biblical-ethics/ethics-and-salvation"
+			],
+			"related": [
+				"forgiveness-without-sacrifice",
+				"law-for-all-time"
+			],
+			"sources": [
+				"sanders",
+				"trent-6",
+				"augsburg",
+				"jddj"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "god-wants-all-saved",
+			"title": "God wants everyone to be saved",
+			"statement": "God wants all people to be saved.",
+			"summary": "1 Timothy, 2 Peter and Ezekiel say that God wants no one to be lost. Romans 9 and Mark 4 speak of hardening. The passages side by side.",
+			"subjects": [
+				"saviourism"
+			],
+			"evidence": [
+				{
+					"ref": "1 Timothy 2:3-4",
+					"side": "supports",
+					"note": "God “desires all people to be saved”."
+				},
+				{
+					"ref": "2 Peter 3:8-9",
+					"side": "supports",
+					"note": "God is patient, “not wishing that any should perish”."
+				},
+				{
+					"ref": "Ezekiel 18:23",
+					"side": "supports",
+					"note": "God asks “Have I any pleasure in the death of the wicked”."
+				},
+				{
+					"ref": "John 3:16",
+					"side": "qualifies",
+					"note": "God loves the world, and the one who will not perish is “whoever believes in him”."
+				},
+				{
+					"ref": "Romans 9:18",
+					"side": "conflicts",
+					"note": "God “hardens whomever he wills”."
+				},
+				{
+					"ref": "Matthew 22:14",
+					"side": "conflicts",
+					"note": "“Many are called, but few are chosen”."
+				},
+				{
+					"ref": "Mark 4:11-12",
+					"side": "conflicts",
+					"note": "Parables are given to those outside “lest they should turn and be forgiven”."
+				}
+			],
+			"words": [
+				"G2309"
+			],
+			"language": [
+				"The verb in 1 Timothy 2:4 and in Romans 9:18 is the same, <em>thelo</em>: to want or to will. 2 Peter 3:9 has another, <em>boulomai</em>, which can be stronger."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "All, without exception",
+					"text": "Most churches, among them the Orthodox, the Catholic and the Methodist, take these verses in their plain sense."
+				},
+				{
+					"name": "All kinds of people",
+					"text": "Augustine and many Calvinists have read “all people” as people of every sort, because what God wills must come about."
+				}
+			],
+			"assessment": {
+				"text": "Three writers say it in clear words. Romans 9 and Mark 4 are just as clear that God closes some hearts, at least for a time. That God wants it is well supported. Why it does not then happen is where the traditions part.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"saviourism/universal-salvation",
+				"saviourism/exclusivism-inclusivism"
+			],
+			"related": [
+				"punished-without-end",
+				"people-can-obey"
+			],
+			"sources": [
+				"augustine-predestination",
+				"dort",
+				"origen-principles"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-and-divorce",
+			"title": "Jesus forbids divorce",
+			"statement": "Jesus forbids divorce and marrying again.",
+			"summary": "Mark and Luke have a ban without exception. Matthew adds one, Paul adds another, and Deuteronomy allows divorce. The texts compared.",
+			"subjects": [
+				"biblical-ethics",
+				"biblical-law"
+			],
+			"evidence": [
+				{
+					"ref": "Mark 10:11-12",
+					"side": "supports",
+					"note": "No exception is given, for a husband or for a wife."
+				},
+				{
+					"ref": "Luke 16:18",
+					"side": "supports",
+					"note": "“Everyone who divorces his wife and marries another commits adultery”."
+				},
+				{
+					"ref": "1 Corinthians 7:10-11",
+					"side": "supports",
+					"note": "Paul, writing before the Gospels, passes the rule on as one from “the Lord”."
+				},
+				{
+					"ref": "Matthew 5:31-32",
+					"side": "qualifies",
+					"note": "The same saying with an exception: “except on the ground of sexual immorality”."
+				},
+				{
+					"ref": "1 Corinthians 7:15",
+					"side": "qualifies",
+					"note": "If an unbelieving partner leaves, the believer “is not enslaved”."
+				},
+				{
+					"ref": "Deuteronomy 24:1",
+					"side": "conflicts",
+					"note": "The Law takes divorce for granted and speaks of “a certificate of divorce”."
+				}
+			],
+			"words": [
+				"G630",
+				"H3748"
+			],
+			"language": [
+				"The verb <em>apolyo</em> means to release or send away. Mark speaks of a wife who divorces her husband. That was possible in Roman law, but it was not the usual course in Jewish law."
+			],
+			"variants": [
+				{
+					"ref": "Matthew 19:9",
+					"passage": "",
+					"note": "Copies differ over the exception and over the last words. Some have the wording of Matthew 5:32 here."
+				}
+			],
+			"readings": [
+				{
+					"name": "No divorce at all",
+					"text": "The Catholic Church teaches that a valid and completed marriage between baptised people cannot be dissolved, and reads the exception in Matthew in another way."
+				},
+				{
+					"name": "Divorce for a grave cause",
+					"text": "The Orthodox churches and most Protestants allow divorce in some cases, on the ground of the exception."
+				}
+			],
+			"assessment": {
+				"text": "That Jesus spoke against divorce is among the best supported facts about his teaching, since Paul, Mark and Luke all have it. Most scholars think that the short form is older and that the exception comes from Matthew or his church.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"biblical-ethics/jesus-and-the-law",
+				"biblical-ethics/ethics-of-jesus"
+			],
+			"related": [
+				"jesus-kept-the-law",
+				"jesus-against-violence"
+			],
+			"sources": [
+				"mishnah-gittin",
+				"meier",
+				"sanders-jesus",
+				"hays"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-against-violence",
+			"title": "Do not return violence",
+			"statement": "Jesus tells his followers not to return violence.",
+			"summary": "Turn the other cheek, love your enemies, put back the sword. Set beside the two swords, the whip and the saying about not bringing peace.",
+			"subjects": [
+				"biblical-ethics"
+			],
+			"evidence": [
+				{
+					"ref": "Matthew 5:39",
+					"side": "supports",
+					"note": "“If anyone slaps you on the right cheek, turn to him the other also”."
+				},
+				{
+					"ref": "Luke 6:27-29",
+					"side": "supports",
+					"note": "“Love your enemies, do good to those who hate you”."
+				},
+				{
+					"ref": "Matthew 26:52",
+					"side": "supports",
+					"note": "At his arrest: “all who take the sword will perish by the sword”."
+				},
+				{
+					"ref": "John 18:36",
+					"side": "qualifies",
+					"note": "His servants do not fight because his kingdom “is not of this world”. The reason is his own mission."
+				},
+				{
+					"ref": "Matthew 10:34",
+					"side": "qualifies",
+					"note": "He has come to bring “a sword”. The next verses explain it as division within families."
+				},
+				{
+					"ref": "Luke 22:36-38",
+					"side": "conflicts",
+					"note": "The one without a sword is told to “sell his cloak and buy one”."
+				},
+				{
+					"ref": "John 2:15",
+					"side": "conflicts",
+					"note": "He makes “a whip of cords” and drives the traders out."
+				}
+			],
+			"words": [
+				"G436",
+				"G3162"
+			],
+			"language": [
+				"The verb in Matthew 5:39, <em>anthistemi</em>, means to stand against. Some scholars think that it means armed resistance here. The examples that follow are of insult, a lawsuit and forced labour."
+			],
+			"variants": [
+				{
+					"ref": "Luke 23:34",
+					"passage": "luke-23-34",
+					"note": "The prayer “Father, forgive them” is missing from some of the oldest copies of Luke."
+				}
+			],
+			"readings": [
+				{
+					"name": "A rule for every disciple",
+					"text": "Writers of the first three centuries such as Tertullian, and the peace churches later, took the sayings as they stand."
+				},
+				{
+					"name": "A rule for private life",
+					"text": "Since Augustine many churches have held that the sayings bind a person but do not forbid rulers and soldiers to use force."
+				}
+			],
+			"assessment": {
+				"text": "The sayings are found in more than one source and fit the way he met his own death. The two swords are hard to explain, but when one is used in the same chapter he stops it. How far the rule reaches in public life is not settled by the texts.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"biblical-ethics/love-of-enemies",
+				"biblical-ethics/church-and-state",
+				"biblical-ethics#sermon"
+			],
+			"related": [
+				"jesus-and-divorce"
+			],
+			"sources": [
+				"tertullian-idolatry",
+				"augustine-faustus-22",
+				"cadoux",
+				"betz"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "law-for-all-time",
+			"title": "The Law is given for all time",
+			"statement": "The Law was given to Israel for all time.",
+			"summary": "Exodus and Deuteronomy say forever, and Matthew says until heaven and earth pass away. Paul and Hebrews speak of an end. The passages compared.",
+			"subjects": [
+				"biblical-law"
+			],
+			"evidence": [
+				{
+					"ref": "Deuteronomy 29:29",
+					"side": "supports",
+					"note": "What is revealed belongs “to us and to our children forever, that we may do all the words of this law”."
+				},
+				{
+					"ref": "Exodus 31:16-17",
+					"side": "supports",
+					"note": "The Sabbath is “a sign forever between me and the people of Israel”."
+				},
+				{
+					"ref": "Matthew 5:18",
+					"side": "supports",
+					"note": "Not a dot will pass from the Law “until heaven and earth pass away”."
+				},
+				{
+					"ref": "Jeremiah 31:31-33",
+					"side": "qualifies",
+					"note": "There will be “a new covenant”. What is written on the heart is still “my law”."
+				},
+				{
+					"ref": "Romans 10:4",
+					"side": "qualifies",
+					"note": "Christ is “the end of the law”. The word can mean its close or its goal."
+				},
+				{
+					"ref": "Galatians 3:24-25",
+					"side": "conflicts",
+					"note": "The Law was a guardian “until Christ came”."
+				},
+				{
+					"ref": "Hebrews 8:13",
+					"side": "conflicts",
+					"note": "The first covenant is “obsolete” and “ready to vanish away”."
+				}
+			],
+			"words": [
+				"H5769",
+				"G5056",
+				"G3807"
+			],
+			"language": [
+				"<em>Olam</em>, rendered “forever”, means time whose end is not in sight. It is used of God, and also of a slave who serves his master for life in Exodus 21:6."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "It stands",
+					"text": "Judaism holds that the Law was never withdrawn. Some Christians hold that it still binds Jews and never bound others."
+				},
+				{
+					"name": "It has done its work",
+					"text": "Most churches teach that the Law pointed to Christ, and that he fulfilled it. Many keep its moral commands."
+				}
+			],
+			"assessment": {
+				"text": "The Hebrew Bible has no hint of an end, and Matthew has Jesus deny one. Paul and Hebrews do speak of an end, or at least of a change of place. Within the Christian Bible the question is open, and in the Hebrew Bible it is not.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"questions": [
+				"biblical-law#jesus",
+				"biblical-law#gentiles",
+				"biblical-ethics/jesus-and-the-law"
+			],
+			"related": [
+				"jesus-kept-the-law",
+				"justified-by-faith"
+			],
+			"sources": [
+				"sanders-law",
+				"aquinas-law",
+				"justin-trypho-80"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-kept-the-law",
+			"title": "Jesus lived by the Law",
+			"statement": "Jesus lived as a Jew who kept the Law.",
+			"summary": "He is circumcised, goes to the synagogue and sends a leper to the priest. The Gospels also have him accused of breaking the Sabbath.",
+			"subjects": [
+				"biblical-law",
+				"christology"
+			],
+			"evidence": [
+				{
+					"ref": "Galatians 4:4",
+					"side": "supports",
+					"note": "Paul says that he was “born under the law”."
+				},
+				{
+					"ref": "Luke 4:16",
+					"side": "supports",
+					"note": "He goes to the synagogue on the Sabbath “as was his custom”."
+				},
+				{
+					"ref": "Mark 1:44",
+					"side": "supports",
+					"note": "He sends a healed man to the priest with the offering that “Moses commanded”."
+				},
+				{
+					"ref": "Matthew 23:1-3",
+					"side": "supports",
+					"note": "He tells people to “do and observe” what those on the seat of Moses teach."
+				},
+				{
+					"ref": "Mark 2:27-28",
+					"side": "qualifies",
+					"note": "“The Sabbath was made for man” is an argument about how to keep the day, and not against keeping it."
+				},
+				{
+					"ref": "Mark 7:18-19",
+					"side": "qualifies",
+					"note": "The remark that he “declared all foods clean” is by Mark and is not part of the saying."
+				},
+				{
+					"ref": "John 5:18",
+					"side": "conflicts",
+					"note": "John says that Jesus was “breaking the Sabbath”, in a story about a healing."
+				}
+			],
+			"words": [
+				"G3551"
+			],
+			"language": [
+				"The words about foods in Mark 7:19 are a short clause in Greek, “cleansing all foods”. The ESV puts them in brackets as a comment by Mark."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "An observant teacher",
+					"text": "Most historians now see his disputes as arguments inside Judaism over how the Law should be kept."
+				},
+				{
+					"name": "Above the Law",
+					"text": "Others stress the authority with which he speaks, and hold that he put himself over the Law."
+				}
+			],
+			"assessment": {
+				"text": "In the first three Gospels he argues about the Law from inside it, and his followers still go to the Temple after his death. If he had set the Law aside in plain words, the dispute over it in Acts 15 would be hard to explain.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"biblical-law#jesus",
+				"biblical-ethics/jesus-and-the-law",
+				"biblical-ethics/religious-observance"
+			],
+			"related": [
+				"law-for-all-time",
+				"jesus-and-divorce"
+			],
+			"sources": [
+				"sanders-jesus",
+				"meier",
+				"sanders-practice"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "authority-was-shared",
+			"title": "Authority was shared",
+			"statement": "In the first churches authority was shared among several people.",
+			"summary": "Apostles, elders and the whole church decide together in Acts, and Paul opposes Peter. The promise to Peter stands on the other side.",
+			"subjects": [
+				"ecclesiology"
+			],
+			"evidence": [
+				{
+					"ref": "Matthew 18:18",
+					"side": "supports",
+					"note": "The power to bind and loose, given to Peter two chapters earlier, is given to the disciples."
+				},
+				{
+					"ref": "Acts 15:22",
+					"side": "supports",
+					"note": "The letter to the Gentiles is sent by “the apostles and the elders, with the whole church”."
+				},
+				{
+					"ref": "Galatians 2:9",
+					"side": "supports",
+					"note": "James is named before Cephas among those “who seemed to be pillars”."
+				},
+				{
+					"ref": "Galatians 2:11",
+					"side": "supports",
+					"note": "Paul “opposed him to his face”."
+				},
+				{
+					"ref": "Acts 15:19",
+					"side": "qualifies",
+					"note": "James speaks last and says “my judgment is”. One voice could carry special weight."
+				},
+				{
+					"ref": "John 21:17",
+					"side": "qualifies",
+					"note": "Peter alone is told “Feed my sheep”."
+				},
+				{
+					"ref": "Matthew 16:18-19",
+					"side": "conflicts",
+					"note": "“You are Peter, and on this rock I will build my church”."
+				}
+			],
+			"words": [
+				"G4245",
+				"G652"
+			],
+			"language": [
+				"The word for elder, <em>presbyteros</em>, is nearly always used in the plural when it names the leaders of a church. The name Peter, <em>Petros</em>, sounds like the word for rock, <em>petra</em>."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "Peter first",
+					"text": "The Catholic Church teaches that Peter was given an authority over the others, and that it passes to the bishops of Rome."
+				},
+				{
+					"name": "First among equals",
+					"text": "The Orthodox churches grant Peter and Rome a place of honour. Most Protestants read the promise as about his faith or his confession."
+				}
+			],
+			"assessment": {
+				"text": "Acts and Galatians show several leaders who settle a hard question together. Peter is still the most prominent of the Twelve in every Gospel. The claim is about how the churches were led, and not about what the promise to Peter means.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"ecclesiology#peter",
+				"ecclesiology#bishops"
+			],
+			"related": [
+				"women-spoke-and-served"
+			],
+			"sources": [
+				"cyprian-unity",
+				"vatican-1",
+				"brown-bishop",
+				"sullivan"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "women-spoke-and-served",
+			"title": "Women spoke and served",
+			"statement": "Women prayed, prophesied and held roles in the first churches.",
+			"summary": "Phoebe, Junia, Priscilla and the daughters of Philip, set beside the two passages that tell women to be silent, with the variants.",
+			"subjects": [
+				"ecclesiology",
+				"biblical-anthropology"
+			],
+			"evidence": [
+				{
+					"ref": "1 Corinthians 11:5",
+					"side": "supports",
+					"note": "Paul takes it for granted that a woman “prays or prophesies” in the meeting."
+				},
+				{
+					"ref": "Romans 16:1-2",
+					"side": "supports",
+					"note": "Phoebe is “a servant of the church at Cenchreae” and a patron."
+				},
+				{
+					"ref": "Acts 18:26",
+					"side": "supports",
+					"note": "Priscilla and Aquila together teach Apollos “the way of God more accurately”."
+				},
+				{
+					"ref": "Acts 21:9",
+					"side": "supports",
+					"note": "Philip has four daughters “who prophesied”."
+				},
+				{
+					"ref": "Romans 16:7",
+					"side": "qualifies",
+					"note": "Junia is “well known to the apostles” in the ESV. The Greek can also mean outstanding among the apostles."
+				},
+				{
+					"ref": "1 Corinthians 14:33-35",
+					"side": "conflicts",
+					"note": "“The women should keep silent in the churches”."
+				},
+				{
+					"ref": "1 Timothy 2:11-12",
+					"side": "conflicts",
+					"note": "“I do not permit a woman to teach or to exercise authority over a man”."
+				}
+			],
+			"words": [
+				"G1249",
+				"G4396"
+			],
+			"language": [
+				"Phoebe is called <em>diakonos</em>, the same word that is translated “deacons” in Philippians 1:1. No form for women is used."
+			],
+			"variants": [
+				{
+					"ref": "1 Corinthians 14:34-35",
+					"passage": "",
+					"note": "A group of manuscripts, most of them Greek and Latin together, puts these two verses after verse 40. Some scholars take this as a sign that they began as a note in the margin."
+				}
+			],
+			"readings": [
+				{
+					"name": "Rules for one place",
+					"text": "Many read the two bans as answers to trouble in Corinth and Ephesus, or as later than Paul."
+				},
+				{
+					"name": "Rules for every church",
+					"text": "Others take them as general. They hold that women may pray and prophesy but may not have the office of teaching."
+				}
+			],
+			"assessment": {
+				"text": "The names and tasks are mentioned in passing, which makes them good evidence. The two bans are also in every manuscript that has these parts of the letters. They show that the practice was contested, and that is itself a sign that it existed.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"ecclesiology#women",
+				"biblical-anthropology#woman-and-man"
+			],
+			"related": [
+				"authority-was-shared"
+			],
+			"sources": [
+				"epp",
+				"metzger-commentary",
+				"sanders-law"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "added-verses",
+			"title": "Verses were added to the text",
+			"statement": "Later copies of the New Testament contain verses that the earliest copies do not have.",
+			"summary": "The end of Mark, the woman caught in adultery, the witnesses in heaven and the confession in Acts 8, with the manuscripts for each.",
+			"subjects": [
+				"bibliology"
+			],
+			"evidence": [
+				{
+					"ref": "Mark 16:9-10",
+					"side": "supports",
+					"note": "The two oldest complete copies of Mark end at verse 8. The next twelve verses are in most later ones."
+				},
+				{
+					"ref": "John 8:3-5",
+					"side": "supports",
+					"note": "The story of the woman caught in adultery is missing from the oldest copies of John, and it stands in different places in some others."
+				},
+				{
+					"ref": "Acts 8:36-38",
+					"side": "supports",
+					"note": "The ESV has no verse 37. The confession of the eunuch that once stood there is found in few Greek copies."
+				},
+				{
+					"ref": "1 John 5:7-8",
+					"side": "supports",
+					"note": "The longer form with witnesses in heaven came in from Latin copies."
+				},
+				{
+					"ref": "Isaiah 40:8",
+					"side": "qualifies",
+					"note": "“The word of our God will stand forever” speaks of what God says, and does not mention copies."
+				},
+				{
+					"ref": "Deuteronomy 4:2",
+					"side": "conflicts",
+					"note": "“You shall not add to the word that I command you” shows that changing the words was forbidden."
+				},
+				{
+					"ref": "Revelation 22:18-19",
+					"side": "conflicts",
+					"note": "The warning against anyone who “adds to them” would not be needed if no one did."
+				}
+			],
+			"words": [],
+			"language": [
+				"Modern editions of the Greek text mark or leave out these passages. The ESV prints the end of Mark and the story in John inside double brackets with a note."
+			],
+			"variants": [
+				{
+					"ref": "Mark 16:9-20",
+					"passage": "mark-16-9-20",
+					"note": "The longer ending, with the witnesses for and against it."
+				},
+				{
+					"ref": "John 7:53-8:11",
+					"passage": "john-7-53-8-11",
+					"note": "The woman caught in adultery."
+				},
+				{
+					"ref": "Acts 8:37",
+					"passage": "acts-8-37",
+					"note": "The confession of the eunuch."
+				},
+				{
+					"ref": "1 John 5:7-8",
+					"passage": "1-john-5-7-8",
+					"note": "The witnesses in heaven."
+				}
+			],
+			"readings": [
+				{
+					"name": "The text can be recovered",
+					"text": "Most textual critics think that so many copies survive that the earliest text can be known in nearly all places."
+				},
+				{
+					"name": "How early is early",
+					"text": "Others point out that almost nothing survives from the first hundred years, when changes were easiest to make."
+				}
+			],
+			"assessment": {
+				"text": "The copies can be compared, and the result is not in doubt for these four places. Almost every modern Bible says so in a note. None of the four is needed for a main teaching of the churches, but all four have been used as proof texts.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"bibliology#copying"
+			],
+			"related": [
+				"gospels-differ",
+				"names-of-three-without-doctrine"
+			],
+			"sources": [
+				"metzger-text",
+				"metzger-commentary",
+				"metzger-canon"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "gospels-differ",
+			"title": "The Gospels differ in details",
+			"statement": "The Gospels differ in the details of the same events.",
+			"summary": "The hour of the crucifixion, the death of Judas, the father of Joseph and the women at the tomb: four places where the accounts part.",
+			"subjects": [
+				"bibliology",
+				"christology"
+			],
+			"evidence": [
+				{
+					"ref": "Mark 15:25",
+					"side": "supports",
+					"note": "Jesus is crucified at “the third hour”, about nine in the morning."
+				},
+				{
+					"ref": "John 19:14",
+					"side": "supports",
+					"note": "Pilate is still judging him at “about the sixth hour”, about noon."
+				},
+				{
+					"ref": "Matthew 27:5",
+					"side": "supports",
+					"note": "Judas throws down the silver, and “he went and hanged himself”."
+				},
+				{
+					"ref": "Acts 1:18",
+					"side": "supports",
+					"note": "Judas buys a field with the money and dies “falling headlong”."
+				},
+				{
+					"ref": "Luke 3:23",
+					"side": "supports",
+					"note": "Joseph is “the son of Heli”."
+				},
+				{
+					"ref": "Matthew 1:16",
+					"side": "supports",
+					"note": "Joseph is the son of Jacob."
+				},
+				{
+					"ref": "Luke 1:3",
+					"side": "qualifies",
+					"note": "Luke says that he set out “to write an orderly account”. He knew of others and chose his own order."
+				},
+				{
+					"ref": "John 21:24",
+					"side": "conflicts",
+					"note": "The Gospel says of its witness that “his testimony is true”."
+				}
+			],
+			"words": [],
+			"language": [
+				"In Mark 15:25 and John 19:14 the numbers are written as words in Greek, so the difference is not one of notation. A few later copies change “sixth” to “third” in John."
+			],
+			"variants": [
+				{
+					"ref": "John 19:14",
+					"passage": "",
+					"note": "Some copies read “third hour”. Editors take this as a change made to agree with Mark."
+				}
+			],
+			"readings": [
+				{
+					"name": "Two sides of one event",
+					"text": "Many readers since Augustine join the accounts: Judas hanged himself and then fell, and one list of ancestors is that of Mary."
+				},
+				{
+					"name": "Separate accounts",
+					"text": "Most historians let each stand, and explain them by the sources and the purpose of each writer."
+				}
+			],
+			"assessment": {
+				"text": "The differences are in the text and can be read by anyone. Some can be joined by supposing more than the writers say. That they agree on the main course of events is just as plain.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"bibliology#inerrancy"
+			],
+			"related": [
+				"added-verses",
+				"jesus-known-as-prophet"
+			],
+			"sources": [
+				"brown-death",
+				"metzger-commentary",
+				"sanders-jesus"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "warnings-can-be-withdrawn",
+			"title": "A warning can be withdrawn",
+			"statement": "A word of judgement from a prophet can be withdrawn when people turn back.",
+			"summary": "Jeremiah states the rule, and Nineveh, Hezekiah and Ahab are examples. Other verses say that God does not change his mind.",
+			"subjects": [
+				"prophetology",
+				"theology-proper"
+			],
+			"evidence": [
+				{
+					"ref": "Jeremiah 18:7-8",
+					"side": "supports",
+					"note": "The rule in the words of God: if the nation turns, “I will relent of the disaster”."
+				},
+				{
+					"ref": "Jonah 3:10",
+					"side": "supports",
+					"note": "What Jonah had announced did not happen, because “God relented”."
+				},
+				{
+					"ref": "Isaiah 38:5",
+					"side": "supports",
+					"note": "Hezekiah had been told that he would die, and is given fifteen more years."
+				},
+				{
+					"ref": "1 Kings 21:29",
+					"side": "supports",
+					"note": "Ahab humbles himself, and the disaster is moved to the days of his son."
+				},
+				{
+					"ref": "Deuteronomy 18:22",
+					"side": "qualifies",
+					"note": "A word that “does not come to pass” shows a false prophet. Jeremiah 18 has to be read as an exception to this."
+				},
+				{
+					"ref": "Numbers 23:19",
+					"side": "conflicts",
+					"note": "God is not “a son of man, that he should change his mind”."
+				},
+				{
+					"ref": "1 Samuel 15:29",
+					"side": "conflicts",
+					"note": "“The Glory of Israel will not lie or have regret”. The same chapter says that God regretted making Saul king."
+				}
+			],
+			"words": [
+				"H5162",
+				"H7725"
+			],
+			"language": [
+				"The verb <em>nacham</em> stands behind “relent”, “change his mind” and “regret” in these verses. The writers use one word to affirm it of God and to deny it."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "God changes his action",
+					"text": "The Hebrew Bible presents God as one who answers what people do. On this reading the change is real."
+				},
+				{
+					"name": "The change is in people",
+					"text": "Philo and many later theologians taught that God cannot change, and that such verses speak in a human way."
+				}
+			],
+			"assessment": {
+				"text": "Jeremiah gives it as a principle, and three stories show it at work. The verses that deny a change of mind are about two decisions that will stand. They do not cancel the rule, but the tension with Deuteronomy 18 remains.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"theology-proper#change-of-mind",
+				"prophetology#true-and-false"
+			],
+			"related": [
+				"forgiveness-without-sacrifice",
+				"jesus-known-as-prophet"
+			],
+			"sources": [
+				"blenkinsopp",
+				"boda"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-known-as-prophet",
+			"title": "Jesus was known as a prophet",
+			"statement": "People who knew Jesus called him a prophet.",
+			"summary": "The crowds, two disciples after his death and Jesus himself use the word. Peter gives another title, and the leaders object.",
+			"subjects": [
+				"prophetology",
+				"christology"
+			],
+			"evidence": [
+				{
+					"ref": "Matthew 21:11",
+					"side": "supports",
+					"note": "The crowds in Jerusalem say “This is the prophet Jesus”."
+				},
+				{
+					"ref": "Luke 7:16",
+					"side": "supports",
+					"note": "After a young man is raised people say “A great prophet has arisen among us!”."
+				},
+				{
+					"ref": "Mark 6:4",
+					"side": "supports",
+					"note": "He uses the word of himself: “A prophet is not without honor, except in his hometown”."
+				},
+				{
+					"ref": "Luke 24:19",
+					"side": "supports",
+					"note": "Two followers call him “a prophet mighty in deed and word”, after the crucifixion."
+				},
+				{
+					"ref": "Mark 8:28-29",
+					"side": "qualifies",
+					"note": "People say “one of the prophets”. Peter says “You are the Christ”."
+				},
+				{
+					"ref": "John 7:52",
+					"side": "conflicts",
+					"note": "The leaders answer that “no prophet arises from Galilee”. Jonah did, according to 2 Kings 14:25."
+				}
+			],
+			"words": [
+				"G4396",
+				"H5030"
+			],
+			"language": [
+				"The Greek <em>prophetes</em> is one who speaks for another. It is the regular translation of the Hebrew <em>navi</em>."
+			],
+			"variants": [
+				{
+					"ref": "John 7:52",
+					"passage": "",
+					"note": "The early papyrus known as P66 has “the prophet” in place of “no prophet”. This would point to the prophet like Moses, and not to prophets in general."
+				}
+			],
+			"readings": [
+				{
+					"name": "One title among several",
+					"text": "Christian tradition keeps prophet beside priest and king, and holds that it says too little by itself."
+				},
+				{
+					"name": "The view of his own time",
+					"text": "Many historians take it as the name that best fits what people saw. In the Qur’an too he is a prophet."
+				}
+			],
+			"assessment": {
+				"text": "It is found in all four Gospels, on the lips of friends and strangers and of Jesus himself. Later writers had every reason to prefer higher titles, so it is not likely to have been made up.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"prophetology#jesus",
+				"prophetology#like-moses"
+			],
+			"related": [
+				"jesus-is-called-god",
+				"the-end-was-near"
+			],
+			"sources": [
+				"aune",
+				"sanders-jesus",
+				"allison"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "the-end-was-near",
+			"title": "The end was expected soon",
+			"statement": "The first Christians expected the end to come soon.",
+			"summary": "Mark, Paul and Romans speak of an end within a lifetime. 2 Thessalonians and 2 Peter explain why it has not come. The passages compared.",
+			"subjects": [
+				"eschatology"
+			],
+			"evidence": [
+				{
+					"ref": "Mark 13:30",
+					"side": "supports",
+					"note": "“This generation will not pass away until all these things take place”."
+				},
+				{
+					"ref": "1 Thessalonians 4:15",
+					"side": "supports",
+					"note": "Paul writes of “we who are alive, who are left until the coming of the Lord”."
+				},
+				{
+					"ref": "1 Corinthians 7:29",
+					"side": "supports",
+					"note": "He gives advice on marriage because “the appointed time has grown very short”."
+				},
+				{
+					"ref": "Romans 13:11-12",
+					"side": "supports",
+					"note": "“The night is far gone; the day is at hand”."
+				},
+				{
+					"ref": "Mark 13:32",
+					"side": "qualifies",
+					"note": "Two verses after the promise comes “no one knows” the day or the hour."
+				},
+				{
+					"ref": "2 Thessalonians 2:1-3",
+					"side": "conflicts",
+					"note": "The readers are not to think that the day has come. Other things must happen first."
+				},
+				{
+					"ref": "2 Peter 3:8-9",
+					"side": "conflicts",
+					"note": "A thousand years are “as one day” with God, and he is not slow."
+				}
+			],
+			"words": [
+				"G1074",
+				"G3952"
+			],
+			"language": [
+				"<em>Genea</em>, generation, means the people living at one time. Some have taken it to mean a people or race in Mark 13:30, a sense that is rare in the Gospels."
+			],
+			"variants": [],
+			"readings": [
+				{
+					"name": "An error, or a hope",
+					"text": "Many scholars since the start of the twentieth century hold that Jesus or his first followers expected the end within a lifetime, and that it did not come."
+				},
+				{
+					"name": "Fulfilled in another way",
+					"text": "Others see the words fulfilled in the fall of Jerusalem in the year 70, or in the coming of the Spirit."
+				}
+			],
+			"assessment": {
+				"text": "Paul counts himself among those who may live to see it, and lets it shape his advice. 2 Peter answers people who ask where the promise has gone, which shows that a delay had been felt.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"questions": [
+				"eschatology#soon",
+				"biblical-ethics/kingdom-of-god"
+			],
+			"related": [
+				"punished-without-end",
+				"jesus-known-as-prophet"
+			],
+			"sources": [
+				"allison",
+				"weiss",
+				"dodd",
+				"sanders-jesus"
+			],
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "punished-without-end",
+			"title": "Punishment without end",
+			"statement": "The wicked will be punished without end.",
+			"summary": "Matthew and Revelation speak of eternal punishment and torment day and night. Other verses speak of destruction, or of all things reconciled.",
+			"subjects": [
+				"eschatology",
+				"saviourism"
+			],
+			"evidence": [
+				{
+					"ref": "Matthew 25:46",
+					"side": "supports",
+					"note": "“Eternal punishment” stands beside “eternal life”, with the same adjective."
+				},
+				{
+					"ref": "Revelation 14:11",
+					"side": "supports",
+					"note": "Of those who worship the beast: “the smoke of their torment goes up forever and ever”."
+				},
+				{
+					"ref": "Revelation 20:10",
+					"side": "supports",
+					"note": "The devil, the beast and the false prophet are tormented “day and night forever and ever”."
+				},
+				{
+					"ref": "Mark 9:47-48",
+					"side": "supports",
+					"note": "Hell is where “the fire is not quenched”."
+				},
+				{
+					"ref": "Luke 12:47-48",
+					"side": "qualifies",
+					"note": "One servant receives “a severe beating” and another “a light beating”. Punishment has degrees."
+				},
+				{
+					"ref": "2 Thessalonians 1:9",
+					"side": "qualifies",
+					"note": "“Eternal destruction” can mean ruin that lasts, or an end that is final."
+				},
+				{
+					"ref": "Matthew 10:28",
+					"side": "conflicts",
+					"note": "God can “destroy both soul and body in hell”."
+				},
+				{
+					"ref": "Romans 6:23",
+					"side": "conflicts",
+					"note": "“The wages of sin is death”, and it is life that is eternal."
+				},
+				{
+					"ref": "Colossians 1:19-20",
+					"side": "conflicts",
+					"note": "God is pleased “to reconcile to himself all things”."
+				}
+			],
+			"words": [
+				"G166",
+				"G2851",
+				"G1067"
+			],
+			"language": [
+				"The adjective <em>aionios</em> comes from the word for an age. It can mean without end, or belonging to the age to come. <em>Gehenna</em> was first the name of a valley beside Jerusalem."
+			],
+			"variants": [
+				{
+					"ref": "Mark 9:44 and 46",
+					"passage": "mark-9-44-46",
+					"note": "Later copies repeat the words about the worm and the fire two more times. The oldest have them only in verse 48."
+				}
+			],
+			"readings": [
+				{
+					"name": "Punishment that is felt for ever",
+					"text": "This has been the teaching of most churches since Augustine."
+				},
+				{
+					"name": "An end, or a cure",
+					"text": "Some hold that the wicked cease to exist. Origen and Gregory of Nyssa hoped that all would be healed in the end."
+				}
+			],
+			"assessment": {
+				"text": "Matthew 25 and Revelation 14 and 20 give it real support. Paul speaks of death and destruction, and never of hell by name. The texts do not give one picture, and later teaching had to choose which of them would explain the others.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"questions": [
+				"eschatology#hell",
+				"saviourism/universal-salvation"
+			],
+			"related": [
+				"god-wants-all-saved",
+				"the-dead-do-not-praise"
+			],
+			"sources": [
+				"bernstein",
+				"augustine-city-20",
+				"nyssa-soul",
+				"origen-principles"
+			],
+			"updated": "2026-12-24"
+		}
+	]
+}

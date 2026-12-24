@@ -119,7 +119,7 @@ function tbe_view_theology( array $data ): string {
 }
 
 /** One question of a subject, at its own anchor. */
-function tbe_theology_question( array $question ): string {
+function tbe_theology_question( array $question, string $subject = '' ): string {
 	$labels = tbe_hub_labels();
 	$weight = (array) $question['assessment'];
 	$out    = '<h2 class="tbe-ornament" id="' . esc_attr( (string) $question['id'] ) . '">' . esc_html( (string) $question['question'] ) . '</h2>';
@@ -133,6 +133,10 @@ function tbe_theology_question( array $question ): string {
 	if ( $question['see'] ) {
 		$out .= '<div class="tbe-hub__see"><span class="tbe-muted">' . esc_html__( 'See also', 'tbe-child' ) . '</span>' . tbe_hub_refs( (array) $question['see'] ) . '</div>';
 	}
+	$evidence = tbe_evidence_items( TBE_Evidence::for_question( $subject . '#' . $question['id'] ) );
+	if ( '' !== $evidence ) {
+		$out .= '<ul class="tbe-hub__list">' . $evidence . '</ul>';
+	}
 	return $out;
 }
 
@@ -140,7 +144,7 @@ function tbe_theology_question( array $question ): string {
 function tbe_view_theology_section( array $section ): string {
 	$id   = (string) $section['id'];
 	$all  = TBE_Theology::all();
-	$body = implode( '', array_map( 'tbe_theology_question', (array) $section['questions'] ) );
+	$body = implode( '', array_map( static fn( $question ) => tbe_theology_question( $question, $id ), (array) $section['questions'] ) );
 	if ( TBE_Hubs::topics( $id ) ) {
 		$body .= tbe_hub_cards( $section );
 	}

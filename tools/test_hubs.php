@@ -50,11 +50,18 @@ function tbe_linkify_references( $html ) {
 	return $html; }
 function tbe_commentary_for_chapter() {
 	return array(); }
+function wp_unslash( $s ) {
+	return $s; }
+function sanitize_text_field( $s ) {
+	return trim( strip_tags( (string) $s ) ); }
 require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/search.php';
 require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
+require TBE_DIR . '/inc/filters.php';
+require TBE_DIR . '/inc/evidence.php';
+require TBE_DIR . '/inc/questions.php';
 
 $failures = 0;
 function check( bool $ok, string $what ): void {
@@ -104,7 +111,10 @@ foreach ( TBE_Theology::sections() as $section ) {
 	$cited_by = array_merge( $cited_by, $section['sources'] );
 }
 $sources = json_decode( (string) file_get_contents( TBE_DIR . '/data/hubs/sources.json' ), true );
-$used    = $cited_by;
+foreach ( TBE_Evidence::all() as $proposition ) {
+	$cited_by = array_merge( $cited_by, $proposition['sources'] );
+}
+$used = $cited_by;
 check( array_keys( $expect ) === array_keys( TBE_Hubs::all() ), 'both hubs load' );
 check( array( 'peccatism', 'saviourism', 'biblical-ethics' ) === array_keys( TBE_Hubs::parents() ) && null === TBE_Hubs::hub( 'biblical-ethics' ) && null === TBE_Hubs::parent( 'christology' ), 'one subject has studies, and it is not a hub' );
 check( array_keys( TBE_Hubs::topics( 'biblical-ethics' ) ) === $ethics, 'biblical-ethics: the studies, in order' );

@@ -486,6 +486,55 @@ function tbe_ld_graph(): array {
 			);
 			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
 		}
+	} elseif ( $request && in_array( $request['view'], array( 'evidence', 'evidence-page' ), true ) ) {
+		$trail[] = array( __( 'Evidence database', 'tbe-child' ), TBE_Evidence::url() );
+		if ( 'evidence' === $request['view'] ) {
+			$parts = array();
+			foreach ( array_values( TBE_Evidence::all() ) as $i => $each ) {
+				$parts[] = array(
+					'@type'    => 'ListItem',
+					'position' => $i + 1,
+					'name'     => (string) $each['statement'],
+					'url'      => TBE_Evidence::url( (string) $each['id'] ),
+				);
+			}
+			$page['@type']      = 'CollectionPage';
+			$page['mainEntity'] = array(
+				'@type'           => 'ItemList',
+				'numberOfItems'   => count( $parts ),
+				'itemListElement' => $parts,
+			);
+		} else {
+			$each     = $request['proposition'];
+			$address  = TBE_Evidence::url( (string) $each['id'] );
+			$trail[]  = array( (string) $each['title'], $address );
+			$chapters = array();
+			foreach ( TBE_Evidence::refs( $each ) as $ref ) {
+				$p = TBE_Bible::parse_reference( (string) $ref );
+				if ( $p ) {
+					$chapters[ $p['book'] . $p['chapter'] ] = tbe_ld_ref( tbe_ld_chapter_id( $p['book'], $p['chapter'] ) );
+				}
+			}
+			$extra[]            = array(
+				'@type'               => 'Article',
+				'@id'                 => $address . '#article',
+				'headline'            => (string) $each['title'],
+				'alternativeHeadline' => (string) $each['statement'],
+				'description'         => (string) $each['summary'],
+				'url'                 => $address,
+				'inLanguage'          => 'en',
+				'datePublished'       => (string) $each['updated'],
+				'dateModified'        => (string) $each['updated'],
+				'author'              => tbe_ld_person( 0 ),
+				'publisher'           => tbe_ld_ref( tbe_ld_org_id() ),
+				'about'               => array_values( $chapters ),
+				'mainEntityOfPage'    => tbe_ld_ref( $page_id ),
+			);
+			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
+		}
+	} elseif ( $request && 'questions' === $request['view'] ) {
+		$page['@type'] = 'CollectionPage';
+		$trail[]       = array( __( 'Questions index', 'tbe-child' ), TBE_Questions::url() );
 	} elseif ( $request && in_array( $request['view'], array( 'words', 'words-page' ), true ) ) {
 		$page['@type'] = 'CollectionPage';
 		$trail[]       = array( __( 'The Words of Jesus', 'tbe-child' ), TBE_Words::url() );
@@ -565,7 +614,7 @@ function tbe_ld_graph(): array {
 				}
 			}
 		}
-	} elseif ( is_post_type_archive( 'tbe_commentary' ) || is_tag() || is_tax( 'tbe_section' ) ) {
+	} elseif ( is_post_type_archive( 'tbe_commentary' ) || is_tag() || is_tax( array( 'tbe_section', 'tbe_type' ) ) ) {
 		$page['@type'] = 'CollectionPage';
 		$trail[]       = array( __( 'Commentary', 'tbe-child' ), home_url( '/commentary/' ) );
 		global $wp_query;

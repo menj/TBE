@@ -56,6 +56,7 @@ require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/search.php';
 require TBE_DIR . '/inc/gospels.php';
 require TBE_DIR . '/inc/hubs.php';
+require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/words.php';
 
 $failures = 0;

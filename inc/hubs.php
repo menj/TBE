@@ -461,7 +461,7 @@ function tbe_view_hub_topic( array $hub, array $topic ): string {
 	if ( '' !== $notes ) {
 		$body .= '<h2 class="tbe-ornament" id="notes">' . esc_html__( 'Commentary on these verses', 'tbe-child' ) . '</h2>' . $notes;
 	}
-	$body .= '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related studies', 'tbe-child' ) . '</h2>' . tbe_hub_related( (array) $topic['related'] );
+	$body .= '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related studies', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">' . tbe_hub_related_items( (array) $topic['related'] ) . tbe_evidence_items( TBE_Evidence::for_question( $id . '/' . $topic['id'] ) ) . '</ul>';
 	$body .= '<h2 class="tbe-ornament" id="sources">' . esc_html__( 'Sources', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $topic['sources'] );
 
 	$out  = '<div class="tbe-reader tbe-hub tbe-hub--study">';
@@ -487,6 +487,9 @@ function tbe_hub_chapter_note( string $book, int $chapter ): string {
 	}
 	foreach ( TBE_Theology::for_chapter( $book, $chapter ) as [ $id, $question ] ) {
 		$rows[] = array( TBE_Theology::url( $id, (string) $question['id'] ), (string) $question['question'], (string) TBE_Theology::section( $id )['name'] );
+	}
+	foreach ( TBE_Evidence::for_chapter( $book, $chapter ) as $id => $proposition ) {
+		$rows[] = array( TBE_Evidence::url( (string) $id ), (string) $proposition['statement'], __( 'Evidence', 'tbe-child' ) );
 	}
 	if ( ! $rows ) {
 		return '';
@@ -530,6 +533,9 @@ function tbe_hub_search_results( array $terms ): string {
 	}
 	foreach ( tbe_theology_search( $terms ) as [ $id, $question ] ) {
 		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Theology::url( $id, (string) $question['id'] ) ) . '">' . esc_html( (string) $question['question'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Theology::section( $id )['name'] ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $question['assessment']['text'], $terms ) . '</span></li>';
+	}
+	foreach ( $terms ? array_slice( TBE_Evidence::filter( array_merge( tbe_evidence_query( array() ), array( 'q' => implode( ' ', array_map( static fn( $t ) => '"' . $t . '"', $terms ) ) ) ) ), 0, 10 ) : array() as $id => $p ) {
+		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Evidence::url( (string) $id ) ) . '">' . esc_html( (string) $p['statement'] ) . '</a> <span class="tbe-muted">' . esc_html__( 'Evidence', 'tbe-child' ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $p['summary'], $terms ) . '</span></li>';
 	}
 	return '' === $items ? '' : '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the studies', 'tbe-child' ) . '</h2><ul class="tbe-hits tbe-hits--notes">' . $items . '</ul></section>';
 }

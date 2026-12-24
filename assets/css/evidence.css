@@ -1,0 +1,48 @@
+/*
+ * The evidence database and the questions index (0.10.65): /evidence/, its pages, and /questions/. The three sides
+ * are told apart by their headings; the colour of the edge only repeats it. Colours come from the scheme's tokens,
+ * so a custom scheme carries through.
+ */
+
+.tbe-evidence__weight { display: flex; flex-wrap: wrap; gap: 0.1rem 1.25rem; font-family: var(--tbe-ui); font-size: 0.82rem; color: var(--tbe-muted); }
+.tbe-evidence__weight strong { color: var(--tbe-ink); }
+.tbe-hub__assessment .tbe-evidence__weight { margin-top: 0.8rem; font-size: 0.85rem; }
+
+.tbe-evidence__cards { display: grid; gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.tbe-evidence__card { margin: 0; padding: 1rem 1.15rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-evidence__card h4 { margin: 0; font-size: 1.1rem; font-weight: 600; line-height: 1.35; }
+.tbe-evidence__card p { margin: 0.45rem 0 0; }
+.tbe-evidence__counts { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-evidence__count { padding-inline-start: 0.55rem; border-inline-start: 3px solid var(--tbe-side); }
+
+.tbe-evidence__count--supports, .tbe-evidence__side--supports { --tbe-side: var(--tbe-accent); }
+.tbe-evidence__count--qualifies, .tbe-evidence__side--qualifies { --tbe-side: var(--tbe-gold); }
+.tbe-evidence__count--conflicts, .tbe-evidence__side--conflicts { --tbe-side: var(--tbe-rubric); }
+
+.tbe-evidence__side { margin: 2rem 0; }
+.tbe-evidence__side h3 { margin: 0; font-family: var(--tbe-ui); font-size: 1.1rem; }
+.tbe-evidence__side > p { margin: 0.2rem 0 0.75rem; font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-evidence__side ul { margin: 0; padding: 0; list-style: none; }
+.tbe-evidence__side li { margin: 0 0 1.4rem; scroll-margin-top: 5rem; }
+.tbe-evidence__side li > p { margin: 0; }
+.tbe-evidence__side .tbe-hub__passage { margin: 0 0 0.5rem; border-inline-start-color: var(--tbe-side); }
+
+.tbe-evidence__subjects { justify-content: center; margin-bottom: 1.5rem; }
+.tbe-evidence__summary { padding: 1.1rem 1.25rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-evidence__summary p { margin: 0; overflow-wrap: anywhere; }
+.tbe-evidence__summary .tbe-evidence__copy { margin-top: 1rem; font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-evidence__copy .tbe-btn { min-height: 2.75rem; margin-inline-end: 0.75rem; }
+
+.tbe-evidence__key { display: grid; gap: 0.2rem 1.25rem; margin: 1rem 0 1.5rem; }
+.tbe-evidence__key dt { font-family: var(--tbe-ui); font-weight: 700; }
+.tbe-evidence__key dd { margin: 0 0 0.6rem; }
+@media (min-width: 40rem) { .tbe-evidence__key { grid-template-columns: 8rem 1fr; } }
+
+.tbe-questions { margin: 0; padding: 0; list-style: none; }
+.tbe-questions li { display: grid; gap: 0.15rem 1.5rem; margin: 0; padding: 0.7rem 0; border-top: 1px solid var(--tbe-line); }
+.tbe-questions li:first-child { border-top: 0; }
+@media (min-width: 48rem) {
+	.tbe-questions li { grid-template-columns: 1fr 19rem; align-items: baseline; }
+}
+
+@media print { .tbe-evidence__copy { display: none; } }

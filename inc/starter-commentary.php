@@ -81,6 +81,7 @@ function tbe_write_entry( int $existing_id, array $entry, string $status ): int 
 	update_post_meta( $id, 'tbe_vend', $ref['vend'] );
 	wp_set_object_terms( $id, array( (string) $entry['section'] ), 'tbe_section' );
 	wp_set_post_tags( $id, tbe_pack_tags( $entry ), false );
+	tbe_pack_set_types( (int) $id, $entry );
 	return (int) $id;
 }
 

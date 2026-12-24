@@ -123,6 +123,8 @@ function tbe_seo_route_description( array $request ): string {
 			return (string) $request['section']['description'];
 		case 'hub-topic':
 			return (string) $request['topic']['summary'];
+		case 'evidence-page':
+			return (string) $request['proposition']['summary'];
 		case 'words-page':
 			/* translators: 1: book, 2: counts, such as 143 passages, 583 verses, 11,821 words */
 			return tbe_seo_clip( sprintf( __( 'What Jesus says in %1$s, passage by passage, and to whom: %2$s, with notes where the speaker or the text is in question.', 'tbe-child' ), TBE_Words::name( (string) $request['page'] ), tbe_words_count( TBE_Words::units( (string) $request['page'] ) ) ) );
@@ -142,6 +144,8 @@ function tbe_seo_route_description( array $request ): string {
 		'interlinear-index'  => __( 'Hebrew and Greek interlinear for every chapter of the Bible: each word with transliteration, gloss, grammar and Strong\'s number.', 'tbe-child' ),
 		'manuscripts'        => __( 'Passages where the ancient manuscripts disagree, with the witnesses, their dates, page images and the readings compared.', 'tbe-child' ),
 		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where they agree word for word, where a later Gospel changes an earlier one, and where they disagree.', 'tbe-child' ),
+		'evidence'           => __( 'Propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, the words, the variants and an assessment.', 'tbe-child' ),
+		'questions'          => __( 'Every question the studies answer, on God, Christ, sin, salvation, ethics, scripture and the end, by subject, book and strength of evidence.', 'tbe-child' ),
 		'words'              => __( 'Every passage in which Jesus speaks in the New Testament, by book and by audience, with his words set apart from the narrator and notes on open questions.', 'tbe-child' ),
 		'manuscripts-hebrew' => __( 'Places where the Hebrew Bible is written one way and read another (ketiv and qere), with what each reading means.', 'tbe-child' ),
 		'which-bible'        => __( 'Which Bible? How the canons of the Jewish, Protestant, Catholic, Orthodox and Ethiopian churches differ, book by book.', 'tbe-child' ),

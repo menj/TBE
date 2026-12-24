@@ -92,6 +92,11 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Gospels::passages() ) as $id ) {
 				$urls[] = TBE_Gospels::url( (string) $id );
 			}
+			$urls[] = TBE_Evidence::url();
+			foreach ( array_keys( TBE_Evidence::all() ) as $id ) {
+				$urls[] = TBE_Evidence::url( (string) $id );
+			}
+			$urls[] = TBE_Questions::url();
 			$urls[] = TBE_Words::url();
 			foreach ( array_keys( TBE_Words::PAGES ) as $page ) {
 				$urls[] = TBE_Words::url( (string) $page );
@@ -121,7 +126,7 @@ function tbe_sitemap_urls( string $part ): array {
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
-	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json' ), $hubs ) as $file ) {
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -394,6 +399,8 @@ function tbe_view_site_map(): string {
 		array( TBE_Manuscripts::url(), __( 'Manuscripts', 'tbe-child' ), __( 'Where the witnesses disagree', 'tbe-child' ) ),
 		array( home_url( '/manuscripts/hebrew/' ), __( 'Written one way, read another', 'tbe-child' ), __( 'Ketiv and qere', 'tbe-child' ) ),
 		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),
+		array( TBE_Evidence::url(), __( 'Evidence database', 'tbe-child' ), __( 'Passages for and against a proposition', 'tbe-child' ) ),
+		array( TBE_Questions::url(), __( 'Questions index', 'tbe-child' ), __( 'Every question the studies answer', 'tbe-child' ) ),
 		array( TBE_Words::url(), __( 'The Words of Jesus', 'tbe-child' ), __( 'What he says, where, and to whom', 'tbe-child' ) ),
 		array( tbe_which_bible_url(), __( 'Which Bible?', 'tbe-child' ), __( 'The canons compared', 'tbe-child' ) ),
 		array( home_url( '/bible/index/' ), __( 'Index of commentary', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
