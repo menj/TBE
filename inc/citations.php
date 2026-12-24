@@ -93,25 +93,16 @@ function tbe_citation_templates( bool $inline = false ): array {
 	);
 }
 
-/** Keep the commentary attribution in step with the theme's author node. */
+/**
+ * Who a citation names. No page shows the owner's name or an account's name (owner decision, 24 December 2026):
+ * the site is the author, unless the post names a guest author or the citation box was given a custom one.
+ */
 function tbe_citation_authors( WP_Post $post, string $custom = '' ): array {
 	if ( '' !== $custom ) {
 		return array( $custom );
 	}
-	if ( 'tbe_commentary' === $post->post_type ) {
-		return array( tbe_ld_author_node()['name'] );
-	}
-	$guest = sanitize_text_field( (string) get_post_meta( $post->ID, 'guest-author', true ) );
-	if ( '' !== $guest ) {
-		return array( $guest );
-	}
-	if ( function_exists( 'get_coauthors' ) ) {
-		$authors = array_filter( array_map( 'sanitize_text_field', wp_list_pluck( (array) get_coauthors( $post->ID ), 'display_name' ) ) );
-		if ( $authors ) {
-			return array_values( $authors );
-		}
-	}
-	return array( sanitize_text_field( (string) get_the_author_meta( 'display_name', $post->post_author ) ) ?: tbe_ld_author_node()['name'] );
+	$guest = 'tbe_commentary' === $post->post_type ? '' : sanitize_text_field( (string) get_post_meta( $post->ID, 'guest-author', true ) );
+	return array( '' !== $guest ? $guest : tbe_site_author_name() );
 }
 
 function tbe_citation_names( array $authors, int $limit, bool $short = false ): string {
