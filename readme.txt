@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.65
+Stable tag: 0.10.66
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -22,7 +22,7 @@ What a visitor gets:
 * Commentary boxes under the verses they discuss, with footnotes that pop up on hover.
 * A glossary, an index of the commentary and a passage search.
 * Recorded readings of Genesis 1 (Hebrew) and Matthew 1 (Greek), with each word lit as it is read.
-* A Christian and Jewish side-by-side view for Genesis to Deuteronomy (ESV and JPS 1917), and Dead Sea Scroll readings for the whole of Isaiah.
+* Christian, Jewish and Samaritan texts for Genesis to Deuteronomy (ESV, JPS 1917 and the Samaritan Hebrew, with what differs explained), and Dead Sea Scroll readings for the whole of Isaiah.
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
 * A Manuscripts section at /manuscripts/: twenty-two places where the Greek manuscripts disagree, most of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
@@ -172,6 +172,10 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.66 =
+* Genesis to Deuteronomy have a Samaritan view: the Samaritan Hebrew beside the ESV, with the words that differ marked and explained.
+* Fixed: in thirteen chapters the word-by-word page compared some verses with the wrong Samaritan verse and showed differences that do not exist.
 
 = 0.10.65 =
 * The evidence database, at /evidence/: 25 propositions, each with the passages for it, those that qualify it and those that appear to conflict with it, the Hebrew and Greek words, the variants, the different readings, an assessment and the sources. A summary can be copied with one button.
@@ -395,6 +399,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.66 =
+Corrects the Samaritan comparison in thirteen chapters.
 
 = 0.10.65 =
 Read the 25 propositions at /evidence/ before you share them.

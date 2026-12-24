@@ -138,7 +138,7 @@ function tbe_view_credits(): string {
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Dead Sea Scrolls', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The readings of the scrolls are compared using the %s: Jarod Jacobs, Martijn Naaijer and Dirk Roorda, built on the data files of Martin Abegg, licensed CC BY-NC 4.0 (version 2.0, doi:10.5281/zenodo.23731063). The Great Isaiah Scroll (1QIsa-a) is compared with the whole of Isaiah. The scroll photographs belong to the Israel Antiquities Authority and are not reproduced here.', 'tbe-child' ), '<a href="https://github.com/ETCBC/dss" rel="noopener">CACCHT / ETCBC Dead Sea Scrolls dataset</a>' ) ) . '</p>';
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Samaritan Pentateuch', 'tbe-child' ) . '</h2><p>'
-		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The Hebrew interlinear of Genesis to Deuteronomy marks where the Samaritan Pentateuch reads differently from the Masoretic text. Its text is Stefan Schorch’s critical edition (de Gruyter, 2018 onwards), from MS Dublin, Chester Beatty Library 751, and MS Garizim 1, in the %s by Christian Canu Højgaard, Martijn Naaijer and Stefan Schorch (doi:10.5281/zenodo.7734632), licensed CC BY-NC 4.0. The comparison built from it shares that licence.', 'tbe-child' ), '<a href="https://github.com/DT-UCPH/sp" rel="noopener">CACCHT Samaritan Pentateuch dataset</a>' ) ) . '</p>';
+		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The chapters of Genesis to Deuteronomy can show the Samaritan Pentateuch beside the ESV, and their Hebrew interlinear marks where it reads differently from the Masoretic text. Its text is Stefan Schorch’s critical edition (de Gruyter, 2018 onwards), from MS Dublin, Chester Beatty Library 751, and MS Garizim 1, in the %s by Christian Canu Højgaard, Martijn Naaijer and Stefan Schorch (doi:10.5281/zenodo.7734632), licensed CC BY-NC 4.0. The comparison built from it shares that licence.', 'tbe-child' ), '<a href="https://github.com/DT-UCPH/sp" rel="noopener">CACCHT Samaritan Pentateuch dataset</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Greek manuscripts', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to CNTR, 2: link to the licence */ __( 'The manuscript pages are built from the electronic transcriptions of the early Greek manuscripts by Alan Bunning and the %1$s, licensed %2$s. The tables and texts built from them are shared under the same licence. The English wording beside them comes from the public-domain King James Version (Pure Cambridge Edition), World English Bible and Berean Standard Bible, as set out on the Center’s translation pages. The photographs of manuscript pages come from Wikimedia Commons and from public-domain photographic facsimiles on the Internet Archive: Codex Bezae Cantabrigiensis (Cambridge University Press, 1899) and Henry A. Sanders’ Facsimile of the Washington Manuscript of the Four Gospels (University of Michigan, 1912). Each is credited under the picture, with its licence and a link to its page.', 'tbe-child' ), '<a href="https://greekcntr.org/" rel="noopener">Center for New Testament Restoration</a>', '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>' ) ) . '</p>';
@@ -347,15 +347,16 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 
 	$class = 'tbe-text' . ( tbe_setting( 'verse_numbers' ) ? '' : ' tbe-hide-numbers' );
 	$jps   = TBE_Bible::jps( $slug, $chapter );
-	$out  .= ( $jps ? tbe_parallel_toolbar() : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . ( $jps ? ' data-tbe-view="esv"' : '' ) . '>' . ( $jps ? tbe_parallel_head() : '' ) . tbe_render_verses( $verses, $starts, $covered, $slug, $chapter, $jps ) . '</div>';
+	$sp    = $jps ? tbe_sp_column( $slug, $chapter ) : array();
+	$out  .= ( $jps ? tbe_parallel_toolbar( (bool) $sp ) : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . ( $jps ? ' data-tbe-view="esv"' : '' ) . '>' . ( $sp ? tbe_sp_intro( $slug, $chapter ) : '' ) . ( $jps ? tbe_parallel_head() : '' ) . tbe_render_verses( $verses, $starts, $covered, $slug, $chapter, $jps, $sp ) . '</div>';
 	$out  .= tbe_render_chapter_nav( $slug, $chapter );
 	return $out . '</div>';
 }
 
 function tbe_reader_toolbar(): string {
 	return '<div class="tbe-toolbar" role="group" aria-label="' . esc_attr__( 'Reading tools', 'tbe-child' ) . '">'
-		. '<button type="button" class="tbe-btn" data-tbe-size="-1" aria-label="' . esc_attr__( 'Smaller text', 'tbe-child' ) . '" data-tbe-tip="' . esc_attr__( 'Smaller text', 'tbe-child' ) . '">A−</button>'
-		. '<button type="button" class="tbe-btn" data-tbe-size="1" aria-label="' . esc_attr__( 'Larger text', 'tbe-child' ) . '" data-tbe-tip="' . esc_attr__( 'Larger text', 'tbe-child' ) . '">A+</button>'
+		. '<button type="button" class="tbe-btn" data-tbe-size="-1" aria-label="A− ' . esc_attr__( 'Smaller text', 'tbe-child' ) . '" data-tbe-tip="' . esc_attr__( 'Smaller text', 'tbe-child' ) . '">A−</button>'
+		. '<button type="button" class="tbe-btn" data-tbe-size="1" aria-label="A+ ' . esc_attr__( 'Larger text', 'tbe-child' ) . '" data-tbe-tip="' . esc_attr__( 'Larger text', 'tbe-child' ) . '">A+</button>'
 		. '<button type="button" class="tbe-btn" data-tbe-numbers aria-pressed="' . ( tbe_setting( 'verse_numbers' ) ? 'true' : 'false' ) . '">' . esc_html__( 'Verse numbers', 'tbe-child' ) . '</button>'
 		. '<button type="button" class="tbe-btn" data-tbe-layout aria-pressed="' . ( 'flow' === tbe_setting( 'layout' ) ? 'true' : 'false' ) . '" data-tbe-tip="' . esc_attr__( 'Switch between one verse per line and continuous paragraphs', 'tbe-child' ) . '">' . esc_html__( 'Continuous text', 'tbe-child' ) . '</button>'
 		. '<button type="button" class="tbe-btn" data-tbe-toggle-notes="open">' . esc_html__( 'Open all notes', 'tbe-child' ) . '</button>'
@@ -364,23 +365,31 @@ function tbe_reader_toolbar(): string {
 		. '</div>';
 }
 
-/** Choose the translation: the Christian (ESV), the Jewish (JPS 1917), or both side by side. */
-function tbe_parallel_toolbar(): string {
+/** Choose the text: the Christian (ESV), the Jewish (JPS 1917), the Samaritan Hebrew beside the ESV, or the first two side by side. */
+function tbe_parallel_toolbar( bool $samaritan = false ): string {
 	$views = array(
 		'esv'  => __( 'Christian · ESV', 'tbe-child' ),
 		'jps'  => __( 'Jewish · JPS 1917', 'tbe-child' ),
+		'sp'   => __( 'Samaritan · Hebrew', 'tbe-child' ),
 		'both' => __( 'Side by side', 'tbe-child' ),
 	);
-	$out   = '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Translation', 'tbe-child' ) . '">';
+	$tips  = array(
+		'sp'   => __( 'The Samaritan Hebrew beside the ESV, with what differs explained', 'tbe-child' ),
+		'both' => __( 'The Christian and the Jewish text in two columns', 'tbe-child' ),
+	);
+	if ( ! $samaritan ) {
+		unset( $views['sp'] );
+	}
+	$out = '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Text', 'tbe-child' ) . '">';
 	foreach ( $views as $key => $label ) {
-		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( 'esv' === $key ? 'true' : 'false' ) . '">' . esc_html( $label ) . '</button>';
+		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( 'esv' === $key ? 'true' : 'false' ) . '"' . ( isset( $tips[ $key ] ) ? ' data-tbe-tip="' . esc_attr( $tips[ $key ] ) . '"' : '' ) . '>' . esc_html( $label ) . '</button>';
 	}
 	return $out . '</div>';
 }
 
-/** Column headings, shown only in the side-by-side view. */
+/** Column headings, shown in the two views with columns; the second or the third is hidden (reader.css). */
 function tbe_parallel_head(): string {
-	return '<div class="tbe-parallel-head" aria-hidden="true"><span>' . esc_html__( 'Christian · ESV', 'tbe-child' ) . '</span><span>' . esc_html__( 'Jewish · JPS 1917', 'tbe-child' ) . '</span></div>';
+	return '<div class="tbe-parallel-head" aria-hidden="true"><span>' . esc_html__( 'Christian · ESV', 'tbe-child' ) . '</span><span class="tbe-parallel-head__jps">' . esc_html__( 'Jewish · JPS 1917', 'tbe-child' ) . '</span><span class="tbe-parallel-head__sp">' . esc_html__( 'Samaritan · Hebrew', 'tbe-child' ) . '</span></div>';
 }
 
 /** A short list of the notes in this chapter, linking to each box. @param array<int,WP_Post[]> $starts */
@@ -407,7 +416,7 @@ function tbe_render_notes_contents( array $starts, string $slug, int $chapter ):
  * @param array<int,WP_Post[]>  $starts  Entries keyed by first verse.
  * @param array<int,bool>       $covered Verses touched by any entry.
  */
-function tbe_render_verses( array $verses, array $starts, array $covered, string $slug, int $chapter, array $jps = array() ): string {
+function tbe_render_verses( array $verses, array $starts, array $covered, string $slug, int $chapter, array $jps = array(), array $sp = array() ): string {
 	$out     = '';
 	$para    = '';
 	$in_poem = false;
@@ -441,6 +450,8 @@ function tbe_render_verses( array $verses, array $starts, array $covered, string
 		$jewish = isset( $jps[ $n ] ) ? '<span class="tbe-jps' . ( $is_poem ? ' tbe-jps--n' : '' ) . '" lang="en" data-n="' . $n . '">' . esc_html( $jps[ $n ] ) . '</span>' : '';
 		// The original-language text under a translated verse, such as the Greek of 4 Baruch.
 		$jewish .= isset( $verse['o'] ) ? '<span class="tbe-orig" lang="grc">' . esc_html( (string) $verse['o'] ) . '</span>' : '';
+		// The Samaritan Hebrew, for its own view (inc/samaritan.php).
+		$jewish .= $sp[ $n ] ?? '';
 		$shown   = isset( $verse['l'] ) ? esc_html( (string) $verse['l'] ) : (string) $n; // a printed reference, such as Hermas's "3[11]:2"
 		$number  = '<a class="tbe-vn" href="#v' . $n . '"><span class="screen-reader-text">' . esc_html__( 'Verse', 'tbe-child' ) . ' </span>' . $shown . '</a>';
 

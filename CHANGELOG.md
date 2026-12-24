@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.10.66
+
+Owner request, 24 December 2026: "Shouldnt it be: Christian, Jewish, Samaritan?" Nothing removed, nothing renamed.
+
+### Added
+- **The Samaritan view** on every chapter of Genesis to Deuteronomy (`inc/samaritan.php`): a button beside "Christian" and "Jewish" shows the whole Samaritan Hebrew next to the ESV. Words that differ in meaning from the Masoretic text are marked and explained under the verse, with an English gloss of the Masoretic words. The choice is remembered. The page says that the site has no English translation of the Samaritan text.
+- Verses that stand elsewhere in the Samaritan text (Exodus 30:1-10, after 26:35) or that it lacks (Deuteronomy 34:2-3) say so, in the view and on the interlinear.
+
+### Fixed
+- **The Samaritan comparison was wrong in thirteen chapters.** Hebrew and English Bibles number some verses differently, and in Genesis 31 and 32, Exodus 8 and 22, Leviticus 6, Numbers 16, 17, 26 and 30, and Deuteronomy 12, 13, 23 and 29 the interlinear compared some or all verses with the wrong Samaritan verse, or with none, and showed differences that do not exist. The count on "Which Bible?" goes from 3,300 differences of meaning to 3,007, and from 4,535 of spelling to 4,676.
+- The text-size buttons have an accessible name that contains what they show, and the heading of the second column has enough contrast.
+
 ## 0.10.65
 
 Owner request, 24 December 2026: an evidence database, an index of questions and types for the commentary. Nothing removed, nothing renamed.

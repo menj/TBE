@@ -51,6 +51,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - The ESV is bundled: 66 books, 1,189 chapter files in `data/esv/{book}/{chapter}.json`. The live API fallback needs `TBE_ESV_API_TOKEN` in `wp-config.php`. The token is never committed, stored in the database or shown in the admin.
 - The Hebrew Old Testament and the Greek New Testament, word by word, come from STEPBible (CC BY 4.0) in `data/interlinear/`.
 - Recorded readings: Genesis 1 (Hebrew) and Matthew 1 (Greek) only.
+- The chapter pages of Genesis to Deuteronomy offer three texts: Christian (ESV), Jewish (JPS 1917) and Samaritan (Hebrew, 0.10.66). The site has no English translation of the Samaritan text and says so.
 - Samaritan Pentateuch comparison: Genesis to Deuteronomy against the Masoretic text, `data/sp/`, from the CACCHT dataset of Stefan Schorch's edition (CC BY-NC 4.0). That data and the pages built from it stay under CC BY-NC 4.0.
 - Dead Sea Scrolls comparison: all of Isaiah (66 chapters) against 1QIsa-a. Hebrew written and read: 1,528 places in `data/manuscripts/hebrew.json`, at `/manuscripts/hebrew/`. The CACCHT source data (CC BY-NC 4.0) is never stored in the theme, only the comparison in `data/dss/`.
 - JPS 1917 parallel text: Genesis to Deuteronomy (`data/jps/`), with the verse-number differences in `data/jps-versification.json` (built by `tools/build_jps_versification.py`).
