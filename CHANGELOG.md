@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.10.61
+
+Owner request, 24 December 2026: live notes on Bible verses, a posting form on the home page and keyboard shortcuts, after the ideas of a team-blog theme the owner uploaded (GPL). None of its code, names or look is used. Nothing removed, nothing renamed.
+
+### Added
+- `inc/live-notes.php`, `assets/js/live-notes.js`, `assets/css/live-notes.css`. Loaded only for a signed-in user who can write posts (`tbe_live_can()`); visitors load nothing.
+- **Private notes** on a Bible chapter: select one or more verses and a bar offers **Private note** and **Commentary**. A private note is the `tbe_annotation` post type, never public, always status `private`, with meta `tbe_ann_book`, `tbe_ann_chapter`, `tbe_ann_vs`, `tbe_ann_ve` and `tbe_ann_promoted`. It shows before its first verse with Edit, Delete and Make public. Make public creates a `tbe_commentary` draft for the same verses and opens it in the drawer. The notes are listed under Commentary, Private notes in the dashboard.
+- REST routes, all needing `edit_posts`, and each returning or changing only the current user's own notes: `GET` and `POST /tbe/v1/notes`, `POST` and `DELETE /tbe/v1/notes/{id}`, `POST /tbe/v1/notes/{id}/promote` (needs the right to create commentary). Verses must exist in their chapter.
+- **A pencil** on each commentary box, for users who may edit others' notes, opens it in the drawer. **Commentary** on the verse bar opens the drawer with the passage filled in. The drawer listens for the `tbe-edit:open` event (`assets/js/frontend-edit.js`).
+- **New article** on the home page: title, text (a blank line starts a paragraph) and tags, with suggestions from the site's tags. `POST /tbe/v1/article` saves a draft, or publishes for a user who may publish; tags go through `tbe_tags_clean()`.
+- **Shortcuts**: on a chapter `n` (private note on the selected verses), `c` (commentary on them), `e` (edit the open note), `j` and `k` (next and previous note); on the home page `a` (new article); `?` lists them and Esc closes a form. They never fire while typing or with Ctrl, Alt or Cmd.
+- A **Live editing** tab on Appearance, TBE, with `live_notes`, `article_box` and `live_shortcuts`, all on by default.
+- `tools/test_live_notes.php`.
+
+### Changed
+- Owner decision, 24 December 2026: no page shows the owner's name or an account's name. The structured data still names the owner as author.
+  - Citation boxes name the site (or a post's `guest-author`, or the box's custom author) instead of the owner on commentary and the account's display name on posts (`tbe_citation_authors()`, `tbe_site_author_name()`).
+  - Author blocks (`core/post-author`, `core/post-author-name`, `core/post-author-biography`) render nothing on the site, and `patterns/hidden-written-by.php` replaces the parent theme's "Written by" line on posts with the categories alone.
+  - Author archives (`/author/{name}/`) answer 301 to the home page; feeds and embeds name the site (`inc/hardening.php`).
+  - `tools/test_author_hidden.php`.
+
+### Fixed
+- The front-end drawer opened a saved commentary note with an empty passage, because the commentary type does not declare custom-field support and its meta never reached the REST response; saving it there cleared the passage. The passage now comes as the `tbe_passage_text` REST field (edit context, editors only). Broken since 0.10.15.
+
 ## 0.10.60
 
 Small fixes from the audit of 24 December 2026. Nothing removed, nothing renamed.

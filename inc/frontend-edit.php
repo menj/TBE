@@ -92,6 +92,28 @@ add_action(
 	}
 );
 
+/**
+ * The stored passage, for the drawer to read (0.10.61). The commentary type does not declare custom-field support,
+ * so its passage meta never reached the REST response: the drawer opened every saved note with an empty passage, and
+ * saving it there cleared the passage.
+ */
+add_action(
+	'rest_api_init',
+	static function () {
+		register_rest_field(
+			'tbe_commentary',
+			'tbe_passage_text',
+			array(
+				'get_callback' => static fn( array $post ) => current_user_can( 'edit_post', (int) $post['id'] ) ? (string) get_post_meta( (int) $post['id'], 'tbe_passage', true ) : '',
+				'schema'       => array(
+					'type'    => 'string',
+					'context' => array( 'edit' ),
+				),
+			)
+		);
+	}
+);
+
 /** A passage the drawer sends that is not a real reference is refused, so a typo never silently clears it. */
 add_filter(
 	'rest_pre_insert_tbe_commentary',

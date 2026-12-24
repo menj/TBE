@@ -111,6 +111,10 @@ function tbe_defaults(): array {
 		// Post order (0.10.48): post type => taxonomies whose terms can order it.
 		'post_order'        => array(),
 		'order_new_first'   => 0,
+		// Live editing (0.10.61).
+		'live_notes'        => 1,
+		'article_box'       => 1,
+		'live_shortcuts'    => 1,
 		// Text setting (inc/text-setting.php).
 		'justify'           => 1,
 		'justify_hyphens'   => 1,
@@ -229,6 +233,7 @@ function tbe_settings_tabs(): array {
 		'notes'      => __( 'Notes', 'tbe-child' ),
 		'previews'   => __( 'Link previews', 'tbe-child' ),
 		'reading'    => __( 'Reading bar', 'tbe-child' ),
+		'live'       => __( 'Live editing', 'tbe-child' ),
 		'social'     => __( 'Profile links', 'tbe-child' ),
 		'order'      => __( 'Post order', 'tbe-child' ),
 		'esv'        => __( 'ESV and licence', 'tbe-child' ),
@@ -299,6 +304,12 @@ function tbe_sanitize_settings( $input ): array {
 			$new['ctx_out_max']   = max( 0, min( 10, (int) ( $input['ctx_out_max'] ?? 3 ) ) );
 			$new['ctx_own_max']   = max( 0, min( 15, (int) ( $input['ctx_own_max'] ?? 4 ) ) );
 			$new['ctx_extra']     = tbe_sanitize_ctx_lines( (string) ( $input['ctx_extra'] ?? '' ) );
+			break;
+
+		case 'live':
+			$new['live_notes']     = $flag( 'live_notes' );
+			$new['article_box']    = $flag( 'article_box' );
+			$new['live_shortcuts'] = $flag( 'live_shortcuts' );
 			break;
 
 		case 'reading':
@@ -472,6 +483,13 @@ function tbe_render_settings_page(): void {
 
 				case 'reading':
 					tbe_render_reading_tab( $s );
+					break;
+
+				case 'live':
+					echo '<p class="description">' . esc_html__( 'Tools that appear on the site itself for anyone signed in who can write posts. Visitors never see them or load their scripts.', 'tbe-child' ) . '</p>';
+					tbe_field_check( 'live_notes', __( 'Notes on Bible chapters: select verses to keep a private note or start a commentary entry, and edit commentary in place', 'tbe-child' ), $s['live_notes'] );
+					tbe_field_check( 'article_box', __( 'A "New article" form on the home page', 'tbe-child' ), $s['article_box'] );
+					tbe_field_check( 'live_shortcuts', __( 'Keyboard shortcuts for both (press ? on the page for the list)', 'tbe-child' ), $s['live_shortcuts'] );
 					break;
 
 				case 'social':

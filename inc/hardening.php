@@ -62,6 +62,50 @@ function tbe_block_author_query(): void {
 }
 add_action( 'template_redirect', 'tbe_block_author_query', 1 );
 
+/* Author names ------------------------------------------------------------
+ * No page names the owner or an account (owner decision, 24 December 2026). The structured data still names the
+ * owner as author (tbe_ld_author_node()); what a visitor reads names the site.
+ */
+
+/** The name a page gives as author: the site's. */
+function tbe_site_author_name(): string {
+	$name = function_exists( 'get_bloginfo' ) ? trim( wp_strip_all_tags( (string) get_bloginfo( 'name' ) ) ) : '';
+	return '' !== $name ? $name : 'The Bible Exposed';
+}
+
+/** Author blocks print nothing on the site, whatever template or pattern places them. */
+function tbe_hide_author_blocks( string $content, array $block ): string {
+	return in_array( $block['blockName'] ?? '', array( 'core/post-author', 'core/post-author-name', 'core/post-author-biography' ), true ) && ! is_admin() ? '' : $content;
+}
+add_filter( 'render_block', 'tbe_hide_author_blocks', 10, 2 );
+
+/** An author archive (/author/name/) names the account: it goes to the home page. */
+function tbe_block_author_archive(): void {
+	if ( is_author() ) {
+		wp_safe_redirect( home_url( '/' ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'tbe_block_author_archive', 2 );
+
+/** Feeds give the site as each item's author. */
+add_filter(
+	'the_author',
+	static function ( $name ) {
+		return is_feed() ? tbe_site_author_name() : $name;
+	}
+);
+
+/** An embed of a page names the site, not the account. */
+add_filter(
+	'oembed_response_data',
+	static function ( array $data ): array {
+		$data['author_name'] = tbe_site_author_name();
+		$data['author_url']  = home_url( '/' );
+		return $data;
+	}
+);
+
 /** No users sitemap: it lists every account's archive address. */
 add_filter(
 	'wp_sitemaps_add_provider',

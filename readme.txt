@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.60
+Stable tag: 0.10.61
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -164,6 +164,13 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.61 =
+* Live editing for signed-in editors, without the dashboard. On a Bible chapter, select verses to keep a private note on them, seen only by you, or to start a commentary note in the drawer. A private note can be edited, deleted or made public as a commentary draft, and each commentary note has a pencil that opens it in the drawer.
+* On the home page, a "New article" form saves a post as a draft or publishes it, with its tags in lower case, six at most.
+* Keyboard shortcuts for both; press ? on the page for the list. All three can be turned off under Appearance, TBE, Live editing.
+* No page shows the owner's name or an account's name any more: citations, feeds and embeds name the site, posts no longer say "Written by", and author archives go to the home page. The structured data is unchanged.
+* Fixed: the drawer opened a saved note with its passage empty, and saving it there cleared the passage.
 
 = 0.10.60 =
 * Three new notes in "The text examined": the sons of God in Deuteronomy 32:8, "pierced" or "like a lion" in Psalm 22:16, and Jesus Barabbas in Matthew 27:16-17.
@@ -359,6 +366,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.61 =
+Nothing to do. Live editing is on for anyone who can write posts; turn any part off under Appearance, TBE, Live editing.
 
 = 0.10.60 =
 If you imported "The text examined", the three new notes arrive as drafts with the next sync. If not, import the pack from Appearance, TBE, Starter commentary.

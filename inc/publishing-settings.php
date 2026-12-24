@@ -220,7 +220,7 @@ function tbe_publishing_tab( string $tab ): void {
 	settings_fields( $group );
 	echo '<h2>' . ( 'closing' === $tab ? esc_html__( 'Closing marks', 'tbe-child' ) : esc_html__( 'Citations', 'tbe-child' ) ) . '</h2>';
 	echo '<p>' . ( 'closing' === $tab ? esc_html__( 'To place a mark yourself, insert the Closing mark block or [tbe_mark].', 'tbe-child' ) : esc_html__( 'Insert the Citation block or [cite] for manual placement. Use [cite mode="inline"] with [cite_bibliography] for linked references.', 'tbe-child' ) ) . '</p>';
-	$sample = 'closing' === $tab ? __( 'The final sentence of the article.', 'tbe-child' ) : tbe_ld_author_node()['name'] . ' (' . wp_date( 'Y' ) . '). ' . get_bloginfo( 'name' ) . '. ' . home_url( '/' );
+	$sample = 'closing' === $tab ? __( 'The final sentence of the article.', 'tbe-child' ) : tbe_site_author_name() . ' (' . wp_date( 'Y' ) . '). ' . get_bloginfo( 'name' ) . '. ' . home_url( '/' );
 	echo '<div class="tbe-publishing-preview" data-title="' . esc_attr__( 'Cite this article', 'tbe-child' ) . '" data-sample="' . esc_attr( $sample ) . '" aria-live="polite"></div>';
 	foreach ( tbe_publishing_fields( $tab ) as $key => $field ) {
 		list( $label, , $type ) = $field;
