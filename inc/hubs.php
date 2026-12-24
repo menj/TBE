@@ -208,7 +208,7 @@ function tbe_hub_words( array $words ): string {
 	if ( '' === $rows ) {
 		return '';
 	}
-	return '<div class="tbe-tablewrap"><table class="tbe-table tbe-hub__words"><thead><tr><th scope="col">' . esc_html__( 'Word', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Meaning', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Uses', 'tbe-child' ) . '</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
+	return '<div class="tbe-tablewrap" tabindex="0" role="region" aria-label="' . esc_attr__( 'Hebrew and Greek words', 'tbe-child' ) . '"><table class="tbe-table tbe-hub__words"><thead><tr><th scope="col">' . esc_html__( 'Word', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Meaning', 'tbe-child' ) . '</th><th scope="col">' . esc_html__( 'Uses', 'tbe-child' ) . '</th></tr></thead><tbody>' . $rows . '</tbody></table></div>';
 }
 
 /** How sure the evidence is, and how widely the reading is held: two separate questions, shown separately. */

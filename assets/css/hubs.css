@@ -68,7 +68,7 @@
 .tbe-hub__sources a { overflow-wrap: anywhere; }
 
 .tbe-hub__timeline { margin: 1.5rem 0 2.5rem; padding: 0; list-style: none; border-inline-start: 2px solid var(--tbe-line); }
-.tbe-hub__timeline li { position: relative; display: grid; gap: 0.1rem; margin: 0; padding: 0 0 1.1rem 1.4rem; }
+.tbe-hub__timeline li { position: relative; display: grid; gap: 0.1rem; margin: 0; padding-block: 0 1.1rem; padding-inline: 1.4rem 0; }
 .tbe-hub__timeline li::before { content: ""; position: absolute; inset-inline-start: -6px; top: 0.45rem; width: 10px; height: 10px; border-radius: 50%; background: var(--tbe-gold); }
 .tbe-hub__when { font-family: var(--tbe-ui); font-size: 0.82rem; font-weight: 700; color: var(--tbe-muted); }
 @media (min-width: 40rem) { .tbe-hub__timeline li { grid-template-columns: 11rem 1fr; gap: 1rem; } }

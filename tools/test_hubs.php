@@ -113,6 +113,7 @@ foreach ( TBE_Hubs::all() as $id => $hub ) {
 		foreach ( $t['quotes'] as [ $ref, $quote ] ) {
 			++$quoted;
 			check( str_contains( $esv( $ref ), $plain( $quote ) ), "$at: \"$quote\" is in $ref" );
+			check( str_contains( $text, $plain( $quote ) ), "$at: \"$quote\" stands in the study" );
 		}
 		foreach ( $t['words'] as $n ) {
 			check( null !== TBE_Lexicon::entry( $n ), "$at: word $n" );
