@@ -92,6 +92,12 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Gospels::passages() ) as $id ) {
 				$urls[] = TBE_Gospels::url( (string) $id );
 			}
+			foreach ( array_keys( TBE_Hubs::all() ) as $hub ) {
+				$urls[] = TBE_Hubs::url( (string) $hub );
+				foreach ( array_keys( TBE_Hubs::topics( (string) $hub ) ) as $id ) {
+					$urls[] = TBE_Hubs::url( (string) $hub, (string) $id );
+				}
+			}
 			$urls[] = tbe_which_bible_url();
 			$urls[] = home_url( '/sources/' );
 			break;
@@ -102,7 +108,7 @@ function tbe_sitemap_urls( string $part ): array {
 /** When the theme's pages last changed: the newest of its data index files and style.css, as W3C time. */
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
-	foreach ( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json' ) as $file ) {
+	foreach ( array( 'books.json', 'canons.json', 'hubs/peccatism.json', 'hubs/saviourism.json', 'lxx/index.json', 'lexicon/g-index.json' ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -347,6 +353,15 @@ function tbe_view_site_map(): string {
 		$lxx[] = array( TBE_Septuagint::url( (string) $slug ), (string) $book['name'], (string) ( $book['greek'] ?? '' ) );
 	}
 	$sections[] = array( 'septuagint', __( 'The Septuagint', 'tbe-child' ), __( 'The Greek Old Testament, with Brenton\'s English.', 'tbe-child' ), tbe_site_map_links( $lxx ) );
+
+	// The subject hubs, each with its studies (0.10.62).
+	foreach ( TBE_Hubs::all() as $id => $hub ) {
+		$studies = array( array( TBE_Hubs::url( (string) $id ), sprintf( /* translators: %s: hub name */ __( '%s: all studies', 'tbe-child' ), (string) $hub['name'] ), '' ) );
+		foreach ( TBE_Hubs::topics( (string) $id ) as $key => $topic ) {
+			$studies[] = array( TBE_Hubs::url( (string) $id, (string) $key ), (string) $topic['title'], '' );
+		}
+		$sections[] = array( (string) $id, (string) $hub['name'], (string) $hub['subtitle'], tbe_site_map_links( $studies ) );
+	}
 
 	// Study tools.
 	$tools   = array(

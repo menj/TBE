@@ -93,8 +93,8 @@ function tbe_linkify_references( string $html ): string {
 					$whole  = $m[0][0];
 					$offset = $m[0][1];
 					$parsed = TBE_Bible::parse_reference( $whole );
-					// "In John 3:16": drop the leading word and retry.
-					if ( ! $parsed && preg_match( '/^[A-Za-z]+\s+(\S.*)$/u', $whole, $short ) && ! preg_match( '/^\d/', $whole ) ) {
+					// "In John 3:16", or the end of a sentence before it: drop the leading word and retry.
+					if ( ! $parsed && preg_match( '/^[A-Za-z]+\.?\s+(\S.*)$/u', $whole, $short ) && ! preg_match( '/^\d/', $whole ) ) {
 						$offset += strlen( $whole ) - strlen( $short[1] );
 						$whole   = $short[1];
 						$parsed  = TBE_Bible::parse_reference( $whole );

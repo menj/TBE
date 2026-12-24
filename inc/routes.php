@@ -25,6 +25,10 @@ add_action(
 		add_rewrite_rule( '^parallels/([a-z0-9-]+)/?$', 'index.php?tbe_view=gospel&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
+		// The subject hubs, and the other spelling of the second one (0.10.62).
+		add_rewrite_rule( '^(peccatism|saviourism)/?$', 'index.php?tbe_view=hub&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^(peccatism|saviourism)/([a-z0-9-]+)/?$', 'index.php?tbe_view=hub-topic&tbe_book=$matches[1]&tbe_ms=$matches[2]', 'top' );
+		add_rewrite_rule( '^saviorism(?:/([a-z0-9-]+))?/?$', 'index.php?tbe_view=saviorism&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sitemap/?$', 'index.php?tbe_view=sitemap', 'top' );
 		add_rewrite_rule( '^credits/?$', 'index.php?tbe_view=credits-old', 'top' );
 		add_rewrite_rule( '^septuagint/?$', 'index.php?tbe_view=lxx', 'top' );
@@ -79,6 +83,22 @@ function tbe_request(): ?array {
 		return $request = $passage ? array(
 			'view'    => 'manuscript',
 			'passage' => $passage,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'hub' === $view ) {
+		$hub            = TBE_Hubs::hub( sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $hub ? array(
+			'view' => 'hub',
+			'hub'  => $hub,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'hub-topic' === $view ) {
+		$hub            = TBE_Hubs::hub( sanitize_key( (string) get_query_var( 'tbe_book' ) ) );
+		$topic          = $hub ? TBE_Hubs::topic( (string) $hub['id'], sanitize_key( (string) get_query_var( 'tbe_ms' ) ) ) : null;
+		return $request = $topic ? array(
+			'view'  => 'hub-topic',
+			'hub'   => $hub,
+			'topic' => $topic,
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'gospel' === $view ) {
@@ -220,6 +240,19 @@ add_action(
 	0
 );
 
+/** /saviorism/ and the pages under it answer 301 to the same address under /saviourism/ (0.10.62). */
+add_action(
+	'template_redirect',
+	static function () {
+		if ( 'saviorism' === (string) get_query_var( 'tbe_view' ) ) {
+			$topic = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
+			wp_safe_redirect( TBE_Hubs::url( 'saviourism', TBE_Hubs::topic( 'saviourism', $topic ) ? $topic : '' ), 301 );
+			exit;
+		}
+	},
+	0
+);
+
 add_action(
 	'template_redirect',
 	static function () {
@@ -304,6 +337,13 @@ add_filter(
 				break;
 			case 'manuscripts':
 				$parts['title'] = __( 'Manuscripts', 'tbe-child' );
+				break;
+			case 'hub':
+				/* translators: 1: hub name, 2: its academic name */
+				$parts['title'] = sprintf( __( '%1$s (%2$s)', 'tbe-child' ), (string) $request['hub']['name'], (string) $request['hub']['academic'] );
+				break;
+			case 'hub-topic':
+				$parts['title'] = tbe_seo_clip( (string) $request['topic']['title'], 38 );
 				break;
 			case 'gospels':
 				$parts['title'] = __( 'Gospel parallels', 'tbe-child' );

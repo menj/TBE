@@ -63,7 +63,8 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/site-map.php`, `inc/site-map-provider.php` | The site map page `/sitemap/`, the theme's XML sitemap parts and the sitemap stylesheet |
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
-| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
+| `inc/hubs.php`, `data/hubs/` | The subject hubs at `/peccatism/` and `/saviourism/`: landing pages, studies, sources, the chapter note and the search section |
+| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
 | `assets/js/` | `reader.js`, `tooltips.js`, `interlinear.js`, `audio.js`, `article.js` (the sticky contents bar), `progress.js`, `admin.js`, `admin-entry.js`, `unlist-admin.js` |
 | `assets/fonts/`, `assets/img/`, `assets/audio/` | Fonts with their licences, brand and social images, recordings |
 | `data/esv/{book}/{chapter}.json` | Bundled ESV text, one file per chapter (1,189) |
@@ -84,7 +85,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.61. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.62. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -161,7 +162,7 @@ npm run lint
 |---|---|---|
 | 1 | Hero: the broken cross, the name, the tagline | The claim: textual criticism, critical commentary and reflection on the Bible (the tagline, Appearance → TBE). |
 | 2 | Passage search, in the hero | The reader's question: go straight to any passage or word. |
-| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). |
+| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" (`.tbe-tiles--pair`) follows with the two subject hubs (0.10.62). |
 | 2a+ | "Popular passages" chips (`.tbe-passages`) and "Listen" cards (`.tbe-tiles--pair`) | Quick entry points: ten well-read chapters, and the two recorded readings (0.10.57). |
 | 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, manuscripts first, with proposals labelled (0.10.55). |
 | 3 | "Latest commentary", the six latest notes | The evidence. Its line says each note is filed under the passage it reads, so it can be checked against the text. |
@@ -351,6 +352,15 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - The manuscript gallery (set `manuscripts`, caption with its credit), each page scan (with a separate link to the book's PDF at that page) and the Which Bible? graphic open in it too.
 - The script and stylesheet load only on a page with such a picture: the views and the content are built before the head is printed. Options: wrap around, plain-text captions (`sanitizeTitle`), the label "Picture %1 of %2", shorter fades; filter `tbe_lightbox_options`. The colours follow the scheme. Filter `tbe_lightbox` returning false turns it off.
 - `.gitignore` now ignores only the root `vendor/` (Composer), so `assets/vendor/` is kept.
+
+## Subject hubs (0.10.62)
+`/peccatism/` (sin) and `/saviourism/` (salvation) are landing pages; `/{hub}/{study}/` is one study. Views `hub` and `hub-topic` in `tbe_request()`, drawn by `tbe_view_hub()` and `tbe_view_hub_topic()` in `inc/hubs.php`.
+
+- **Data.** `data/hubs/peccatism.json` and `data/hubs/saviourism.json` hold the hub (`intro`, `groups`, `questions`, `words`, `timeline`, `table`, `further`) and its `topics`; `data/hubs/sources.json` holds the sources both cite, by id. A study has `title`, `question`, `summary` (the meta description, 158 characters at most), `passages` (quoted from the bundled ESV when the page is drawn), `see`, `context`, `words` (Strong's numbers), `language`, `readings`, `history`, `assessment`, `sources`, `related` (`hub/study`), `quotes` (every phrase of scripture quoted in the prose, with its reference), `review` and `updated`.
+- **Labels.** `assessment.confidence` is `established`, `probable`, `disputed` or `uncertain`: how strong the evidence is. `assessment.reception` is `mainstream`, `minority`, `tradition_specific` or `unknown`: how widely the reading is held. They are shown apart and neither is derived from the other.
+- **A new study.** Add it to `topics` and to one of the `groups`, correct the count in the hub's `description` and on the home page, add its id to `$expect` in `tools/test_hubs.php`, and run that test. The sitemap, `/sitemap/`, search and the chapter notes read the data.
+- **The other spelling.** `^saviorism` has its own rewrite rule, answered with one 301 on `template_redirect`; nothing links to it.
+- **Citation box.** Shown while the automatic boxes are on (Appearance, TBE, Citations), with the site as author.
 
 ## Gospel parallels (0.10.49)
 `/parallels/` lists 366 passages in 18 sections, each with the verses Matthew, Mark, Luke and John give it; `/parallels/{n}-{title}/` sets them side by side. The site names no source for the table (owner decision, 18 December 2026).

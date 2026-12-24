@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.62
+
+Owner request, 24 December 2026: the Peccatism and Saviourism hubs. Nothing removed, nothing renamed.
+
+### Added
+- **Peccatism** at `/peccatism/`, the study of sin (hamartiology), with 13 studies, and **Saviourism** at `/saviourism/`, the study of salvation (soteriology), with 19 (`inc/hubs.php`, `data/hubs/`, `assets/css/hubs.css`). Each landing page explains its name beside the academic term and carries the research questions with short answers, the studies in groups, the Hebrew and Greek words with their counts from the lexicon, a comparison table of traditions or theories, a timeline and further reading.
+- One page for each study, `/peccatism/{study}/` and `/saviourism/{study}/`: the passages from the bundled ESV, what the texts say, the words, how the text has been read, history, the site's assessment, commentary already on the same verses, related studies in both hubs, sources, the pages before and after, and a citation box. The assessment shows how strong the evidence is (established, probable, disputed, uncertain) apart from how widely the reading is held (widely held, a minority view, depends on the tradition, not surveyed).
+- `/saviorism/` and the pages under it answer with one 301 to the same page under `/saviourism/`, and are not in the sitemap.
+- A Bible chapter lists the studies that read it (`tbe_hub_chapter_note()`), and the search page has "In the studies".
+- Titles, descriptions, canonicals, breadcrumbs and structured data (`DefinedTerm`, `CollectionPage` with an `ItemList`, `Article`); both hubs in the study sitemap, on `/sitemap/`, on the home page under "Studies by subject" and in the footer.
+- `tools/test_hubs.php`, which checks every scripture quotation in the studies against the ESV word for word.
+
+### Fixed
+- Scripture links in text (`tbe_linkify_references()`): a reference that opens a sentence after a capitalised word ("Adam. Psalm 51:5") is now linked.
+
 ## 0.10.61
 
 Owner request, 24 December 2026: live notes on Bible verses, a posting form on the home page and keyboard shortcuts, after the ideas of a team-blog theme the owner uploaded (GPL). None of its code, names or look is used. Nothing removed, nothing renamed.

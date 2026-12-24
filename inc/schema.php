@@ -373,6 +373,66 @@ function tbe_ld_graph(): array {
 		$page['license']   = 'https://creativecommons.org/licenses/by-sa/4.0/';
 		$extra[]           = tbe_ld_cntr_node();
 
+	} elseif ( $request && in_array( $request['view'], array( 'hub', 'hub-topic' ), true ) ) {
+		$hub     = $request['hub'];
+		$home    = TBE_Hubs::url( (string) $hub['id'] );
+		$trail[] = array( (string) $hub['name'], $home );
+		$term    = array(
+			'@type'         => 'DefinedTerm',
+			'@id'           => $home . '#term',
+			'name'          => (string) $hub['name'],
+			'alternateName' => array_values( array_filter( array( (string) $hub['academic'], (string) ( $hub['also'] ?? '' ) ) ) ),
+			'description'   => (string) $hub['subtitle'],
+			'url'           => $home,
+		);
+		$extra[] = $term;
+		if ( 'hub' === $request['view'] ) {
+			$page['@type'] = 'CollectionPage';
+			$page['about'] = tbe_ld_ref( $term['@id'] );
+			$parts         = array();
+			foreach ( TBE_Hubs::topics( (string) $hub['id'] ) as $key => $study ) {
+				$parts[] = array(
+					'@type'    => 'ListItem',
+					'position' => count( $parts ) + 1,
+					'url'      => TBE_Hubs::url( (string) $hub['id'], (string) $key ),
+					'name'     => (string) $study['title'],
+				);
+			}
+			$extra[]            = array(
+				'@type'           => 'ItemList',
+				'@id'             => $home . '#studies-list',
+				'numberOfItems'   => count( $parts ),
+				'itemListElement' => $parts,
+			);
+			$page['mainEntity'] = tbe_ld_ref( $home . '#studies-list' );
+		} else {
+			$topic    = $request['topic'];
+			$address  = TBE_Hubs::url( (string) $hub['id'], (string) $topic['id'] );
+			$trail[]  = array( (string) $topic['title'], $address );
+			$chapters = array();
+			foreach ( (array) $topic['passages'] as $ref ) {
+				$p = TBE_Bible::parse_reference( (string) $ref );
+				if ( $p ) {
+					$chapters[ $p['book'] . $p['chapter'] ] = tbe_ld_ref( tbe_ld_chapter_id( $p['book'], $p['chapter'] ) );
+				}
+			}
+			$extra[]            = array(
+				'@type'               => 'Article',
+				'@id'                 => $address . '#article',
+				'headline'            => (string) $topic['title'],
+				'alternativeHeadline' => (string) $topic['question'],
+				'description'         => (string) $topic['summary'],
+				'url'                 => $address,
+				'inLanguage'          => 'en',
+				'datePublished'       => (string) $topic['updated'],
+				'dateModified'        => (string) $topic['updated'],
+				'author'              => tbe_ld_person( 0 ),
+				'publisher'           => tbe_ld_ref( tbe_ld_org_id() ),
+				'about'               => array_merge( array( tbe_ld_ref( $term['@id'] ) ), array_values( $chapters ) ),
+				'mainEntityOfPage'    => tbe_ld_ref( $page_id ),
+			);
+			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
+		}
 	} elseif ( $request && 'gospels' === $request['view'] ) {
 		$page['@type'] = 'CollectionPage';
 		$trail[]       = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );

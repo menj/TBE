@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.62
+
+Read the 32 studies at `/peccatism/` and `/saviourism/` before you point readers to them. They are written for the site and marked `"review": "pending"` in `data/hubs/peccatism.json` and `data/hubs/saviourism.json`; change the text there. The addresses answer once the update has run, because the theme refreshes its permalinks when its version changes. If the home page or footer has been edited in the Site Editor, the saved copy stands and the new links must be added there by hand.
+
 ### To 0.10.61
 
 Nothing to do by hand. Live editing is on for every user who can write posts. To turn off private notes, the home page form or the shortcuts, open Appearance, TBE, Live editing.
@@ -259,6 +263,7 @@ These are plans, not promises. An item leaves this list when it ships, and CHANG
 - Test the Nginx lines in README.md on a real Nginx. Why: they are written from the Apache rules and marked untested.
 - Settle the Qur'an cross-references. Why: the owner's rule that nothing Islamic goes on the site for now (restated 7 November 2026) meets references still shown on entry pages, in the reader, in the structured data and in link tips, and SSOT.md still calls the position "Islamic-leaning". The owner decides whether the public pages hide them; the admin field keeps what is saved.
 - Remove the ReOrder Posts within Categories plugin from the live site. Why: 0.10.48 does its work and reads its orders. Delete it from Plugins once the orders look right on the site. Its uninstall leaves its data in place; before that, do not save its own settings page, which deletes the orders of every taxonomy left unticked there, and never tick its "delete data" box.
+- The owner reads the Peccatism and Saviourism studies. Why: 0.10.62 adds 32, written for the site; every scripture quotation is checked by a test, but the argument is the owner's to approve. The Talmud and Abelard are paraphrased, not quoted, because their texts could not be reached to check.
 - The owner reads the notes on the Gospel parallels. Why: 0.10.49 adds seventeen notes, written for the site, on where the Gospels differ; each quotation is checked against the ESV, but the argument is the owner's to approve. More notes can follow in the same file.
 - More passages in the manuscripts section, and a per-book table of every place the editions differ. Why: 0.10.18 has twenty-two passages; the interlinear data records about 4,100 Greek words outside NA28 and about 3,850 variant readings, and `tools/build_manuscripts.py` takes a new passage in one line.
 

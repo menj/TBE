@@ -1,0 +1,353 @@
+{
+	"irenaeus-5-19": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies, book 5, chapter 19",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"year": "about 180",
+		"url": "https://www.newadvent.org/fathers/0103519.htm"
+	},
+	"origen-principles": {
+		"kind": "primary",
+		"author": "Origen",
+		"title": "On First Principles, book 1",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"year": "about 230",
+		"url": "https://www.newadvent.org/fathers/04121.htm"
+	},
+	"cyprian-72": {
+		"kind": "primary",
+		"author": "Cyprian",
+		"title": "Letter to Jubaianus (Epistle 72; 73 in other editions)",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"year": "256",
+		"url": "https://www.newadvent.org/fathers/050672.htm"
+	},
+	"athanasius-incarnation": {
+		"kind": "primary",
+		"author": "Athanasius",
+		"title": "On the Incarnation",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "fourth century",
+		"url": "https://www.newadvent.org/fathers/2802.htm"
+	},
+	"nyssa-catechism": {
+		"kind": "primary",
+		"author": "Gregory of Nyssa",
+		"title": "The Great Catechism, chapters 22 to 26",
+		"publisher": "Nicene and Post-Nicene Fathers, CCEL",
+		"year": "late fourth century",
+		"url": "https://www.ccel.org/ccel/schaff/npnf205.xi.ii.xxvi.html"
+	},
+	"chrysostom-romans-10": {
+		"kind": "primary",
+		"author": "John Chrysostom",
+		"title": "Homily 10 on Romans",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "late fourth century",
+		"url": "https://www.newadvent.org/fathers/210210.htm"
+	},
+	"augustine-merits": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "On the Merits and Forgiveness of Sins, and on the Baptism of Infants, book 1",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "about 412",
+		"url": "https://www.newadvent.org/fathers/15011.htm"
+	},
+	"augustine-original-sin": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "On the Grace of Christ, and on Original Sin, book 2",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "418",
+		"url": "https://www.newadvent.org/fathers/15062.htm"
+	},
+	"augustine-two-letters": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Against Two Letters of the Pelagians, book 4",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "about 420",
+		"url": "https://www.newadvent.org/fathers/15094.htm"
+	},
+	"augustine-predestination": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "On the Predestination of the Saints",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "about 429",
+		"url": "https://www.newadvent.org/fathers/15121.htm"
+	},
+	"carthage": {
+		"kind": "primary",
+		"author": "Council of Carthage",
+		"title": "Canons against the Pelagians, in the Code of Canons of the African Church (109 and following)",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "418",
+		"url": "https://www.newadvent.org/fathers/3816.htm"
+	},
+	"orange": {
+		"kind": "primary",
+		"author": "Second Council of Orange",
+		"title": "Canons",
+		"publisher": "Internet Medieval Sourcebook, Fordham University",
+		"year": "529",
+		"url": "https://sourcebooks.web.fordham.edu/basis/orange.txt"
+	},
+	"anselm": {
+		"kind": "primary",
+		"author": "Anselm of Canterbury",
+		"title": "Cur Deus Homo (Why God Became Man)",
+		"publisher": "Internet Medieval Sourcebook, Fordham University",
+		"year": "1098",
+		"url": "https://sourcebooks.web.fordham.edu/basis/anselm-curdeus.asp"
+	},
+	"abelard": {
+		"kind": "primary",
+		"author": "Peter Abelard",
+		"title": "Commentary on the Epistle to the Romans, on 3:26",
+		"year": "about 1135"
+	},
+	"aquinas-mary": {
+		"kind": "primary",
+		"author": "Thomas Aquinas",
+		"title": "Summa Theologiae, part 3, question 27",
+		"publisher": "New Advent",
+		"year": "about 1273",
+		"url": "https://www.newadvent.org/summa/4027.htm"
+	},
+	"florence": {
+		"kind": "primary",
+		"author": "Council of Florence",
+		"title": "Bull of union with the Copts (Cantate Domino)",
+		"publisher": "Papal Encyclicals Online",
+		"year": "1442",
+		"url": "https://www.papalencyclicals.net/councils/ecum17.htm"
+	},
+	"augsburg": {
+		"kind": "primary",
+		"author": "Lutheran churches",
+		"title": "The Augsburg Confession",
+		"publisher": "The Book of Concord",
+		"year": "1530",
+		"url": "https://bookofconcord.org/augsburg-confession/"
+	},
+	"trent-5": {
+		"kind": "primary",
+		"author": "Council of Trent",
+		"title": "Decree on Original Sin, fifth session",
+		"publisher": "Papal Encyclicals Online",
+		"year": "1546",
+		"url": "https://www.papalencyclicals.net/councils/trent/fifth-session.htm"
+	},
+	"trent-6": {
+		"kind": "primary",
+		"author": "Council of Trent",
+		"title": "Decree on Justification, sixth session",
+		"publisher": "Papal Encyclicals Online",
+		"year": "1547",
+		"url": "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
+	},
+	"calvin": {
+		"kind": "primary",
+		"author": "John Calvin",
+		"title": "Institutes of the Christian Religion, book 2, chapter 16",
+		"publisher": "Christian Classics Ethereal Library",
+		"year": "1559",
+		"url": "https://www.ccel.org/ccel/calvin/institutes.iv.xvii.html"
+	},
+	"heidelberg": {
+		"kind": "primary",
+		"author": "Reformed churches",
+		"title": "The Heidelberg Catechism",
+		"publisher": "Christian Reformed Church in North America",
+		"year": "1563",
+		"url": "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism"
+	},
+	"articles": {
+		"kind": "primary",
+		"author": "Church of England",
+		"title": "The Thirty-Nine Articles, article 9",
+		"publisher": "The Book of Common Prayer, 1662",
+		"year": "1571",
+		"url": "https://www.eskimo.com/~lhowell/bcp1662/articles/articles.html"
+	},
+	"dort": {
+		"kind": "primary",
+		"author": "Synod of Dort",
+		"title": "The Canons of Dort",
+		"publisher": "Christian Reformed Church in North America",
+		"year": "1619",
+		"url": "https://www.crcna.org/welcome/beliefs/confessions/canons-dort"
+	},
+	"westminster": {
+		"kind": "primary",
+		"author": "Westminster Assembly",
+		"title": "The Westminster Confession of Faith, chapter 6",
+		"publisher": "Christian Classics Ethereal Library",
+		"year": "1646",
+		"url": "https://www.ccel.org/ccel/anonymous/westminster3.i.vi.html"
+	},
+	"dositheus": {
+		"kind": "primary",
+		"author": "Synod of Jerusalem",
+		"title": "The Confession of Dositheus",
+		"publisher": "CRI Voice",
+		"year": "1672",
+		"url": "http://www.crivoice.org/creeddositheus.html"
+	},
+	"philaret": {
+		"kind": "primary",
+		"author": "Philaret of Moscow",
+		"title": "The Longer Catechism of the Orthodox Church",
+		"publisher": "Pravoslavieto",
+		"year": "nineteenth century",
+		"url": "http://www.pravoslavieto.com/docs/eng/Orthodox_Catechism_of_Philaret.htm"
+	},
+	"ineffabilis": {
+		"kind": "primary",
+		"author": "Pius IX",
+		"title": "Ineffabilis Deus",
+		"publisher": "Papal Encyclicals Online",
+		"year": "1854",
+		"url": "https://www.papalencyclicals.net/pius09/p9ineff.htm"
+	},
+	"lumen-gentium": {
+		"kind": "primary",
+		"author": "Second Vatican Council",
+		"title": "Lumen Gentium",
+		"publisher": "The Holy See",
+		"year": "1964",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+	},
+	"catechism": {
+		"kind": "primary",
+		"author": "Catholic Church",
+		"title": "Catechism of the Catholic Church, paragraphs 385 to 421",
+		"publisher": "The Holy See",
+		"year": "1992",
+		"url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html"
+	},
+	"jddj": {
+		"kind": "primary",
+		"author": "Lutheran World Federation and the Catholic Church",
+		"title": "Joint Declaration on the Doctrine of Justification",
+		"publisher": "Dicastery for Promoting Christian Unity",
+		"year": "1999",
+		"url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html"
+	},
+	"talmud-makkot": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Makkot 24a"
+	},
+	"talmud-shabbat": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Shabbat 55a to 55b"
+	},
+	"talmud-yoma": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Yoma 86a to 86b"
+	},
+	"anderson": {
+		"kind": "study",
+		"author": "Gary A. Anderson",
+		"title": "Sin: A History",
+		"publisher": "Yale University Press",
+		"year": "2009"
+	},
+	"aulen": {
+		"kind": "study",
+		"author": "Gustaf Aulén",
+		"title": "Christus Victor",
+		"publisher": "Society for Promoting Christian Knowledge",
+		"year": "1931"
+	},
+	"beilby": {
+		"kind": "study",
+		"author": "James K. Beilby and Paul R. Eddy (editors)",
+		"title": "The Nature of the Atonement: Four Views",
+		"publisher": "IVP Academic",
+		"year": "2006"
+	},
+	"boda": {
+		"kind": "study",
+		"author": "Mark J. Boda",
+		"title": "A Severe Mercy: Sin and Its Remedy in the Old Testament",
+		"publisher": "Eisenbrauns",
+		"year": "2009"
+	},
+	"finlan": {
+		"kind": "study",
+		"author": "Stephen Finlan",
+		"title": "Problems with Atonement",
+		"publisher": "Liturgical Press",
+		"year": "2005"
+	},
+	"fitzmyer": {
+		"kind": "study",
+		"author": "Joseph A. Fitzmyer",
+		"title": "The Consecutive Meaning of ἐφ’ ᾧ in Romans 5.12",
+		"journal": "New Testament Studies",
+		"volume": "39",
+		"pages": "321–339",
+		"year": "1993",
+		"doi": "10.1017/S0028688500011255"
+	},
+	"gathercole": {
+		"kind": "study",
+		"author": "Simon Gathercole",
+		"title": "Defending Substitution: An Essay on Atonement in Paul",
+		"publisher": "Baker Academic",
+		"year": "2015"
+	},
+	"levinson": {
+		"kind": "study",
+		"author": "Bernard M. Levinson",
+		"title": "Legal Revision and Religious Renewal in Ancient Israel",
+		"publisher": "Cambridge University Press",
+		"year": "2008",
+		"doi": "10.1017/CBO9780511499029"
+	},
+	"milgrom": {
+		"kind": "study",
+		"author": "Jacob Milgrom",
+		"title": "A Prolegomenon to Leviticus 17:11",
+		"journal": "Journal of Biblical Literature",
+		"volume": "90",
+		"pages": "149",
+		"year": "1971",
+		"doi": "10.2307/3263756"
+	},
+	"romanides": {
+		"kind": "study",
+		"author": "John S. Romanides",
+		"title": "The Ancestral Sin",
+		"publisher": "Zephyr Publishing",
+		"year": "2002"
+	},
+	"sanders": {
+		"kind": "study",
+		"author": "E. P. Sanders",
+		"title": "Paul and Palestinian Judaism",
+		"publisher": "Fortress Press",
+		"year": "1977"
+	},
+	"toews": {
+		"kind": "study",
+		"author": "John E. Toews",
+		"title": "The Story of Original Sin",
+		"publisher": "Pickwick Publications",
+		"year": "2013"
+	},
+	"wiley": {
+		"kind": "study",
+		"author": "Tatha Wiley",
+		"title": "Original Sin: Origins, Developments, Contemporary Meanings",
+		"publisher": "Paulist Press",
+		"year": "2002"
+	}
+}

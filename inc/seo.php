@@ -115,6 +115,10 @@ function tbe_seo_route_description( array $request ): string {
 			$lang = 'hebrew' === ( $request['lang'] ?? '' ) ? __( 'Hebrew', 'tbe-child' ) : __( 'Greek', 'tbe-child' );
 			/* translators: 1: Hebrew or Greek, 2: letter */
 			return sprintf( __( 'Every %1$s word that begins with %2$s, with its Strong\'s number, meaning and the verses where it is used.', 'tbe-child' ), $lang, (string) ( TBE_Lexicon::letters( (string) $request['lang'] )[ $request['letter'] ] ?? '' ) );
+		case 'hub':
+			return (string) $request['hub']['description'];
+		case 'hub-topic':
+			return (string) $request['topic']['summary'];
 		case 'gospel':
 			$p     = (array) $request['passage'];
 			$where = array_map( static fn( $b ) => TBE_Gospels::label( $p, $b ), TBE_Gospels::books_of( $p ) );
@@ -190,7 +194,7 @@ function tbe_seo_meta( bool $fresh = false ): array {
 		} else {
 			$meta['description'] = tbe_seo_route_description( $request );
 			$meta['canonical']   = tbe_seo_current_path_url();
-			$meta['type']        = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry' ), true ) ? 'article' : 'website';
+			$meta['type']        = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic' ), true ) ? 'article' : 'website';
 		}
 	} elseif ( is_404() || is_search() ) {
 		$meta['noindex'] = true;

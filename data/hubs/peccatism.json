@@ -1,0 +1,1261 @@
+{
+	"id": "peccatism",
+	"name": "Peccatism",
+	"academic": "Hamartiology",
+	"subtitle": "Sin, Human Nature and Moral Responsibility in Biblical Theology",
+	"description": "Peccatism, the study of sin in the Bible: the Fall, original sin, guilt, free will and repentance, in 13 studies with the texts and the sources.",
+	"intro": [
+		"Peccatism is this site’s name for the study of sin, from the Latin <em>peccatum</em>, sin. Universities and seminaries call it hamartiology, from the Greek <a href=\"/lexicon/g0266/\"><em>hamartia</em></a>.",
+		"The studies here ask what the biblical texts say about sin, what later teachers made of them, and where the two part. Each study gives the passages, the words in Hebrew or Greek, the main readings, and the site’s own assessment. The other half of the subject, how people are saved from sin, is under <a href=\"/saviourism/\">Saviourism</a>."
+	],
+	"groups": [
+		{
+			"title": "What the texts say",
+			"topics": [
+				"origin-of-sin",
+				"sin-and-law",
+				"inherited-guilt",
+				"righteous-before-christ",
+				"repentance-and-forgiveness"
+			]
+		},
+		{
+			"title": "Human nature",
+			"topics": [
+				"original-sin",
+				"human-depravity",
+				"innocence-of-children",
+				"free-will"
+			]
+		},
+		{
+			"title": "History and the churches",
+			"topics": [
+				"augustine-and-pelagius",
+				"ancestral-sin",
+				"immaculate-conception",
+				"denominations"
+			]
+		}
+	],
+	"questions": [
+		{
+			"q": "Is original sin explicitly taught in the Hebrew Bible?",
+			"a": "No. The Hebrew Bible says that people everywhere sin, and that the human heart inclines to evil from youth. It does not say that they inherit guilt or a changed nature from Adam. Psalm 51:5 is the verse closest to the idea, and it does not mention Adam.",
+			"topics": [
+				"origin-of-sin",
+				"innocence-of-children"
+			]
+		},
+		{
+			"q": "Did Jesus teach inherited guilt?",
+			"a": "Not in any saying the Gospels record. Jesus never names Adam in them. He traces evil to the heart (Mark 7:21-23), rejects the idea that a man’s blindness was punishment for his parents’ sin (John 9:2-3), and calls people to repent of what they have done.",
+			"topics": [
+				"inherited-guilt",
+				"innocence-of-children"
+			]
+		},
+		{
+			"q": "Can moral guilt be inherited?",
+			"a": "Ezekiel 18 and Deuteronomy 24:16 say no for parents and children. Exodus 20:5 speaks of consequences that reach later generations. Those who teach that guilt comes from Adam treat him as a special case, on the basis of Romans 5.",
+			"topics": [
+				"inherited-guilt",
+				"original-sin"
+			]
+		},
+		{
+			"q": "Can God forgive through repentance?",
+			"a": "The prophets say so without adding a condition of sacrifice: Ezekiel 18:21-23, Isaiah 55:7 and Jonah 3:10. Several New Testament letters connect all forgiveness with the death of Christ, so Christian readers often join the two.",
+			"topics": [
+				"repentance-and-forgiveness"
+			]
+		}
+	],
+	"words": [
+		[
+			"H2403",
+			"Sin, and the sin offering. From a verb for going wrong or missing."
+		],
+		[
+			"H5771",
+			"Iniquity: the wrong, its guilt and its consequences."
+		],
+		[
+			"H6588",
+			"Rebellion, a breach of trust."
+		],
+		[
+			"H7725",
+			"To turn or return: the verb behind repentance."
+		],
+		[
+			"H3336",
+			"What the heart forms or intends; later, the good and evil inclinations."
+		],
+		[
+			"G0266",
+			"Sin, as an act and, in Paul, as a power."
+		],
+		[
+			"G0458",
+			"Lawlessness."
+		],
+		[
+			"G3900",
+			"Trespass, a false step: Paul’s word for what Adam did in Romans 5:15-20."
+		],
+		[
+			"G3783",
+			"Debt: the word for sins in Matthew 6:12."
+		],
+		[
+			"G3340",
+			"To repent, to change one’s mind."
+		]
+	],
+	"timeline": [
+		[
+			"Second century BC",
+			"Sirach 25:24 traces the beginning of sin and death to the woman.",
+			"/bible/sirach/25/#v24"
+		],
+		[
+			"About 57",
+			"Paul writes Romans, with Adam and Christ set side by side in chapter 5.",
+			"/bible/romans/5/"
+		],
+		[
+			"After 70",
+			"4 Ezra mourns that Adam’s fall was not his alone.",
+			"/bible/4-ezra/5/#v118"
+		],
+		[
+			"About 396",
+			"Augustine uses the phrase “original sin” in his reply to Simplician.",
+			""
+		],
+		[
+			"418",
+			"The Council of Carthage condemns those who deny original sin in infants.",
+			"/peccatism/augustine-and-pelagius/"
+		],
+		[
+			"431",
+			"The Council of Ephesus condemns Caelestius, a follower of Pelagius.",
+			""
+		],
+		[
+			"529",
+			"The Second Council of Orange affirms that grace comes first and rejects predestination to evil.",
+			"/peccatism/free-will/"
+		],
+		[
+			"1530",
+			"The Augsburg Confession calls the inherited condition truly sin.",
+			"/peccatism/denominations/"
+		],
+		[
+			"1546",
+			"The Council of Trent issues its decree on original sin.",
+			"/peccatism/original-sin/"
+		],
+		[
+			"1618 to 1619",
+			"The Synod of Dort answers the Arminian party.",
+			"/peccatism/free-will/"
+		],
+		[
+			"1646",
+			"The Westminster Confession says that Adam’s guilt is imputed to his descendants.",
+			"/peccatism/inherited-guilt/"
+		],
+		[
+			"1672",
+			"The Synod of Jerusalem limits what is inherited to hardship and death.",
+			"/peccatism/ancestral-sin/"
+		],
+		[
+			"1854",
+			"Pius IX defines the Immaculate Conception.",
+			"/peccatism/immaculate-conception/"
+		],
+		[
+			"1992",
+			"The Catholic catechism calls original sin a state and not an act.",
+			"/peccatism/denominations/"
+		]
+	],
+	"table": {
+		"columns": [
+			"What comes from Adam",
+			"Is it guilt?",
+			"Freedom that is left",
+			"Source"
+		],
+		"rows": [
+			[
+				"Rabbinic Judaism",
+				"Death, in some teachers; not sin",
+				"No",
+				"Free to choose, with a good and an evil inclination",
+				[
+					"talmud-shabbat",
+					"talmud-makkot"
+				]
+			],
+			[
+				"Eastern Orthodox",
+				"Death, corruption and hardship",
+				"No personal guilt; the Confession of Dositheus speaks of remission in baptism",
+				"Weakened, but free to answer grace",
+				[
+					"dositheus",
+					"philaret"
+				]
+			],
+			[
+				"Roman Catholic",
+				"Loss of original holiness, and an inclination to sin",
+				"A state, not a personal fault",
+				"Wounded, not destroyed",
+				[
+					"trent-5",
+					"catechism"
+				]
+			],
+			[
+				"Lutheran",
+				"A condition without fear of God or trust in God",
+				"Yes, truly sin",
+				"None towards God without the Holy Spirit",
+				[
+					"augsburg"
+				]
+			],
+			[
+				"Reformed",
+				"Adam’s guilt and a corrupt nature",
+				"Yes, imputed",
+				"None towards God before new birth",
+				[
+					"westminster",
+					"dort"
+				]
+			],
+			[
+				"Anglican",
+				"A fault and corruption of nature",
+				"It deserves God’s condemnation",
+				"Inclined to evil",
+				[
+					"articles"
+				]
+			]
+		]
+	},
+	"further": [
+		"toews",
+		"wiley",
+		"anderson",
+		"boda"
+	],
+	"topics": [
+		{
+			"id": "origin-of-sin",
+			"title": "The origin of sin and the Fall",
+			"question": "What does Genesis 3 say about where sin comes from?",
+			"summary": "Genesis 3 tells of disobedience, toil and death, but never uses the word sin. Paul reads the story through Adam. What each text says, and what was added.",
+			"passages": [
+				"Genesis 3:6-7",
+				"Genesis 3:17-19",
+				"Genesis 4:7",
+				"1 Corinthians 15:21-22"
+			],
+			"see": [
+				"Genesis 3",
+				"Genesis 6:5",
+				"Romans 5:12"
+			],
+			"context": [
+				"Genesis 3 names four results of the disobedience: enmity with the serpent, pain in childbirth, toil on cursed ground, and expulsion from the garden and its tree of life. The story does not call the act a sin or a fall, and it does not say that Adam’s children inherit his guilt.",
+				"The first use of the word “sin” comes in the next chapter, where God warns Cain that it is “crouching at the door” and tells him “you must rule over it”. Cain is addressed as someone who can still do well.",
+				"After Genesis 5 the Hebrew Bible hardly mentions Adam as a person. The clear case is the genealogy in 1 Chronicles 1:1. No prophet or psalm says outright that people sin because Adam did."
+			],
+			"words": [
+				"H2403",
+				"H7725"
+			],
+			"language": [
+				"The word in Genesis 4:7 is <a href=\"/lexicon/h2403/\"><em>chattat</em></a>, the ordinary Hebrew noun for sin, which also names the sin offering. Genesis 3 uses neither it nor the words for iniquity and transgression."
+			],
+			"readings": [
+				{
+					"name": "Fall and inherited ruin",
+					"text": "Most Western churches read Genesis 3 with Romans 5: the first sin changed human nature, and all later sin flows from it."
+				},
+				{
+					"name": "Mortality and exile",
+					"text": "Many Eastern writers stress the loss of life with God. Athanasius describes people falling back into the corruption that is theirs by nature once they turned away."
+				},
+				{
+					"name": "A story of growing up, or of every person",
+					"text": "Some modern readers take the chapter as an account of how humans come to moral knowledge, or as a picture of what each person does, not as the cause of a later condition."
+				}
+			],
+			"history": [
+				"Jewish writers of the Second Temple period draw the link more tightly than Genesis does. Sirach says that from the woman came the beginning of sin, <a href=\"/bible/sirach/25/#v24\">and that through her all die</a>. Wisdom puts the entry of death down to <a href=\"/bible/wisdom/2/#v24\">the envy of the devil</a>. In 4 Ezra, written after the fall of Jerusalem in 70, the seer cries out to Adam that <a href=\"/bible/4-ezra/5/#v118\">he did not fall alone</a>. Paul writes within this world of ideas."
+			],
+			"assessment": {
+				"text": "Genesis 3 explains hardship and death. A doctrine of an inherited sinful condition is a later reading that joins Genesis to Paul and to Second Temple writers. The text allows such a reading but does not state it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"athanasius-incarnation",
+				"anderson",
+				"boda",
+				"toews"
+			],
+			"related": [
+				"peccatism/original-sin",
+				"peccatism/free-will",
+				"saviourism/christus-victor"
+			],
+			"quotes": [
+				[
+					"Genesis 4:7",
+					"crouching at the door"
+				],
+				[
+					"Genesis 4:7",
+					"you must rule over it"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "original-sin",
+			"title": "Original sin",
+			"question": "Does Romans 5 teach that everyone sinned in Adam?",
+			"summary": "Romans 5:12 in Greek, in Latin and in the councils: how a short phrase came to carry the doctrine that all people sinned in Adam.",
+			"passages": [
+				"Romans 5:12",
+				"Romans 5:18-19"
+			],
+			"see": [
+				"Romans 5:12-21",
+				"1 Corinthians 15:22",
+				"Psalm 51:5"
+			],
+			"context": [
+				"Paul compares two men. Through Adam came sin, death and condemnation; through Christ come righteousness and life. The comparison serves his main point, which is about Christ.",
+				"Verse 12 ends with the reason death reached everyone: “because all sinned”. Verse 19 adds that by one man’s disobedience “the many were made sinners”. Paul does not say how the one act and the many sins are connected. That gap is where the later doctrines begin."
+			],
+			"words": [
+				"G0266",
+				"G3900",
+				"G1343"
+			],
+			"language": [
+				"The disputed words are ἐφ’ ᾧ πάντες ἥμαρτον (eph’ hō pantes hēmarton). Most modern translations, the ESV among them, read “because all sinned”. Joseph Fitzmyer argued for “with the result that all sinned”.",
+				"The Latin Bible used in the West read in quo omnes peccaverunt, “in whom all sinned”, and the Council of Trent quotes the verse in that form. Augustine took “whom” to be Adam. He noticed that the Greek pronoun could not refer to the word for sin, which is feminine, and set aside a reference to death, which is masculine, on grounds of sense."
+			],
+			"readings": [
+				{
+					"name": "All sinned in Adam",
+					"text": "Augustine: when Adam sinned, all were in him. Trent and the Reformers kept the conclusion that all are born in sin, and many of them did not rest it on the Latin wording alone."
+				},
+				{
+					"name": "All became mortal through Adam",
+					"text": "John Chrysostom, reading the Greek, says that once Adam had fallen, even those who had not eaten from the tree became mortal."
+				},
+				{
+					"name": "All sinned in their turn",
+					"text": "Paul means what people themselves have done, as in Romans 3:23. Adam opened the way for sin and death, and each person confirms it."
+				}
+			],
+			"history": [
+				"Pelagius had taught that what makes people good or bad “is not born with us but done by us”. The Council of Carthage condemned the denial of original sin in infants in 418, quoting Romans 5:12. The Second Council of Orange in 529 and the Council of Trent in 1546 repeated the condemnation with the same verse."
+			],
+			"assessment": {
+				"text": "Paul teaches that sin and death entered through Adam and reached everyone. That all people sinned “in” Adam and share his guilt from birth rests on a Latin reading that most scholars do not accept as a translation of the Greek. Defenders of the doctrine now argue mainly from verses 18 and 19.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"augustine-two-letters",
+				"augustine-original-sin",
+				"chrysostom-romans-10",
+				"carthage",
+				"orange",
+				"trent-5",
+				"fitzmyer",
+				"toews",
+				"wiley"
+			],
+			"related": [
+				"peccatism/inherited-guilt",
+				"peccatism/augustine-and-pelagius",
+				"peccatism/ancestral-sin",
+				"saviourism/pauline-soteriology"
+			],
+			"quotes": [
+				[
+					"Romans 5:12",
+					"because all sinned"
+				],
+				[
+					"Romans 5:19",
+					"the many were made sinners"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "inherited-guilt",
+			"title": "Inherited and personal guilt",
+			"question": "Can a child be guilty of what a parent did?",
+			"summary": "Exodus says that God visits the iniquity of the fathers on the children. Ezekiel and Deuteronomy say each person answers for their own sin.",
+			"passages": [
+				"Exodus 20:5-6",
+				"Deuteronomy 24:16",
+				"Ezekiel 18:20",
+				"Jeremiah 31:29-30"
+			],
+			"see": [
+				"Ezekiel 18",
+				"2 Samuel 12:13-14",
+				"John 9:2-3",
+				"Numbers 14:18"
+			],
+			"context": [
+				"The Hebrew Bible holds two voices on this. The Ten Commandments speak of God “visiting the iniquity of the fathers on the children to the third and fourth generation”. In 2 Samuel 12 David is forgiven and his newborn child dies.",
+				"Deuteronomy’s law for courts forbids putting children to death for their fathers. Ezekiel goes further and applies the rule to God’s own judgement, against people in exile who said that they were suffering for their parents: “The son shall not suffer for the iniquity of the father”.",
+				"In John 9:2 the disciples ask whether a man was born blind through his own sin or his parents’. Jesus answers that it was neither."
+			],
+			"words": [
+				"H5771",
+				"H5375"
+			],
+			"language": [
+				"The verb behind “suffer for” in Ezekiel 18:20 is <a href=\"/lexicon/h5375/\"><em>nasa</em></a>, to lift or carry: a son does not carry the <a href=\"/lexicon/h5771/\"><em>avon</em></a> of his father. The noun covers both the wrong and its consequences, which is why the two voices can be set side by side."
+			],
+			"readings": [
+				{
+					"name": "Consequences pass down, guilt does not",
+					"text": "Children live with the results of what their parents did, as the exiles did, but God counts each person’s own acts."
+				},
+				{
+					"name": "One text corrects the other",
+					"text": "Bernard Levinson reads Deuteronomy and Ezekiel as later authors rethinking an older rule."
+				},
+				{
+					"name": "Only for those who repeat it",
+					"text": "The Ten Commandments add “of those who hate me”. A long Jewish reading applies the threat to children who hold to their parents’ ways."
+				},
+				{
+					"name": "Adam is a special case",
+					"text": "Teachers of inherited guilt reply that Ezekiel speaks of ordinary parents, while Adam stood for the whole human race."
+				}
+			],
+			"history": [
+				"The Babylonian Talmud (Makkot 24a) says that Moses pronounced the visiting of the fathers’ iniquity on the children, and that Ezekiel came and annulled it. The Westminster Confession states the opposite view of Adam most plainly: “the guilt of this sin was imputed” to all his posterity."
+			],
+			"assessment": {
+				"text": "On ordinary parents and children the later texts are clear: guilt is personal. The Hebrew Bible never makes an exception for Adam. The exception has to be argued from Romans 5.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"levinson",
+				"talmud-makkot",
+				"westminster",
+				"boda"
+			],
+			"related": [
+				"peccatism/original-sin",
+				"peccatism/innocence-of-children",
+				"saviourism/substitution"
+			],
+			"quotes": [
+				[
+					"Exodus 20:5-6",
+					"visiting the iniquity of the fathers on the children to the third and fourth generation"
+				],
+				[
+					"Ezekiel 18:20",
+					"The son shall not suffer for the iniquity of the father"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "human-depravity",
+			"title": "Human depravity",
+			"question": "Is nobody righteous?",
+			"summary": "Paul strings psalms together to say that none is righteous. The psalms he quotes also speak of the righteous. How far does the claim reach?",
+			"passages": [
+				"Romans 3:10-12",
+				"Romans 3:23",
+				"Psalm 14:1-3",
+				"Genesis 8:21"
+			],
+			"see": [
+				"Romans 3:10-23",
+				"Jeremiah 17:9",
+				"Ecclesiastes 7:20",
+				"Psalm 58:3",
+				"Mark 7:21-23"
+			],
+			"context": [
+				"In Romans 3 Paul argues that Jews and Greeks alike are under sin, and proves it with a chain of quotations that opens with Psalm 14: “None is righteous, no, not one”.",
+				"The psalm’s subject is the fool who says there is no God. A few lines later, in Psalm 14:5, God is with “the generation of the righteous”. The psalm complains about a corrupt society and still counts some people as righteous.",
+				"Other texts speak of everyone. Genesis says that “the intention of man’s heart is evil from his youth”, and Ecclesiastes that no one on earth “does good and never sins”."
+			],
+			"words": [
+				"H3336",
+				"H5771"
+			],
+			"language": [
+				"The word for “intention” in Genesis 6:5 and 8:21 is <a href=\"/lexicon/h3336/\"><em>yetser</em></a>. Rabbinic teaching made it the name of an inclination that a person must struggle with: the good and the evil yetser. The verse says “from his youth”, not “from birth” or “from Adam”."
+			],
+			"readings": [
+				{
+					"name": "Total depravity",
+					"text": "Reformed teaching: sin reaches every part of a person. The Canons of Dort say that people are “conceived in sin and are born children of wrath” and cannot turn to God without grace."
+				},
+				{
+					"name": "Wounded, not destroyed",
+					"text": "Catholic teaching: human nature “has not been totally corrupted”; it is wounded and inclined to sin."
+				},
+				{
+					"name": "Inclined both ways",
+					"text": "Rabbinic teaching: each person has two inclinations and is able to master the evil one, as Cain was told."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "That all people sin is said across the Bible. That people are unable to do any good is a stronger claim. Paul’s chain of quotations comes from psalms that also know righteous people, so it cannot carry that claim by itself.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"dort",
+				"catechism",
+				"anderson",
+				"sanders"
+			],
+			"related": [
+				"peccatism/righteous-before-christ",
+				"peccatism/free-will",
+				"saviourism/faith-and-works"
+			],
+			"quotes": [
+				[
+					"Romans 3:10-12",
+					"None is righteous, no, not one"
+				],
+				[
+					"Psalm 14:5",
+					"the generation of the righteous"
+				],
+				[
+					"Genesis 8:21",
+					"the intention of man’s heart is evil from his youth"
+				],
+				[
+					"Ecclesiastes 7:20",
+					"does good and never sins"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "innocence-of-children",
+			"title": "The innocence of children",
+			"question": "Are children born guilty?",
+			"summary": "Jesus says the kingdom belongs to such as children. Augustine held that infants dying unbaptised are lost. The texts on the moral standing of children.",
+			"passages": [
+				"Matthew 18:3",
+				"Matthew 19:14",
+				"Deuteronomy 1:39",
+				"Isaiah 7:16"
+			],
+			"see": [
+				"Psalm 51:5",
+				"Mark 10:15",
+				"1 Corinthians 7:14",
+				"Ephesians 2:3"
+			],
+			"context": [
+				"Jesus sets a child before the disciples as a pattern: “unless you turn and become like children, you will never enter the kingdom of heaven”. He does not say why children are the pattern, whether for innocence, low rank or trust. He says nothing of an inherited guilt that they need to lose.",
+				"The Torah spares the young when the wilderness generation is judged, because they “today have no knowledge of good or evil”. Isaiah speaks of an age before a boy “knows how to refuse the evil and choose the good”.",
+				"On the other side stands Psalm 51:5: “Behold, I was brought forth in iniquity, and in sin did my mother conceive me”."
+			],
+			"words": [
+				"H5771",
+				"H2399"
+			],
+			"language": [
+				"Psalm 51:5 has <a href=\"/lexicon/h5771/\"><em>avon</em></a> (iniquity) and <a href=\"/lexicon/h2399/\"><em>chet</em></a> (sin) with the prepositions “in”. The Hebrew says that the speaker was born and conceived in a setting of sin. It does not say whose sin it was or that it was passed on as guilt."
+			],
+			"readings": [
+				{
+					"name": "Born in sin",
+					"text": "Psalm 51:5 and Ephesians 2:3, “by nature children of wrath”, are the main proof texts for sin from birth."
+				},
+				{
+					"name": "The language of confession",
+					"text": "The psalm is a prayer of a guilty adult who says that he has been a sinner all his life, not a statement about infants."
+				},
+				{
+					"name": "Accountable from an age of understanding",
+					"text": "Jewish practice and many Baptist churches hold a person answerable once they can tell right from wrong."
+				}
+			],
+			"history": [
+				"Augustine used infant baptism as evidence: the church baptises infants for the forgiveness of sins, so they must have some sin, and it can only be Adam’s. The Council of Carthage wrote the same argument into its canon of 418. The Catholic catechism of 1992 (paragraph 1261) entrusts children who die without baptism to the mercy of God."
+			],
+			"assessment": {
+				"text": "No biblical text says that infants are guilty before God. The passages about children treat them as not yet answerable. The case for guilt from birth is an inference from Romans 5, Psalm 51 and the practice of infant baptism.",
+				"confidence": "probable",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"augustine-merits",
+				"carthage",
+				"catechism",
+				"wiley"
+			],
+			"related": [
+				"peccatism/inherited-guilt",
+				"peccatism/original-sin",
+				"saviourism/exclusivism-inclusivism"
+			],
+			"quotes": [
+				[
+					"Matthew 18:3",
+					"unless you turn and become like children, you will never enter the kingdom of heaven"
+				],
+				[
+					"Deuteronomy 1:39",
+					"today have no knowledge of good or evil"
+				],
+				[
+					"Isaiah 7:16",
+					"knows how to refuse the evil and choose the good"
+				],
+				[
+					"Psalm 51:5",
+					"Behold, I was brought forth in iniquity, and in sin did my mother conceive me"
+				],
+				[
+					"Ephesians 2:3",
+					"by nature children of wrath"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "free-will",
+			"title": "Free will and predestination",
+			"question": "Can people choose the good?",
+			"summary": "Deuteronomy says choose life. Romans 9 says it depends on God, not on human will. The main readings, from Augustine to Dort.",
+			"passages": [
+				"Deuteronomy 30:19",
+				"Genesis 4:7",
+				"Romans 9:16-18"
+			],
+			"see": [
+				"Romans 9",
+				"Joshua 24:15",
+				"Matthew 23:37",
+				"Philippians 2:12-13",
+				"Ezekiel 36:26"
+			],
+			"context": [
+				"Moses ends his covenant speech with a choice: “Therefore choose life, that you and your offspring may live”. Shortly before, he says that the commandment is not too hard and is within reach (Deuteronomy 30:11-14).",
+				"In Romans 9 Paul explains why many in Israel have not accepted his message. He points to God’s freedom: “it depends not on human will or exertion, but on God, who has mercy”. Two chapters later the argument ends with mercy meant for all (Romans 11:32).",
+				"Some passages hold both together. Philippians 2:12-13 tells its readers to work out their salvation, because God works in them."
+			],
+			"words": [
+				"H4910",
+				"G2309"
+			],
+			"language": [
+				"God tells Cain in Genesis 4:7 that he must rule over sin. The verb <a href=\"/lexicon/h4910/\"><em>mashal</em></a>, to rule, can be read as a command, a promise or a permission. All three assume that Cain is able to act."
+			],
+			"readings": [
+				{
+					"name": "Grace must come first and cannot fail",
+					"text": "Augustine in his last works, and the Canons of Dort: God’s election does not rest “on the basis of foreseen faith”."
+				},
+				{
+					"name": "Grace enables, people answer",
+					"text": "The Arminian party at Dort, many Orthodox and Catholic writers: God’s help comes first, and people may accept or refuse it."
+				},
+				{
+					"name": "Romans 9 is about peoples",
+					"text": "Many recent readers take the chapter to be about the place of Israel and the nations in God’s plan, not about the fate of each person."
+				}
+			],
+			"history": [
+				"The Second Council of Orange agreed with Augustine that grace comes first, and refused the idea that God destines anyone to evil. It rejected it “with utter abhorrence”."
+			],
+			"assessment": {
+				"text": "The Bible commands, invites and warns as if people can answer, and it also speaks of God’s choice as decisive. No text sets out how the two fit. Each system takes one set of passages as the key to the other.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"augustine-predestination",
+				"orange",
+				"dort",
+				"trent-6"
+			],
+			"related": [
+				"peccatism/augustine-and-pelagius",
+				"peccatism/human-depravity",
+				"saviourism/universal-salvation"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 30:19",
+					"Therefore choose life, that you and your offspring may live"
+				],
+				[
+					"Romans 9:16-18",
+					"it depends not on human will or exertion, but on God, who has mercy"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "sin-and-law",
+			"title": "Sin and the law",
+			"question": "Is there sin without law?",
+			"summary": "First John calls sin lawlessness. Paul says that the law reveals sin and even stirs it up. What each means, and how the Torah speaks of sin.",
+			"passages": [
+				"1 John 3:4",
+				"Romans 7:7-8",
+				"Romans 4:15"
+			],
+			"see": [
+				"Romans 7",
+				"Romans 5:13",
+				"Romans 2:14-16",
+				"Leviticus 4"
+			],
+			"context": [
+				"First John gives the shortest definition in the New Testament: “sin is lawlessness”.",
+				"Paul says more. The law is holy, yet sin used it: “if it had not been for the law, I would not have known sin”. He also says that “where there is no law there is no transgression”, and that Gentiles without the law of Moses can have its work written on their hearts (Romans 2:14-16).",
+				"The Torah itself does not treat its commandments as impossible, and it provides offerings for sins done by mistake (Leviticus 4). Psalm 119 calls the law a delight."
+			],
+			"words": [
+				"H2403",
+				"H5771",
+				"H6588",
+				"G0266",
+				"G0458",
+				"G3847"
+			],
+			"language": [
+				"Hebrew has three main words. <a href=\"/lexicon/h2403/\"><em>Chattat</em></a> comes from a verb that means to miss or go wrong. <a href=\"/lexicon/h5771/\"><em>Avon</em></a> is guilt or crookedness. <a href=\"/lexicon/h6588/\"><em>Pesha</em></a> is rebellion, as of a vassal against a king.",
+				"In Greek, <a href=\"/lexicon/g0266/\"><em>hamartia</em></a> is the general word, <a href=\"/lexicon/g0458/\"><em>anomia</em></a> is lawlessness, and <a href=\"/lexicon/g3847/\"><em>parabasis</em></a> is stepping over a known line. Paul uses the last where a commandment is known, which explains Romans 4:15."
+			],
+			"readings": [
+				{
+					"name": "The “I” of Romans 7 is Paul as a believer",
+					"text": "Augustine’s later view, followed by Luther and Calvin."
+				},
+				{
+					"name": "It is a person under the law, before Christ",
+					"text": "The view of many Greek fathers and of most recent commentators."
+				},
+				{
+					"name": "It is Adam or Israel",
+					"text": "The speaker retells how a commandment met Adam, or Israel at Sinai."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The biblical words picture sin as something done against God or a neighbour, measured by a known will of God. Romans 7 also speaks of sin as a power that lives in a person. The two pictures stand side by side in the Bible.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"anderson",
+				"boda",
+				"sanders"
+			],
+			"related": [
+				"peccatism/human-depravity",
+				"saviourism/pauline-soteriology",
+				"saviourism/penal-substitution"
+			],
+			"quotes": [
+				[
+					"1 John 3:4",
+					"sin is lawlessness"
+				],
+				[
+					"Romans 7:7-8",
+					"if it had not been for the law, I would not have known sin"
+				],
+				[
+					"Romans 4:15",
+					"where there is no law there is no transgression"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "repentance-and-forgiveness",
+			"title": "Repentance and forgiveness",
+			"question": "Can God forgive a person who repents?",
+			"summary": "Ezekiel, Isaiah, Jonah and the parables of Jesus describe forgiveness that follows repentance. What the texts require, and what they leave out.",
+			"passages": [
+				"Ezekiel 18:21-23",
+				"Isaiah 55:7",
+				"Psalm 103:10-12",
+				"Luke 18:13-14"
+			],
+			"see": [
+				"Jonah 3",
+				"Luke 15",
+				"2 Chronicles 7:14",
+				"Matthew 6:12",
+				"Psalm 51:16-17"
+			],
+			"context": [
+				"Ezekiel states the rule plainly. If the wicked turn from their sins and do what is right, “None of the transgressions that he has committed shall be remembered against him”. Isaiah 55:7 says that God “will abundantly pardon”. Neither passage mentions a sacrifice.",
+				"In Luke 18 a tax collector prays for mercy and goes home “justified”. In Luke 15 the father runs to meet his son before the son has said a word. The prayer that Jesus teaches asks God to forgive “as we also have forgiven our debtors”."
+			],
+			"words": [
+				"H7725",
+				"H5545",
+				"G3340",
+				"G0859"
+			],
+			"language": [
+				"The Hebrew verb is <a href=\"/lexicon/h7725/\"><em>shuv</em></a>, to turn or return, the plain word for turning back on a road. <a href=\"/lexicon/h5545/\"><em>Salach</em></a>, to forgive, has only God as its subject in the Hebrew Bible. Greek <a href=\"/lexicon/g3340/\"><em>metanoeō</em></a> means to change one’s mind."
+			],
+			"readings": [
+				{
+					"name": "Repentance is enough because God is merciful",
+					"text": "The plain sense of the prophets, and the teaching of rabbinic Judaism."
+				},
+				{
+					"name": "Repentance looks ahead to the cross",
+					"text": "Many Christian readers hold that God could forgive then because of what Christ would later do, citing Romans 3:25."
+				},
+				{
+					"name": "Repentance within a covenant that has sacrifices",
+					"text": "Some scholars point out that the prophets took the temple for granted, and that Psalm 51 ends with offerings restored."
+				}
+			],
+			"history": [
+				"After the temple fell in 70, Jewish teachers had to say how sins are forgiven without its altar. The Babylonian Talmud (Yoma 86a to 86b) gathers sayings on how great repentance is."
+			],
+			"assessment": {
+				"text": "The prophets and the parables present forgiveness as God’s free answer to repentance. The claim that an unnamed later sacrifice stood behind it comes from the letters of the New Testament, not from these passages.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"talmud-yoma",
+				"boda",
+				"anderson",
+				"sanders"
+			],
+			"related": [
+				"peccatism/inherited-guilt",
+				"saviourism/forgiveness-without-blood",
+				"saviourism/salvation-according-to-jesus"
+			],
+			"quotes": [
+				[
+					"Ezekiel 18:21-23",
+					"None of the transgressions that he has committed shall be remembered against him"
+				],
+				[
+					"Isaiah 55:7",
+					"will abundantly pardon"
+				],
+				[
+					"Luke 18:13-14",
+					"justified"
+				],
+				[
+					"Matthew 6:12",
+					"as we also have forgiven our debtors"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "righteous-before-christ",
+			"title": "Righteous people before Christ",
+			"question": "Whom does the Bible call righteous?",
+			"summary": "Noah, Job, Zechariah and Elizabeth are called righteous or blameless. How that sits beside Paul’s statement that none is righteous.",
+			"passages": [
+				"Genesis 6:9",
+				"Job 1:1",
+				"Luke 1:6",
+				"Ezekiel 14:14"
+			],
+			"see": [
+				"Genesis 7:1",
+				"Genesis 15:6",
+				"Hebrews 11:7",
+				"Romans 3:10",
+				"Luke 15:7"
+			],
+			"context": [
+				"Genesis calls Noah “a righteous man, blameless in his generation”. Job is “blameless and upright, one who feared God and turned away from evil”, and God repeats the words in Job 1:8. Ezekiel names Noah, Daniel and Job together for their righteousness.",
+				"Luke says of the parents of John the Baptist that “they were both righteous before God, walking blamelessly in all the commandments and statutes of the Lord”. That sentence was written after Paul’s letters and speaks of life under the law of Moses."
+			],
+			"words": [
+				"H6662",
+				"H8549",
+				"G1342"
+			],
+			"language": [
+				"<a href=\"/lexicon/h6662/\"><em>Tsaddiq</em></a> means in the right, just. <a href=\"/lexicon/h8549/\"><em>Tamim</em></a> means whole or complete, and is also the word for an animal fit for sacrifice. Neither word means a person who has never done wrong. Noah is later found drunk, and Job admits the sins of his youth (Job 13:26)."
+			],
+			"readings": [
+				{
+					"name": "Righteous by comparison",
+					"text": "They were better than their neighbours but still sinners before God."
+				},
+				{
+					"name": "Righteous by faith",
+					"text": "Hebrews 11:7 says that Noah became an heir of the righteousness that comes by faith."
+				},
+				{
+					"name": "Righteous by the usual meaning",
+					"text": "They kept faith with God and did what is right, and repented when they failed. This is how the words are used throughout the Hebrew Bible."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The Bible calls people righteous without claiming that they were sinless and without saying that their righteousness was borrowed. Paul’s “None is righteous” uses the word in a stricter sense, for his own argument.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders",
+				"boda",
+				"westminster"
+			],
+			"related": [
+				"peccatism/human-depravity",
+				"saviourism/salvation-before-jesus",
+				"saviourism/faith-and-works"
+			],
+			"quotes": [
+				[
+					"Genesis 6:9",
+					"a righteous man, blameless in his generation"
+				],
+				[
+					"Job 1:1",
+					"blameless and upright, one who feared God and turned away from evil"
+				],
+				[
+					"Luke 1:6",
+					"they were both righteous before God, walking blamelessly in all the commandments and statutes of the Lord"
+				],
+				[
+					"Romans 3:10",
+					"None is righteous"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "augustine-and-pelagius",
+			"title": "Augustine and the Pelagian controversy",
+			"question": "How did original sin become church doctrine?",
+			"summary": "From about 411 to 431 Augustine and the followers of Pelagius argued over grace, infants and Adam. What each side said and what was decided.",
+			"passages": [
+				"Romans 5:12",
+				"Philippians 2:12-13"
+			],
+			"see": [
+				"Deuteronomy 30:19",
+				"Romans 7",
+				"Psalm 51:5"
+			],
+			"context": [
+				"Pelagius was a Christian teacher from Britain who worked in Rome. He feared that people who blamed their nature would stop trying to live well. God’s commands, he argued, show that people are able to keep them. Most of what survives of his argument is quoted by his opponents.",
+				"Augustine, bishop of Hippo in North Africa, answered that people are not able to turn to God unless grace moves them first, and that infants too need the forgiveness given in baptism."
+			],
+			"words": [
+				"G0266",
+				"G5485"
+			],
+			"language": [
+				"Augustine read Romans 5:12 in Latin, “in whom we all have sinned”. He knew that the Greek could be taken in more than one way, and discusses it in Against Two Letters of the Pelagians."
+			],
+			"readings": [
+				{
+					"name": "Augustine",
+					"text": "Adam’s sin passes to all by descent. In his words, people have derived from Adam “not all our actual sins, but only original sin”."
+				},
+				{
+					"name": "Pelagius and Caelestius",
+					"text": "Adam harmed himself, and others only by his example. People are born “as without virtue, so also without vice”."
+				},
+				{
+					"name": "A middle way",
+					"text": "Monks in southern Gaul held that a person may take the first step towards God, and that grace then helps. Orange rejected this in 529."
+				}
+			],
+			"history": [
+				"The Council of Carthage condemned the Pelagian teaching in 418, and the Council of Ephesus in 431 condemned Caelestius. The Western church kept Augustine’s teaching on original sin and the need for grace. It never made his teaching on predestination its own in full.",
+				"Augustine used the phrase “original sin” before the dispute began, in his reply to Simplician of about 396."
+			],
+			"assessment": {
+				"text": "The doctrine has roots before Augustine, but its Western form, with guilt passed on by descent, took shape in this dispute. It was settled by African and Gallic councils working with a Latin Bible. The Greek-speaking churches did not take it over in the same form.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"augustine-merits",
+				"augustine-original-sin",
+				"augustine-two-letters",
+				"carthage",
+				"orange",
+				"wiley",
+				"toews"
+			],
+			"related": [
+				"peccatism/original-sin",
+				"peccatism/ancestral-sin",
+				"saviourism/faith-and-works"
+			],
+			"quotes": [],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "ancestral-sin",
+			"title": "Ancestral sin in Eastern Orthodoxy",
+			"question": "What do Orthodox churches teach in place of inherited guilt?",
+			"summary": "Orthodox teachers speak of an ancestral sin that brings death and corruption, not Adam’s personal guilt. The sources, and the exceptions.",
+			"passages": [
+				"Romans 5:12",
+				"1 Corinthians 15:21-22",
+				"Hebrews 2:14"
+			],
+			"see": [
+				"Genesis 3",
+				"Ezekiel 18:20"
+			],
+			"context": [
+				"Greek Christian writers speak of the ancestral or forefathers’ sin. What Adam’s children receive is death and a nature that is subject to corruption, and out of the fear of death people sin.",
+				"Hebrews 2:14-15 supports this order: Christ shares in flesh and blood to break “the one who has the power of death” and to free people who were held in slavery by the fear of it."
+			],
+			"words": [
+				"G2288",
+				"G5356"
+			],
+			"language": [
+				"In Romans 5:12 Greek readers met “because all sinned”, or took the words to point back to <a href=\"/lexicon/g2288/\"><em>thanatos</em></a>, death. They had no Latin “in whom” to suggest that all people sinned in Adam."
+			],
+			"readings": [
+				{
+					"name": "Mortality, not guilt",
+					"text": "John Romanides made this the centre of his study of 1957, later translated as The Ancestral Sin."
+				},
+				{
+					"name": "An infected source",
+					"text": "The catechism of Philaret of Moscow says that all come from Adam “since his infection by sin, and all sin themselves”."
+				},
+				{
+					"name": "Closer to the West",
+					"text": "The Confession of Dositheus (1672) says that infants “are subject to original sin” and need baptism for its remission. It limits what is inherited to hardship, sickness and bodily death, and does not count it as actual sin."
+				}
+			],
+			"history": [
+				"The contrast with the West is real, but it was drawn more sharply in the twentieth century than in earlier Orthodox confessions, which borrowed Latin terms."
+			],
+			"assessment": {
+				"text": "The Orthodox stress on death is close to the Greek of Romans 5:12 and to 1 Corinthians 15. The claim that the East never spoke of inherited sin is too strong, as its own confessions show.",
+				"confidence": "probable",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"chrysostom-romans-10",
+				"athanasius-incarnation",
+				"dositheus",
+				"philaret",
+				"romanides"
+			],
+			"related": [
+				"peccatism/original-sin",
+				"peccatism/denominations",
+				"saviourism/christus-victor"
+			],
+			"quotes": [
+				[
+					"Hebrews 2:14",
+					"the one who has the power of death"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "immaculate-conception",
+			"title": "The Immaculate Conception",
+			"question": "Was Mary conceived without original sin?",
+			"summary": "The doctrine defined in 1854, the verse most often quoted for it, and why Thomas Aquinas and the Orthodox did not teach it.",
+			"passages": [
+				"Luke 1:28",
+				"Luke 1:47"
+			],
+			"see": [
+				"Genesis 3:15",
+				"Romans 3:23",
+				"Romans 5:12"
+			],
+			"context": [
+				"The doctrine is about the conception of Mary by her parents, not the virgin birth of Jesus. Pius IX defined it in 1854: from the first instant of her conception Mary was “preserved free from all stain of original sin”, in view of the merits of Jesus Christ.",
+				"No biblical text describes Mary’s conception. The verse most often cited is the angel’s greeting in Luke 1:28. In the same chapter Mary calls God “my Savior”. Catholic teaching replies that she was saved in advance."
+			],
+			"words": [
+				"G5487",
+				"G4990"
+			],
+			"language": [
+				"The greeting is κεχαριτωμένη (kecharitōmenē), a passive participle of <a href=\"/lexicon/g5487/\"><em>charitoō</em></a>, to show favour to. The ESV has “O favored one”. The Latin gratia plena, “full of grace”, suggests more than the Greek states. The verb appears once more in the New Testament, in Ephesians 1:6, where it is about all believers."
+			],
+			"readings": [
+				{
+					"name": "Catholic",
+					"text": "A dogma, required belief since 1854."
+				},
+				{
+					"name": "Orthodox",
+					"text": "Mary is honoured as all-holy. Most Orthodox teachers do not accept the dogma. If no guilt is inherited, there is no need for an exemption."
+				},
+				{
+					"name": "Protestant",
+					"text": "Not taught, because scripture does not state it."
+				}
+			],
+			"history": [
+				"Thomas Aquinas argued against it in the thirteenth century: if Mary’s soul had never had the stain of original sin, “this would be derogatory to the dignity of Christ” as the Saviour of all. Duns Scotus answered that to be preserved from sin is a more perfect kind of saving. In 1546 Trent said that its decree on original sin did not mean to include Mary."
+			],
+			"assessment": {
+				"text": "The doctrine cannot be shown from scripture, and Catholic teaching rests it on tradition and the authority of the church. It answers a question that arises only when original sin is understood as a stain present from conception.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"ineffabilis",
+				"aquinas-mary",
+				"trent-5",
+				"catechism"
+			],
+			"related": [
+				"peccatism/original-sin",
+				"peccatism/ancestral-sin",
+				"saviourism/god-as-saviour"
+			],
+			"quotes": [
+				[
+					"Luke 1:47",
+					"my Savior"
+				],
+				[
+					"Luke 1:28",
+					"O favored one"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "denominations",
+			"title": "How the churches differ on sin",
+			"question": "What do the churches teach about sin today?",
+			"summary": "Judaism, Orthodox, Catholic, Lutheran, Reformed and Anglican teaching on Adam, guilt and human freedom, from their own documents.",
+			"passages": [
+				"Romans 5:18-19",
+				"Ezekiel 18:20"
+			],
+			"see": [
+				"Psalm 51:5",
+				"Ephesians 2:3",
+				"Romans 3:23"
+			],
+			"context": [
+				"The churches agree that everyone except Jesus sins, and Catholics add Mary to the exception. They differ on three questions: what is inherited from Adam, whether it counts as guilt, and what freedom is left. The table on the Peccatism page sets the answers side by side.",
+				"The quotations here come from the documents themselves. Individual teachers in each church may say more, or less."
+			],
+			"words": [
+				"G0266",
+				"H5771"
+			],
+			"language": [
+				"Much of the difference lies in one word. “Sin” can mean an act, a condition or a debt. Churches that speak of a sin that is inherited use it for a condition. The Catholic catechism says so directly: original sin is “a state and not an act”."
+			],
+			"readings": [
+				{
+					"name": "Lutheran",
+					"text": "The Augsburg Confession (1530): what people are born with “is truly sin”, and it condemns those who are not born again through baptism and the Holy Spirit."
+				},
+				{
+					"name": "Anglican",
+					"text": "Article 9: original sin is “the fault and corruption of the nature of every man”."
+				},
+				{
+					"name": "Reformed",
+					"text": "The Westminster Confession (1646): the guilt of Adam’s sin was imputed to his posterity, and a corrupted nature passed on to them."
+				},
+				{
+					"name": "Catholic",
+					"text": "The catechism (1992): original sin “does not have the character of a personal fault” in any of Adam’s descendants."
+				}
+			],
+			"history": [
+				"The Catholic position has been stated more gently over time. Trent in 1546 called original sin true sin that baptism takes away. The catechism of 1992 keeps the teaching and adds that the word “sin” is used by analogy."
+			],
+			"assessment": {
+				"text": "Guilt inherited from Adam, in the strict sense, is the teaching of part of Western Christianity. Orthodox and Jewish teaching do not hold it, and present Catholic teaching denies that it is a personal fault.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"augsburg",
+				"articles",
+				"westminster",
+				"heidelberg",
+				"dort",
+				"trent-5",
+				"catechism",
+				"dositheus"
+			],
+			"related": [
+				"peccatism/ancestral-sin",
+				"peccatism/original-sin",
+				"saviourism/denominations"
+			],
+			"quotes": [],
+			"review": "pending",
+			"updated": "2026-12-24"
+		}
+	]
+}

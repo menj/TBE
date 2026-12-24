@@ -267,6 +267,13 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-gospels', 'assets/css/gospels.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
 
+		// The subject hubs (0.10.62). A Bible chapter lists the studies that read it, in a box base styles cover.
+		$hubs = $request && in_array( $request['view'], array( 'hub', 'hub-topic' ), true );
+		if ( $hubs ) {
+			tbe_toc_enqueue();
+			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+		}
+
 		// Shape and motion go last so they refine everything above.
 		$polish_deps = array( 'tbe-components', 'tbe-scripture' );
 		if ( $request && 'interlinear' === $request['view'] ) {
@@ -274,6 +281,9 @@ add_action(
 		}
 		if ( $gospels ) {
 			$polish_deps[] = 'tbe-gospels';
+		}
+		if ( $hubs ) {
+			$polish_deps[] = 'tbe-hubs';
 		}
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 

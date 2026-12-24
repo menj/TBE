@@ -1,0 +1,1794 @@
+{
+	"id": "saviourism",
+	"name": "Saviourism",
+	"academic": "Soteriology",
+	"also": "Saviorism",
+	"subtitle": "Salvation, Redemption and the Theology of Atonement",
+	"description": "Saviourism, the study of salvation in the Bible: saviours, sacrifice, ransom, faith and works, and atonement, in 19 studies with the texts and the sources.",
+	"intro": [
+		"Saviourism is this site’s name for the study of salvation. It is also spelled Saviorism. Universities and seminaries call it soteriology, from the Greek <a href=\"/lexicon/g4991/\"><em>sōtēria</em></a>, salvation or rescue.",
+		"The studies here ask who is called a saviour in the Bible, what people are saved from, and how the death of Jesus came to be explained as the means. Each study gives the passages, the words in Hebrew or Greek, the main readings, and the site’s own assessment. What salvation is from is the subject of <a href=\"/peccatism/\">Peccatism</a>, the study of sin."
+	],
+	"groups": [
+		{
+			"title": "Saviours and salvation in the Bible",
+			"topics": [
+				"god-as-saviour",
+				"human-saviours",
+				"jesus-as-saviour",
+				"salvation-words",
+				"salvation-before-jesus"
+			]
+		},
+		{
+			"title": "Sacrifice and forgiveness",
+			"topics": [
+				"blood-atonement",
+				"forgiveness-without-blood",
+				"substitution"
+			]
+		},
+		{
+			"title": "Jesus, Paul and James",
+			"topics": [
+				"salvation-according-to-jesus",
+				"pauline-soteriology",
+				"faith-and-works"
+			]
+		},
+		{
+			"title": "Explaining the cross",
+			"topics": [
+				"ransom",
+				"christus-victor",
+				"moral-influence",
+				"penal-substitution",
+				"atonement-theories"
+			]
+		},
+		{
+			"title": "Who is saved?",
+			"topics": [
+				"universal-salvation",
+				"exclusivism-inclusivism",
+				"denominations"
+			]
+		}
+	],
+	"questions": [
+		{
+			"q": "Does divine forgiveness require bloodshed?",
+			"a": "Hebrews 9:22 says so of the sacrificial law. The Hebrew Bible also records forgiveness without blood: an offering of flour in Leviticus 5:11-13, the people of Nineveh in Jonah 3:10, David in Psalm 32 and others.",
+			"topics": [
+				"blood-atonement",
+				"forgiveness-without-blood"
+			]
+		},
+		{
+			"q": "Did Jesus and Paul articulate the same understanding of salvation?",
+			"a": "They share a trust in God’s mercy and a belief in judgement. In the first three Gospels Jesus answers the question of eternal life with the commandments, repentance and following him. Paul answers it with faith in the death and resurrection of Jesus, apart from works of the law.",
+			"topics": [
+				"salvation-according-to-jesus",
+				"pauline-soteriology"
+			]
+		},
+		{
+			"q": "Can one person bear another person’s moral guilt?",
+			"a": "Ezekiel 18:20, Exodus 32:33 and Psalm 49:7 say no. Isaiah 53 says that the servant bears the sins of many, and the New Testament applies this to Jesus. Whether that means a transfer of guilt is disputed.",
+			"topics": [
+				"substitution",
+				"penal-substitution"
+			]
+		},
+		{
+			"q": "Does the title saviour necessarily imply divinity?",
+			"a": "No: Judges 3:9, Judges 3:15, 2 Kings 13:5 and Nehemiah 9:27 give the title to human beings. The Septuagint uses for Othniel and Ehud the same Greek word that Luke 2:11 uses for Jesus.",
+			"topics": [
+				"human-saviours",
+				"god-as-saviour",
+				"jesus-as-saviour"
+			]
+		}
+	],
+	"words": [
+		[
+			"H3467",
+			"To save, to rescue. Its participle is the word for a saviour."
+		],
+		[
+			"H3444",
+			"Salvation, rescue, victory."
+		],
+		[
+			"H1350",
+			"To redeem as a relative does."
+		],
+		[
+			"H6299",
+			"To ransom, to free for a price."
+		],
+		[
+			"H3722",
+			"To atone: to cover, to wipe clean, or to pay a ransom."
+		],
+		[
+			"H3724",
+			"A ransom, a payment for a life."
+		],
+		[
+			"G4982",
+			"To save and to heal."
+		],
+		[
+			"G4990",
+			"Saviour: used of God, of Jesus and, in the Septuagint, of the judges."
+		],
+		[
+			"G3083",
+			"Ransom."
+		],
+		[
+			"G2435",
+			"Propitiation, or the place of atonement."
+		],
+		[
+			"G1344",
+			"To declare or show to be right; to justify."
+		],
+		[
+			"G2643",
+			"Reconciliation."
+		]
+	],
+	"timeline": [
+		[
+			"About 57",
+			"Paul writes Romans.",
+			"/bible/romans/3/"
+		],
+		[
+			"About 180",
+			"Irenaeus describes Christ undoing Adam’s disobedience.",
+			"/saviourism/christus-victor/"
+		],
+		[
+			"256",
+			"Cyprian writes that there is no salvation out of the Church.",
+			"/saviourism/exclusivism-inclusivism/"
+		],
+		[
+			"Late fourth century",
+			"Gregory of Nyssa describes a ransom paid to the devil.",
+			"/saviourism/ransom/"
+		],
+		[
+			"529",
+			"The Second Council of Orange affirms that grace comes first.",
+			"/peccatism/free-will/"
+		],
+		[
+			"1098",
+			"Anselm finishes Why God Became Man.",
+			"/saviourism/atonement-theories/"
+		],
+		[
+			"1130s",
+			"Abelard comments on Romans.",
+			"/saviourism/moral-influence/"
+		],
+		[
+			"1442",
+			"The Council of Florence limits eternal life to members of the Catholic Church.",
+			"/saviourism/exclusivism-inclusivism/"
+		],
+		[
+			"1547",
+			"The Council of Trent issues its decree on justification.",
+			"/saviourism/faith-and-works/"
+		],
+		[
+			"1559",
+			"Calvin publishes the last Latin edition of the Institutes.",
+			"/saviourism/penal-substitution/"
+		],
+		[
+			"1618 to 1619",
+			"The Synod of Dort defines Reformed teaching on election.",
+			"/saviourism/denominations/"
+		],
+		[
+			"1931",
+			"Aulén’s Christus Victor appears in English.",
+			"/saviourism/christus-victor/"
+		],
+		[
+			"1964",
+			"The Second Vatican Council speaks of salvation for those who do not know the gospel.",
+			"/saviourism/exclusivism-inclusivism/"
+		],
+		[
+			"1999",
+			"Lutherans and Catholics sign a Joint Declaration on justification.",
+			"/saviourism/denominations/"
+		]
+	],
+	"table": {
+		"first": "Theory",
+		"columns": [
+			"The problem",
+			"What the death of Jesus does",
+			"Main texts",
+			"Known from"
+		],
+		"rows": [
+			[
+				"Recapitulation",
+				"Adam’s disobedience",
+				"Undoes it by a life of obedience",
+				"Romans 5:18-19",
+				"Irenaeus, about 180",
+				[
+					"irenaeus-5-19"
+				]
+			],
+			[
+				"Ransom",
+				"Captivity to the devil",
+				"Pays the price, and catches the captor",
+				"Mark 10:45",
+				"Gregory of Nyssa, fourth century",
+				[
+					"nyssa-catechism"
+				]
+			],
+			[
+				"Victory",
+				"The powers of sin, death and evil",
+				"Defeats them",
+				"Colossians 2:15",
+				"Greek fathers; Aulén, 1931",
+				[
+					"aulen"
+				]
+			],
+			[
+				"Satisfaction",
+				"God’s honour is owed",
+				"Gives God more than was owed",
+				"Hebrews 9:22",
+				"Anselm, 1098",
+				[
+					"anselm"
+				]
+			],
+			[
+				"Moral influence",
+				"Hearts without love",
+				"Shows God’s love and awakens ours",
+				"Romans 5:8",
+				"Abelard, 1130s",
+				[
+					"abelard"
+				]
+			],
+			[
+				"Penal substitution",
+				"Guilt under God’s law",
+				"Bears the penalty",
+				"Galatians 3:13",
+				"The Reformers, sixteenth century",
+				[
+					"calvin",
+					"heidelberg"
+				]
+			]
+		]
+	},
+	"further": [
+		"beilby",
+		"aulen",
+		"finlan",
+		"gathercole",
+		"sanders"
+	],
+	"topics": [
+		{
+			"id": "god-as-saviour",
+			"title": "God as Saviour",
+			"question": "Who is called Saviour in the Hebrew Bible?",
+			"summary": "Isaiah and Hosea say there is no saviour besides the LORD. What the title means there, and what it says about later claims.",
+			"passages": [
+				"Isaiah 43:11",
+				"Hosea 13:4",
+				"Isaiah 45:21"
+			],
+			"see": [
+				"Exodus 14:13",
+				"Psalm 106:21",
+				"Luke 1:47",
+				"1 Timothy 4:10"
+			],
+			"context": [
+				"In Isaiah 43 God speaks as if in court and calls Israel as witness: “I, I am the LORD, and besides me there is no savior”. The point is that the gods of the nations cannot rescue anyone. Hosea ties the same words to the exodus from Egypt.",
+				"Saving here means rescue: from Egypt, from Babylon, from enemies. Moses uses the noun at the sea: “see the salvation of the LORD”.",
+				"The New Testament keeps this use. Mary rejoices in “God my Savior”, and First Timothy calls the living God “the Savior of all people”."
+			],
+			"words": [
+				"H3467",
+				"H3444",
+				"G4990"
+			],
+			"language": [
+				"The title is <a href=\"/lexicon/h3467/\"><em>moshia</em></a>, a participle of the verb to save: the one who is saving. As a participle it describes what someone does, and it can be used of any rescuer."
+			],
+			"readings": [
+				{
+					"name": "God alone saves, whoever carries it out",
+					"text": "The verses deny rival gods, not human agents. The same books tell of judges and kings whom God sends to save."
+				},
+				{
+					"name": "A title that belongs to God",
+					"text": "Many Christian readers argue that when the New Testament calls Jesus Saviour, it gives him a title that Isaiah reserves for God."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "Isaiah 43:11 is a statement that only one God can save. It does not stop the Hebrew Bible from calling human beings saviours, so the title by itself does not settle who is God.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"boda"
+			],
+			"related": [
+				"saviourism/human-saviours",
+				"saviourism/jesus-as-saviour",
+				"peccatism/repentance-and-forgiveness"
+			],
+			"quotes": [
+				[
+					"Isaiah 43:11",
+					"I, I am the LORD, and besides me there is no savior"
+				],
+				[
+					"Exodus 14:13",
+					"see the salvation of the LORD"
+				],
+				[
+					"Luke 1:47",
+					"God my Savior"
+				],
+				[
+					"1 Timothy 4:10",
+					"the Savior of all people"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "salvation-words",
+			"title": "Hebrew and Greek words for salvation",
+			"question": "What do the Bible’s words for salvation mean?",
+			"summary": "Save, redeem, ransom, atone, forgive, justify: the Hebrew and Greek words, their everyday meanings, and how they changed.",
+			"passages": [
+				"Exodus 14:13",
+				"Psalm 49:7-8",
+				"Mark 10:45"
+			],
+			"see": [
+				"Exodus 21:30",
+				"Exodus 30:12",
+				"Leviticus 17:11",
+				"Luke 7:50",
+				"Romans 3:24-25"
+			],
+			"context": [
+				"The words come from daily life. Saving is rescue in war or sickness. Redeeming is buying back a relative’s land or freedom. A ransom is a payment in place of a life, as in the law of the goring ox (Exodus 21:30).",
+				"In the Gospels the same Greek verb covers healing and salvation. Jesus says “Your faith has saved you” to a woman whose sins are forgiven, and uses the same words in Greek to people he has healed, as in Mark 5:34."
+			],
+			"words": [
+				"H3467",
+				"H1350",
+				"H6299",
+				"H3722",
+				"H3724",
+				"G4982",
+				"G3083",
+				"G0629",
+				"G2435",
+				"G2643"
+			],
+			"language": [
+				"The Hebrew verb <a href=\"/lexicon/h3722/\"><em>kipper</em></a> is translated “to atone”. Its sense is debated: to cover, to wipe clean, or to pay a ransom, from the related noun <a href=\"/lexicon/h3724/\"><em>kofer</em></a>. The kind of atonement a reader finds in Leviticus often depends on this choice.",
+				"In Greek, <a href=\"/lexicon/g2435/\"><em>hilastērion</em></a> in Romans 3:25 is the word that the Septuagint uses for the cover of the ark, the “mercy seat”. The ESV translates it “propitiation”, others “sacrifice of atonement” or “place of atonement”."
+			],
+			"readings": [
+				{
+					"name": "One idea in many pictures",
+					"text": "The words are pictures of a single event, each showing one side."
+				},
+				{
+					"name": "Several ideas",
+					"text": "Rescue, purchase, cleansing and acquittal are different things, and later theories came from pressing one picture and leaving the others aside."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The words are ordinary ones used as pictures. A theory of atonement that rests on one of them, such as ransom, should be tested against the rest.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom",
+				"finlan",
+				"beilby",
+				"anderson"
+			],
+			"related": [
+				"saviourism/blood-atonement",
+				"saviourism/ransom",
+				"peccatism/sin-and-law"
+			],
+			"quotes": [
+				[
+					"Luke 7:48-50",
+					"Your faith has saved you"
+				],
+				[
+					"Romans 3:25-26",
+					"propitiation"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "human-saviours",
+			"title": "Human saviours",
+			"question": "Who besides God is called a saviour?",
+			"summary": "Othniel, Ehud and the judges are called saviours in Hebrew, and in the Greek Old Testament by the word later used for Jesus.",
+			"passages": [
+				"Judges 3:9",
+				"Judges 3:15",
+				"Nehemiah 9:27",
+				"2 Kings 13:5"
+			],
+			"see": [
+				"1 Samuel 14:45",
+				"Obadiah 1:21",
+				"Isaiah 43:11"
+			],
+			"context": [
+				"When Israel cries out, the LORD raises up “a deliverer for the people of Israel, who saved them”: Othniel, and then Ehud. The ESV has “deliverer”. The Hebrew word is the one it translates “savior” elsewhere.",
+				"Nehemiah 9:27 looks back on the judges and says that God “gave them saviors who saved them from the hand of their enemies”. Second Kings 13:5 says that “the LORD gave Israel a savior” against Syria and does not name him."
+			],
+			"words": [
+				"H3467",
+				"G4990"
+			],
+			"language": [
+				"The word in Judges 3:9 and 3:15 is <a href=\"/lexicon/h3467/\"><em>moshia</em></a>, the same form as in Isaiah 43:11. The Septuagint, the Greek Old Testament, translates it in both verses of Judges 3 as <a href=\"/lexicon/g4990/\"><em>sōtēr</em></a>, the word for Jesus in Luke 2:11. <a href=\"/septuagint/judges/3/\">Read Judges 3 in the Septuagint</a>."
+			],
+			"readings": [
+				{
+					"name": "Agents of the one Saviour",
+					"text": "The judges save because God raises them up. The title is borrowed, and the rescue is God’s."
+				},
+				{
+					"name": "A foreshadowing",
+					"text": "Christian readers have often seen the judges as small-scale pictures of Christ."
+				}
+			],
+			"history": [
+				"In the Greek world too the title was common. Rulers and benefactors were honoured as saviours in inscriptions, Roman emperors among them."
+			],
+			"assessment": {
+				"text": "The Bible calls human beings saviours, in both Hebrew and Greek, with no hint that they are divine. The title therefore does not prove divinity on its own.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"boda"
+			],
+			"related": [
+				"saviourism/god-as-saviour",
+				"saviourism/jesus-as-saviour",
+				"peccatism/righteous-before-christ"
+			],
+			"quotes": [
+				[
+					"Judges 3:9",
+					"a deliverer for the people of Israel, who saved them"
+				],
+				[
+					"Nehemiah 9:27",
+					"gave them saviors who saved them from the hand of their enemies"
+				],
+				[
+					"2 Kings 13:5",
+					"the LORD gave Israel a savior"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-as-saviour",
+			"title": "Jesus as Saviour",
+			"question": "What does it mean to call Jesus Saviour?",
+			"summary": "Matthew explains the name, Luke has angels announce a Saviour, and Titus joins the title to God. What each verse claims.",
+			"passages": [
+				"Matthew 1:21",
+				"Luke 2:11",
+				"John 4:42",
+				"Titus 2:13"
+			],
+			"see": [
+				"Acts 5:31",
+				"Acts 13:23",
+				"Philippians 3:20",
+				"2 Timothy 1:10"
+			],
+			"context": [
+				"Matthew explains the name: “he will save his people from their sins”. The rescue in Isaiah or Judges is from enemies, and here it is from sins. In Luke the angels announce “a Savior, who is Christ the Lord”.",
+				"The title is rare in the Gospels. Mark and Matthew never call Jesus Saviour as a title. Luke has it once for Jesus, and John once, spoken by Samaritans: “the Savior of the world”. It is common only in the later letters.",
+				"Acts speaks of a title that God gives: “God exalted him at his right hand as Leader and Savior”."
+			],
+			"words": [
+				"G4990",
+				"H3467",
+				"H3444"
+			],
+			"language": [
+				"The name Jesus is the Greek form of Yeshua, a short form of Joshua, “the LORD saves”. Several people in the Bible bear it. Matthew’s wordplay works in Hebrew or Aramaic and not in Greek.",
+				"In Titus 2:13 the Greek can be read as one person, “our great God and Savior Jesus Christ”, as in the ESV, or as two, “the great God and our Saviour Jesus Christ”, as in the King James Version."
+			],
+			"readings": [
+				{
+					"name": "The title shows that Jesus is God",
+					"text": "Isaiah allows no saviour besides the LORD, and Titus uses the title of God and of Jesus within a few verses."
+				},
+				{
+					"name": "The title shows that God saves through him",
+					"text": "Acts 5:31 and 13:23 say that God exalted him as Saviour and brought him to Israel, as God raised up the judges."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The New Testament claims that God saves through Jesus, and that this means saving from sin. Whether “Saviour” also says that he is God depends on Titus 2:13 and texts like it, not on the title.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders",
+				"finlan"
+			],
+			"related": [
+				"saviourism/human-saviours",
+				"saviourism/god-as-saviour",
+				"peccatism/repentance-and-forgiveness"
+			],
+			"quotes": [
+				[
+					"Matthew 1:21",
+					"he will save his people from their sins"
+				],
+				[
+					"Luke 2:11",
+					"a Savior, who is Christ the Lord"
+				],
+				[
+					"John 4:42",
+					"the Savior of the world"
+				],
+				[
+					"Acts 5:31",
+					"God exalted him at his right hand as Leader and Savior"
+				],
+				[
+					"Titus 2:13",
+					"our great God and Savior Jesus Christ"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "salvation-before-jesus",
+			"title": "Salvation before Jesus",
+			"question": "How were people saved before Jesus?",
+			"summary": "Abraham is counted righteous, David is forgiven, Nineveh is spared. How the Hebrew Bible speaks of a right standing with God.",
+			"passages": [
+				"Genesis 15:6",
+				"Psalm 32:1-5",
+				"2 Samuel 12:13-14"
+			],
+			"see": [
+				"Romans 4:3",
+				"Hebrews 11",
+				"Micah 6:7-8",
+				"James 2:21-23"
+			],
+			"context": [
+				"Abraham “believed the LORD, and he counted it to him as righteousness”. This is before his circumcision and long before the law of Moses.",
+				"In Psalm 32 a person hides a sin, suffers, confesses and is forgiven: “you forgave the iniquity of my sin”. Nathan tells David, “The LORD also has put away your sin; you shall not die”.",
+				"None of these texts mentions a future redeemer as the ground of forgiveness."
+			],
+			"words": [
+				"H2803",
+				"H6666",
+				"H5375"
+			],
+			"language": [
+				"“Counted” in Genesis 15:6 is <a href=\"/lexicon/h2803/\"><em>chashav</em></a>, to reckon. The Hebrew says “he counted it to him” without naming the one who counted. In Psalm 32:1 “forgiven” is <a href=\"/lexicon/h5375/\"><em>nasa</em></a>, lifted or carried away."
+			],
+			"readings": [
+				{
+					"name": "Saved by faith in a promise",
+					"text": "Paul in Romans 4 uses Abraham and Psalm 32 as proof that people were always justified by faith."
+				},
+				{
+					"name": "Saved by Christ’s death in advance",
+					"text": "Romans 3:25 speaks of former sins passed over. Many Christians hold that the cross reaches back in time."
+				},
+				{
+					"name": "Members of a covenant",
+					"text": "E. P. Sanders describes Judaism as a religion of grace: God chose Israel, the law shows how to live in the covenant, and repentance restores those who fail."
+				}
+			],
+			"history": [
+				"The letter of James uses the same verse about Abraham to argue that a person is justified by works and not by faith alone (James 2:21-24)."
+			],
+			"assessment": {
+				"text": "The Hebrew Bible presents people who are forgiven and accepted by God on the basis of trust, repentance and his mercy. The idea that this depended on a later death is Christian interpretation. The older texts do not say it.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders",
+				"boda"
+			],
+			"related": [
+				"peccatism/righteous-before-christ",
+				"peccatism/repentance-and-forgiveness",
+				"saviourism/faith-and-works"
+			],
+			"quotes": [
+				[
+					"Genesis 15:6",
+					"believed the LORD, and he counted it to him as righteousness"
+				],
+				[
+					"Psalm 32:1-5",
+					"you forgave the iniquity of my sin"
+				],
+				[
+					"2 Samuel 12:13-14",
+					"The LORD also has put away your sin; you shall not die"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "blood-atonement",
+			"title": "Blood atonement",
+			"question": "What did the blood of sacrifices do?",
+			"summary": "Leviticus 17:11 says that the blood makes atonement. Hebrews says there is no forgiveness without it. The verses in their settings.",
+			"passages": [
+				"Leviticus 17:11",
+				"Hebrews 9:22",
+				"Leviticus 5:11"
+			],
+			"see": [
+				"Leviticus 16",
+				"Hebrews 10:4",
+				"Exodus 12:13",
+				"Numbers 35:33"
+			],
+			"context": [
+				"Leviticus 17 explains why Israel may not eat blood. The life is in it, and God has given it “on the altar to make atonement for your souls”. The verse gives the purpose of blood and does not say that nothing else can atone.",
+				"Leviticus 5 shows an exception in the sacrificial law itself. A person too poor for birds brings “a tenth of an ephah of fine flour for a sin offering”, and is forgiven (Leviticus 5:13).",
+				"Hebrews 9:22 makes the general statement: “without the shedding of blood there is no forgiveness of sins”. The first half of the verse limits itself to “almost everything” under the law."
+			],
+			"words": [
+				"H3722",
+				"H1818",
+				"H5315",
+				"G0130"
+			],
+			"language": [
+				"The word for shedding of blood in Hebrews 9:22, <a href=\"/lexicon/g0130/\"><em>haimatekchysia</em></a>, occurs nowhere else in the New Testament. In Leviticus 17:11 the last phrase can be read “by the life” or “for the life”, and the ESV has “by the life”."
+			],
+			"readings": [
+				{
+					"name": "Blood stands for a life given in place of another",
+					"text": "The worshipper’s life is owed, and the animal’s life is accepted."
+				},
+				{
+					"name": "Blood cleanses the holy place",
+					"text": "Jacob Milgrom argued that sin offerings purge the sanctuary, and that Leviticus 17:11 is about the peace offering and the guilt of killing an animal for food."
+				},
+				{
+					"name": "Blood is the normal way, not the only way",
+					"text": "Rabbinic Judaism teaches that repentance, prayer and the Day of Atonement bring forgiveness without a temple."
+				}
+			],
+			"history": [
+				"The offerings in Leviticus are mostly for sins done by mistake. For the defiant sinner Numbers 15:30-31 offers no sacrifice. After the temple fell in 70 no blood was offered, and Jewish teaching on forgiveness went on."
+			],
+			"assessment": {
+				"text": "Blood has a central place in the sacrificial law. The absolute form, no forgiveness without blood, is found in Hebrews and not in Leviticus, which grants forgiveness for an offering of flour.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom",
+				"boda",
+				"finlan"
+			],
+			"related": [
+				"saviourism/forgiveness-without-blood",
+				"saviourism/substitution",
+				"peccatism/repentance-and-forgiveness"
+			],
+			"quotes": [
+				[
+					"Leviticus 17:11",
+					"on the altar to make atonement for your souls"
+				],
+				[
+					"Leviticus 5:11",
+					"a tenth of an ephah of fine flour for a sin offering"
+				],
+				[
+					"Hebrews 9:22",
+					"without the shedding of blood there is no forgiveness of sins"
+				],
+				[
+					"Hebrews 9:22",
+					"almost everything"
+				],
+				[
+					"Leviticus 17:11",
+					"by the life"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "forgiveness-without-blood",
+			"title": "Forgiveness without blood sacrifice",
+			"question": "Does God forgive without a sacrifice?",
+			"summary": "Nineveh repents and is spared. Hosea, Micah and the Psalms rank mercy above offerings. The texts where forgiveness comes without blood.",
+			"passages": [
+				"Jonah 3:10",
+				"Hosea 6:6",
+				"Micah 6:7-8",
+				"Psalm 51:16-17"
+			],
+			"see": [
+				"Jonah 3",
+				"Isaiah 6:7",
+				"Isaiah 1:18",
+				"Proverbs 16:6",
+				"Numbers 14:18-20",
+				"Matthew 12:7"
+			],
+			"context": [
+				"Nineveh fasts and turns from violence. No sacrifice is mentioned at that point. God “relented of the disaster that he had said he would do to them”.",
+				"Hosea speaks for God: “I desire steadfast love and not sacrifice”. Jesus quotes the line twice in Matthew (9:13 and 12:7). Micah asks whether thousands of rams would please God, or a firstborn child for a sin, and answers that God requires justice, kindness and humility.",
+				"There are other cases. Moses prays, and God says “I have pardoned, according to your word”. A burning coal touches Isaiah’s lips and his sin is “atoned for”. Proverbs says that “By steadfast love and faithfulness iniquity is atoned for”."
+			],
+			"words": [
+				"H2617",
+				"H3722",
+				"H5162"
+			],
+			"language": [
+				"Proverbs 16:6 and Isaiah 6:7 use <a href=\"/lexicon/h3722/\"><em>kipper</em></a>, the verb of the altar in Leviticus, where no animal is offered. In Hosea 6:6 the key word is <a href=\"/lexicon/h2617/\"><em>chesed</em></a>, steadfast love or loyalty."
+			],
+			"readings": [
+				{
+					"name": "Forgiveness needs no blood",
+					"text": "God is free to forgive those who turn to him, and the prophets say so."
+				},
+				{
+					"name": "Not sacrifice alone",
+					"text": "Hebrew “not this but that” can mean “that more than this”. The prophets attack offerings without justice, not offerings as such."
+				},
+				{
+					"name": "Provisional forgiveness",
+					"text": "A common Christian answer: these pardons rested on the sacrifice still to come."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The Hebrew Bible records forgiveness with sacrifice and without it. That is hard to square with Hebrews 9:22 taken as a rule for every case. Read as a description of the temple system, the two do not collide.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"boda",
+				"anderson",
+				"finlan"
+			],
+			"related": [
+				"saviourism/blood-atonement",
+				"peccatism/repentance-and-forgiveness",
+				"saviourism/salvation-according-to-jesus"
+			],
+			"quotes": [
+				[
+					"Jonah 3:10",
+					"relented of the disaster that he had said he would do to them"
+				],
+				[
+					"Hosea 6:6",
+					"I desire steadfast love and not sacrifice"
+				],
+				[
+					"Numbers 14:18-20",
+					"I have pardoned, according to your word"
+				],
+				[
+					"Isaiah 6:7",
+					"atoned for"
+				],
+				[
+					"Proverbs 16:6",
+					"By steadfast love and faithfulness iniquity is atoned for"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "substitution",
+			"title": "Substitutionary atonement",
+			"question": "Can one person bear another’s guilt?",
+			"summary": "Isaiah 53 speaks of a servant wounded for the sins of others, and First Peter applies it to Jesus. Ezekiel says each dies for their own sin.",
+			"passages": [
+				"Isaiah 53:5-6",
+				"Isaiah 53:10",
+				"1 Peter 2:24",
+				"Exodus 32:32-33"
+			],
+			"see": [
+				"Isaiah 53",
+				"Ezekiel 18:20",
+				"Psalm 49:7-8",
+				"2 Corinthians 5:21",
+				"1 Corinthians 15:3"
+			],
+			"context": [
+				"Isaiah 53 says of the LORD’s servant: “he was pierced for our transgressions; he was crushed for our iniquities”. First Peter takes up its words for Jesus, who “bore our sins in his body on the tree”.",
+				"Other texts set a limit. Moses offers to be blotted out for Israel, and God refuses: “Whoever has sinned against me, I will blot out of my book”. Psalm 49 says that “no man can ransom another”."
+			],
+			"words": [
+				"H5375",
+				"H0817",
+				"H5650"
+			],
+			"language": [
+				"The servant bears sins with the verb <a href=\"/lexicon/h5375/\"><em>nasa</em></a> in Isaiah 53:12, the verb that Ezekiel 18:20 uses when it says that a son shall not bear his father’s iniquity.",
+				"Isaiah 53:10 calls his life an <a href=\"/lexicon/h0817/\"><em>asham</em></a>, a guilt offering. The Hebrew of that verse is difficult, and translations differ over who makes the offering."
+			],
+			"readings": [
+				{
+					"name": "A person who dies in place of others",
+					"text": "The reading of the New Testament and of most Christian teaching. Simon Gathercole defends it for Paul."
+				},
+				{
+					"name": "Israel as the servant",
+					"text": "Isaiah 41:8, 44:1 and 49:3 name the servant as Israel. Much Jewish reading takes chapter 53 to be the nations speaking about Israel’s suffering in exile."
+				},
+				{
+					"name": "One who suffers because of others",
+					"text": "He suffers through the sins of others and with them, and brings them to their senses, without a transfer of guilt."
+				}
+			],
+			"history": [
+				"Early Christians read the chapter as being about Jesus: Acts 8:32-35 says so. Jesus himself quotes it once in the Gospels, in Luke 22:37, on being counted among the transgressors."
+			],
+			"assessment": {
+				"text": "Isaiah 53 does say that one suffers for the sins of many. Whether guilt itself passes to the servant is disputed, and the legal and prophetic texts deny that it can pass between people. The reading as a prophecy of Jesus is a matter of faith in the New Testament’s interpretation.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"gathercole",
+				"boda",
+				"finlan",
+				"beilby"
+			],
+			"related": [
+				"peccatism/inherited-guilt",
+				"saviourism/penal-substitution",
+				"saviourism/ransom"
+			],
+			"quotes": [
+				[
+					"Isaiah 53:5-6",
+					"he was pierced for our transgressions; he was crushed for our iniquities"
+				],
+				[
+					"1 Peter 2:24",
+					"bore our sins in his body on the tree"
+				],
+				[
+					"Exodus 32:32-33",
+					"Whoever has sinned against me, I will blot out of my book"
+				],
+				[
+					"Psalm 49:7-8",
+					"no man can ransom another"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "penal-substitution",
+			"title": "Penal substitution",
+			"question": "Did God punish Jesus in place of sinners?",
+			"summary": "Romans 3 and Galatians 3 are the main texts for the teaching that Jesus took the penalty of sin. Where the doctrine came from.",
+			"passages": [
+				"Romans 3:25-26",
+				"Galatians 3:13",
+				"Deuteronomy 21:23"
+			],
+			"see": [
+				"Isaiah 53:5-6",
+				"2 Corinthians 5:21",
+				"Romans 8:3",
+				"Ezekiel 18:20"
+			],
+			"context": [
+				"Penal substitution says that Jesus suffered the punishment that sinners deserve, so that God can forgive and still be just. Its main text is Romans 3, where the death of Jesus shows that God is “just and the justifier of the one who has faith in Jesus”.",
+				"Galatians 3:13 says that Christ redeemed people from the law’s curse “by becoming a curse for us”. Paul quotes Deuteronomy, which says that “a hanged man is cursed by God”. Paul’s quotation leaves out the words “by God”."
+			],
+			"words": [
+				"G2435",
+				"G1343",
+				"G2671"
+			],
+			"language": [
+				"The debate turns on <a href=\"/lexicon/g2435/\"><em>hilastērion</em></a> in Romans 3:25. “Propitiation” means that anger is turned aside; “expiation” means that sin is removed. The Septuagint uses the word for the mercy seat, where blood was sprinkled on the Day of Atonement."
+			],
+			"readings": [
+				{
+					"name": "The penalty was paid",
+					"text": "Calvin: Christ “took the punishment upon himself and bore what by the just judgment of God was impending over sinners”."
+				},
+				{
+					"name": "Satisfaction, not punishment",
+					"text": "Anselm: Christ offers God an honour greater than the debt. For Anselm, satisfaction is given instead of punishment."
+				},
+				{
+					"name": "Sin is condemned, not Jesus",
+					"text": "Romans 8:3 says that God condemned sin in the flesh. On this reading Paul does not say that God punished Jesus."
+				}
+			],
+			"history": [
+				"The full legal form of the doctrine belongs to the Reformation. The Heidelberg Catechism (1563) states its logic: “God requires that his justice be satisfied”, and the claims of justice must be paid in full by ourselves or by another. Defenders find earlier forms in the church fathers. Critics answer that those passages stress victory over death."
+			],
+			"assessment": {
+				"text": "Paul says that Jesus died for sinners and bore the law’s curse. He does not say that God was punishing Jesus. That step is an inference, and it needs an answer to the biblical rule that the innocent are not to be punished for the guilty.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"calvin",
+				"anselm",
+				"heidelberg",
+				"gathercole",
+				"beilby",
+				"finlan"
+			],
+			"related": [
+				"saviourism/substitution",
+				"saviourism/atonement-theories",
+				"peccatism/inherited-guilt"
+			],
+			"quotes": [
+				[
+					"Romans 3:25-26",
+					"just and the justifier of the one who has faith in Jesus"
+				],
+				[
+					"Galatians 3:13",
+					"by becoming a curse for us"
+				],
+				[
+					"Deuteronomy 21:23",
+					"a hanged man is cursed by God"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "ransom",
+			"title": "Ransom",
+			"question": "To whom was the ransom paid?",
+			"summary": "Mark 10:45 calls the life of Jesus a ransom for many. What a ransom was, and how early Christians said it was paid to the devil.",
+			"passages": [
+				"Mark 10:45",
+				"1 Timothy 2:5-6",
+				"Psalm 49:7-8"
+			],
+			"see": [
+				"Matthew 20:28",
+				"Luke 22:27",
+				"Exodus 21:30",
+				"1 Peter 1:18-19",
+				"1 Samuel 14:45"
+			],
+			"context": [
+				"Jesus tells the disciples that greatness is service, since the Son of Man came “to give his life as a ransom for many”. Luke’s version of the scene has the saying about service and no ransom (Luke 22:27).",
+				"First Timothy says “for all” where Mark says “for many”, and calls the giver “the man Christ Jesus”. Neither text says who receives the payment."
+			],
+			"words": [
+				"G3083",
+				"G0487",
+				"H3724",
+				"H6299"
+			],
+			"language": [
+				"<a href=\"/lexicon/g3083/\"><em>Lytron</em></a> is the price for freeing a slave or a prisoner of war. First Timothy has <a href=\"/lexicon/g0487/\"><em>antilytron</em></a>, found nowhere else in the New Testament. In the Hebrew Bible a <a href=\"/lexicon/h3724/\"><em>kofer</em></a> is a payment for a life that is forfeit, as in Exodus 30:12."
+			],
+			"readings": [
+				{
+					"name": "Paid to the devil",
+					"text": "Gregory of Nyssa: people had sold themselves, so a fair price was due. The devil took the bait of Christ’s human flesh and was caught on the hook of his divinity."
+				},
+				{
+					"name": "Paid to God",
+					"text": "Many Western writers: the debt is owed to God’s justice."
+				},
+				{
+					"name": "Paid to nobody",
+					"text": "“Ransom” is a picture of what freedom costs, as when God ransoms Israel from Egypt and pays no one."
+				}
+			],
+			"history": [
+				"The idea of a payment to the devil was attacked from early on, and Anselm rejected it in 1098. His Why God Became Man set out a new account, in which the debt is owed to God alone."
+			],
+			"assessment": {
+				"text": "Mark 10:45 is a saying about service that uses the picture of ransom once. It does not name a recipient, and the theories that supply one go beyond the text.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"nyssa-catechism",
+				"anselm",
+				"finlan",
+				"beilby"
+			],
+			"related": [
+				"saviourism/christus-victor",
+				"saviourism/substitution",
+				"peccatism/origin-of-sin"
+			],
+			"quotes": [
+				[
+					"Mark 10:45",
+					"to give his life as a ransom for many"
+				],
+				[
+					"1 Timothy 2:5-6",
+					"for all"
+				],
+				[
+					"Mark 10:45",
+					"for many"
+				],
+				[
+					"1 Timothy 2:5-6",
+					"the man Christ Jesus"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "christus-victor",
+			"title": "Christus Victor",
+			"question": "Is the cross a victory over evil?",
+			"summary": "Colossians and Hebrews describe the death of Jesus as a defeat of the powers. Gustaf Aulén called this the classic view of atonement.",
+			"passages": [
+				"Colossians 2:15",
+				"Hebrews 2:14",
+				"1 John 3:8"
+			],
+			"see": [
+				"1 Corinthians 15:24-26",
+				"Acts 26:18",
+				"John 12:31"
+			],
+			"context": [
+				"Colossians pictures a triumph: God “disarmed the rulers and authorities and put them to open shame”. Hebrews says that Jesus died to “destroy the one who has the power of death, that is, the devil”. First John gives the same purpose.",
+				"On this view the human problem is captivity more than debt. People are held by sin, death and the devil, and God breaks in to free them."
+			],
+			"words": [
+				"G2288",
+				"G1849"
+			],
+			"language": [
+				"“Rulers and authorities” in Colossians 2:15 are <a href=\"/lexicon/g0746/\"><em>archai</em></a> and <a href=\"/lexicon/g1849/\"><em>exousiai</em></a>, words for governments that Paul’s letters also use for unseen powers."
+			],
+			"readings": [
+				{
+					"name": "The classic view",
+					"text": "Aulén, in 1931 in English: from the New Testament through the Greek fathers to Luther, the main theme is God’s victory, not a payment."
+				},
+				{
+					"name": "One theme among several",
+					"text": "Critics answer that the same fathers also speak of sacrifice and debt, and that Luther does too."
+				},
+				{
+					"name": "A deceived devil",
+					"text": "In some fathers the victory is a trick played on the devil, which later writers found unworthy of God."
+				}
+			],
+			"history": [
+				"Irenaeus, about 180, taught that Christ relived human life and undid Adam’s disobedience by his own obedience. This is known as recapitulation."
+			],
+			"assessment": {
+				"text": "Victory over evil powers is a real theme of the New Testament and of early Christian writing. Aulén’s claim that it was the one classic view is generally thought too simple.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"aulen",
+				"irenaeus-5-19",
+				"nyssa-catechism",
+				"beilby"
+			],
+			"related": [
+				"saviourism/ransom",
+				"saviourism/atonement-theories",
+				"peccatism/ancestral-sin"
+			],
+			"quotes": [
+				[
+					"Colossians 2:15",
+					"disarmed the rulers and authorities and put them to open shame"
+				],
+				[
+					"Hebrews 2:14",
+					"destroy the one who has the power of death, that is, the devil"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "moral-influence",
+			"title": "Moral influence",
+			"question": "Does the cross save by changing us?",
+			"summary": "Abelard taught that the death of Jesus shows God’s love and kindles love in return. The verses behind the view, and the usual objection.",
+			"passages": [
+				"Romans 5:8",
+				"1 Peter 2:21",
+				"John 15:13"
+			],
+			"see": [
+				"1 John 4:10",
+				"Luke 15:20",
+				"2 Corinthians 5:14-15"
+			],
+			"context": [
+				"Paul says that “God shows his love for us in that while we were still sinners, Christ died for us”. First Peter calls the suffering of Christ “an example, so that you might follow in his steps”.",
+				"The moral influence view starts here. God does not need to be changed or paid. People need to be changed, and the love shown in the death of Jesus does it."
+			],
+			"words": [
+				"G0026",
+				"G2643"
+			],
+			"language": [
+				"In Romans 5:10-11 and 2 Corinthians 5:18-20 the word is <a href=\"/lexicon/g2643/\"><em>katallagē</em></a>, reconciliation. In both passages God reconciles people to himself. The New Testament never says that God is reconciled to people."
+			],
+			"readings": [
+				{
+					"name": "Abelard",
+					"text": "In his commentary on Romans 3:26 he asks how the death of an innocent man could please God, and answers that our redemption is the love that the passion of Christ awakens in us."
+				},
+				{
+					"name": "Part of the truth",
+					"text": "Many hold that the cross shows love only because it also does something for people, and that an example alone does not explain why death was needed."
+				}
+			],
+			"history": [
+				"Abelard wrote in the 1130s, a generation after Anselm. Scholars disagree about whether he meant this as his whole teaching on the atonement, since he also writes of Christ bearing the penalty of sin. The view had many followers among liberal Protestants of the nineteenth century."
+			],
+			"assessment": {
+				"text": "The New Testament does say that the death of Jesus shows love and sets an example. It says other things as well. As the only explanation the view is too narrow, and it needs neither anger in God nor a transfer of guilt.",
+				"confidence": "probable",
+				"reception": "minority"
+			},
+			"sources": [
+				"abelard",
+				"anselm",
+				"beilby"
+			],
+			"related": [
+				"saviourism/atonement-theories",
+				"saviourism/penal-substitution",
+				"peccatism/repentance-and-forgiveness"
+			],
+			"quotes": [
+				[
+					"Romans 5:8",
+					"God shows his love for us in that while we were still sinners, Christ died for us"
+				],
+				[
+					"1 Peter 2:21",
+					"an example, so that you might follow in his steps"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "faith-and-works",
+			"title": "Faith and works",
+			"question": "Is a person justified by faith alone?",
+			"summary": "Paul says justified by faith apart from works of the law. James says by works and not by faith alone. The two texts side by side.",
+			"passages": [
+				"Romans 3:28",
+				"James 2:24",
+				"Romans 4:3",
+				"James 2:21-23"
+			],
+			"see": [
+				"Galatians 2:16",
+				"Matthew 7:21",
+				"Matthew 25:31-46",
+				"Philippians 2:12-13"
+			],
+			"context": [
+				"Paul writes that “one is justified by faith apart from works of the law”. James writes that “a person is justified by works and not by faith alone”. Both quote Genesis 15:6 about Abraham, and both use the same verb.",
+				"The phrase “faith alone” occurs once in the New Testament, in James 2:24, where it is denied.",
+				"In Matthew, Jesus says that the one who enters the kingdom is “the one who does the will of my Father who is in heaven”."
+			],
+			"words": [
+				"G1344",
+				"G4102",
+				"G2041"
+			],
+			"language": [
+				"The shared verb is <a href=\"/lexicon/g1344/\"><em>dikaioō</em></a>, to declare or show to be right. Some readers hold that Paul means “declared righteous” and James “shown to be righteous”. The noun <a href=\"/lexicon/g4102/\"><em>pistis</em></a> covers belief, trust and faithfulness."
+			],
+			"readings": [
+				{
+					"name": "They answer different questions",
+					"text": "Paul rejects circumcision and food laws as terms of entry for Gentiles. James rejects a belief that does nothing."
+				},
+				{
+					"name": "James answers Paul, or people who quoted him",
+					"text": "The same phrases and the same verse suggest that James knows the slogan and rejects it."
+				},
+				{
+					"name": "A contradiction",
+					"text": "Luther doubted that James was the work of an apostle, because he thought it taught justification by works."
+				}
+			],
+			"history": [
+				"Luther added the word “alone” to Romans 3:28 in his German Bible and defended it as good German. Trent condemned the claim that “by faith alone the impious is justified” if it means that nothing else is needed on the human side. In 1999 Lutherans and Catholics declared “a consensus in basic truths of the doctrine of justification”."
+			],
+			"assessment": {
+				"text": "Paul and James use the same words for different concerns, but the sentences as they stand say opposite things. The words “faith alone” are not Paul’s. The New Testament as a whole expects both trust and conduct.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders",
+				"trent-6",
+				"jddj"
+			],
+			"related": [
+				"saviourism/pauline-soteriology",
+				"saviourism/salvation-according-to-jesus",
+				"peccatism/righteous-before-christ"
+			],
+			"quotes": [
+				[
+					"Romans 3:28",
+					"one is justified by faith apart from works of the law"
+				],
+				[
+					"James 2:24",
+					"a person is justified by works and not by faith alone"
+				],
+				[
+					"Matthew 7:21",
+					"the one who does the will of my Father who is in heaven"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "salvation-according-to-jesus",
+			"title": "Salvation according to Jesus",
+			"question": "What did Jesus say a person must do?",
+			"summary": "Asked how to gain eternal life, Jesus answers: keep the commandments. The sayings of Jesus on salvation in the first three Gospels and in John.",
+			"passages": [
+				"Matthew 19:16-21",
+				"Luke 10:25-28",
+				"Luke 19:9-10",
+				"Matthew 6:14-15"
+			],
+			"see": [
+				"Mark 10:17-22",
+				"Matthew 25:31-46",
+				"John 3:16-18",
+				"Matthew 26:28",
+				"Mark 10:45"
+			],
+			"context": [
+				"A man asks what he must do to have eternal life. Jesus answers: “If you would enter life, keep the commandments”. When a lawyer asks the same question and names love of God and neighbour, Jesus tells him: “do this, and you will live”.",
+				"Zacchaeus promises to repay those he cheated, and Jesus says “Today salvation has come to this house”. Forgiveness depends on forgiving others: “if you do not forgive others their trespasses, neither will your Father forgive your trespasses”.",
+				"John’s Gospel puts belief in the Son at the centre (John 3:16-18). The first three Gospels also have sayings on the meaning of Jesus’ death, chiefly the ransom of Mark 10:45 and the words over the cup, “poured out for many for the forgiveness of sins”. Mark’s version of the cup saying has no mention of sins (Mark 14:24)."
+			],
+			"words": [
+				"G2222",
+				"G1785",
+				"G4982"
+			],
+			"language": [
+				"In Mark 10:18 Jesus asks the man “Why do you call me good? No one is good except God alone”. Matthew 19:17 has “Why do you ask me about what is good?”. Most scholars think that Matthew changed Mark’s wording. <a href=\"/parallels/\">Compare the passages in the Gospel parallels</a>."
+			],
+			"readings": [
+				{
+					"name": "He meant what he said",
+					"text": "Jesus taught repentance, obedience and mercy, in line with the prophets."
+				},
+				{
+					"name": "He meant to show that it cannot be done",
+					"text": "A common Protestant reading: the command exposes the man’s failure and sends him to grace."
+				},
+				{
+					"name": "Following him is the point",
+					"text": "The command to keep the law ends in “come, follow me”."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "In the first three Gospels Jesus answers the question of eternal life with the commandments, repentance, mercy and following him. He does not tell the person who asks to trust in his coming death. That answer belongs to John’s Gospel and the letters, in different forms.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders",
+				"finlan"
+			],
+			"related": [
+				"saviourism/pauline-soteriology",
+				"peccatism/repentance-and-forgiveness",
+				"saviourism/faith-and-works"
+			],
+			"quotes": [
+				[
+					"Matthew 19:16-21",
+					"If you would enter life, keep the commandments"
+				],
+				[
+					"Luke 10:25-28",
+					"do this, and you will live"
+				],
+				[
+					"Luke 19:9-10",
+					"Today salvation has come to this house"
+				],
+				[
+					"Matthew 6:14-15",
+					"if you do not forgive others their trespasses, neither will your Father forgive your trespasses"
+				],
+				[
+					"Matthew 26:28",
+					"poured out for many for the forgiveness of sins"
+				],
+				[
+					"Mark 10:18",
+					"Why do you call me good? No one is good except God alone"
+				],
+				[
+					"Matthew 19:16-21",
+					"Why do you ask me about what is good?"
+				],
+				[
+					"Matthew 19:16-21",
+					"come, follow me"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "pauline-soteriology",
+			"title": "Salvation according to Paul",
+			"question": "How does Paul say people are saved?",
+			"summary": "Justified by faith, baptised into Christ, waiting for rescue from judgement: the main lines of Paul’s teaching in Romans and Galatians.",
+			"passages": [
+				"Galatians 2:16",
+				"Romans 10:9",
+				"Romans 4:5-6",
+				"1 Corinthians 15:3"
+			],
+			"see": [
+				"Romans 6:1-11",
+				"Romans 8",
+				"Galatians 2:20-21",
+				"Galatians 3:10-13",
+				"Philippians 3:9"
+			],
+			"context": [
+				"Paul gives no sign in his letters of having met Jesus during his ministry, and he seldom quotes him. His message centres on the death and resurrection. He passes on as received “that Christ died for our sins in accordance with the Scriptures”.",
+				"In Galatians and Romans he argues that Gentiles do not need the law of Moses in order to belong to God’s people: “a person is not justified by works of the law but through faith in Jesus Christ”. If the law could do it, he says, “then Christ died for no purpose”.",
+				"Paul also speaks of dying and rising with Christ in baptism (Romans 6), of life in the Spirit, and of a salvation that is still to come."
+			],
+			"words": [
+				"G1344",
+				"G4102",
+				"G0629",
+				"G5485"
+			],
+			"language": [
+				"“Faith in Jesus Christ” in Galatians 2:16 can also be translated “the faithfulness of Jesus Christ”. The Greek, pistis Christou, allows both. The ESV takes the first, and a number of scholars defend the second."
+			],
+			"readings": [
+				{
+					"name": "Acquittal of the guilty",
+					"text": "The Reformation reading: Paul answers the question of how a sinner can stand before a just God."
+				},
+				{
+					"name": "Entry of the Gentiles",
+					"text": "The “new perspective” that followed E. P. Sanders: “works of the law” are the marks of Jewish identity, and Paul’s question is who belongs."
+				},
+				{
+					"name": "Union with Christ",
+					"text": "Justification is one picture, and the centre is sharing in Christ’s death and new life."
+				}
+			],
+			"history": [
+				"Paul’s letters are earlier than the Gospels. His teaching is the oldest Christian account of salvation that survives in writing, though he says that parts of it came from others before him."
+			],
+			"assessment": {
+				"text": "Paul and the first three Gospels both speak of God’s mercy and of judgement by deeds. They differ in emphasis: Paul puts the death and resurrection of Jesus at the centre, and Jesus in those Gospels puts repentance and the kingdom of God there. Whether this is development, translation for a new audience or a different message is debated.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders",
+				"gathercole",
+				"finlan"
+			],
+			"related": [
+				"saviourism/salvation-according-to-jesus",
+				"saviourism/faith-and-works",
+				"peccatism/original-sin"
+			],
+			"quotes": [
+				[
+					"1 Corinthians 15:3",
+					"that Christ died for our sins in accordance with the Scriptures"
+				],
+				[
+					"Galatians 2:16",
+					"a person is not justified by works of the law but through faith in Jesus Christ"
+				],
+				[
+					"Galatians 2:20-21",
+					"then Christ died for no purpose"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "universal-salvation",
+			"title": "Universal salvation",
+			"question": "Will everyone be saved in the end?",
+			"summary": "First Timothy says that God wants all people saved. Paul says that in Christ all will be made alive. Matthew speaks of eternal punishment.",
+			"passages": [
+				"1 Timothy 2:4",
+				"1 Corinthians 15:21-22",
+				"Romans 11:32",
+				"Matthew 25:46"
+			],
+			"see": [
+				"1 Corinthians 15:28",
+				"Colossians 1:20",
+				"Philippians 2:10-11",
+				"Romans 5:18-19"
+			],
+			"context": [
+				"Several texts sound universal. God “desires all people to be saved”. Paul writes that “as in Adam all die, so also in Christ shall all be made alive”, and that God has consigned all to disobedience “that he may have mercy on all”.",
+				"Others speak of a final division. In Matthew the unjust “will go away into eternal punishment, but the righteous into eternal life”."
+			],
+			"words": [
+				"G3956",
+				"G0166"
+			],
+			"language": [
+				"The word translated “eternal” is <a href=\"/lexicon/g0166/\"><em>aiōnios</em></a>, belonging to an age. Universalists take it as “of the age to come”, without a statement of length. The reply is that the same word describes the life and the punishment in one verse."
+			],
+			"readings": [
+				{
+					"name": "All will be saved",
+					"text": "Origen thought that God’s goodness “may recall all His creatures to one end”. Gregory of Nyssa held out hope even for the devil."
+				},
+				{
+					"name": "All kinds of people",
+					"text": "“All” means people from every nation, not each person. This is the usual Reformed reading."
+				},
+				{
+					"name": "God’s wish, not a forecast",
+					"text": "God wants all to be saved, and some refuse."
+				}
+			],
+			"history": [
+				"Origen’s teaching was condemned in the sixth century in anathemas linked with the emperor Justinian and the council of 553. Historians disagree about what the council itself approved."
+			],
+			"assessment": {
+				"text": "The New Testament has texts on both sides and does not reconcile them. A person who holds either view has to explain the other set of passages.",
+				"confidence": "disputed",
+				"reception": "minority"
+			},
+			"sources": [
+				"origen-principles",
+				"nyssa-catechism",
+				"dort"
+			],
+			"related": [
+				"saviourism/exclusivism-inclusivism",
+				"peccatism/free-will",
+				"saviourism/pauline-soteriology"
+			],
+			"quotes": [
+				[
+					"1 Timothy 2:4",
+					"desires all people to be saved"
+				],
+				[
+					"1 Corinthians 15:21-22",
+					"as in Adam all die, so also in Christ shall all be made alive"
+				],
+				[
+					"Romans 11:32",
+					"that he may have mercy on all"
+				],
+				[
+					"Matthew 25:46",
+					"will go away into eternal punishment, but the righteous into eternal life"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "exclusivism-inclusivism",
+			"title": "Exclusivism and inclusivism",
+			"question": "Can people be saved without knowing Jesus?",
+			"summary": "John 14:6 and Acts 4:12 on one side, Cornelius and the conscience of the Gentiles on the other. How church teaching has moved.",
+			"passages": [
+				"John 14:6",
+				"Acts 4:12",
+				"Acts 10:34-35",
+				"Romans 2:14-16"
+			],
+			"see": [
+				"Matthew 25:31-46",
+				"Acts 17:30-31",
+				"1 Timothy 2:4"
+			],
+			"context": [
+				"Jesus says in John: “No one comes to the Father except through me”. Peter says before the council that there is “no other name under heaven given among men by which we must be saved”.",
+				"In the same book Peter says of Cornelius, a Gentile who fears God, that “in every nation anyone who fears him and does what is right is acceptable to him”. Cornelius still goes on to hear about Jesus and be baptised. Paul writes of Gentiles whose conscience may excuse them on the day of judgement."
+			],
+			"words": [
+				"G3598",
+				"G4991"
+			],
+			"language": [
+				"In Acts 4 Peter is answering how a lame man was healed. The verb for “healed” in verse 9 is <a href=\"/lexicon/g4982/\"><em>sōzō</em></a>, the same verb as “saved” in verse 12. The statement about salvation grows out of a healing."
+			],
+			"readings": [
+				{
+					"name": "Exclusivism",
+					"text": "Only those who believe in Christ are saved."
+				},
+				{
+					"name": "Inclusivism",
+					"text": "Christ is the only saviour, but people may be saved through him without knowing it."
+				},
+				{
+					"name": "Pluralism",
+					"text": "God saves through more than one religion. John 14:6 is read as the voice of a community that had been put out of the synagogue."
+				}
+			],
+			"history": [
+				"Cyprian wrote in 256 that “there is no salvation out of the Church”. The Council of Florence said in 1442 that pagans, Jews, heretics and schismatics “cannot share in eternal life” unless they join the Catholic Church before they die. The Second Vatican Council said in 1964 that those who “through no fault of their own do not know the Gospel of Christ or His Church”, and who seek God sincerely, can attain to salvation."
+			],
+			"assessment": {
+				"text": "John and Acts make a claim that excludes other saviours. Whether it also excludes everyone who has not heard of Jesus is not stated. Catholic teaching has changed its emphasis a great deal between 1442 and 1964, though the church presents this as development.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"cyprian-72",
+				"florence",
+				"lumen-gentium"
+			],
+			"related": [
+				"saviourism/universal-salvation",
+				"saviourism/jesus-as-saviour",
+				"peccatism/innocence-of-children"
+			],
+			"quotes": [
+				[
+					"John 14:6",
+					"No one comes to the Father except through me"
+				],
+				[
+					"Acts 4:12",
+					"no other name under heaven given among men by which we must be saved"
+				],
+				[
+					"Acts 10:34-35",
+					"in every nation anyone who fears him and does what is right is acceptable to him"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "atonement-theories",
+			"title": "Atonement theories compared",
+			"question": "How have the churches explained the death of Jesus?",
+			"summary": "Recapitulation, ransom, satisfaction, moral influence, penal substitution and victory: who taught each, when, and what it says the problem is.",
+			"passages": [
+				"Mark 10:45",
+				"Romans 3:25-26",
+				"Colossians 2:15",
+				"1 Peter 2:21"
+			],
+			"see": [
+				"Isaiah 53",
+				"Hebrews 9:22",
+				"1 John 4:10"
+			],
+			"context": [
+				"The creeds of the fourth century say that Jesus was crucified “for us”. They do not say how his death saves. No council of the undivided church defined a theory of atonement, and the New Testament uses several pictures.",
+				"The table on the Saviourism page sets the main theories side by side. Each begins from a different idea of what is wrong with people, which is why the subject belongs with the study of sin."
+			],
+			"words": [
+				"G2434",
+				"G2435",
+				"G3083",
+				"G2643"
+			],
+			"language": [
+				"The words behind the theories are ransom (<a href=\"/lexicon/g3083/\"><em>lytron</em></a>), propitiation or expiation (<a href=\"/lexicon/g2434/\"><em>hilasmos</em></a>), and reconciliation (<a href=\"/lexicon/g2643/\"><em>katallagē</em></a>). Each theory takes one of them as the centre."
+			],
+			"readings": [
+				{
+					"name": "Satisfaction",
+					"text": "Anselm, 1098: “to sin is nothing else than not to render to God his due”. Only one who is both God and man can offer God more than is owed."
+				},
+				{
+					"name": "Penal substitution",
+					"text": "The Reformers: Christ bears the penalty that the law requires."
+				},
+				{
+					"name": "Orthodox",
+					"text": "No single theory is defined. The stress is on the defeat of death and on healing and sharing in God’s life."
+				},
+				{
+					"name": "Definite atonement",
+					"text": "The Canons of Dort: the death of Christ is “more than sufficient to atone for the sins of the whole world”, but it saves the elect. The Arminian party held that he died for everyone."
+				}
+			],
+			"history": [
+				"Historians often link the theories to the societies in which they were written: ransom to a world where captives were bought and sold, satisfaction to one where honour was owed to a lord, and penalty to the Reformation, whose leading writer on it, Calvin, was trained in law."
+			],
+			"assessment": {
+				"text": "That the first Christians believed that Jesus died for their sins is certain. How his death does this was not settled in the New Testament or in the early councils, and the best-known answers are medieval and early modern.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"irenaeus-5-19",
+				"nyssa-catechism",
+				"anselm",
+				"abelard",
+				"calvin",
+				"dort",
+				"aulen",
+				"beilby"
+			],
+			"related": [
+				"saviourism/ransom",
+				"saviourism/penal-substitution",
+				"peccatism/denominations"
+			],
+			"quotes": [],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "denominations",
+			"title": "How the churches differ on salvation",
+			"question": "What do the churches teach about salvation today?",
+			"summary": "Orthodox, Catholic, Lutheran, Reformed and Arminian teaching on grace, faith, works and election, from their own documents.",
+			"passages": [
+				"Romans 3:28",
+				"James 2:24",
+				"Philippians 2:12-13"
+			],
+			"see": [
+				"Romans 9:16-18",
+				"1 Timothy 2:4"
+			],
+			"context": [
+				"The churches agree that salvation comes from God’s grace through Christ. They differ over what happens to a person who is saved, whether works have a part, whether grace can be refused, and whether salvation can be lost."
+			],
+			"words": [
+				"G5485",
+				"G1344"
+			],
+			"language": [
+				"Western teaching is built on the verb <a href=\"/lexicon/g1344/\"><em>dikaioō</em></a>. For the Reformers it means to declare righteous. For Trent, justification also makes a person righteous. Orthodox teaching speaks more often of being made like God, called theosis."
+			],
+			"readings": [
+				{
+					"name": "Catholic",
+					"text": "Trent, 1547: a person cooperates with grace, and justice received can be “increased before God through good works”."
+				},
+				{
+					"name": "Lutheran",
+					"text": "By grace alone and through faith alone. Works follow as fruit."
+				},
+				{
+					"name": "Reformed",
+					"text": "God chose the saved before the world began, and they will not finally be lost. This is the teaching of Dort."
+				},
+				{
+					"name": "Arminian and Methodist",
+					"text": "Grace is offered to all, can be refused, and can be lost."
+				},
+				{
+					"name": "Orthodox",
+					"text": "God and people work together, which is called synergy, on a way that lasts a lifetime."
+				}
+			],
+			"history": [
+				"In the Joint Declaration of 1999, Lutherans and Catholics confessed together that people are accepted by God “by grace alone, in faith in Christ's saving work and not because of any merit on our part”. The declaration also lists the differences that remain."
+			],
+			"assessment": {
+				"text": "The differences go back to the sixteenth century and, between East and West, much further. Each church reads the whole of scripture by the light of a few chosen texts. The documents show less distance today than the condemnations of the Reformation period suggest.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"trent-6",
+				"dort",
+				"jddj",
+				"heidelberg"
+			],
+			"related": [
+				"saviourism/faith-and-works",
+				"saviourism/atonement-theories",
+				"peccatism/denominations"
+			],
+			"quotes": [],
+			"review": "pending",
+			"updated": "2026-12-24"
+		}
+	]
+}
