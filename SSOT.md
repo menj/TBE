@@ -43,6 +43,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - 18 December 2026: the Gospel parallels name no source for their table of passages. In the owner's words: "dont mention the source". The ESV and STEPBible credits stay (0.10.49).
 - 21 December 2026: the owner said "do not name IA as a source". No page, pack or credit on the site names that organisation as a source; the primary sources are named instead (0.10.59).
 - 21 December 2026: the owner said "keep theHailes verse counts". The Lord Hailes note keeps the published count of the notebooks, worded as a count this site has not checked (0.10.59).
+- 24 December 2026: two earlier limits are lifted. Pages may offer a dark colour scheme alongside the light one, which ends the light-only rule of 6 November; `tools/test_light_only.php` stays until a dark scheme is built. Interreligious and comparative studies may go on the site, with contextual links to other sites where they are relevant and accurately attributed, which ends the 23 November and 20 December limits. Everything else stays as recorded.
 
 ## Content facts
 

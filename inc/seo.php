@@ -130,7 +130,7 @@ function tbe_seo_route_description( array $request ): string {
 		'credits'            => __( 'The texts, translations, data and images used on The Bible Exposed, with their licences and the people to thank for them.', 'tbe-child' ),
 		'interlinear-index'  => __( 'Hebrew and Greek interlinear for every chapter of the Bible: each word with transliteration, gloss, grammar and Strong\'s number.', 'tbe-child' ),
 		'manuscripts'        => __( 'Passages where the ancient manuscripts disagree, with the witnesses, their dates, page images and the readings compared.', 'tbe-child' ),
-		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where one Gospel copied another, where a later one changed it, and where they disagree.', 'tbe-child' ),
+		'gospels'            => __( 'Matthew, Mark, Luke and John side by side, passage by passage: where they agree word for word, where a later Gospel changes an earlier one, and where they disagree.', 'tbe-child' ),
 		'manuscripts-hebrew' => __( 'Places where the Hebrew Bible is written one way and read another (ketiv and qere), with what each reading means.', 'tbe-child' ),
 		'which-bible'        => __( 'Which Bible? How the canons of the Jewish, Protestant, Catholic, Orthodox and Ethiopian churches differ, book by book.', 'tbe-child' ),
 		'lexicon'            => __( 'A Hebrew and Greek lexicon of the Bible: every Strong\'s number with its meaning, grammar and the verses where the word is used.', 'tbe-child' ),

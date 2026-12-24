@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.60
+
+Optional. If "The text examined" is imported, the three new notes arrive as drafts with the next sync: read and publish them. If it is not, import it from Appearance, TBE, Starter commentary.
+
 ### To 0.10.59
 
 Optional: open Appearance, TBE, Starter commentary and import the Canon lists and critical editions pack. It is marked `manual`, so it is not imported by itself.
