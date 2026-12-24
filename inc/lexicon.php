@@ -275,6 +275,7 @@ function tbe_view_lexicon(): string {
 	if ( TBE_Lexicon::metzger_groups() ) {
 		$out .= '<p class="tbe-center"><a class="tbe-btn tbe-btn--solid" href="' . esc_url( home_url( '/lexicon/greek/frequency/' ) ) . '">' . esc_html__( 'Greek words by how often they occur (Metzger)', 'tbe-child' ) . '</a></p>';
 	}
+	$out .= '<p class="tbe-center"><a href="' . esc_url( TBE_Concordance::url() ) . '">' . esc_html__( 'Concordance', 'tbe-child' ) . '</a> · <a href="' . esc_url( tbe_frequency_url() ) . '">' . esc_html__( 'Word frequency by book', 'tbe-child' ) . '</a></p>';
 	return $out . tbe_lexicon_credit() . '</div>';
 }
 
@@ -382,7 +383,7 @@ function tbe_view_lexicon_entry( array $e ): string {
 		$out .= implode( ', ', $links );
 		$more = $count - count( $e['r'] );
 		$out .= $more > 0 ? ' ' . esc_html( sprintf( /* translators: %d: number of further places */ __( 'and %d more.', 'tbe-child' ), $more ) ) : '';
-		$out .= '</p><p class="tbe-muted">' . esc_html__( 'Each link opens the word-by-word page of the chapter.', 'tbe-child' ) . '</p>';
+		$out .= '</p><p><a class="tbe-btn" href="' . esc_url( TBE_Concordance::url( array( 'q' => $num ) ) . '#results' ) . '">' . esc_html__( 'Every place, with its form and verse', 'tbe-child' ) . '</a></p><p class="tbe-muted">' . esc_html__( 'Each link above opens the word-by-word page of the chapter.', 'tbe-child' ) . '</p>';
 	}
 	return $out . tbe_lexicon_credit() . '</div>';
 }

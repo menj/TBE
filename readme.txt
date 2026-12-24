@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.67
+Stable tag: 0.10.68
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -29,6 +29,8 @@ What a visitor gets:
 * Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
+* A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
+* A Biblical Encyclopedia at /encyclopedia/: 4,188 people, places, peoples and feasts, with every verse that names them.
 * An evidence database at /evidence/: 25 propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, and an index of every question the studies answer at /questions/.
 * Commentary notes marked by type, such as textual or historical, with separate labels for the strength of the evidence and how widely a reading is held.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
@@ -174,6 +176,14 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.68 =
+* A concordance, at /concordance/: every place a Hebrew or Greek word is used, found by its meaning, Strong's number or spelling, with filters for its grammar.
+* Word frequency, at /word-frequency/: which words a testament, a book or a chapter uses most, and which stand out there.
+* A Biblical Encyclopedia, at /encyclopedia/: 4,188 people, places, peoples and feasts from A to Z, with their verses, family and names in Hebrew and Greek.
+* Search the King James Version, the American Standard Version and the World English Bible, or all four translations at once to see where they differ.
+* A verse page lists the people and places it names.
+* A page of Codex Sinaiticus in Tischendorf's edition on the Septuagint page.
 
 = 0.10.67 =
 * Every verse and passage has its own page, such as /bible/john/3/16/: the translations, the Hebrew or Greek, the notes and studies that read it, and how to cite it.
@@ -409,6 +419,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.68 =
+Adds 316 data files, about 10 MB. Open an admin screen once after the upload.
 
 = 0.10.67 =
 Adds three translations, about 13 MB. Open an admin screen once after the upload.

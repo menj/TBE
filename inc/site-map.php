@@ -25,6 +25,7 @@ function tbe_sitemap_parts(): array {
 		'septuagint' => __( 'The Septuagint', 'tbe-child' ),
 		'lexicon'    => __( 'Lexicon', 'tbe-child' ),
 		'study'      => __( 'Study pages', 'tbe-child' ),
+		'names'      => __( 'Encyclopedia', 'tbe-child' ),
 	);
 }
 
@@ -97,6 +98,8 @@ function tbe_sitemap_urls( string $part ): array {
 				$urls[] = TBE_Evidence::url( (string) $id );
 			}
 			$urls[] = tbe_compare_url();
+			$urls[] = TBE_Concordance::url();
+			$urls[] = tbe_frequency_url();
 			$urls[] = TBE_Questions::url();
 			$urls[] = TBE_Words::url();
 			foreach ( array_keys( TBE_Words::PAGES ) as $page ) {
@@ -118,6 +121,15 @@ function tbe_sitemap_urls( string $part ): array {
 			}
 			$urls[] = tbe_which_bible_url();
 			$urls[] = home_url( '/sources/' );
+			break;
+		case 'names':
+			$urls[] = TBE_Encyclopedia::url();
+			foreach ( range( 'a', 'z' ) as $letter ) {
+				$urls[] = 'x' === $letter ? '' : TBE_Encyclopedia::url( $letter );
+			}
+			foreach ( TBE_Encyclopedia::index() as $row ) {
+				$urls[] = TBE_Encyclopedia::listed( $row ) ? TBE_Encyclopedia::url( (string) $row[0] ) : '';
+			}
 			break;
 	}
 	return array_values( array_unique( array_filter( $urls ) ) );
@@ -397,6 +409,9 @@ function tbe_view_site_map(): string {
 		array( home_url( '/bible/interlinear/' ), __( 'Interlinear', 'tbe-child' ), __( 'Hebrew and Greek, word by word', 'tbe-child' ) ),
 		array( TBE_Lexicon::url(), __( 'Lexicon', 'tbe-child' ), __( 'Every Strong\'s number', 'tbe-child' ) ),
 		array( home_url( '/lexicon/greek/frequency/' ), __( 'Greek words by frequency', 'tbe-child' ), '' ),
+		array( TBE_Concordance::url(), __( 'Concordance', 'tbe-child' ), __( 'Every place a Hebrew or Greek word is used', 'tbe-child' ) ),
+		array( tbe_frequency_url(), __( 'Word frequency', 'tbe-child' ), __( 'Which words a book uses most', 'tbe-child' ) ),
+		array( TBE_Encyclopedia::url(), __( 'Biblical Encyclopedia', 'tbe-child' ), __( 'People, places and subjects from A to Z', 'tbe-child' ) ),
 		array( TBE_Manuscripts::url(), __( 'Manuscripts', 'tbe-child' ), __( 'Where the witnesses disagree', 'tbe-child' ) ),
 		array( home_url( '/manuscripts/hebrew/' ), __( 'Written one way, read another', 'tbe-child' ), __( 'Ketiv and qere', 'tbe-child' ) ),
 		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),

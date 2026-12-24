@@ -64,10 +64,14 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/translations.php`, `data/en/` | The English translations: the ESV, KJV, ASV, WEB and, for Genesis to Deuteronomy, the JPS 1917 |
 | `inc/passages.php`, `inc/passage-page.php`, `inc/passage-cite.php` | A passage and its address; the page of a verse or passage; its citations |
 | `inc/pictures.php`, `data/pictures.json`, `assets/img/pages/` | The picture on a page, with its caption and credit; `tools/build_pictures.py` writes them |
+| `inc/concordance.php`, `inc/grammar.php`, `data/concordance/` | The concordance at `/concordance/`; the grammar codes, their fields and words |
+| `inc/word-frequency.php` | Word frequency at `/word-frequency/` |
+| `inc/encyclopedia.php`, `data/encyclopedia/` | The Biblical Encyclopedia at `/encyclopedia/` |
+| `inc/rate-limit.php` | The limit on costly searches |
 | `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/questions.php` | The questions index at `/questions/` |
-| `inc/filters.php` | The filter form the three lists share |
+| `inc/filters.php` | The filter form and the page links that the lists and study tools share |
 | `inc/note-types.php` | The types of commentary, the evidence and reception labels and their editor box |
 | `inc/site-map.php`, `inc/site-map-provider.php` | The site map page `/sitemap/`, the theme's XML sitemap parts and the sitemap stylesheet |
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
@@ -95,7 +99,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.67. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.68. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -404,6 +408,17 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Pictures.** `tbe_picture( $id )` prints a picture of `data/pictures.json`, or nothing. To add one: name its Commons file, write its caption and alt text after looking at it, download it with [commons-image-dl](https://github.com/menj/commons-image-dl), run `python3 tools/build_pictures.py FOLDER`, and print it on a page. The script refuses a licence other than public domain, CC0, CC BY and CC BY-SA.
 - **Search engines.** A verse page repeats its chapter's text, so its canonical address is the chapter and it is in no sitemap.
 
+## Concordance, word frequency and encyclopedia (0.10.68)
+
+- **Concordance data.** `tools/build_concordance.py` reads `data/interlinear/` and writes `data/concordance/`: `h/` and `g/` hold the places of each word by grammar code and book, `books/` the counts of each book and testament, and `find.json` the words with their meanings for the search. Run it again after any change to the interlinear. Its counts must equal the lexicon's; `tools/test_study_tools.php` checks that.
+- **Grammar.** `TBE_Grammar` reads the codes of STEPBible (`fields()`, `matches()`, `text()`). A filter needs one word or one book; without either the page asks for one.
+- **Word frequency.** A book's counts come from `data/concordance/books/`, a chapter's from the interlinear when the page is asked for. "Words that stand out" are used at least three times and more often than in the testament, in the order of the log-likelihood ratio (`tbe_frequency_keyness()`).
+- **Encyclopedia data.** `tools/build_encyclopedia.py` downloads STEPBible's TIPNR into `tools/.cache/names/` and writes one file per letter, `index.json` and `verses/`. It uses the tagged facts only. It leaves out links the source marks as uncertain, family links whose two names never stand within three verses of each other, and map coordinates. Put a correction in `corrections.json` with its reason, not in the built files.
+- **Descriptions.** Write one in `descriptions.json` under the entry's slug: a sentence or two, with a reference for each statement in the form `Genesis 17:5`. Run the test.
+- **Addresses.** `/encyclopedia/mary/` lists everyone called Mary; each of them has an address with the first verse. `TBE_Encyclopedia::listed()` decides which entries search engines get.
+- **Search.** `tbe_search_bible( $query, $translation, $book )` reads one translation, `tbe_search_all()` all four, with the translations that have the words in `in`. Both keep their answer for six hours and stop at `TBE_SEARCH_MAX_HITS`.
+- **Rate limit.** `tbe_rate_allows()` counts only searches that have to read the texts. The visitor's address is kept as a hash, for two minutes.
+
 ## Evidence database and questions index (0.10.65)
 `/evidence/` (view `evidence`) lists the propositions, `/evidence/{id}/` (view `evidence-page`) is one of them, and `/questions/` (view `questions`) lists every question of Theological Studies and every study. The list pages work without script; `assets/js/evidence.js` only copies the summary.
 
@@ -458,6 +473,7 @@ The features of the ReOrder Posts within Categories plugin (Aurovrata V. and con
 | `tbe_core_sitemaps` | filter | `false` turns WordPress's sitemaps off. |
 | `tbe_plugin_sitemap_url` | filter | The address of an SEO plugin's sitemap the theme does not detect. |
 | `tbe_login_plugin_active` | filter | `true` makes the login design step aside. |
+| `tbe_rate_limit` | filter | How many costly searches one address may run in a minute (60). `0` lifts the limit. |
 | `tbe_search_permalinks_enabled` | filter | `false` turns the `/search/term/` addresses off. |
 | `tbe_search_reserved_bases` | filter | Slugs the search base may not take. |
 | `tbe_social_meta` | filter | `false` drops the theme's `og:image` and Twitter tags. |
@@ -514,7 +530,7 @@ The reader, commentary and glossary do not use WordPress's Pages and Posts. From
 Two site maps, as Google's SEO Starter Guide asks: one for people, one for search engines (`inc/site-map.php`).
 
 - **`/sitemap/`, for people.** The whole site by subject, in the theme's style: the 66 books with their chapter counts, the books beyond the 66, the Septuagint, the study tools (with the Greek and Hebrew lexicon letters and the manuscript passages), the commentary by section, the glossary A to Z, and the pages. Each part is a card with a banner in its own colour from the scheme and arrow-marked links in columns; the Bible runs the full width, the other parts sit two to a row on a wide screen. Jump links at the top lead to each part; the page ends with a link to the XML sitemap. The filter `tbe_site_map_sections` changes the parts.
-- **The theme's pages in the XML sitemap.** The reader pages are not posts, so no plugin lists them. The theme serves them in five parts, `/tbe-bible-sitemap.xml` (books, chapters, interlinear chapters), `/tbe-further-sitemap.xml`, `/tbe-septuagint-sitemap.xml`, `/tbe-lexicon-sitemap.xml` (every entry and letter) and `/tbe-study-sitemap.xml`, and adds them to the live index: Rank Math's (`rank_math/sitemap/index`), Yoast SEO's (`wpseo_sitemap_index`), or WordPress's own as the `tbe` provider (`inc/site-map-provider.php`). `/tbe-sitemap.xml` lists the five.
+- **The theme's pages in the XML sitemap.** The reader pages are not posts, so no plugin lists them. The theme serves them in six parts, `/tbe-bible-sitemap.xml` (books, chapters, interlinear chapters), `/tbe-further-sitemap.xml`, `/tbe-septuagint-sitemap.xml`, `/tbe-lexicon-sitemap.xml` (every entry and letter), `/tbe-study-sitemap.xml` and `/tbe-names-sitemap.xml` (the encyclopedia entries worth a page), and adds them to the live index: Rank Math's (`rank_math/sitemap/index`), Yoast SEO's (`wpseo_sitemap_index`), or WordPress's own as the `tbe` provider (`inc/site-map-provider.php`). `/tbe-sitemap.xml` lists the six.
 - **In a browser,** every sitemap of the site (the plugin's, WordPress's and the theme's) is shown with the theme's stylesheet `/tbe-sitemap.xsl`: the theme's colours, light only like the site, a count, a readable table, and a link to `/sitemap/`. The sitemap files carry `X-Robots-Tag: noindex, follow`.
 
 ## Sitemaps (0.10.6)

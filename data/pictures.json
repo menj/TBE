@@ -20,5 +20,16 @@
   "height": 1200,
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg"
+ },
+ "septuagint": {
+  "file": "Codex Sinaiticus Paralipomenon 9,27-10,11.JPG",
+  "author": "Edited by Constantin von Tischendorf",
+  "caption": "The Greek of 1 Chronicles 9:27 to 10:11 in Codex Sinaiticus, a Bible of the fourth century. This is a printed edition by Constantin von Tischendorf, in type made to follow the letters, lines and corrections of the manuscript.",
+  "alt": "A printed page with four narrow columns of Greek capitals without spaces between the words, small numbered notes in the margins and small letters added above some lines.",
+  "src": "assets/img/pages/septuagint.jpg",
+  "width": 1028,
+  "height": 1200,
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus_Paralipomenon_9,27-10,11.JPG"
  }
 }

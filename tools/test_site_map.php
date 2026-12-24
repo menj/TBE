@@ -136,6 +136,10 @@ require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/questions.php';
 require TBE_DIR . '/inc/words.php';
 require TBE_DIR . '/inc/interlinear.php';
+require TBE_DIR . '/inc/grammar.php';
+require TBE_DIR . '/inc/concordance.php';
+require TBE_DIR . '/inc/word-frequency.php';
+require TBE_DIR . '/inc/encyclopedia.php';
 require TBE_DIR . '/inc/site-map.php';
 
 $fail = 0;
@@ -184,7 +188,9 @@ $xml = tbe_sitemap_xml( 'septuagint' );
 $doc = new DOMDocument();
 check( $doc->loadXML( $xml ) && 'urlset' === $doc->documentElement->localName && str_contains( $xml, 'href="https://thebible.exposed/tbe-sitemap.xsl"' ), 'a part is valid XML with the theme\'s stylesheet' );
 $index = apply_filters( 'rank_math/sitemap/index', '' );
-check( 5 === substr_count( $index, '<sitemap>' ) && str_contains( $index, '<loc>https://thebible.exposed/tbe-bible-sitemap.xml</loc>' ), 'the five parts are added to Rank Math\'s sitemap index' );
+$names = tbe_sitemap_urls( 'names' );
+check( in_array( 'https://thebible.exposed/encyclopedia/moses/', $names, true ) && ! in_array( 'https://thebible.exposed/encyclopedia/mary/', $names, true ) && count( $names ) < 1500, 'the encyclopedia part has the entries worth a page: ' . count( $names ) );
+check( 6 === substr_count( $index, '<sitemap>' ) && str_contains( $index, '<loc>https://thebible.exposed/tbe-bible-sitemap.xml</loc>' ), 'the six parts are added to Rank Math\'s sitemap index' );
 
 // The stylesheet.
 $xsl = new DOMDocument();

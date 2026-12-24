@@ -61,6 +61,18 @@ function tbe_render_reader(): string {
 			return tbe_view_evidence( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_evidence_query().
 		case 'compare':
 			return tbe_view_compare( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/compare.php.
+		case 'concordance':
+			return tbe_view_concordance( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'word-frequency':
+			return tbe_view_word_frequency( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'encyclopedia':
+			return tbe_view_encyclopedia( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'encyclopedia-letter':
+			return tbe_view_encyclopedia_letter( (string) $request['letter'] );
+		case 'encyclopedia-name':
+			return tbe_view_encyclopedia_name( (string) $request['name'], (array) $request['rows'] );
+		case 'encyclopedia-entry':
+			return tbe_view_encyclopedia_entry( (array) $request['entry'] );
 		case 'passage':
 			return tbe_view_passage( $request['passage'], $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the translations to show, checked in TBE_Translations::asked().
 		case 'evidence-page':
@@ -155,6 +167,9 @@ function tbe_view_credits(): string {
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to STEP Bible, 2: link to Metzger */ __( 'The lexicon’s definitions come from the Translators Brief lexicons of Extended Strongs by %1$s (CC BY 4.0): the Greek after G. Abbott-Smith’s Manual Greek Lexicon of the New Testament, the Hebrew after the abridged Brown-Driver-Briggs. The list of Greek words by frequency, and the frequency note on each Greek word, come from %2$s by Bruce M. Metzger (new edition, 1969), read from the scan by machine.', 'tbe-child' ), '<a href="https://www.STEPBible.org" rel="noopener">STEP Bible</a>', '<a href="' . esc_url( home_url( '/pdf/lexical-aids.pdf' ) ) . '"><cite>Lexical Aids for Students of New Testament Greek</cite></a>' ) ) . '</p>';
+
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Encyclopedia', 'tbe-child' ) . '</h2><p>'
+		. wp_kses_post( sprintf( /* translators: 1: link to the encyclopedia on this site, 2: link to the data, 3: link to the licence */ __( 'The names, verses and family links of the %1$s come from the Translators Individualised Proper Names (TIPNR), data created by STEPBible.org based on work at Tyndale House, Cambridge, from %2$s, licensed %3$s. They are reformatted here. Links that the data marks as uncertain, and those whose two names never stand near each other in the text, are left out, and some entries are corrected. The descriptions are written for this site.', 'tbe-child' ), '<a href="' . esc_url( TBE_Encyclopedia::url() ) . '">' . esc_html__( 'Biblical Encyclopedia', 'tbe-child' ) . '</a>', '<a href="https://github.com/STEPBible/STEPBible-Data" rel="noopener">STEPBible-Data</a>', '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Printed apparatuses', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to the Greek New Testament, 2: link to Swanson */ __( 'The evidence of the later manuscripts on the manuscript pages, and the page images, come from %1$s (United Bible Societies) and from %2$s, edited by Reuben J. Swanson (Sheffield Academic Press and William Carey International University Press, 1995).', 'tbe-child' ), '<a href="' . esc_url( home_url( '/pdf/greek-nt.pdf' ) ) . '"><cite>The Greek New Testament</cite></a>', '<a href="' . esc_url( home_url( '/pdf/nt-variant-readings.pdf' ) ) . '"><cite>New Testament Greek Manuscripts: Variant Readings Arranged in Horizontal Lines against Codex Vaticanus. Matthew</cite></a>' ) ) . '</p>';
@@ -602,7 +617,8 @@ function tbe_view_index(): string {
 			'no_found_rows' => true,
 		)
 	);
-	$out   = '<div class="tbe-reader tbe-index"><h1 class="tbe-title">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</h1>' . tbe_search_form();
+	$out   = '<div class="tbe-reader tbe-index"><h1 class="tbe-title">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</h1>' . tbe_search_form()
+		. '<p class="tbe-center"><a href="' . esc_url( TBE_Encyclopedia::url() ) . '">' . esc_html__( 'People, places and subjects from A to Z: the encyclopedia', 'tbe-child' ) . '</a></p>';
 
 	if ( ! $posts ) {
 		return $out . '<p class="tbe-muted">' . esc_html__( 'No commentary has been published yet.', 'tbe-child' ) . '</p></div>';

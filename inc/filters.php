@@ -47,3 +47,26 @@ function tbe_filter_form( string $label, string $action, string $fields, string 
 	return '<form class="tbe-filter" role="search" aria-label="' . esc_attr( $label ) . '" method="get" action="' . esc_url( $action ) . '#results">' . $fields
 		. '<div class="tbe-filter__foot">' . ( '' !== $before ? $before : '<span></span>' ) . '<p class="tbe-filter__go"><button type="submit" class="tbe-btn tbe-btn--solid">' . esc_html( $button ) . '</button></p></div></form>';
 }
+
+/** Previous and next, with the page between. @param array<string,string|int> $args */
+function tbe_pager( string $url, array $args, int $page, int $pages ): string {
+	if ( $pages < 2 ) {
+		return '';
+	}
+	$to = static fn( int $n ) => esc_url( add_query_arg( array_map( 'rawurlencode', array_map( 'strval', $args + array( 'pg' => $n ) ) ), $url ) );
+	return '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Result pages', 'tbe-child' ) . '">'
+		. ( $page > 1 ? '<a rel="prev" href="' . $to( $page - 1 ) . '"><span aria-hidden="true">←</span> ' . esc_html__( 'Previous', 'tbe-child' ) . '</a>' : '<span></span>' )
+		. '<span class="tbe-muted">' . esc_html( sprintf( /* translators: 1: page, 2: pages */ __( 'Page %1$d of %2$d', 'tbe-child' ), $page, $pages ) ) . '</span>'
+		. ( $page < $pages ? '<a rel="next" href="' . $to( $page + 1 ) . '">' . esc_html__( 'Next', 'tbe-child' ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>' ) . '</nav>';
+}
+
+/** The books to choose from, under a first choice for all. @return array<string,string> */
+function tbe_book_options( string $all, string $testament = '' ): array {
+	$out = array( '' => $all );
+	foreach ( TBE_Bible::books() as $slug => $book ) {
+		if ( '' === $testament || $testament === $book['testament'] ) {
+			$out[ $slug ] = (string) $book['name'];
+		}
+	}
+	return $out;
+}

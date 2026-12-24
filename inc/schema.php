@@ -201,7 +201,7 @@ function tbe_ld_graph(): array {
 		$trail[]       = array( __( 'Search', 'tbe-child' ), home_url( '/bible/search/' ) );
 		$items         = array();
 		$pos           = 0;
-		$found         = tbe_search_bible( (string) $request['q'] );
+		$found         = tbe_search_found( $request );
 		foreach ( array_slice( $found['hits'], ( max( 1, (int) $request['page'] ) - 1 ) * TBE_SEARCH_PER_PAGE, TBE_SEARCH_PER_PAGE ) as $hit ) {
 			$items[] = array(
 				'@type'    => 'ListItem',
@@ -531,6 +531,40 @@ function tbe_ld_graph(): array {
 				'mainEntityOfPage'    => tbe_ld_ref( $page_id ),
 			);
 			$page['mainEntity'] = tbe_ld_ref( $address . '#article' );
+		}
+	} elseif ( $request && 'concordance' === $request['view'] ) {
+		$trail[] = array( __( 'Concordance', 'tbe-child' ), TBE_Concordance::url() );
+	} elseif ( $request && 'word-frequency' === $request['view'] ) {
+		$trail[] = array( __( 'Word frequency', 'tbe-child' ), tbe_frequency_url() );
+	} elseif ( $request && str_starts_with( $request['view'], 'encyclopedia' ) ) {
+		$set     = TBE_Encyclopedia::url();
+		$trail[] = array( __( 'Biblical Encyclopedia', 'tbe-child' ), $set );
+		if ( 'encyclopedia-entry' === $request['view'] ) {
+			$entry   = (array) $request['entry'];
+			$address = TBE_Encyclopedia::url( (string) $entry['slug'] );
+			$trail[] = array( (string) $entry['n'], $address );
+			$extra[] = array(
+				'@type'            => 'DefinedTerm',
+				'@id'              => $address . '#term',
+				'name'             => (string) $entry['n'],
+				'description'      => tbe_seo_route_description( $request ),
+				'url'              => $address,
+				'inDefinedTermSet' => array(
+					'@type' => 'DefinedTermSet',
+					'@id'   => $set . '#set',
+					'name'  => __( 'Biblical Encyclopedia', 'tbe-child' ),
+					'url'   => $set,
+				),
+			);
+
+			$page['mainEntity'] = tbe_ld_ref( $address . '#term' );
+		} else {
+			$page['@type'] = 'CollectionPage';
+			if ( 'encyclopedia-letter' === $request['view'] ) {
+				$trail[] = array( strtoupper( (string) $request['letter'] ), TBE_Encyclopedia::url( (string) $request['letter'] ) );
+			} elseif ( 'encyclopedia-name' === $request['view'] ) {
+				$trail[] = array( (string) $request['name'], TBE_Encyclopedia::url( TBE_Encyclopedia::slug( (string) $request['name'] ) ) );
+			}
 		}
 	} elseif ( $request && 'compare' === $request['view'] ) {
 		$trail[] = array( __( 'Compare passages', 'tbe-child' ), tbe_compare_url() );

@@ -1,0 +1,240 @@
+{
+ "names": [
+  {
+   "name": [
+    "jesus",
+    "Isa.7.14"
+   ],
+   "why": "The source gives the Immanuel of Isaiah to Jesus. Isaiah does not name him, so Immanuel has an entry of his own.",
+   "drop": [
+    "Psa",
+    "Isa",
+    "Jer",
+    "Dan",
+    "Mic",
+    "Zec"
+   ],
+   "forms": [
+    "H6005",
+    "G1694",
+    "G5546"
+   ],
+   "others": [
+    "Lord",
+    "Christian",
+    "Immanuel"
+   ]
+  },
+  {
+   "name": [
+    "appaim",
+    "1Ch.2.30"
+   ],
+   "why": "1 Chronicles 2:30-31 names a man, not a people.",
+   "set": {
+    "k": "man"
+   }
+  },
+  {
+   "name": [
+    "sheol",
+    "Gen.37.35"
+   ],
+   "why": "Sheol is where the dead are, not a being.",
+   "set": {
+    "k": "place"
+   }
+  },
+  {
+   "name": [
+    "teraphim",
+    "Gen.31.19"
+   ],
+   "why": "Household images.",
+   "set": {
+    "k": "other"
+   }
+  },
+  {
+   "name": [
+    "nehushtan",
+    "2Ki.18.4"
+   ],
+   "why": "The bronze serpent, an object.",
+   "set": {
+    "k": "other"
+   }
+  },
+  {
+   "name": [
+    "raca",
+    "Mat.5.22"
+   ],
+   "why": "An insult, not a title.",
+   "set": {
+    "k": "other"
+   }
+  },
+  {
+   "name": [
+    "lucifer",
+    "Isa.14.12"
+   ],
+   "why": "Isaiah addresses the king of Babylon.",
+   "set": {
+    "k": "title"
+   }
+  },
+  {
+   "name": [
+    "israel",
+    "Gen.25.26"
+   ],
+   "why": "God is not a name of Jacob: the source splits 'God of Israel'.",
+   "others": [
+    "God"
+   ]
+  },
+  {
+   "name": [
+    "judah",
+    "Gen.29.35"
+   ],
+   "why": "David is not a name of Judah: the source splits 'city of David'.",
+   "others": [
+    "David"
+   ]
+  },
+  {
+   "name": [
+    "nazirites",
+    "Num.6.2"
+   ],
+   "why": "A stray word in the source.",
+   "others": [
+    "Be"
+   ]
+  },
+  {
+   "name": [
+    "sabbath",
+    "Exo.16.23"
+   ],
+   "why": "A stray label in the source.",
+   "others": [
+    "FridayBefore"
+   ]
+  },
+  {
+   "name": [
+    "neco",
+    "2Ki.23.29"
+   ],
+   "why": "A stray label in the source.",
+   "others": [
+    "PharaohNecoh",
+    "Pharaoh"
+   ]
+  },
+  {
+   "name": [
+    "bar-jesus",
+    "Act.13.6"
+   ],
+   "why": "The same name twice.",
+   "others": [
+    "Bar-Jesus"
+   ]
+  },
+  {
+   "name": [
+    "hermas",
+    "Rom.16.14"
+   ],
+   "why": "Two men in one verse, not two names of one man.",
+   "others": [
+    "Hermes"
+   ]
+  },
+  {
+   "name": [
+    "hermes",
+    "Rom.16.14"
+   ],
+   "why": "Two men in one verse, not two names of one man.",
+   "others": [
+    "Hermas"
+   ]
+  },
+  {
+   "name": [
+    "jerusalem",
+    "Gen.14.18"
+   ],
+   "why": "Words said of the city, not names of it, and spellings given twice.",
+   "others": [
+    "Forsaken",
+    "Desolate",
+    "Hephzi-bah",
+    "Lord Is There"
+   ]
+  }
+ ],
+ "add": [
+  {
+   "n": "Immanuel",
+   "k": "man",
+   "f": [
+    [
+     "H6005",
+     "עִמָּנוּאֵל"
+    ],
+    [
+     "G1694",
+     "Ἐμμανουήλ"
+    ]
+   ],
+   "refs": "Isa.7.14; Isa.8.8; Mat.1.23"
+  }
+ ],
+ "unlink": [
+  [
+   "Matthew@Mat",
+   "James@Mat.10.3"
+  ],
+  [
+   "Jesus@",
+   "Joseph@Mat.1.16"
+  ],
+  [
+   "Mary@Mat.1.16",
+   "James@Mat.13.55"
+  ],
+  [
+   "Mary@Mat.1.16",
+   "Joses@Mat.13.55"
+  ],
+  [
+   "Mary@Mat.1.16",
+   "Simon@Mat.13.55"
+  ],
+  [
+   "Mary@Mat.1.16",
+   "Jude@Mat.13.55"
+  ],
+  [
+   "David@",
+   "Nahash@2Sa.17.25"
+  ]
+ ],
+ "link": [
+  [
+   "Arpachshad@",
+   "Shelah@Gen.10.24"
+  ]
+ ],
+ "why": {
+  "unlink": "Matthew and the second James each have a father called Alphaeus, but no text makes them brothers. The Gospels tell of the birth of Jesus without a human father, and churches differ on whose children his brothers are. The Nahash of 2 Samuel 17:25 may be a man or a woman.",
+  "link": "Genesis 10:24 makes Shelah the son of Arpachshad; only Luke 3:36 puts Cainan between them."
+ }
+}

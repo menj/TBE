@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.68
+
+`data/concordance/` and `data/encyclopedia/` add 316 files, about 10 MB. Open an admin screen once, so the new addresses work. WordPress pages with the addresses `/concordance/`, `/word-frequency/` or `/encyclopedia/` would be hidden: rename them first. If the footer or the home page has been edited in the Site Editor, add the three links there by hand. The 224 descriptions in the encyclopedia are in `data/encyclopedia/descriptions.json`; read them before you point readers to them.
+
 ### To 0.10.67
 
 The upload is larger: `data/en/` adds 198 files, about 13 MB. Open an admin screen once, so the new addresses work. If you have saved Appearance, TBE, Citations before, tick SBL there to offer it on articles.

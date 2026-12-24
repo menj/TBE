@@ -301,6 +301,13 @@ add_action(
 			);
 		}
 
+		// The concordance, word frequency, the encyclopedia and the search's choices (0.10.68).
+		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) ) ) {
+			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
+			tbe_enqueue_theme_style( 'tbe-study-tools', 'assets/css/study-tools.css', array( 'tbe-filters' ) );
+		}
+
 		// The verse pages and the comparison (0.10.67). A chapter page has only their small form, in reader.css.
 		$passage = $request && in_array( $request['view'], array( 'passage', 'compare' ), true );
 		if ( $passage ) {
