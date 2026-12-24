@@ -117,6 +117,10 @@ function tbe_seo_route_description( array $request ): string {
 			return sprintf( __( 'Every %1$s word that begins with %2$s, with its Strong\'s number, meaning and the verses where it is used.', 'tbe-child' ), $lang, (string) ( TBE_Lexicon::letters( (string) $request['lang'] )[ $request['letter'] ] ?? '' ) );
 		case 'hub':
 			return (string) $request['hub']['description'];
+		case 'theology':
+			return (string) $request['landing']['description'];
+		case 'theology-section':
+			return (string) $request['section']['description'];
 		case 'hub-topic':
 			return (string) $request['topic']['summary'];
 		case 'gospel':
@@ -194,7 +198,7 @@ function tbe_seo_meta( bool $fresh = false ): array {
 		} else {
 			$meta['description'] = tbe_seo_route_description( $request );
 			$meta['canonical']   = tbe_seo_current_path_url();
-			$meta['type']        = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic' ), true ) ? 'article' : 'website';
+			$meta['type']        = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic', 'theology-section' ), true ) ? 'article' : 'website';
 		}
 	} elseif ( is_404() || is_search() ) {
 		$meta['noindex'] = true;

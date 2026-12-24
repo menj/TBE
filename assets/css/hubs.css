@@ -3,6 +3,8 @@
  * so a custom scheme carries through.
  */
 
+.tbe-hub .tbe-ornament { text-align: center; }
+
 .tbe-hub__questions { display: grid; gap: 1rem; margin: 1.5rem 0 2.5rem; }
 .tbe-hub__question {
 	padding: 1.1rem 1.25rem;
@@ -41,6 +43,13 @@
 .tbe-hub__card:hover .tbe-hub__cardtitle { text-decoration: underline; }
 .tbe-hub__cardtitle { font-family: var(--tbe-ui); font-weight: 700; line-height: 1.3; color: var(--tbe-accent); }
 .tbe-hub__cardtext { font-size: 0.92rem; line-height: 1.45; color: var(--tbe-muted); }
+
+.tbe-hub__subject { padding: 1rem 1.1rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-hub__subject h3 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 0.75rem; margin: 0; font-family: var(--tbe-ui); font-size: 1.05rem; }
+.tbe-hub__subject p { margin: 0.25rem 0 0.6rem; }
+.tbe-hub__subject ul { margin: 0; padding-inline-start: 1.1rem; font-size: 0.92rem; line-height: 1.45; color: var(--tbe-muted); }
+.tbe-hub__subject ul li { margin: 0.2rem 0; }
+.tbe-hub__cardnote { font-size: 0.8rem; font-weight: 400; color: var(--tbe-muted); }
 
 .tbe-hub__passage { margin: 1rem 0; padding: 0.9rem 1.25rem; background: var(--tbe-surface); border-inline-start: 3px solid var(--tbe-accent); border-radius: var(--tbe-radius, 10px); }
 .tbe-hub__passage p { margin: 0 0 0.4rem; }

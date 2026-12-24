@@ -331,6 +331,31 @@ function tbe_hub_table( array $table ): string {
 	return '<div class="tbe-tablewrap" tabindex="0" role="region" aria-label="' . esc_attr__( 'Comparison table', 'tbe-child' ) . '"><table class="tbe-table tbe-hub__table"><thead><tr>' . $head . '</tr></thead><tbody>' . $body . '</tbody></table></div>';
 }
 
+/** @param array<int,array{0:string,1:string,2:string}> $rows When, what, and a path on this site or ''. */
+function tbe_hub_timeline( array $rows ): string {
+	$out = '<ol class="tbe-hub__timeline">';
+	foreach ( $rows as [ $when, $text, $link ] ) {
+		$text = esc_html( (string) $text );
+		$out .= '<li><span class="tbe-hub__when">' . esc_html( (string) $when ) . '</span><span>' . ( '' !== $link ? '<a href="' . esc_url( home_url( (string) $link ) ) . '">' . $text . '</a>' : $text ) . '</span></li>';
+	}
+	return $out . '</ol>';
+}
+
+/**
+ * Links to the pages before and after one in a list.
+ *
+ * @param array<string,array{0:string,1:string}> $pages Address and title by id, in order.
+ */
+function tbe_hub_pager( array $pages, string $id, string $label ): string {
+	$keys = array_map( 'strval', array_keys( $pages ) );
+	$at   = (int) array_search( $id, $keys, true );
+	$prev = $pages[ $keys[ $at - 1 ] ?? '' ] ?? null;
+	$next = $pages[ $keys[ $at + 1 ] ?? '' ] ?? null;
+	return '<nav class="tbe-pager" aria-label="' . esc_attr( $label ) . '">'
+		. ( $prev ? '<a rel="prev" href="' . esc_url( $prev[0] ) . '"><span aria-hidden="true">←</span> ' . esc_html( $prev[1] ) . '</a>' : '<span></span>' )
+		. ( $next ? '<a rel="next" href="' . esc_url( $next[0] ) . '">' . esc_html( $next[1] ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>' ) . '</nav>';
+}
+
 /** A hub's landing page. */
 function tbe_view_hub( array $hub ): string {
 	$id     = (string) $hub['id'];
@@ -361,15 +386,11 @@ function tbe_view_hub( array $hub ): string {
 
 	$body .= '<h2 class="tbe-ornament" id="words">' . esc_html__( 'Hebrew and Greek words', 'tbe-child' ) . '</h2>' . tbe_hub_words( (array) $hub['words'] );
 	$body .= '<h2 class="tbe-ornament" id="compared">' . esc_html( 'saviourism' === $id ? __( 'Theories of atonement compared', 'tbe-child' ) : __( 'The traditions compared', 'tbe-child' ) ) . '</h2>' . tbe_hub_table( (array) $hub['table'] );
-	$body .= '<h2 class="tbe-ornament" id="timeline">' . esc_html__( 'Timeline', 'tbe-child' ) . '</h2><ol class="tbe-hub__timeline">';
-	foreach ( (array) $hub['timeline'] as [ $when, $text, $link ] ) {
-		$text  = esc_html( (string) $text );
-		$body .= '<li><span class="tbe-hub__when">' . esc_html( (string) $when ) . '</span><span>' . ( '' !== $link ? '<a href="' . esc_url( home_url( (string) $link ) ) . '">' . $text . '</a>' : $text ) . '</span></li>';
-	}
-	$body .= '</ol><h2 class="tbe-ornament" id="reading">' . esc_html__( 'Further reading', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $hub['further'] );
+	$body .= '<h2 class="tbe-ornament" id="timeline">' . esc_html__( 'Timeline', 'tbe-child' ) . '</h2>' . tbe_hub_timeline( (array) $hub['timeline'] );
+	$body .= '<h2 class="tbe-ornament" id="reading">' . esc_html__( 'Further reading', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $hub['further'] );
 
 	$out  = '<div class="tbe-reader tbe-hub">';
-	$out .= '<p class="tbe-eyebrow tbe-center">' . esc_html( (string) $hub['academic'] ) . '</p>';
+	$out .= tbe_theology_eyebrow( (string) $hub['academic'] );
 	$out .= '<h1 class="tbe-title">' . esc_html( (string) $hub['name'] ) . '</h1>';
 	$out .= '<p class="tbe-title-sub">' . esc_html( (string) $hub['subtitle'] ) . '</p>';
 	$out .= tbe_hub_paras( (array) $hub['intro'] ) . tbe_hub_contents( $body ) . $body;
@@ -414,30 +435,32 @@ function tbe_view_hub_topic( array $hub, array $topic ): string {
 	$out .= tbe_hub_contents( $body ) . $body;
 
 	// The studies before and after this one, in the hub's order.
-	$topics = TBE_Hubs::topics( $id );
-	$keys   = array_map( 'strval', array_keys( $topics ) );
-	$at     = (int) array_search( (string) $topic['id'], $keys, true );
-	$prev   = $keys[ $at - 1 ] ?? '';
-	$next   = $keys[ $at + 1 ] ?? '';
-	$out   .= '<nav class="tbe-pager" aria-label="' . esc_attr__( 'Studies', 'tbe-child' ) . '">';
-	$out   .= '' !== $prev ? '<a rel="prev" href="' . esc_url( TBE_Hubs::url( $id, $prev ) ) . '"><span aria-hidden="true">←</span> ' . esc_html( (string) $topics[ $prev ]['title'] ) . '</a>' : '<span></span>';
-	$out   .= '' !== $next ? '<a rel="next" href="' . esc_url( TBE_Hubs::url( $id, $next ) ) . '">' . esc_html( (string) $topics[ $next ]['title'] ) . ' <span aria-hidden="true">→</span></a>' : '<span></span>';
-	$out   .= '</nav>';
+	$titles = array();
+	foreach ( TBE_Hubs::topics( $id ) as $key => $study ) {
+		$titles[ $key ] = array( TBE_Hubs::url( $id, (string) $key ), (string) $study['title'] );
+	}
+	$out .= tbe_hub_pager( $titles, (string) $topic['id'], __( 'Studies', 'tbe-child' ) );
 	return $out . tbe_hub_citation( (string) $topic['title'], TBE_Hubs::url( $id, (string) $topic['id'] ), (string) $topic['updated'] ) . '</div>';
 }
 
-/** On a Bible chapter: the studies that read it. '' when there are none. */
+/** On a Bible chapter: the studies and the questions of Theological Studies that read it. '' when there are none. */
 function tbe_hub_chapter_note( string $book, int $chapter ): string {
-	$items = '';
-	$found = TBE_Hubs::for_chapter( $book, $chapter );
-	foreach ( $found as [ $hub, $id ] ) {
-		$items .= '<li><a href="' . esc_url( TBE_Hubs::url( $hub, $id ) ) . '">' . esc_html( (string) TBE_Hubs::topic( $hub, $id )['title'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Hubs::hub( $hub )['name'] ) . '</span></li>';
+	$rows = array();
+	foreach ( TBE_Hubs::for_chapter( $book, $chapter ) as [ $hub, $id ] ) {
+		$rows[] = array( TBE_Hubs::url( $hub, $id ), (string) TBE_Hubs::topic( $hub, $id )['title'], (string) TBE_Hubs::hub( $hub )['name'] );
 	}
-	if ( '' === $items ) {
+	foreach ( TBE_Theology::for_chapter( $book, $chapter ) as [ $id, $question ] ) {
+		$rows[] = array( TBE_Theology::url( $id, (string) $question['id'] ), (string) $question['question'], (string) TBE_Theology::section( $id )['name'] );
+	}
+	if ( ! $rows ) {
 		return '';
 	}
+	$items = '';
+	foreach ( $rows as [ $url, $title, $where ] ) {
+		$items .= '<li><a href="' . esc_url( $url ) . '">' . esc_html( $title ) . '</a> <span class="tbe-muted">' . esc_html( $where ) . '</span></li>';
+	}
 	/* translators: %d: number of studies */
-	return '<details class="tbe-notice tbe-hub__chapter"><summary>' . esc_html( sprintf( _n( 'Studied in %d study on sin and salvation', 'Studied in %d studies on sin and salvation', count( $found ), 'tbe-child' ), count( $found ) ) ) . '</summary><ul>' . $items . '</ul></details>';
+	return '<details class="tbe-notice tbe-hub__chapter"><summary>' . esc_html( sprintf( _n( 'Read in %d theological study', 'Read in %d theological studies', count( $rows ), 'tbe-child' ), count( $rows ) ) ) . '</summary><ul>' . $items . '</ul></details>';
 }
 
 /** The studies whose words hold every search term, titles first. @return array<int,array{0:string,1:string}> */
@@ -468,6 +491,9 @@ function tbe_hub_search_results( array $terms ): string {
 	foreach ( tbe_hub_search( $terms ) as [ $hub, $id ] ) {
 		$topic  = TBE_Hubs::topic( $hub, $id );
 		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Hubs::url( $hub, $id ) ) . '">' . esc_html( (string) $topic['title'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Hubs::hub( $hub )['name'] ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $topic['summary'], $terms ) . '</span></li>';
+	}
+	foreach ( tbe_theology_search( $terms ) as [ $id, $question ] ) {
+		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Theology::url( $id, (string) $question['id'] ) ) . '">' . esc_html( (string) $question['question'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Theology::section( $id )['name'] ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $question['assessment']['text'], $terms ) . '</span></li>';
 	}
 	return '' === $items ? '' : '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the studies', 'tbe-child' ) . '</h2><ul class="tbe-hits tbe-hits--notes">' . $items . '</ul></section>';
 }

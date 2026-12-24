@@ -1,0 +1,269 @@
+{
+	"id": "eschatology",
+	"name": "Eschatology",
+	"subtitle": "Death, Resurrection and the End",
+	"description": "Eschatology studies the last things in the Bible: resurrection in the Hebrew Bible, whether Jesus expected the end soon, hell, and the thousand years.",
+	"intro": [
+		"Eschatology is the study of the last things: what becomes of the dead, and how the present world ends. The Bible’s own answers changed over time, and they are read here in the order in which they appear."
+	],
+	"questions": [
+		{
+			"id": "resurrection",
+			"question": "Does the Hebrew Bible teach resurrection?",
+			"passages": [
+				"Daniel 12:2",
+				"Ecclesiastes 9:5"
+			],
+			"see": [
+				"Isaiah 26:19",
+				"Psalm 88:10-12",
+				"Job 14:10-12",
+				"Mark 12:18-27"
+			],
+			"text": [
+				"Daniel says it clearly: “many of those who sleep in the dust of the earth shall awake”. It is the only passage that says so without dispute.",
+				"Elsewhere the dead go down to <a href=\"/lexicon/h7585/\"><em>Sheol</em></a>, the good and the bad alike. Ecclesiastes says that “the dead know nothing”. Ezekiel 37 pictures dry bones that live, and explains that the bones are “the whole house of Israel”."
+			],
+			"readings": [
+				{
+					"name": "A late arrival",
+					"text": "The belief appears in the second century BC, when faithful people were being killed and justice had to come after death."
+				},
+				{
+					"name": "A late flowering of an old hope",
+					"text": "Jon Levenson argues that it grew from what Israel had long believed: that God gives life where there is none, and keeps his promises to his people."
+				}
+			],
+			"assessment": {
+				"text": "The explicit doctrine is late. Levenson’s account of its roots is persuasive to many and does not change the date of the first clear statement.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Daniel 12:2",
+					"many of those who sleep in the dust of the earth shall awake"
+				],
+				[
+					"Ecclesiastes 9:5",
+					"the dead know nothing"
+				],
+				[
+					"Ezekiel 37:11",
+					"the whole house of Israel"
+				]
+			]
+		},
+		{
+			"id": "soon",
+			"question": "Did Jesus expect the end soon?",
+			"passages": [
+				"Mark 9:1",
+				"Mark 13:30"
+			],
+			"see": [
+				"Matthew 10:23",
+				"Matthew 16:28",
+				"1 Corinthians 7:29-31",
+				"2 Peter 3:3-9"
+			],
+			"text": [
+				"Jesus tells the people around him that some “will not taste death until they see the kingdom of God after it has come with power”, and that “this generation will not pass away until all these things take place”. Paul writes of “we who are alive, who are left until the coming of the Lord”.",
+				"Two verses after the saying about this generation, Jesus says that no one knows the day. Second Peter answers people who ask why nothing has happened: “with the Lord one day is as a thousand years”."
+			],
+			"readings": [
+				{
+					"name": "Yes, and it did not come",
+					"text": "Dale Allison and many before him hold that this is the plain sense, and that the later books show Christians adjusting to it."
+				},
+				{
+					"name": "It came in another way",
+					"text": "The sayings refer to the transfiguration, which follows in Mark 9, to the resurrection, or to the fall of Jerusalem in 70."
+				},
+				{
+					"name": "“Generation” means a people",
+					"text": "The word is taken as the Jewish people or the human race."
+				}
+			],
+			"assessment": {
+				"text": "The first Christians expected the end within a lifetime, as Paul shows, and the simplest explanation is that Jesus did as well. The third reading is the weakest, since the word has its usual sense elsewhere in Mark.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Mark 9:1",
+					"will not taste death until they see the kingdom of God after it has come with power"
+				],
+				[
+					"Mark 13:30",
+					"this generation will not pass away until all these things take place"
+				],
+				[
+					"1 Thessalonians 4:15",
+					"we who are alive, who are left until the coming of the Lord"
+				],
+				[
+					"2 Peter 3:8",
+					"with the Lord one day is as a thousand years"
+				]
+			]
+		},
+		{
+			"id": "hell",
+			"question": "What does the Bible say about hell?",
+			"passages": [
+				"Mark 9:47-48",
+				"Matthew 25:46",
+				"Revelation 20:14"
+			],
+			"see": [
+				"Jeremiah 7:31",
+				"Revelation 20:10",
+				"Luke 16:23",
+				"2 Thessalonians 1:9"
+			],
+			"text": [
+				"Several words are translated or explained as hell. <a href=\"/lexicon/h7585/\"><em>Sheol</em></a> and <a href=\"/lexicon/g0086/\"><em>Hades</em></a> are the place of all the dead. <a href=\"/lexicon/g1067/\"><em>Gehenna</em></a> is the valley of Hinnom outside Jerusalem, where Jeremiah 7:31 says that children were burned.",
+				"The images differ. There is eternal punishment in Matthew 25:46, and there is an end: God can “destroy both soul and body in hell”, and Revelation calls the lake of fire “the second death”."
+			],
+			"readings": [
+				{
+					"name": "Punishment without end",
+					"text": "The majority teaching of the churches, from Matthew 25:46 and Revelation 20:10."
+				},
+				{
+					"name": "Destruction",
+					"text": "The lost cease to exist: fire consumes, and death is death."
+				},
+				{
+					"name": "Healing in the end",
+					"text": "Some early writers, Gregory of Nyssa among them, expected that evil itself would at last disappear. The study of universal salvation follows this."
+				}
+			],
+			"assessment": {
+				"text": "The New Testament does not have one picture. Judgement after death is stated throughout; its length and its end are where the texts, and the churches, part.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Matthew 10:28",
+					"destroy both soul and body in hell"
+				],
+				[
+					"Revelation 20:14",
+					"the second death"
+				]
+			]
+		},
+		{
+			"id": "thousand-years",
+			"question": "What are the thousand years?",
+			"passages": [
+				"Revelation 20:4-6"
+			],
+			"see": [
+				"Revelation 20:7-10",
+				"1 Corinthians 15:22-26",
+				"2 Peter 3:8"
+			],
+			"text": [
+				"One chapter of the Bible speaks of a reign of Christ with the risen martyrs “for a thousand years”, between two resurrections.",
+				"Justin Martyr, about 160, expected it in a rebuilt Jerusalem, and admitted that “many who belong to the pure and pious faith, and are true Christians, think otherwise”. Augustine had held the same hope and gave it up: he taught that “the saints reign with Christ during the same thousand years” in the present age."
+			],
+			"readings": [
+				{
+					"name": "Still to come",
+					"text": "Christ returns first, then reigns on earth. This is called premillennialism."
+				},
+				{
+					"name": "Now",
+					"text": "The number stands for the time of the church. This is amillennialism, the view of Augustine and of most older churches."
+				},
+				{
+					"name": "Before he returns",
+					"text": "The gospel gradually wins the world, and Christ comes at the end. This is postmillennialism."
+				}
+			],
+			"assessment": {
+				"text": "Revelation counts in symbols throughout, which favours a symbolic number. The order of events in the chapter favours those who expect a reign after the return. Christians have disagreed since the second century.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"quotes": [
+				[
+					"Revelation 20:4",
+					"for a thousand years"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"H7585",
+			"The place of the dead."
+		],
+		[
+			"G0086",
+			"Hades: the place of the dead."
+		],
+		[
+			"G1067",
+			"Gehenna: the valley of Hinnom."
+		],
+		[
+			"G0386",
+			"Resurrection, rising."
+		],
+		[
+			"G3952",
+			"Presence, coming."
+		]
+	],
+	"timeline": [
+		[
+			"Second century BC",
+			"Daniel 12 speaks of a resurrection to life and to shame.",
+			"/bible/daniel/12/"
+		],
+		[
+			"About 160",
+			"Justin defends the thousand years.",
+			""
+		],
+		[
+			"Late fourth century",
+			"Gregory of Nyssa writes On the Soul and the Resurrection.",
+			""
+		],
+		[
+			"Early fifth century",
+			"Augustine finishes The City of God, with the thousand years as the present age.",
+			""
+		]
+	],
+	"sources": [
+		"justin-trypho-80",
+		"nyssa-soul",
+		"augustine-city-20",
+		"levenson",
+		"allison",
+		"collins",
+		"bernstein"
+	],
+	"related": [
+		"saviourism/universal-salvation",
+		"biblical-anthropology",
+		"prophetology",
+		"christology"
+	],
+	"links": [
+		[
+			"/manuscripts/mark-9-44-46/",
+			"The manuscripts of Mark 9:44 and 9:46"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

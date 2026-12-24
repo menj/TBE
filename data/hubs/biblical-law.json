@@ -1,0 +1,252 @@
+{
+	"id": "biblical-law",
+	"name": "Biblical Law",
+	"subtitle": "Torah, Commandments and Covenant",
+	"description": "Biblical law studies the commandments: the two texts of the Ten, whether Jesus set the law aside, whether it binds Gentiles, and how it is divided.",
+	"intro": [
+		"Biblical law studies the commandments of the Torah and what became of them. The Hebrew <a href=\"/lexicon/h8451/\"><em>torah</em></a> means teaching or instruction. The Greek translation chose <a href=\"/lexicon/g3551/\"><em>nomos</em></a>, law, and the narrower word shaped much of the later argument."
+	],
+	"questions": [
+		{
+			"id": "ten",
+			"question": "Are there two versions of the Ten Commandments?",
+			"passages": [
+				"Exodus 20:11",
+				"Deuteronomy 5:15"
+			],
+			"see": [
+				"Exodus 34:28",
+				"Exodus 20:1-17",
+				"Deuteronomy 5:6-21"
+			],
+			"text": [
+				"The Ten Commandments are in Exodus 20 and again in Deuteronomy 5. The wording differs most on the sabbath. Exodus grounds it in creation: “For in six days the LORD made the heavens and the earth”. Deuteronomy grounds it in the exodus: “You shall remember that you were a slave in the land of Egypt”.",
+				"The phrase “Ten Commandments” is used in Exodus 34:28, after a third list that is mostly about festivals and offerings. Jews, Catholics and Protestants also number the ten differently."
+			],
+			"readings": [
+				{
+					"name": "Moses restates them",
+					"text": "Deuteronomy is a sermon, and Moses applies the command to a new generation."
+				},
+				{
+					"name": "Two editions",
+					"text": "Each book gives the form its own tradition had, with its own reason."
+				}
+			],
+			"assessment": {
+				"text": "The difference is in the text and is not a matter of translation. Deuteronomy 5:22 says that God spoke these words “and he added no more”, which makes the difference harder to explain as a sermon.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Exodus 20:11",
+					"For in six days the LORD made the heavens and the earth"
+				],
+				[
+					"Deuteronomy 5:15",
+					"You shall remember that you were a slave in the land of Egypt"
+				],
+				[
+					"Deuteronomy 5:22",
+					"and he added no more"
+				]
+			]
+		},
+		{
+			"id": "jesus",
+			"question": "Did Jesus set the law aside?",
+			"passages": [
+				"Matthew 5:17-19",
+				"Mark 7:18-19"
+			],
+			"see": [
+				"Mark 1:44",
+				"Matthew 15:17-20",
+				"Matthew 23:1-3",
+				"Acts 10:13-15"
+			],
+			"text": [
+				"In Matthew Jesus says “Do not think that I have come to abolish the Law or the Prophets”, and that whoever relaxes one of the least commandments will be called least. In Mark 7 the evangelist adds to a saying about food: “Thus he declared all foods clean”. Matthew tells the same story and leaves that remark out.",
+				"Jesus argues about how to keep the sabbath and not whether to keep it. He sends a healed man to the priest with the offering that Moses commanded, in Mark 1:44."
+			],
+			"readings": [
+				{
+					"name": "He kept it and taught it",
+					"text": "Jesus lived as a Jew within the law, and his disputes are those of Jewish teachers of his day."
+				},
+				{
+					"name": "He fulfilled and so ended it",
+					"text": "“Until all is accomplished” was met in his death and resurrection, and its ritual part ceased."
+				}
+			],
+			"assessment": {
+				"text": "If Jesus had plainly cancelled the food laws, the arguments in Acts 10 and Galatians 2 would be hard to understand. The remark in Mark 7:19 is the evangelist’s.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Matthew 5:17",
+					"Do not think that I have come to abolish the Law or the Prophets"
+				],
+				[
+					"Mark 7:19",
+					"Thus he declared all foods clean"
+				]
+			]
+		},
+		{
+			"id": "gentiles",
+			"question": "Must Gentiles keep the law?",
+			"passages": [
+				"Acts 15:19-20",
+				"Galatians 5:2-3"
+			],
+			"see": [
+				"Genesis 17:10-14",
+				"Galatians 3:23-25",
+				"Romans 3:31",
+				"Acts 21:20-24"
+			],
+			"text": [
+				"Genesis 17 makes circumcision “an everlasting covenant” in the flesh of Abraham’s house. The meeting in Acts 15 asks Gentile believers for four things only, and circumcision is not among them.",
+				"Paul goes further: “if you accept circumcision, Christ will be of no advantage to you”. Yet he also writes that “the law is holy, and the commandment is holy and righteous and good”, and in Acts 16:3 he has Timothy circumcised."
+			],
+			"readings": [
+				{
+					"name": "The law was for Israel",
+					"text": "Gentiles never stood under it. Paul objects to asking it of them, and not to Jews who keep it."
+				},
+				{
+					"name": "The law has ended for all",
+					"text": "Its time ran until Christ, as Galatians 3:24-25 says, for Jew and Gentile alike."
+				}
+			],
+			"assessment": {
+				"text": "Paul and Acts agree that Gentiles need not be circumcised. What Paul thought Jewish believers should do is disputed, and E. P. Sanders argued that he answered different questions differently.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Genesis 17:13",
+					"an everlasting covenant"
+				],
+				[
+					"Galatians 5:2",
+					"if you accept circumcision, Christ will be of no advantage to you"
+				],
+				[
+					"Romans 7:12",
+					"the law is holy, and the commandment is holy and righteous and good"
+				]
+			]
+		},
+		{
+			"id": "divided",
+			"question": "Does the Bible divide the law into moral, ceremonial and civil?",
+			"passages": [
+				"Leviticus 19:18-19",
+				"James 2:10"
+			],
+			"see": [
+				"Matthew 23:23",
+				"Hosea 6:6",
+				"Micah 6:6-8",
+				"Galatians 5:3"
+			],
+			"text": [
+				"The division is often used to explain why Christians keep some commandments and not others. Thomas Aquinas set it out in the thirteenth century as moral, ceremonial and judicial precepts.",
+				"The Torah does not mark it. In Leviticus 19 love of neighbour is followed in the next verse by a ban on “a garment of cloth made of two kinds of material”. James writes that whoever fails in one point “has become guilty of all of it”."
+			],
+			"readings": [
+				{
+					"name": "Drawn from the Bible",
+					"text": "The prophets rank mercy above sacrifice, and Jesus speaks of “the weightier matters of the law”."
+				},
+				{
+					"name": "Brought to the Bible",
+					"text": "Weight is not the same as kind. The three classes are a later tool, useful for some questions."
+				}
+			],
+			"assessment": {
+				"text": "The biblical writers do rank commandments. They do not sort them into three classes, or say that one class would lapse.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Leviticus 19:19",
+					"a garment of cloth made of two kinds of material"
+				],
+				[
+					"James 2:10",
+					"has become guilty of all of it"
+				],
+				[
+					"Matthew 23:23",
+					"the weightier matters of the law"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"H8451",
+			"Teaching, instruction, law."
+		],
+		[
+			"H4687",
+			"Commandment."
+		],
+		[
+			"H2706",
+			"Statute, something fixed."
+		],
+		[
+			"G3551",
+			"Law."
+		],
+		[
+			"G1785",
+			"Commandment."
+		],
+		[
+			"G4061",
+			"Circumcision."
+		]
+	],
+	"timeline": [
+		[
+			"First century",
+			"Philo of Alexandria writes a treatise on the Ten Commandments.",
+			""
+		],
+		[
+			"Thirteenth century",
+			"Aquinas divides the old law into moral, ceremonial and judicial precepts.",
+			""
+		]
+	],
+	"sources": [
+		"philo-decalogue",
+		"aquinas-law",
+		"sanders-law",
+		"levinson"
+	],
+	"related": [
+		"biblical-ethics",
+		"peccatism/sin-and-law",
+		"saviourism/faith-and-works",
+		"saviourism/pauline-soteriology"
+	],
+	"links": [
+		[
+			"/septuagint/",
+			"The Septuagint"
+		]
+	],
+	"review": "pending",
+	"updated": "2026-12-24"
+}

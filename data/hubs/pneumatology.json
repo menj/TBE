@@ -1,0 +1,226 @@
+{
+	"id": "pneumatology",
+	"name": "Pneumatology",
+	"subtitle": "The Spirit of God in Both Testaments",
+	"description": "Pneumatology studies the Spirit in the Bible: breath and wind in Hebrew, person or power in the New Testament, the Paraclete, and the filioque dispute.",
+	"intro": [
+		"Pneumatology is the study of the Spirit of God. The name comes from the Greek <a href=\"/lexicon/g4151/\"><em>pneuma</em></a>, which means wind and breath as well as spirit, as does the Hebrew <a href=\"/lexicon/h7307/\"><em>ruach</em></a>."
+	],
+	"questions": [
+		{
+			"id": "hebrew-bible",
+			"question": "What is the Spirit of God in the Hebrew Bible?",
+			"passages": [
+				"Genesis 1:2",
+				"Judges 14:6",
+				"Ezekiel 37:5-6"
+			],
+			"see": [
+				"Exodus 31:3",
+				"1 Samuel 10:10",
+				"Psalm 104:29-30",
+				"Isaiah 63:10"
+			],
+			"text": [
+				"The Spirit of God gives life, strength, skill and prophecy. It “rushed upon” Samson so that he tore a lion apart, filled Bezalel for craft work in Exodus 31:3, and came upon Saul so that he prophesied in 1 Samuel 10:10.",
+				"In Ezekiel 37 the same Hebrew word is breath, wind and spirit within one vision."
+			],
+			"readings": [
+				{
+					"name": "God’s own power at work",
+					"text": "The Spirit is God acting, as “the hand of the LORD” is, and is not someone beside him."
+				},
+				{
+					"name": "A first sight of the person",
+					"text": "Christian readers since the early church have seen here the Spirit whom the New Testament names."
+				}
+			],
+			"assessment": {
+				"text": "In these texts the Spirit is God’s presence and power. Reading a distinct person in them depends on the New Testament and the creeds.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"Judges 14:6",
+					"rushed upon"
+				]
+			]
+		},
+		{
+			"id": "person-or-power",
+			"question": "Is the Spirit a person or a power in the New Testament?",
+			"passages": [
+				"Acts 13:2",
+				"Acts 2:17",
+				"Romans 8:26"
+			],
+			"see": [
+				"Ephesians 4:30",
+				"Acts 10:38",
+				"Matthew 28:19",
+				"Proverbs 8:1-4"
+			],
+			"text": [
+				"The Spirit speaks in Acts 13:2, intercedes in Romans 8:26 and can be grieved in Ephesians 4:30. These are acts of a person.",
+				"The Spirit is also poured out in Acts 2:17, given as a gift in Acts 2:38 and named beside power in Acts 10:38. These suit a power. The Greek noun is neuter, but grammatical gender settles nothing about personhood."
+			],
+			"readings": [
+				{
+					"name": "A person",
+					"text": "The personal verbs are to be taken as they stand, and Matthew 28:19 names the Spirit with the Father and the Son."
+				},
+				{
+					"name": "A power spoken of as a person",
+					"text": "Wisdom also speaks and calls in Proverbs 8. The language is a figure for God at work."
+				}
+			],
+			"assessment": {
+				"text": "The New Testament uses both kinds of language and does not stop to define the Spirit. The definition came in 381, when the creed called the Spirit “the Lord and Giver-of-Life”.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"quotes": []
+		},
+		{
+			"id": "paraclete",
+			"question": "Who is the Paraclete?",
+			"passages": [
+				"John 14:16-17",
+				"John 14:26",
+				"John 16:7"
+			],
+			"see": [
+				"John 15:26",
+				"John 16:13",
+				"1 John 2:1"
+			],
+			"text": [
+				"Only John’s writings use the word <a href=\"/lexicon/g3875/\"><em>parakletos</em></a>, someone called to help, an advocate. The ESV has “Helper”. John 14:26 identifies him: “the Helper, the Holy Spirit, whom the Father will send in my name”.",
+				"Jesus promises “another Helper”, which implies a first. In 1 John 2:1 that is Jesus himself: “an advocate with the Father”."
+			],
+			"readings": [
+				{
+					"name": "The Holy Spirit",
+					"text": "The reading of the text itself in 14:26, and of nearly all interpreters."
+				},
+				{
+					"name": "The Spirit in the place of Jesus",
+					"text": "Raymond Brown showed that almost everything said of the Paraclete is said elsewhere of Jesus: he is his presence once he has gone."
+				},
+				{
+					"name": "A person still to come",
+					"text": "Some have applied the promise to a later human figure. Eusebius reports followers of Montanus in Phrygia “boasting that Montanus was the Paraclete”."
+				}
+			],
+			"assessment": {
+				"text": "As John now reads, the Paraclete is the Holy Spirit. Brown’s point is about what the Spirit does and does not compete with this.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"quotes": [
+				[
+					"John 14:26",
+					"the Helper, the Holy Spirit, whom the Father will send in my name"
+				],
+				[
+					"John 14:16",
+					"another Helper"
+				],
+				[
+					"1 John 2:1",
+					"an advocate with the Father"
+				]
+			]
+		},
+		{
+			"id": "filioque",
+			"question": "Does the Spirit come from the Father alone?",
+			"passages": [
+				"John 15:26",
+				"John 20:22"
+			],
+			"see": [
+				"Galatians 4:6",
+				"John 16:7"
+			],
+			"text": [
+				"John 15:26 speaks of the Spirit of truth “who proceeds from the Father”, and of Jesus sending him. The creed of 381 says “who proceeds from the Father” and adds nothing.",
+				"The Latin churches later added “and the Son”, in Latin <em>filioque</em>. The Council of Florence defined in 1439 that the Spirit “proceeds from both eternally as from one principle”. The Orthodox churches did not accept it, and still say the creed without it."
+			],
+			"readings": [
+				{
+					"name": "From the Father",
+					"text": "The Orthodox position keeps the words of John and of the council, and objects to a change that no shared council made."
+				},
+				{
+					"name": "From the Father and the Son",
+					"text": "The Catholic position, shared by most Protestants, argues from the Son’s sending of the Spirit and from “the Spirit of his Son” in Galatians 4:6."
+				}
+			],
+			"assessment": {
+				"text": "The Greek text of the creed and the wording of John 15:26 name the Father only. Whether the addition explains them or alters them divides the churches.",
+				"confidence": "established",
+				"reception": "tradition_specific"
+			},
+			"quotes": [
+				[
+					"John 15:26",
+					"who proceeds from the Father"
+				]
+			]
+		}
+	],
+	"words": [
+		[
+			"H7307",
+			"Wind, breath, spirit."
+		],
+		[
+			"G4151",
+			"Wind, breath, spirit."
+		],
+		[
+			"G3875",
+			"Helper, advocate: only in John and 1 John."
+		]
+	],
+	"timeline": [
+		[
+			"Late second century",
+			"The movement of Montanus claims new prophecy.",
+			""
+		],
+		[
+			"Late fourth century",
+			"Basil of Caesarea writes On the Holy Spirit.",
+			""
+		],
+		[
+			"381",
+			"The Council of Constantinople confesses the Spirit who proceeds from the Father.",
+			""
+		],
+		[
+			"1439",
+			"The Council of Florence defines procession from the Father and the Son.",
+			""
+		]
+	],
+	"sources": [
+		"constantinople",
+		"basil-spirit",
+		"eusebius-5",
+		"florence",
+		"brown-paraclete",
+		"levison"
+	],
+	"related": [
+		"theology-proper",
+		"christology",
+		"prophetology"
+	],
+	"links": [],
+	"review": "pending",
+	"updated": "2026-12-24"
+}
