@@ -49,6 +49,10 @@ function tbe_render_reader(): string {
 			return tbe_view_lexicon_entry( $request['entry'] );
 		case 'manuscript':
 			return tbe_view_manuscript_passage( $request['passage'] );
+		case 'hub':
+			return tbe_view_hub( $request['hub'] );
+		case 'hub-topic':
+			return tbe_view_hub_topic( $request['hub'], $request['topic'] );
 		case 'gospels':
 			return tbe_view_gospels();
 		case 'gospel':
@@ -313,6 +317,7 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	}
 	$out .= tbe_manuscripts_chapter_note( $slug, $chapter );
 	$out .= tbe_gospels_chapter_note( $slug, $chapter );
+	$out .= tbe_hub_chapter_note( $slug, $chapter );
 	$out .= tbe_polyglot_note( $slug, $chapter );
 	$out .= tbe_lxx_chapter_link( $slug, $chapter );
 	$out .= tbe_render_notes_contents( $starts, $slug, $chapter );

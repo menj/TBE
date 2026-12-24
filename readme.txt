@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.61
+Stable tag: 0.10.62
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -26,6 +26,7 @@ What a visitor gets:
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
 * A Manuscripts section at /manuscripts/: twenty-two places where the Greek manuscripts disagree, most of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
+* Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
 * Three colour schemes, or your own colours. The site is light only.
 
 The theme is made for thebible.exposed and is not meant for other sites.
@@ -132,6 +133,9 @@ That is the theme waiting for the rest of its files. It goes away by itself once
 = I used the ReOrder Posts within Categories plugin. Do I lose my orders? =
 No. The theme reads the orders the plugin saved, and the update takes over its choices. Deactivate the plugin after updating: while it is active, the theme leaves the ordering to it.
 
+= What are Peccatism and Saviourism? =
+The site's names for the study of sin and the study of salvation, which universities call hamartiology and soteriology. The studies were written for the site; a test checks every scripture quotation in them against the ESV the theme carries. They are drafts for you to read: change them in data/hubs/.
+
 = Where do the notes on the Gospel parallels come from? =
 They were written for the site and quote only the ESV the theme carries; a test checks every quotation word for word. Each gives the usual defence as well. They are drafts for you to read: change them in data/gospels/notes.json.
 
@@ -164,6 +168,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.62 =
+* Two subject hubs. Peccatism, at /peccatism/, studies sin in 13 pages; Saviourism, at /saviourism/, studies salvation in 19. Each study quotes its passages, explains the Hebrew and Greek words, sets the different readings side by side with their history, gives the site's assessment and lists its sources.
+* The address /saviorism/ goes to /saviourism/.
+* Bible chapters list the studies that read them, and the search page finds the studies.
+* Fixed: a scripture reference at the start of a sentence was sometimes left without its link.
 
 = 0.10.61 =
 * Live editing for signed-in editors, without the dashboard. On a Bible chapter, select a block of verses to highlight it in one of four colours, to keep a private note on it, seen only by you, or to start a commentary note in the drawer. A private note can be edited, deleted or made public as a commentary draft, and each commentary note has a pencil that opens it in the drawer.
@@ -366,6 +376,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.62 =
+Read the new studies at /peccatism/ and /saviourism/ before you share them.
 
 = 0.10.61 =
 Nothing to do. Live editing is on for anyone who can write posts; turn any part off under Appearance, TBE, Live editing.
