@@ -18,24 +18,42 @@ define( 'TBE_DIR', dirname( __DIR__ ) );
 define( 'TBE_URI', 'https://thebible.exposed/wp-content/themes/TBE' );
 define( 'TBE_VERSION', 'test' );
 define( 'DAY_IN_SECONDS', 86400 );
-function __( $s ) { return $s; }
-function _n( $a, $b, $n ) { return 1 === (int) $n ? $a : $b; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses_post( $s ) { return (string) $s; }
-function number_format_i18n( $n ) { return number_format( (float) $n ); }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function tbe_setting( $k ) { return 'verse'; }
+function __( $s ) {
+	return $s; }
+function _n( $a, $b, $n ) {
+	return 1 === (int) $n ? $a : $b; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function number_format_i18n( $n ) {
+	return number_format( (float) $n ); }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function tbe_setting( $k ) {
+	return 'verse'; }
 final class TBE_Bible { // phpcs:ignore
-	public static function url( ?string $slug = null, ?int $c = null ): string { return home_url( '/bible/' . ( $slug ? $slug . '/' . ( $c ? $c . '/' : '' ) : '' ) ); }
-	public static function book( string $slug ): ?array { return array( 'slug' => $slug, 'name' => ucwords( str_replace( '-', ' ', $slug ) ) ); }
-	public static function label( string $slug, int $c, int $a = 0, int $b = 0 ): string { return ucwords( str_replace( '-', ' ', $slug ) ) . " $c" . ( $a ? ":$a" . ( $b > $a ? "–$b" : '' ) : '' ); }
+	public static function url( ?string $slug = null, ?int $c = null ): string {
+		return home_url( '/bible/' . ( $slug ? $slug . '/' . ( $c ? $c . '/' : '' ) : '' ) ); }
+	public static function book( string $slug ): ?array {
+		return array(
+			'slug' => $slug,
+			'name' => ucwords( str_replace( '-', ' ', $slug ) ),
+		); }
+	public static function label( string $slug, int $c, int $a = 0, int $b = 0 ): string {
+		return ucwords( str_replace( '-', ' ', $slug ) ) . " $c" . ( $a ? ":$a" . ( $b > $a ? "–$b" : '' ) : '' ); }
 }
 final class TBE_Interlinear { // phpcs:ignore
-	public static function url( string $slug, int $c ): string { return home_url( "/bible/$slug/$c/interlinear/" ); }
+	public static function url( string $slug, int $c ): string {
+		return home_url( "/bible/$slug/$c/interlinear/" ); }
 }
 require __DIR__ . '/../inc/canon.php';
 require __DIR__ . '/../inc/further.php';

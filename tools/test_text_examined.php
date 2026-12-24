@@ -41,7 +41,7 @@ foreach ( $pack['entries'] as $e ) {
 		$data = json_decode( (string) file_get_contents( "$dir/data/esv/$book/{$q[3]}.json" ), true );
 		$text = array();
 		foreach ( $data['verses'] as $v ) {
-			if ( $v['n'] >= (int) $q[4] && $v['n'] <= (int) ( ( $q[5] ?? "" ) ?: $q[4] ) ) {
+			if ( $v['n'] >= (int) $q[4] && $v['n'] <= (int) ( ( $q[5] ?? '' ) ?: $q[4] ) ) {
 				$text[] = $v['t'];
 			}
 		}

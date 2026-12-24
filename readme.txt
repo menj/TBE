@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.63
+Stable tag: 0.10.64
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -26,7 +26,8 @@ What a visitor gets:
 * A lexicon at /lexicon/: every Hebrew and Greek word by its Strong's number, with its meaning, how often it is used and where, and Metzger's list of Greek words by how often they occur. Each Strong's number on the word-by-word pages opens its entry.
 * A Manuscripts section at /manuscripts/: twenty-two places where the Greek manuscripts disagree, most of them passages that the King James Version prints and the earliest Greek manuscripts leave out, such as the long ending of Mark and the woman caught in adultery, with each manuscript's own words line by line.
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
-* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts.
+* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
+* The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
 * Three colour schemes, or your own colours. The site is light only.
 
@@ -169,6 +170,11 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.64 =
+* Biblical Ethics has 20 studies: the Hebrew Bible, the Judaism of the time, the Sermon on the Mount, the kingdom of God, love of enemies, forgiveness, wealth, the law of Moses, Paul, conduct and salvation, slavery, war and the state. Each quotes its passages and gives the different readings, their history, an assessment and the sources.
+* The Words of Jesus, at /words-of-jesus/: 437 passages in the Gospels, Acts, Paul's letters and Revelation. Choose a book, whom he is speaking to or how many Gospels have the passage, or search only what he says. Notes mark the places where the speaker or the text is in question.
+* Links on the home page, in the footer, on Bible chapters and on the search page.
 
 = 0.10.63 =
 * Theological Studies, at /theological-studies/: twelve subjects in biblical theology. Ten are new pages, from God, Christ and the Spirit to law, prophets and the last things. Each asks four questions and answers them with the passages, the main readings, an assessment and the sources. Peccatism and Saviourism are the other two.
@@ -381,6 +387,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.64 =
+Read the 20 studies at /biblical-ethics/ and the notes at /words-of-jesus/ before you share them.
 
 = 0.10.63 =
 Read the ten new subjects under /theological-studies/ before you share them.

@@ -22,7 +22,8 @@ define( 'ABSPATH', __DIR__ . '/' );
 
 function add_action( $hook, $cb, $p = 10, $a = 1 ) {}
 function add_filter( $hook, $cb, $p = 10, $a = 1 ) {}
-function home_url( $path = '/' ) { return 'https://tbe.test' . $path; }
+function home_url( $path = '/' ) {
+	return 'https://tbe.test' . $path; }
 
 require dirname( __DIR__ ) . '/inc/schema.php';
 
@@ -30,7 +31,7 @@ $fail  = 0;
 $check = static function ( $ok, $msg ) use ( &$fail ) {
 	if ( ! $ok ) {
 		echo "FAIL: $msg\n";
-		$fail++;
+		++$fail;
 	}
 };
 
@@ -43,9 +44,31 @@ $check( array( '@id' => 'https://tbe.test/#author' ) === tbe_ld_person( 7 ), 'an
 
 $graph = tbe_ld_one_author(
 	array(
-		array( '@type' => 'Organization', '@id' => 'https://tbe.test/#organization', 'name' => 'TBE' ),
-		array( '@type' => 'ItemPage', '@id' => 'https://tbe.test/x/#webpage', 'url' => 'https://tbe.test/x/' ),
-		array( '@type' => 'Article', '@id' => 'https://tbe.test/x/#article', 'author' => array( '@type' => 'Person', 'name' => 'admin' ), 'publisher' => array( '@id' => 'https://tbe.test/#organization' ), 'hasPart' => array( array( '@type' => 'Article', 'author' => array( '@id' => 'https://tbe.test/author/admin/' ) ) ) ),
+		array(
+			'@type' => 'Organization',
+			'@id'   => 'https://tbe.test/#organization',
+			'name'  => 'TBE',
+		),
+		array(
+			'@type' => 'ItemPage',
+			'@id'   => 'https://tbe.test/x/#webpage',
+			'url'   => 'https://tbe.test/x/',
+		),
+		array(
+			'@type'     => 'Article',
+			'@id'       => 'https://tbe.test/x/#article',
+			'author'    => array(
+				'@type' => 'Person',
+				'name'  => 'admin',
+			),
+			'publisher' => array( '@id' => 'https://tbe.test/#organization' ),
+			'hasPart'   => array(
+				array(
+					'@type'  => 'Article',
+					'author' => array( '@id' => 'https://tbe.test/author/admin/' ),
+				),
+			),
+		),
 	)
 );
 

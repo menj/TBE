@@ -17,48 +17,109 @@ if ( 'cli' !== PHP_SAPI ) {
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
 $GLOBALS['filters'] = array();
-function __( $s ) { return $s; }
-function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function wp_kses_post( $s ) { return (string) $s; }
-function wp_kses( $s ) { return (string) $s; }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function get_bloginfo( $k ) { return 'The Bible Exposed'; }
-function add_filter( $hook, $cb, $prio = 10 ) { $GLOBALS['filters'][ $hook ][] = $cb; }
-function add_action( $hook, $cb, $prio = 10 ) { add_filter( $hook, $cb, $prio ); }
+function __( $s ) {
+	return $s; }
+function _n( $one, $many, $n ) {
+	return 1 === (int) $n ? $one : $many; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function wp_kses( $s ) {
+	return (string) $s; }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function get_bloginfo( $k ) {
+	return 'The Bible Exposed'; }
+function add_filter( $hook, $cb, $prio = 10 ) {
+	$GLOBALS['filters'][ $hook ][] = $cb; }
+function add_action( $hook, $cb, $prio = 10 ) {
+	add_filter( $hook, $cb, $prio ); }
 function apply_filters( $hook, $value ) {
 	foreach ( $GLOBALS['filters'][ $hook ] ?? array() as $cb ) {
 		$value = $cb( $value );
 	}
 	return $value;
 }
-function tbe_setting( $k ) { return false; }
-function tbe_plugin_sitemap_url() { return 'https://thebible.exposed/sitemap_index.xml'; }
-function tbe_active_sitemap_url() { return tbe_plugin_sitemap_url(); }
-function tbe_which_bible_url() { return home_url( '/which-bible/' ); }
-function post_type_exists( $t ) { return true; }
-function taxonomy_exists( $t ) { return true; }
-function get_terms() { return array( (object) array( 'term_id' => 1, 'name' => 'Textual criticism' ) ); }
-function get_term_link( $t ) { return home_url( '/section/textual-criticism/' ); }
+function tbe_setting( $k ) {
+	return false; }
+function tbe_plugin_sitemap_url() {
+	return 'https://thebible.exposed/sitemap_index.xml'; }
+function tbe_active_sitemap_url() {
+	return tbe_plugin_sitemap_url(); }
+function tbe_which_bible_url() {
+	return home_url( '/which-bible/' ); }
+function post_type_exists( $t ) {
+	return true; }
+function taxonomy_exists( $t ) {
+	return true; }
+function get_terms() {
+	return array(
+		(object) array(
+			'term_id' => 1,
+			'name'    => 'Textual criticism',
+		),
+	); }
+function get_term_link( $t ) {
+	return home_url( '/section/textual-criticism/' ); }
 function get_posts( $args ) {
 	if ( 'tbe_term' === $args['post_type'] ) {
-		return array( (object) array( 'ID' => 9, 'post_title' => 'Aaron' ), (object) array( 'ID' => 10, 'post_title' => 'Abraham' ) );
+		return array(
+			(object) array(
+				'ID'         => 9,
+				'post_title' => 'Aaron',
+			),
+			(object) array(
+				'ID'         => 10,
+				'post_title' => 'Abraham',
+			),
+		);
 	}
 	if ( 'post' === $args['post_type'] ) {
-		return array( (object) array( 'ID' => 20, 'post_title' => 'The Septuagint is here' ) );
+		return array(
+			(object) array(
+				'ID'         => 20,
+				'post_title' => 'The Septuagint is here',
+			),
+		);
 	}
-	return isset( $args['tax_query'] ) ? array( (object) array( 'ID' => 1, 'post_title' => 'The ending of Mark' ) ) : array( (object) array( 'ID' => 2, 'post_title' => 'A note with no section' ) );
+	return isset( $args['tax_query'] ) ? array(
+		(object) array(
+			'ID'         => 1,
+			'post_title' => 'The ending of Mark',
+		),
+	) : array(
+		(object) array(
+			'ID'         => 2,
+			'post_title' => 'A note with no section',
+		),
+	);
 }
-function get_pages() { return array( (object) array( 'ID' => 5, 'post_title' => 'About' ) ); }
-function get_option( $k ) { return 0; }
-function get_permalink( $p ) { return home_url( '/p/' . $p->ID . '/' ); }
-function get_the_title( $p ) { return $p->post_title; }
-function get_the_date() { return '13 December 2026'; }
-function get_post_type_archive_link( $t ) { return home_url( 'tbe_term' === $t ? '/glossary/' : '/commentary/' ); }
+function get_pages() {
+	return array(
+		(object) array(
+			'ID'         => 5,
+			'post_title' => 'About',
+		),
+	); }
+function get_option( $k ) {
+	return 0; }
+function get_permalink( $p ) {
+	return home_url( '/p/' . $p->ID . '/' ); }
+function get_the_title( $p ) {
+	return $p->post_title; }
+function get_the_date() {
+	return '13 December 2026'; }
+function get_post_type_archive_link( $t ) {
+	return home_url( 'tbe_term' === $t ? '/glossary/' : '/commentary/' ); }
 require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/canon.php';
 require TBE_DIR . '/inc/further.php';
@@ -68,6 +129,7 @@ require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/gospels.php';
 require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
+require TBE_DIR . '/inc/words.php';
 require TBE_DIR . '/inc/interlinear.php';
 require TBE_DIR . '/inc/site-map.php';
 
@@ -81,9 +143,9 @@ function check( $ok, $label ) {
 // The page for people.
 $page = tbe_view_site_map();
 check( 1 === substr_count( $page, '<h1' ) && str_contains( $page, '>Site map</h1>' ), 'the page has one h1, "Site map"' );
-preg_match_all( '/<section class="tbe-sitemap__group tbe-sitemap__group--[a-z]+" id="([a-z]+)"/', $page, $m );
-check( array( 'bible', 'further', 'septuagint', 'theology', 'peccatism', 'saviourism', 'study', 'commentary', 'glossary', 'updates', 'about' ) === $m[1], 'its parts, in order: ' . implode( ', ', $m[1] ) );
-preg_match_all( '/<a class="tbe-chip" href="#([a-z]+)"/', $page, $j );
+preg_match_all( '/<section class="tbe-sitemap__group tbe-sitemap__group--[a-z-]+" id="([a-z-]+)"/', $page, $m );
+check( array( 'bible', 'further', 'septuagint', 'theology', 'peccatism', 'saviourism', 'biblical-ethics', 'study', 'commentary', 'glossary', 'updates', 'about' ) === $m[1], 'its parts, in order: ' . implode( ', ', $m[1] ) );
+preg_match_all( '/<a class="tbe-chip" href="#([a-z-]+)"/', $page, $j );
 check( $m[1] === $j[1], 'the jump links name every part, in the same order' );
 check( 66 === substr_count( substr( $page, 0, strpos( $page, 'id="further"' ) ), '<li><a href="https://thebible.exposed/bible/' ), 'the Bible part links the 66 books' );
 check( str_contains( $page, '>Genesis</a> <span class="tbe-sitemap__note">50 chapters</span>' ), 'each book says how many chapters it has' );
@@ -97,6 +159,7 @@ check( str_contains( $page, 'href="https://thebible.exposed/parallels/"' ) && in
 
 $study = tbe_sitemap_urls( 'study' );
 check( 34 === count( preg_grep( '#/(?:peccatism|saviourism)/#', $study ) ) && ! preg_grep( '#/saviorism/#', $study ) && count( $study ) === count( array_unique( $study ) ), 'both subject hubs and their 32 studies are in the study sitemap once, and the other spelling is not' );
+check( 20 === count( preg_grep( '#/biblical-ethics/.#', $study ) ) && 7 === count( preg_grep( '#/words-of-jesus/#', $study ) ) && str_contains( $page, 'href="https://thebible.exposed/words-of-jesus/"' ), 'the studies of Biblical Ethics and the Words of Jesus are in the study sitemap' );
 check( in_array( 'https://thebible.exposed/theological-studies/', $study, true ) && in_array( 'https://thebible.exposed/christology/', $study, true ) && str_contains( $page, 'href="https://thebible.exposed/biblical-law/"' ), 'Theological Studies and its subjects are in both' );
 check( str_contains( $page, 'href="https://thebible.exposed/saviourism/ransom/"' ) && ! str_contains( $page, '/saviorism/' ), 'the studies are linked on the page' );
 
@@ -121,7 +184,11 @@ check( 5 === substr_count( $index, '<sitemap>' ) && str_contains( $index, '<loc>
 $xsl = new DOMDocument();
 check( $xsl->loadXML( tbe_sitemap_xsl() ), 'the stylesheet is well-formed XML' );
 check( str_contains( tbe_sitemap_xsl(), ':root{--paper:#f4eedc;' ) && str_contains( tbe_sitemap_xsl(), 'color-scheme:light}' ), 'the stylesheet carries the colour scheme and stays light' );
-function tbe_active_colors() { return array( 'accent' => '#1f4e6e', 'paper' => 'red;}body{' ); }
+function tbe_active_colors() {
+	return array(
+		'accent' => '#1f4e6e',
+		'paper'  => 'red;}body{',
+	); }
 check( str_contains( tbe_sitemap_xsl(), '--accent:#1f4e6e;' ) && str_contains( tbe_sitemap_xsl(), '--paper:#f4eedc;' ), 'the active scheme\'s colours are used, and a value that is not a colour is not' );
 if ( class_exists( 'XSLTProcessor' ) ) {
 	$proc = new XSLTProcessor();

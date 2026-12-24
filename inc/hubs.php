@@ -19,6 +19,9 @@ final class TBE_Hubs {
 	/** The hubs, in the order they are listed. */
 	public const IDS = array( 'peccatism', 'saviourism' );
 
+	/** One-page subjects of Theological Studies (inc/theology.php) that have studies under them too (0.10.64). */
+	public const SUBJECTS = array( 'biblical-ethics' );
+
 	private static function read( string $name ): array {
 		static $cache = array();
 		if ( ! isset( $cache[ $name ] ) ) {
@@ -50,11 +53,32 @@ final class TBE_Hubs {
 		return $out;
 	}
 
-	/** @return array<string,array> A hub's studies by id, in the order of its groups. */
+	/** What a study belongs to: a hub, or a subject that has studies. Null for any other name. */
+	public static function parent( string $id ): ?array {
+		if ( ! in_array( $id, self::SUBJECTS, true ) ) {
+			return self::hub( $id );
+		}
+		$subject = self::read( $id );
+		return empty( $subject['topics'] ) ? null : $subject;
+	}
+
+	/** @return array<string,array> Everything that has studies, by id: the hubs, then the subjects. */
+	public static function parents(): array {
+		$out = self::all();
+		foreach ( self::SUBJECTS as $id ) {
+			$subject = self::parent( $id );
+			if ( $subject ) {
+				$out[ $id ] = $subject;
+			}
+		}
+		return $out;
+	}
+
+	/** @return array<string,array> The studies of a hub or subject by id, in the order of its groups. */
 	public static function topics( string $hub ): array {
 		static $cache = array();
 		if ( ! isset( $cache[ $hub ] ) ) {
-			$data  = self::hub( $hub );
+			$data  = self::parent( $hub );
 			$byid  = $data ? array_column( $data['topics'], null, 'id' ) : array();
 			$order = $data ? array_merge( ...array_column( $data['groups'], 'topics' ) ) : array();
 			$out   = array();
@@ -85,7 +109,7 @@ final class TBE_Hubs {
 		static $index = null;
 		if ( null === $index ) {
 			$index = array();
-			foreach ( self::IDS as $hub ) {
+			foreach ( array_keys( self::parents() ) as $hub ) {
 				foreach ( self::topics( $hub ) as $id => $topic ) {
 					foreach ( array_merge( (array) $topic['passages'], (array) $topic['see'] ) as $ref ) {
 						$p = TBE_Bible::parse_reference( (string) $ref );
@@ -248,8 +272,8 @@ function tbe_hub_notes( array $topic ): string {
 	return $items ? '<ul class="tbe-hub__list">' . implode( '', array_slice( $items, 0, 5 ) ) . '</ul>' : '';
 }
 
-/** Links to studies given as "hub/study", each with its question. @param string[] $paths */
-function tbe_hub_related( array $paths ): string {
+/** The items of a list of studies given as "hub/study", each with its question. @param string[] $paths */
+function tbe_hub_related_items( array $paths ): string {
 	$items = '';
 	foreach ( $paths as $path ) {
 		[ $hub, $id ] = explode( '/', (string) $path, 2 ) + array( '', '' );
@@ -258,7 +282,30 @@ function tbe_hub_related( array $paths ): string {
 			$items .= '<li><a href="' . esc_url( TBE_Hubs::url( $hub, $id ) ) . '">' . esc_html( (string) $topic['title'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) $topic['question'] ) . '</span></li>';
 		}
 	}
+	return $items;
+}
+
+/** Links to studies, as a list. '' when there are none. @param string[] $paths */
+function tbe_hub_related( array $paths ): string {
+	$items = tbe_hub_related_items( $paths );
 	return '' === $items ? '' : '<ul class="tbe-hub__list">' . $items . '</ul>';
+}
+
+/** The studies of a hub or subject as cards, under the titles of its groups. */
+function tbe_hub_cards( array $hub ): string {
+	$id     = (string) $hub['id'];
+	$topics = TBE_Hubs::topics( $id );
+	$out    = '<h2 class="tbe-ornament" id="studies">' . esc_html__( 'The studies', 'tbe-child' ) . '</h2>';
+	foreach ( (array) $hub['groups'] as $group ) {
+		$out .= '<h3 class="tbe-hub__group">' . esc_html( (string) $group['title'] ) . '</h3><ul class="tbe-hub__cards">';
+		foreach ( (array) $group['topics'] as $t ) {
+			if ( isset( $topics[ $t ] ) ) {
+				$out .= '<li><a class="tbe-hub__card" href="' . esc_url( TBE_Hubs::url( $id, (string) $t ) ) . '"><span class="tbe-hub__cardtitle">' . esc_html( (string) $topics[ $t ]['title'] ) . '</span><span class="tbe-hub__cardtext">' . esc_html( (string) $topics[ $t ]['question'] ) . '</span></a></li>';
+			}
+		}
+		$out .= '</ul>';
+	}
+	return $out;
 }
 
 /** The contents box of a hub page, made from the page's own headings. */
@@ -371,18 +418,7 @@ function tbe_view_hub( array $hub ): string {
 		}
 		$body .= '<section class="tbe-hub__question"><h3>' . esc_html( (string) $q['q'] ) . '</h3>' . tbe_hub_text( (string) $q['a'] ) . '<div class="tbe-chips">' . $links . '</div></section>';
 	}
-	$body .= '</div>';
-
-	$body .= '<h2 class="tbe-ornament" id="studies">' . esc_html__( 'The studies', 'tbe-child' ) . '</h2>';
-	foreach ( (array) $hub['groups'] as $group ) {
-		$body .= '<h3 class="tbe-hub__group">' . esc_html( (string) $group['title'] ) . '</h3><ul class="tbe-hub__cards">';
-		foreach ( (array) $group['topics'] as $t ) {
-			if ( isset( $topics[ $t ] ) ) {
-				$body .= '<li><a class="tbe-hub__card" href="' . esc_url( TBE_Hubs::url( $id, (string) $t ) ) . '"><span class="tbe-hub__cardtitle">' . esc_html( (string) $topics[ $t ]['title'] ) . '</span><span class="tbe-hub__cardtext">' . esc_html( (string) $topics[ $t ]['question'] ) . '</span></a></li>';
-			}
-		}
-		$body .= '</ul>';
-	}
+	$body .= '</div>' . tbe_hub_cards( $hub );
 
 	$body .= '<h2 class="tbe-ornament" id="words">' . esc_html__( 'Hebrew and Greek words', 'tbe-child' ) . '</h2>' . tbe_hub_words( (array) $hub['words'] );
 	$body .= '<h2 class="tbe-ornament" id="compared">' . esc_html( 'saviourism' === $id ? __( 'Theories of atonement compared', 'tbe-child' ) : __( 'The traditions compared', 'tbe-child' ) ) . '</h2>' . tbe_hub_table( (array) $hub['table'] );
@@ -447,7 +483,7 @@ function tbe_view_hub_topic( array $hub, array $topic ): string {
 function tbe_hub_chapter_note( string $book, int $chapter ): string {
 	$rows = array();
 	foreach ( TBE_Hubs::for_chapter( $book, $chapter ) as [ $hub, $id ] ) {
-		$rows[] = array( TBE_Hubs::url( $hub, $id ), (string) TBE_Hubs::topic( $hub, $id )['title'], (string) TBE_Hubs::hub( $hub )['name'] );
+		$rows[] = array( TBE_Hubs::url( $hub, $id ), (string) TBE_Hubs::topic( $hub, $id )['title'], (string) TBE_Hubs::parent( $hub )['name'] );
 	}
 	foreach ( TBE_Theology::for_chapter( $book, $chapter ) as [ $id, $question ] ) {
 		$rows[] = array( TBE_Theology::url( $id, (string) $question['id'] ), (string) $question['question'], (string) TBE_Theology::section( $id )['name'] );
@@ -470,9 +506,9 @@ function tbe_hub_search( array $terms ): array {
 	}
 	$first = array();
 	$rest  = array();
-	foreach ( TBE_Hubs::all() as $hub => $data ) {
+	foreach ( TBE_Hubs::parents() as $hub => $data ) {
 		foreach ( TBE_Hubs::topics( $hub ) as $id => $topic ) {
-			$head = $data['name'] . ' ' . $data['academic'] . ' ' . ( $data['also'] ?? '' ) . ' ' . $topic['title'] . ' ' . $topic['question'];
+			$head = $data['name'] . ' ' . ( $data['academic'] ?? '' ) . ' ' . ( $data['also'] ?? '' ) . ' ' . $topic['title'] . ' ' . $topic['question'];
 			$text = $head . ' ' . $topic['summary'] . ' ' . wp_strip_all_tags( implode( ' ', array_merge( $topic['context'], $topic['language'], array_column( $topic['readings'], 'name' ), array_column( $topic['readings'], 'text' ), $topic['history'], array( $topic['assessment']['text'] ) ) ) );
 			$in   = static fn( string $where ) => ! array_filter( $terms, static fn( $term ) => ! preg_match( tbe_term_pattern( $term ), $where ) );
 			if ( $in( $head ) ) {
@@ -490,7 +526,7 @@ function tbe_hub_search_results( array $terms ): string {
 	$items = '';
 	foreach ( tbe_hub_search( $terms ) as [ $hub, $id ] ) {
 		$topic  = TBE_Hubs::topic( $hub, $id );
-		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Hubs::url( $hub, $id ) ) . '">' . esc_html( (string) $topic['title'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Hubs::hub( $hub )['name'] ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $topic['summary'], $terms ) . '</span></li>';
+		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Hubs::url( $hub, $id ) ) . '">' . esc_html( (string) $topic['title'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Hubs::parent( $hub )['name'] ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $topic['summary'], $terms ) . '</span></li>';
 	}
 	foreach ( tbe_theology_search( $terms ) as [ $id, $question ] ) {
 		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Theology::url( $id, (string) $question['id'] ) ) . '">' . esc_html( (string) $question['question'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) TBE_Theology::section( $id )['name'] ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $question['assessment']['text'], $terms ) . '</span></li>';

@@ -16,8 +16,10 @@ if ( 'cli' !== PHP_SAPI ) {
 }
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function apply_filters( $hook, $value ) { return $value; }
-function sanitize_key( $s ) { return preg_replace( '/[^a-z0-9_\-]/', '', strtolower( (string) $s ) ); }
+function apply_filters( $hook, $value ) {
+	return $value; }
+function sanitize_key( $s ) {
+	return preg_replace( '/[^a-z0-9_\-]/', '', strtolower( (string) $s ) ); }
 function add_action() {}
 function add_filter() {}
 require __DIR__ . '/../inc/social.php';

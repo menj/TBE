@@ -56,7 +56,7 @@ foreach ( array( "'core/post-author'", "'core/post-author-name'", "'core/post-au
 	check( str_contains( $hard, $block ), 'hidden: ' . $block );
 }
 check( str_contains( $hard, 'if ( is_author() ) {' ) && str_contains( $hard, "add_action( 'template_redirect', 'tbe_block_author_archive', 2 );" ), 'author archives go to the home page' );
-check( str_contains( $hard, "is_feed() ? tbe_site_author_name() : \$name" ), 'feeds name the site' );
+check( str_contains( $hard, 'is_feed() ? tbe_site_author_name() : $name' ), 'feeds name the site' );
 check( str_contains( $hard, "\$data['author_name'] = tbe_site_author_name();" ), 'embeds name the site' );
 
 exit( $fail ? 1 : 0 );

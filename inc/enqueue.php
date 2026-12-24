@@ -267,11 +267,18 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-gospels', 'assets/css/gospels.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
 
+		// The Words of Jesus (0.10.64). Its lists and words table are those of the hubs.
+		$words = $request && in_array( $request['view'], array( 'words', 'words-page' ), true );
+
 		// The subject hubs (0.10.62). A Bible chapter lists the studies that read it, in a box base styles cover.
 		$hubs = $request && in_array( $request['view'], array( 'hub', 'hub-topic', 'theology', 'theology-section' ), true );
 		if ( $hubs ) {
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+		}
+		if ( $words ) {
+			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
+			tbe_enqueue_theme_style( 'tbe-words', 'assets/css/words.css', array( 'tbe-hubs' ) );
 		}
 
 		// Shape and motion go last so they refine everything above.
@@ -284,6 +291,9 @@ add_action(
 		}
 		if ( $hubs ) {
 			$polish_deps[] = 'tbe-hubs';
+		}
+		if ( $words ) {
+			$polish_deps[] = 'tbe-words';
 		}
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 

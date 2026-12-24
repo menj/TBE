@@ -92,6 +92,10 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Gospels::passages() ) as $id ) {
 				$urls[] = TBE_Gospels::url( (string) $id );
 			}
+			$urls[] = TBE_Words::url();
+			foreach ( array_keys( TBE_Words::PAGES ) as $page ) {
+				$urls[] = TBE_Words::url( (string) $page );
+			}
 			if ( TBE_Theology::landing() ) {
 				$urls[] = TBE_Theology::url();
 			}
@@ -100,8 +104,10 @@ function tbe_sitemap_urls( string $part ): array {
 			}
 			foreach ( array_keys( TBE_Hubs::all() ) as $hub ) {
 				$urls[] = TBE_Hubs::url( (string) $hub );
-				foreach ( array_keys( TBE_Hubs::topics( (string) $hub ) ) as $id ) {
-					$urls[] = TBE_Hubs::url( (string) $hub, (string) $id );
+			}
+			foreach ( array_keys( TBE_Hubs::parents() ) as $parent ) {
+				foreach ( array_keys( TBE_Hubs::topics( (string) $parent ) ) as $id ) {
+					$urls[] = TBE_Hubs::url( (string) $parent, (string) $id );
 				}
 			}
 			$urls[] = tbe_which_bible_url();
@@ -115,7 +121,7 @@ function tbe_sitemap_urls( string $part ): array {
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
-	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json' ), $hubs ) as $file ) {
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -371,8 +377,8 @@ function tbe_view_site_map(): string {
 		$sections[] = array( 'theology', (string) $landing['name'], (string) $landing['subtitle'], tbe_site_map_links( $subjects ) );
 	}
 
-	// The subject hubs, each with its studies (0.10.62).
-	foreach ( TBE_Hubs::all() as $id => $hub ) {
+	// The subject hubs, and the subject that has studies, each with its list (0.10.62, 0.10.64).
+	foreach ( TBE_Hubs::parents() as $id => $hub ) {
 		$studies = array( array( TBE_Hubs::url( (string) $id ), sprintf( /* translators: %s: hub name */ __( '%s: all studies', 'tbe-child' ), (string) $hub['name'] ), '' ) );
 		foreach ( TBE_Hubs::topics( (string) $id ) as $key => $topic ) {
 			$studies[] = array( TBE_Hubs::url( (string) $id, (string) $key ), (string) $topic['title'], '' );
@@ -388,6 +394,7 @@ function tbe_view_site_map(): string {
 		array( TBE_Manuscripts::url(), __( 'Manuscripts', 'tbe-child' ), __( 'Where the witnesses disagree', 'tbe-child' ) ),
 		array( home_url( '/manuscripts/hebrew/' ), __( 'Written one way, read another', 'tbe-child' ), __( 'Ketiv and qere', 'tbe-child' ) ),
 		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),
+		array( TBE_Words::url(), __( 'The Words of Jesus', 'tbe-child' ), __( 'What he says, where, and to whom', 'tbe-child' ) ),
 		array( tbe_which_bible_url(), __( 'Which Bible?', 'tbe-child' ), __( 'The canons compared', 'tbe-child' ) ),
 		array( home_url( '/bible/index/' ), __( 'Index of commentary', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
 		array( home_url( '/bible/search/' ), __( 'Search', 'tbe-child' ), '' ),

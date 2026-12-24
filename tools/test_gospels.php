@@ -18,19 +18,37 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function __( $s ) { return $s; }
-function _n( $one, $many, $n ) { return 1 === (int) $n ? $one : $many; }
-function esc_html__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr__( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_html( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_kses_post( $s ) { return (string) $s; }
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
+function __( $s ) {
+	return $s; }
+function _n( $one, $many, $n ) {
+	return 1 === (int) $n ? $one : $many; }
+function esc_html__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr__( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_html( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_kses_post( $s ) {
+	return (string) $s; }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
 final class TBE_Bible { // phpcs:ignore
 	public static function book( string $slug ): ?array {
-		$names = array( 'matthew' => 'Matthew', 'mark' => 'Mark', 'luke' => 'Luke', 'john' => 'John', '1-samuel' => '1 Samuel' );
-		return isset( $names[ $slug ] ) ? array( 'slug' => $slug, 'name' => $names[ $slug ] ) : null;
+		$names = array(
+			'matthew'  => 'Matthew',
+			'mark'     => 'Mark',
+			'luke'     => 'Luke',
+			'john'     => 'John',
+			'1-samuel' => '1 Samuel',
+		);
+		return isset( $names[ $slug ] ) ? array(
+			'slug' => $slug,
+			'name' => $names[ $slug ],
+		) : null;
 	}
 	public static function chapter( string $slug, int $chapter ): ?array {
 		$file = TBE_DIR . "/data/esv/$slug/$chapter.json";

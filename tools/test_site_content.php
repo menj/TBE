@@ -43,6 +43,6 @@ check( 1 === count( array_filter( $data['pages'], static fn( $p ) => ! empty( $p
 
 $step = (string) file_get_contents( $dir . '/inc/update-steps.php' );
 check( false !== strpos( $step, "'post_status'  => 'draft'" ), 'everything is made as a draft' );
-check( false !== strpos( $step, 'get_page_by_path( $slug, OBJECT, $type )' ) && false !== strpos( $step, "in_array( \$key, \$made, true )" ), 'nothing that exists is changed, and nothing deleted is made again' );
+check( false !== strpos( $step, 'get_page_by_path( $slug, OBJECT, $type )' ) && false !== strpos( $step, 'in_array( $key, $made, true )' ), 'nothing that exists is changed, and nothing deleted is made again' );
 check( false !== strpos( $step, "'0.10.43' => array( 'site_content' )" ), 'the step runs on the upgrade to 0.10.43' );
 exit( $fail ? 1 : 0 );

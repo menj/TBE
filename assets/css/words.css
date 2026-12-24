@@ -1,0 +1,79 @@
+/*
+ * The Words of Jesus (0.10.64): /words-of-jesus/ and its pages. His words stand in the page's ink and the words of
+ * the narrator and of other speakers in the muted colour. Colours come from the scheme's tokens, so a custom scheme
+ * carries through.
+ */
+
+.tbe-words .tbe-ornament { text-align: center; }
+
+.tbe-words__form {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+	gap: 0.9rem 1rem;
+	align-items: end;
+	margin: 1.75rem 0;
+	padding: 1.1rem 1.25rem 1.25rem;
+	background: var(--tbe-surface);
+	border: 1px solid var(--tbe-line);
+	border-radius: var(--tbe-radius, 10px);
+	font-family: var(--tbe-ui);
+}
+.tbe-words__form p { margin: 0; }
+.tbe-words__field { display: grid; gap: 0.3rem; min-width: 0; }
+.tbe-words__field--wide { grid-column: 1 / -1; }
+.tbe-words__field label { font-size: 0.85rem; color: var(--tbe-muted); }
+.tbe-words__field input, .tbe-words__field select {
+	width: 100%;
+	min-height: 2.75rem;
+	box-sizing: border-box;
+	padding: 0.5rem 0.7rem;
+	font: inherit;
+	font-size: 1rem;
+	color: var(--tbe-ink);
+	background: var(--tbe-paper);
+	border: 1px solid color-mix(in srgb, var(--tbe-ink) 55%, var(--tbe-paper));
+	border-radius: calc(var(--tbe-radius, 10px) * 0.6);
+}
+.tbe-words__field select {
+	appearance: none;
+	padding-inline-end: 2.2rem;
+	background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+	background-position: right 1.15rem center, right 0.8rem center;
+	background-size: 0.36rem 0.36rem;
+	background-repeat: no-repeat;
+}
+.tbe-words__field input:focus-visible, .tbe-words__field select:focus-visible { outline: 2px solid var(--tbe-accent); outline-offset: 1px; }
+.tbe-words__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
+.tbe-words__check { display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-size: 0.95rem; }
+.tbe-words__check input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--tbe-accent); }
+.tbe-words__go .tbe-btn { min-height: 2.75rem; }
+
+.tbe-words__books td { font-variant-numeric: tabular-nums; }
+.tbe-words__jump { justify-content: center; margin: 1.25rem 0 2rem; }
+.tbe-words__jump a { min-width: 1.5rem; text-align: center; }
+
+.tbe-words__unit { margin: 0; padding: 1.5rem 0; border-top: 1px solid var(--tbe-line); scroll-margin-top: 5rem; }
+.tbe-ornament + .tbe-words__unit, p + .tbe-words__unit { border-top: 0; }
+.tbe-words__unit:target { box-shadow: -1rem 0 0 -0.8rem var(--tbe-gold); }
+.tbe-words__unit header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; }
+.tbe-words__unit h3 { margin: 0; font-size: 1.15rem; line-height: 1.35; }
+.tbe-words__ref { font-family: var(--tbe-ui); font-size: 0.9rem; white-space: nowrap; }
+
+.tbe-words__facts { display: flex; flex-wrap: wrap; gap: 0.2rem 1.5rem; margin: 0.4rem 0 0.9rem; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-words__facts > div { display: flex; flex-wrap: wrap; gap: 0 0.4rem; }
+.tbe-words__facts dt { color: var(--tbe-muted); font-weight: 400; }
+.tbe-words__facts dd { margin: 0; }
+
+.tbe-words .tbe-words__text { margin: 0; line-height: 1.75; }
+.tbe-words__said { color: var(--tbe-ink); }
+.tbe-words__told, .tbe-words__gap { color: var(--tbe-muted); }
+
+.tbe-words__notes { margin: 0.9rem 0 0; padding: 0.7rem 1rem; list-style: none; border-inline-start: 3px solid var(--tbe-gold); background: var(--tbe-surface); font-size: 0.95rem; }
+.tbe-words__notes li { margin: 0; }
+.tbe-words__notes li + li { margin-top: 0.5rem; }
+.tbe-words__notes strong { font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-words__credit { margin-top: 2.5rem; font-size: 0.85rem; }
+
+@media (max-width: 30rem) { .tbe-words__go, .tbe-words__go .tbe-btn { width: 100%; } }
+
+@media print { .tbe-words__form, .tbe-words__jump { display: none; } }

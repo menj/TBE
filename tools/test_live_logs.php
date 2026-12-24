@@ -22,9 +22,19 @@ define( 'MINUTE_IN_SECONDS', 60 );
 define( 'DAY_IN_SECONDS', 86400 );
 define( 'TBE_VERSION', '9.9.9' );
 
-$GLOBALS['t'] = array( 'hooks' => array(), 'options' => array(), 'transients' => array(), 'user' => 0, 'env' => 'production', 'admin' => false, 'ajax' => false );
-function add_filter( $h, $f, $p = 10, $a = 1 ) { $GLOBALS['t']['hooks'][ $h ][] = $f; }
-function add_action( $h, $f, $p = 10, $a = 1 ) { $GLOBALS['t']['hooks'][ $h ][] = $f; }
+$GLOBALS['t'] = array(
+	'hooks'      => array(),
+	'options'    => array(),
+	'transients' => array(),
+	'user'       => 0,
+	'env'        => 'production',
+	'admin'      => false,
+	'ajax'       => false,
+);
+function add_filter( $h, $f, $p = 10, $a = 1 ) {
+	$GLOBALS['t']['hooks'][ $h ][] = $f; }
+function add_action( $h, $f, $p = 10, $a = 1 ) {
+	$GLOBALS['t']['hooks'][ $h ][] = $f; }
 function remove_action( $h, $f ) {
 	$GLOBALS['t']['hooks'][ $h ] = array_values( array_filter( $GLOBALS['t']['hooks'][ $h ] ?? array(), static fn( $x ) => $x !== $f ) );
 }
@@ -41,13 +51,21 @@ function t_filter( $h, ...$args ) {
 	}
 	return $v;
 }
-function is_user_logged_in() { return $GLOBALS['t']['user'] > 0; }
-function is_admin() { return $GLOBALS['t']['admin']; }
-function wp_doing_ajax() { return $GLOBALS['t']['ajax']; }
-function wp_doing_cron() { return false; }
-function wp_get_environment_type() { return $GLOBALS['t']['env']; }
-function get_option( $k, $d = false ) { return $GLOBALS['t']['options'][ $k ] ?? $d; }
-function update_option( $k, $v ) { $GLOBALS['t']['options'][ $k ] = $v; return true; }
+function is_user_logged_in() {
+	return $GLOBALS['t']['user'] > 0; }
+function is_admin() {
+	return $GLOBALS['t']['admin']; }
+function wp_doing_ajax() {
+	return $GLOBALS['t']['ajax']; }
+function wp_doing_cron() {
+	return false; }
+function wp_get_environment_type() {
+	return $GLOBALS['t']['env']; }
+function get_option( $k, $d = false ) {
+	return $GLOBALS['t']['options'][ $k ] ?? $d; }
+function update_option( $k, $v ) {
+	$GLOBALS['t']['options'][ $k ] = $v;
+	return true; }
 function add_option( $k, $v ) {
 	if ( array_key_exists( $k, $GLOBALS['t']['options'] ) ) {
 		return false;
@@ -55,10 +73,15 @@ function add_option( $k, $v ) {
 	$GLOBALS['t']['options'][ $k ] = $v;
 	return true;
 }
-function get_transient( $k ) { return $GLOBALS['t']['transients'][ $k ] ?? false; }
-function set_transient( $k, $v ) { $GLOBALS['t']['transients'][ $k ] = $v; return true; }
-function wp_rand( $a, $b ) { return random_int( $a, $b ); }
-function wp_cache_delete() { return true; }
+function get_transient( $k ) {
+	return $GLOBALS['t']['transients'][ $k ] ?? false; }
+function set_transient( $k, $v ) {
+	$GLOBALS['t']['transients'][ $k ] = $v;
+	return true; }
+function wp_rand( $a, $b ) {
+	return random_int( $a, $b ); }
+function wp_cache_delete() {
+	return true; }
 
 $fail = 0;
 function check( $ok, $label ) {
@@ -74,7 +97,13 @@ ini_set( 'error_log', $log ); // phpcs:ignore WordPress.PHP.IniSet
 require __DIR__ . '/../inc/hardening.php';
 
 // REST users and ?author=N.
-$routes = array( '/wp/v2/users' => 1, '/wp/v2/users/(?P<id>[\d]+)' => 1, '/wp/v2/users/me' => 1, '/wp/v2/posts' => 1, '/wp/v2/usersettings' => 1 );
+$routes = array(
+	'/wp/v2/users'               => 1,
+	'/wp/v2/users/(?P<id>[\d]+)' => 1,
+	'/wp/v2/users/me'            => 1,
+	'/wp/v2/posts'               => 1,
+	'/wp/v2/usersettings'        => 1,
+);
 $out    = t_filter( 'rest_endpoints', $routes );
 check( array( '/wp/v2/posts', '/wp/v2/usersettings' ) === array_keys( $out ), 'a visitor gets no user route, /wp/v2/users/<id> included' );
 $GLOBALS['t']['user'] = 1;
@@ -87,7 +116,16 @@ check( false === t_filter( 'wp_sitemaps_add_provider', 'provider', 'users' ) && 
 // XML-RPC.
 check( false === t_filter( 'xmlrpc_enabled', true ), 'XML-RPC is off' );
 check( array() === t_filter( 'xmlrpc_methods', array( 'wp.getUsersBlogs' => 'x' ) ), 'and no method answers' );
-check( array( 'A' => 1 ) === t_filter( 'wp_headers', array( 'X-Pingback' => 'x', 'A' => 1 ) ), 'the X-Pingback header goes' );
+check(
+	array( 'A' => 1 ) === t_filter(
+		'wp_headers',
+		array(
+			'X-Pingback' => 'x',
+			'A'          => 1,
+		)
+	),
+	'the X-Pingback header goes'
+);
 $snip = tbe_security_htaccess_snippet( '' );
 check( false !== strpos( $snip, "# BEGIN Block xmlrpc.php\n<Files xmlrpc.php>" ) && false !== strpos( $snip, 'RewriteRule ^wp-includes/' ), 'the .htaccess lines deny xmlrpc.php and the core files' );
 eval( 'class Jetpack {}' ); // phpcs:ignore Squiz.PHP.Eval
@@ -136,8 +174,8 @@ $denied = static function ( $p ) use ( $rx ) {
 	}
 	return false;
 };
-$deny = array( 'wp-includes/blocks/rss.php', 'wp-includes/version.php', 'wp-settings.php', 'wp-config-sample.php', 'readme.html', 'wp-admin/install.php' );
-$open = array( 'wp-includes/js/tinymce/wp-tinymce.php', 'wp-includes/ms-files.php', 'wp-includes/css/dashicons.min.css', 'wp-login.php', 'index.php', 'wp-admin/index.php' );
+$deny   = array( 'wp-includes/blocks/rss.php', 'wp-includes/version.php', 'wp-settings.php', 'wp-config-sample.php', 'readme.html', 'wp-admin/install.php' );
+$open   = array( 'wp-includes/js/tinymce/wp-tinymce.php', 'wp-includes/ms-files.php', 'wp-includes/css/dashicons.min.css', 'wp-login.php', 'index.php', 'wp-admin/index.php' );
 check( count( $deny ) === count( array_filter( $deny, $denied ) ), 'the core files are denied' );
 check( ! array_filter( $open, $denied ), 'TinyMCE, ms-files.php, the stylesheets and the login screen stay open' );
 // Jetpack is defined now, so the xmlrpc.php block is left out.
@@ -188,7 +226,7 @@ class T_DB {
 		return 1;
 	}
 }
-$GLOBALS['wpdb'] = new T_DB();
+$GLOBALS['wpdb']                               = new T_DB();
 $GLOBALS['t']['options']['tbe_dev_files_lock'] = time() . '.111111';
 tbe_cleanup_on_version_change();
 check( file_exists( "$root/.git" ) && ! isset( $GLOBALS['t']['options']['tbe_dev_files_version'] ), 'a fresh lease held by another request keeps this one out' );
@@ -209,7 +247,9 @@ tbe_renew_cleanup_lease();
 check( time() - (int) $GLOBALS['t']['options']['tbe_dev_files_lock'] < 60, 'a running clean-up renews its lease' );
 unset( $GLOBALS['tbe_cleanup_lease'], $GLOBALS['t']['options']['tbe_dev_files_lock'] );
 // The hourly sweep: a .git that arrives after the version was recorded is removed, and an empty folder is left alone.
-function delete_option( $k ) { unset( $GLOBALS['t']['options'][ $k ] ); return true; }
+function delete_option( $k ) {
+	unset( $GLOBALS['t']['options'][ $k ] );
+	return true; }
 mkdir( "$root/.git/objects/pack", 0755, true );
 file_put_contents( "$root/.git/objects/pack/p.pack", 'x' );
 tbe_cleanup_sweep();
@@ -219,17 +259,23 @@ tbe_cleanup_sweep();
 check( 'kept' === $GLOBALS['t']['options']['tbe_dev_files_version'], 'with nothing to remove the sweep leaves the record alone' );
 $GLOBALS['t']['options']['tbe_dev_files_version'] = '9.9.9';
 // The schedule: set on a live site, cleared when the site keeps its development files.
-if ( ! defined( 'HOUR_IN_SECONDS' ) ) { define( 'HOUR_IN_SECONDS', 3600 ); }
-function wp_next_scheduled( $h ) { return $GLOBALS['t']['cron'][ $h ] ?? false; }
-function wp_schedule_event( $when, $rec, $h ) { $GLOBALS['t']['cron'][ $h ] = $when; return true; }
-function wp_clear_scheduled_hook( $h ) { unset( $GLOBALS['t']['cron'][ $h ] ); return 1; }
+if ( ! defined( 'HOUR_IN_SECONDS' ) ) {
+	define( 'HOUR_IN_SECONDS', 3600 ); }
+function wp_next_scheduled( $h ) {
+	return $GLOBALS['t']['cron'][ $h ] ?? false; }
+function wp_schedule_event( $when, $rec, $h ) {
+	$GLOBALS['t']['cron'][ $h ] = $when;
+	return true; }
+function wp_clear_scheduled_hook( $h ) {
+	unset( $GLOBALS['t']['cron'][ $h ] );
+	return 1; }
 tbe_schedule_cleanup_sweep();
 check( isset( $GLOBALS['t']['cron']['tbe_dev_files_sweep'] ), 'the hourly sweep is scheduled on a live site' );
 $GLOBALS['t']['env'] = 'development';
 tbe_schedule_cleanup_sweep();
 check( ! isset( $GLOBALS['t']['cron']['tbe_dev_files_sweep'] ), 'a site that keeps its development files has the sweep taken off the schedule' );
 $GLOBALS['t']['env'] = 'production';
-$outside = sys_get_temp_dir() . '/tbe-live-target-' . getmypid();
+$outside             = sys_get_temp_dir() . '/tbe-live-target-' . getmypid();
 file_put_contents( $outside, 'x' );
 chmod( $outside, 0600 );
 symlink( $outside, "$root/.link" );

@@ -223,8 +223,6 @@ body:has(.tbe-hero) .tbe-hero .tbe-search input[type="search"]:focus { border-co
 .tbe-passages a:hover, .tbe-passages a:focus-visible { border-color: var(--tbe-gold); background: color-mix(in srgb, var(--tbe-gold) 16%, var(--tbe-surface)); }
 .tbe-tiles.tbe-tiles--pair { max-width: 36rem; margin-inline: auto; }
 @media (min-width: 48rem) { .tbe-tiles.tbe-tiles--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 47.99rem) { .tbe-tiles--trio > li:first-child { grid-column: 1 / -1; } }
-@media (min-width: 48rem) { .tbe-tiles.tbe-tiles--trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .tbe-passages a { transition: none; } }
 .tbe-approach { max-width: 40rem; margin: calc(-1 * clamp(1rem, 3vw, 2rem)) auto clamp(2.5rem, 6vw, 4rem); padding-inline-start: 1rem; border-inline-start: 3px solid var(--tbe-gold); color: var(--tbe-muted); font-size: 0.95rem; }
 .tbe-approach p { margin: 0; }

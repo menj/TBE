@@ -2,9 +2,10 @@
 	"id": "biblical-ethics",
 	"name": "Biblical Ethics",
 	"subtitle": "Right and Wrong, Justice and Mercy",
-	"description": "Biblical ethics studies how the Bible tells people to live: the greatest commandment, the Sermon on the Mount, slavery, and the commands of war.",
+	"description": "Biblical ethics in 20 studies: the Hebrew Bible, the Sermon on the Mount, the kingdom of God, Paul, wealth, slavery, war, and conduct and salvation.",
 	"intro": [
-		"Biblical ethics studies what the Bible asks people to do and the reasons it gives. It includes what is hard to defend as well as what is admired."
+		"Biblical ethics studies what the Bible asks people to do and the reasons it gives. It includes what is hard to defend as well as what is admired.",
+		"Four questions come first, with short answers. Twenty studies follow, on the Hebrew Bible, the teaching of Jesus, law and worship, and Paul and the churches. <a href=\"/words-of-jesus/\">The Words of Jesus</a> has every passage in which he speaks."
 	],
 	"questions": [
 		{
@@ -237,8 +238,1942 @@
 		[
 			"/parallels/",
 			"The Gospels side by side"
+		],
+		[
+			"/words-of-jesus/",
+			"The Words of Jesus"
 		]
 	],
 	"review": "pending",
-	"updated": "2026-12-24"
+	"updated": "2026-12-24",
+	"groups": [
+		{
+			"title": "The Hebrew Bible and its world",
+			"topics": [
+				"hebrew-ethics",
+				"jewish-context",
+				"justice-and-the-poor"
+			]
+		},
+		{
+			"title": "The teaching of Jesus",
+			"topics": [
+				"ethics-of-jesus",
+				"kingdom-of-god",
+				"sermon-on-the-mount",
+				"interior-morality",
+				"love-of-enemies",
+				"forgiveness-between-people",
+				"wealth-and-renunciation"
+			]
+		},
+		{
+			"title": "Law, worship and institutions",
+			"topics": [
+				"jesus-and-the-law",
+				"religious-observance",
+				"religious-institutions",
+				"asceticism"
+			]
+		},
+		{
+			"title": "Paul and the churches",
+			"topics": [
+				"pauline-ethics",
+				"jesus-and-paul",
+				"ethics-and-salvation",
+				"community-of-goods",
+				"household-and-slavery",
+				"church-and-state"
+			]
+		}
+	],
+	"topics": [
+		{
+			"id": "hebrew-ethics",
+			"title": "The ethics of the Hebrew Bible",
+			"question": "What does the Hebrew Bible ask of people, and why?",
+			"summary": "Law, prophets and wisdom ground right conduct in different ways: what God is like, what Israel remembers, and how the world works.",
+			"passages": [
+				"Leviticus 19:2",
+				"Leviticus 19:13-18",
+				"Exodus 22:21-22",
+				"Micah 6:8"
+			],
+			"see": [
+				"Deuteronomy 10:12-19",
+				"Job 31:13-15",
+				"Proverbs 14:31",
+				"Psalm 15",
+				"Amos 5:21-24"
+			],
+			"context": [
+				"The Hebrew Bible has no word for ethics and no treatise on it. It gives commands, stories, sayings and accusations, and most of them come with a reason. Leviticus 19 bases a whole list of duties on what God is: “You shall be holy, for I the LORD your God am holy”. The list runs from leaving part of the harvest for the poor to fair courts and wages paid on time.",
+				"A second reason is memory. Israel must not wrong the foreigner, “for you were sojourners in the land of Egypt”.",
+				"The wisdom books argue from the world as God made it. Job asks of himself and his servant: “Did not he who made me in the womb make him?” Proverbs says that “Whoever oppresses a poor man insults his Maker”. Neither appeals to Sinai or to the exodus.",
+				"The prophets apply all this to kings, judges and worshippers. Micah puts it in one sentence: “to do justice, and to love kindness, and to walk humbly with your God”."
+			],
+			"words": [
+				"H4941",
+				"H6666",
+				"H2617",
+				"H6944"
+			],
+			"language": [
+				"Two words often stand together: <a href=\"/lexicon/h4941/\"><em>mishpat</em></a>, a just decision, and <a href=\"/lexicon/h6666/\"><em>tsedaqah</em></a>, right conduct. In later Hebrew the second came to mean giving to the poor. Micah adds <a href=\"/lexicon/h2617/\"><em>chesed</em></a>, loyal kindness, which people owe to those they are bound to and which God shows to Israel."
+			],
+			"readings": [
+				{
+					"name": "Obedience",
+					"text": "What is right is what God commands. The command is the reason."
+				},
+				{
+					"name": "Imitation",
+					"text": "People should act as God acts: he “loves the sojourner, giving him food and clothing”, so Israel must love the sojourner too."
+				},
+				{
+					"name": "Natural order",
+					"text": "Right and wrong can be known by looking at life, as Proverbs does, and foreign nations are judged by it in Amos 1 and 2. John Barton has argued that this strand is larger than readers often notice."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "All three reasons are in the text, side by side, and no book of the Hebrew Bible reduces them to one. A summary that finds only command, or only law, leaves out the wisdom books.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"barton-ethics",
+				"houston",
+				"wolff"
+			],
+			"related": [
+				"biblical-ethics/jewish-context",
+				"biblical-ethics/justice-and-the-poor",
+				"peccatism/sin-and-law"
+			],
+			"quotes": [
+				[
+					"Leviticus 19:2",
+					"You shall be holy, for I the LORD your God am holy"
+				],
+				[
+					"Exodus 22:21",
+					"for you were sojourners in the land of Egypt"
+				],
+				[
+					"Job 31:15",
+					"Did not he who made me in the womb make him?"
+				],
+				[
+					"Proverbs 14:31",
+					"Whoever oppresses a poor man insults his Maker"
+				],
+				[
+					"Micah 6:8",
+					"to do justice, and to love kindness, and to walk humbly with your God"
+				],
+				[
+					"Deuteronomy 10:18",
+					"loves the sojourner, giving him food and clothing"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jewish-context",
+			"title": "Jewish ethics in the time of Jesus",
+			"question": "What did Jewish teachers say about right living before and around Jesus?",
+			"summary": "Tobit, Sirach, Philo, Hillel and the Testaments: the Jewish teaching that Jesus grew up with, and how much of his ethics it shares.",
+			"passages": [
+				"Leviticus 19:18",
+				"Deuteronomy 6:4-5",
+				"Mark 12:32-33"
+			],
+			"see": [
+				"Matthew 7:12",
+				"Luke 10:25-28",
+				"Proverbs 25:21-22"
+			],
+			"context": [
+				"The ethics of Jesus belongs to a Jewish conversation that was already old. Sirach, from the early second century BCE, ties God’s forgiveness to ours: <a href=\"/bible/sirach/28/#v2\">“Forgive thy neighbour the hurt that he hath done unto thee”</a>. Tobit has the golden rule in its negative form: <a href=\"/bible/tobit/4/#v15\">“Do that to no man which thou hatest”</a>.",
+				"Philo of Alexandria, who lived at the same time as Jesus, gives the same rule as a Jewish law: no one “shall do to his neighbour what he would be unwilling to have done to himself”. The Talmud tells of Hillel, a generation older, who summed up the Torah for a convert: “That which is hateful to you do not do to another; that is the entire Torah”. What follows is often left out: the rest is its interpretation, so go and study.",
+				"When Jesus joins love of God and love of neighbour, the scribe answers, “You are right, Teacher”. In Luke 10 it is the lawyer who gives the two commandments, not Jesus. The Testaments of the Twelve Patriarchs have the pair as well: “love the Lord and your neighbour, have compassion on the poor and weak”."
+			],
+			"words": [
+				"H7453",
+				"G4139",
+				"H8451"
+			],
+			"language": [
+				"The debate in Luke 10 turns on one word. Hebrew <a href=\"/lexicon/h7453/\"><em>rea</em></a> means a fellow, a companion or another person, and Leviticus 19:18 sets it beside “the sons of your own people”. The Greek <a href=\"/lexicon/g4139/\"><em>plēsion</em></a> means the one who is near. How near is what the lawyer asks."
+			],
+			"readings": [
+				{
+					"name": "Jesus within Judaism",
+					"text": "E. P. Sanders and others place his moral teaching inside the range of Jewish views of the time. The disputes are disputes among Jews."
+				},
+				{
+					"name": "Jesus over against Judaism",
+					"text": "An older Christian view set a religion of love against a religion of rules. It depends on polemic more than on Jewish sources, and few scholars now defend it."
+				},
+				{
+					"name": "A distinct voice",
+					"text": "John Meier argues that Jesus shared the discussion but took positions of his own, on oaths and divorce for example."
+				}
+			],
+			"history": [
+				"The dates need care. The Mishnah was written down about 200 and the Babylonian Talmud centuries later, so a saying they give to Hillel may have been shaped along the way. The Testaments survive in a form that Christians copied and edited, so their pairing of the two loves may be older than the Gospels or may echo them. Sirach, Tobit and Philo do not have this problem."
+			],
+			"assessment": {
+				"text": "The love commands, the golden rule and forgiveness as a condition of being forgiven were all taught by Jews who had never heard of Jesus. What is distinctive has to be looked for in particular sayings, not in these.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"philo-hypothetica",
+				"talmud-shabbat-31",
+				"testaments",
+				"avot",
+				"sanders-practice",
+				"meier"
+			],
+			"related": [
+				"biblical-ethics/ethics-of-jesus",
+				"biblical-ethics/love-of-enemies",
+				"biblical-ethics/hebrew-ethics"
+			],
+			"quotes": [
+				[
+					"Mark 12:32",
+					"You are right, Teacher"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "ethics-of-jesus",
+			"title": "The ethics of Jesus",
+			"question": "What does Jesus ask of people?",
+			"summary": "Repentance, imitation of God and a summons to follow: the demands Jesus makes in the first three Gospels, and how they fit together.",
+			"passages": [
+				"Mark 1:15",
+				"Mark 10:17-22",
+				"Luke 6:35-36"
+			],
+			"see": [
+				"Matthew 7:24-27",
+				"Luke 9:57-62",
+				"Luke 14:26-33",
+				"Matthew 25:31-46"
+			],
+			"context": [
+				"In Mark the first demand is “repent and believe in the gospel”, because the kingdom of God is near. Everything else he asks stands under that announcement.",
+				"His reasons are often about God. People should lend without hope of return because God “is kind to the ungrateful and the evil”, and should “Be merciful, even as your Father is merciful”. This is the argument of Leviticus 19:2, with mercy where Leviticus has holiness.",
+				"Asked how to inherit eternal life, he points to the commandments. When the man says that he has kept them, Jesus adds a demand made to him: “sell all that you have and give to the poor”, and “come, follow me”. At the last judgement in Matthew 25 the question is whether the hungry were fed and the stranger taken in."
+			],
+			"words": [
+				"G3340",
+				"G0190",
+				"G3629"
+			],
+			"language": [
+				"The Greek <a href=\"/lexicon/g3340/\"><em>metanoeō</em></a> means to change one’s mind. Behind it stands the Hebrew idea of turning back to God, which the prophets use. To <a href=\"/lexicon/g0190/\"><em>follow</em></a> is a plain word for walking behind someone, and in the Gospels it means leaving work and family to do it."
+			],
+			"readings": [
+				{
+					"name": "A teacher of Torah",
+					"text": "He asks for the commandments to be done, from the heart. The call to follow is for those who travel with him."
+				},
+				{
+					"name": "A prophet of the end",
+					"text": "The demands are severe because time is short. Family, property and burial of the dead all give way."
+				},
+				{
+					"name": "A law for the church",
+					"text": "Matthew ends with the command to teach all nations “to observe all that I have commanded you”, and presents the sayings as lasting instruction."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The first three Gospels agree on the outline: a coming kingdom, repentance, mercy modelled on God’s, and a call to some to leave everything. How much of the severity depends on the nearness of the end is the point on which readers divide.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders-jesus",
+				"meier",
+				"hays",
+				"allison"
+			],
+			"related": [
+				"biblical-ethics/kingdom-of-god",
+				"biblical-ethics/sermon-on-the-mount",
+				"biblical-ethics/wealth-and-renunciation",
+				"saviourism/salvation-according-to-jesus"
+			],
+			"quotes": [
+				[
+					"Mark 1:15",
+					"repent and believe in the gospel"
+				],
+				[
+					"Luke 6:35",
+					"is kind to the ungrateful and the evil"
+				],
+				[
+					"Luke 6:36",
+					"Be merciful, even as your Father is merciful"
+				],
+				[
+					"Mark 10:21",
+					"sell all that you have and give to the poor"
+				],
+				[
+					"Mark 10:21",
+					"come, follow me"
+				],
+				[
+					"Matthew 28:20",
+					"to observe all that I have commanded you"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "sermon-on-the-mount",
+			"title": "The Sermon on the Mount",
+			"question": "How was the Sermon put together, and what does it demand?",
+			"summary": "Matthew 5 to 7 beside Luke 6: one speech or a collection, six sayings that begin “you have heard”, and what readers have made of them.",
+			"passages": [
+				"Matthew 5:1-2",
+				"Matthew 5:17-20",
+				"Matthew 5:43-48",
+				"Matthew 7:28-29"
+			],
+			"see": [
+				"Matthew 5",
+				"Matthew 6",
+				"Matthew 7",
+				"Luke 6:20-49"
+			],
+			"context": [
+				"Matthew’s Sermon has three chapters. Luke has a shorter one, given on “a level place”, and much of the rest of Matthew’s material is spread through Luke 11 to 16. The Lord’s Prayer is an example: in Matthew it is part of the Sermon, in Luke it answers a disciple’s request on another occasion. You can <a href=\"/parallels/62-the-lords-prayer/\">set the two side by side</a>.",
+				"Before the six contrasts comes a warning not to misread them: “I have not come to abolish them but to fulfill them”. Each contrast then opens with a saying the hearers know and answers it with “But I say to you”. Most go further in the same direction, from murder to anger and from adultery to the look. The fifth sets aside equal retaliation.",
+				"One of the sayings quoted is not in the Bible. Leviticus commands love of neighbour, but no verse adds “hate your enemy”."
+			],
+			"words": [
+				"G4137",
+				"G5046",
+				"G3107"
+			],
+			"language": [
+				"The verb <a href=\"/lexicon/g4137/\"><em>plēroō</em></a> in 5:17 can mean to fill up, to complete, to carry out or to bring to its goal, and each sense has its defenders. <a href=\"/lexicon/g5046/\"><em>Teleios</em></a> in 5:48, “perfect”, means whole or mature. Luke’s version of the same line has “merciful”. <a href=\"/lexicon/g4434/\"><em>Ptōchos</em></a> in the first blessing is a beggar. Matthew adds “in spirit”, which John Chrysostom took to mean “The humble and contrite in mind”. Luke has only “you who are poor”."
+			],
+			"readings": [
+				{
+					"name": "One speech",
+					"text": "The traditional view: Jesus gave the Sermon on a mountain as Matthew reports it. Luke tells of another occasion or shortens the same one."
+				},
+				{
+					"name": "A collection",
+					"text": "Most modern scholars take the Sermon as Matthew’s arrangement of sayings that reached him separately or in a shorter sermon like Luke’s."
+				},
+				{
+					"name": "An older epitome",
+					"text": "Hans Dieter Betz proposed that both sermons were summaries of Jesus’ teaching composed before the Gospels and taken over by them."
+				}
+			],
+			"history": [
+				"Augustine called the Sermon “a perfect standard of the Christian life”. The Didache, one of the earliest church manuals, already builds its moral teaching out of the same sayings and adds that a person who cannot bear the whole yoke should do what they can."
+			],
+			"assessment": {
+				"text": "The overlap with Luke is best explained by collection. That says something about who arranged the sayings, and nothing against their being old. On the text itself, the Sermon says plainly that it means to be done.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"betz",
+				"davies",
+				"augustine-sermon",
+				"chrysostom-matthew-15",
+				"didache",
+				"hays"
+			],
+			"related": [
+				"biblical-ethics/interior-morality",
+				"biblical-ethics/jesus-and-the-law",
+				"biblical-ethics/love-of-enemies"
+			],
+			"quotes": [
+				[
+					"Luke 6:17",
+					"a level place"
+				],
+				[
+					"Matthew 5:17",
+					"I have not come to abolish them but to fulfill them"
+				],
+				[
+					"Matthew 5:22",
+					"But I say to you"
+				],
+				[
+					"Matthew 5:43",
+					"hate your enemy"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "kingdom-of-god",
+			"title": "The kingdom of God",
+			"question": "What did Jesus mean by the kingdom of God?",
+			"summary": "God’s rule, near or already here: the sayings that point each way, their roots in Daniel and the Psalms, and why ethics depends on them.",
+			"passages": [
+				"Mark 1:15",
+				"Luke 11:20",
+				"Luke 17:20-21",
+				"Mark 9:1"
+			],
+			"see": [
+				"Daniel 7:14",
+				"Psalm 145:13",
+				"Matthew 6:10",
+				"Matthew 13:44-46",
+				"1 Corinthians 15:24"
+			],
+			"context": [
+				"The phrase is hardly explained in the Gospels, so the hearers must have known it. The Psalms speak of God’s rule as a present fact: “Your kingdom is an everlasting kingdom”. Daniel speaks of a kingdom to come, given to “one like a son of man”.",
+				"The sayings of Jesus point in both directions. The kingdom is “at hand”; people pray for it to come; some standing by will “not taste death until they see” it. Yet if he drives out demons by the finger of God, “then the kingdom of God has come upon you”, and to the Pharisees he says it is “in the midst of you”.",
+				"The parables add what it asks. A man finds treasure in a field and “goes and sells all that he has” to buy it. A kingdom that is worth everything is a reason for giving everything up."
+			],
+			"words": [
+				"G0932",
+				"H4438",
+				"G1448",
+				"G1787"
+			],
+			"language": [
+				"<a href=\"/lexicon/g0932/\"><em>Basileia</em></a> can mean a realm or the act of ruling, and “the reign of God” is often the better translation. Matthew mostly writes “kingdom of heaven”, perhaps to avoid naming God. In Luke 17:21 the word <a href=\"/lexicon/g1787/\"><em>entos</em></a> means “within” in many texts, which is why older Bibles have “within you”. The people addressed are Pharisees, so most now prefer “among you”."
+			],
+			"readings": [
+				{
+					"name": "Still to come",
+					"text": "Johannes Weiss and Albert Schweitzer: Jesus expected God to act soon and end the present age. The ethics belongs to that short time."
+				},
+				{
+					"name": "Already here",
+					"text": "C. H. Dodd: in the work of Jesus the kingdom had arrived. The future sayings speak of what lies beyond history."
+				},
+				{
+					"name": "Begun and not finished",
+					"text": "The commonest view since: God’s rule has started in what Jesus does and will be completed later."
+				},
+				{
+					"name": "A changed life or society",
+					"text": "Some readers find the kingdom in the heart, others in a just social order that people help to build."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "Both kinds of saying are well attested, so a view that explains one kind away is weak. The expectation of something soon is hard to remove from Mark 9:1, and it was not met in the plain sense of the words. The <a href=\"/eschatology/\">page on the last things</a> takes that further.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"weiss",
+				"dodd",
+				"allison",
+				"sanders-jesus"
+			],
+			"related": [
+				"biblical-ethics/ethics-of-jesus",
+				"biblical-ethics/wealth-and-renunciation",
+				"biblical-ethics/church-and-state"
+			],
+			"quotes": [
+				[
+					"Psalm 145:13",
+					"Your kingdom is an everlasting kingdom"
+				],
+				[
+					"Daniel 7:13",
+					"one like a son of man"
+				],
+				[
+					"Mark 1:15",
+					"at hand"
+				],
+				[
+					"Mark 9:1",
+					"not taste death until they see"
+				],
+				[
+					"Luke 11:20",
+					"then the kingdom of God has come upon you"
+				],
+				[
+					"Luke 17:21",
+					"in the midst of you"
+				],
+				[
+					"Matthew 13:44",
+					"goes and sells all that he has"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "interior-morality",
+			"title": "The heart and the act",
+			"question": "Does Jesus judge what people intend or what they do?",
+			"summary": "Anger, lust and secret giving: Jesus moves the question inside. Where the Hebrew Bible already did so, and where deeds still count.",
+			"passages": [
+				"Matthew 5:21-22",
+				"Matthew 5:27-28",
+				"Mark 7:20-23",
+				"Matthew 6:3-4"
+			],
+			"see": [
+				"1 Samuel 16:7",
+				"Leviticus 19:17",
+				"Job 31:1",
+				"Jeremiah 17:9-10",
+				"Matthew 7:16-21"
+			],
+			"context": [
+				"In the Sermon anger stands beside murder, and “everyone who looks at a woman with lustful intent has already committed adultery with her in his heart”. In Mark 7 what defiles a person comes “from within, out of the heart of man”.",
+				"The inner life is no discovery of the New Testament. Leviticus commands, “You shall not hate your brother in your heart”. The last of the Ten Commandments forbids coveting. Job says, “I have made a covenant with my eyes”. When Samuel looks at a tall man he is told that “the LORD looks on the heart”.",
+				"Nor does Jesus stop at intention. A tree is known by its fruit, and the one who enters the kingdom is “the one who does the will of my Father who is in heaven”. Secrecy in giving still means that something is given."
+			],
+			"words": [
+				"H3820",
+				"G2588",
+				"G1937",
+				"G5273"
+			],
+			"language": [
+				"In Hebrew and in the Greek of the Bible the <a href=\"/lexicon/h3820/\"><em>heart</em></a> is where people think and decide as well as feel. The verb in Matthew 5:28, <a href=\"/lexicon/g1937/\"><em>epithymeō</em></a>, is the one the Septuagint uses for “you shall not covet”. The saying can be read as the seventh commandment explained by the tenth."
+			],
+			"readings": [
+				{
+					"name": "Intention is what counts",
+					"text": "Outward acts matter as signs of the heart. Kant’s ethics of the good will has often been compared with this."
+				},
+				{
+					"name": "A fence around the act",
+					"text": "Anger leads to murder and the look to adultery, so stop there. Rabbinic teaching has the same strategy: “make a fence around the Torah”, in Avot 1:1."
+				},
+				{
+					"name": "Both together",
+					"text": "Right acts and a right heart are one demand, and each without the other is hypocrisy."
+				}
+			],
+			"history": [
+				"The Testaments of the Twelve Patriarchs also trace sins to spirits and dispositions within. Philo wrote that slavery is of two kinds, “slavery of the soul and slavery of the body”, and that wickedness and the passions rule the first. Interest in the inner person was widespread at the time, among Jews and Greeks."
+			],
+			"assessment": {
+				"text": "Jesus puts unusual weight on the heart, and the words about anger and lust are sharper than their parallels. But he is not the first to look there, and he never says that a good intention is enough.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"testaments",
+				"philo-good-person",
+				"avot",
+				"betz",
+				"barton-ethics"
+			],
+			"related": [
+				"biblical-ethics/sermon-on-the-mount",
+				"biblical-ethics/religious-observance",
+				"peccatism/sin-and-law"
+			],
+			"quotes": [
+				[
+					"Matthew 5:28",
+					"everyone who looks at a woman with lustful intent has already committed adultery with her in his heart"
+				],
+				[
+					"Mark 7:21",
+					"from within, out of the heart of man"
+				],
+				[
+					"Leviticus 19:17",
+					"You shall not hate your brother in your heart"
+				],
+				[
+					"Job 31:1",
+					"I have made a covenant with my eyes"
+				],
+				[
+					"1 Samuel 16:7",
+					"the LORD looks on the heart"
+				],
+				[
+					"Matthew 7:21",
+					"the one who does the will of my Father who is in heaven"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "religious-observance",
+			"title": "Sabbath, purity and fasting",
+			"question": "Did Jesus set aside religious observance?",
+			"summary": "Grain picked on the Sabbath, unwashed hands and a question about fasting: what the disputes were about, and what Jesus himself kept.",
+			"passages": [
+				"Mark 2:18-20",
+				"Mark 2:27-28",
+				"Mark 7:18-19",
+				"Matthew 23:23"
+			],
+			"see": [
+				"Mark 3:1-6",
+				"Hosea 6:6",
+				"Isaiah 58:3-7",
+				"Matthew 6:16-18",
+				"Luke 4:16",
+				"Romans 14:5-6"
+			],
+			"context": [
+				"The disputes begin with what is allowed on the Sabbath. Jesus answers that “The Sabbath was made for man, not man for the Sabbath”, and asks whether it is lawful on that day “to do good or to do harm, to save life or to kill”. He argues about how to keep the day. He does not say it need not be kept.",
+				"The quarrel in Mark 7 is over washing hands before eating, which Mark calls “the tradition of the elders”. No law of Moses requires it of ordinary people. Jesus answers with a saying about what defiles, and Mark adds in brackets: “Thus he declared all foods clean”.",
+				"On tithing herbs he says that justice and mercy matter more, then adds: “These you ought to have done, without neglecting the others”. He goes to synagogue “as was his custom”, keeps Passover, and tells a man healed of leprosy to make the offering Moses commanded."
+			],
+			"words": [
+				"H7676",
+				"G4521",
+				"G2511",
+				"G3522"
+			],
+			"language": [
+				"The bracket in Mark 7:19 is one participle in Greek, <a href=\"/lexicon/g2511/\"><em>katharizōn</em></a>, “cleansing all foods”. It agrees with “he said” at the start of verse 18, which is why modern translations take it as Mark’s comment on Jesus. The King James Version follows manuscripts with another form, and there it describes the body getting rid of food."
+			],
+			"readings": [
+				{
+					"name": "He ended the food laws",
+					"text": "The plain sense of Mark’s comment."
+				},
+				{
+					"name": "He ranked, and did not abolish",
+					"text": "The saying means that moral defilement matters more than ritual impurity. “Not this but that” can mean “that more than this” in Hebrew style, as in Hosea 6:6."
+				},
+				{
+					"name": "He opposed additions",
+					"text": "The target is the Pharisees’ tradition, and Scripture itself is upheld."
+				}
+			],
+			"history": [
+				"The rabbis later taught that saving a life overrides the Sabbath. One says it “is given into your hands, and you are not given to it to die on account of Shabbat”. The Didache keeps fasting but moves it from Monday and Thursday to Wednesday and Friday. Acts 10 and Galatians 2 show the first Christians still arguing over food, which is hard to explain if Jesus had settled it in public."
+			],
+			"assessment": {
+				"text": "The Gospels show Jesus arguing over how to keep the law, as other Jews did. Mark 7:19 is Mark’s conclusion. Matthew tells the same story without it, and ends with hand-washing alone.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"klawans",
+				"sanders-practice",
+				"talmud-yoma-85",
+				"didache",
+				"meier"
+			],
+			"related": [
+				"biblical-ethics/jesus-and-the-law",
+				"biblical-ethics/interior-morality",
+				"biblical-ethics/asceticism"
+			],
+			"quotes": [
+				[
+					"Mark 2:27",
+					"The Sabbath was made for man, not man for the Sabbath"
+				],
+				[
+					"Mark 3:4",
+					"to do good or to do harm, to save life or to kill"
+				],
+				[
+					"Mark 7:3",
+					"the tradition of the elders"
+				],
+				[
+					"Mark 7:19",
+					"Thus he declared all foods clean"
+				],
+				[
+					"Matthew 23:23",
+					"These you ought to have done, without neglecting the others"
+				],
+				[
+					"Luke 4:16",
+					"as was his custom"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "love-of-enemies",
+			"title": "Love of neighbour and enemy",
+			"question": "Is love of enemies new with Jesus?",
+			"summary": "Leviticus, Exodus and Proverbs on helping an enemy, Luke’s Samaritan, and a command that says love where others said help.",
+			"passages": [
+				"Matthew 5:43-45",
+				"Luke 10:29-37",
+				"Exodus 23:4-5",
+				"Romans 12:19-21"
+			],
+			"see": [
+				"Leviticus 19:18",
+				"Leviticus 19:34",
+				"Proverbs 25:21-22",
+				"Luke 6:27-36",
+				"John 13:34-35",
+				"Luke 23:34"
+			],
+			"context": [
+				"Exodus tells Israel to return the straying ox of an enemy. Proverbs says, “If your enemy is hungry, give him bread to eat”. Paul quotes the proverb and concludes, “overcome evil with good”. Paul gives this as Scripture and does not mention Jesus.",
+				"The command of Jesus goes further in its wording: “Love your enemies and pray for those who persecute you”. The reason is the conduct of God, who sends sun and rain on everyone.",
+				"In the parable the lawyer asks who counts as his neighbour. Jesus ends by asking who acted as one, and the answer is a Samaritan, “The one who showed him mercy”.",
+				"John has another emphasis. There the new commandment is “love one another”, said to the disciples about each other, and the Gospel has no command to love enemies."
+			],
+			"words": [
+				"H0157",
+				"G0025",
+				"G0026",
+				"G2190"
+			],
+			"language": [
+				"Popular books often contrast <a href=\"/lexicon/g0026/\"><em>agapē</em></a> as divine love with other Greek words for love. The Bible does not support this. In the Septuagint the related verb is used of Amnon’s desire for Tamar in 2 Samuel 13, and John uses two verbs for love with little difference."
+			],
+			"readings": [
+				{
+					"name": "New",
+					"text": "No earlier Jewish text has the words “love your enemies”."
+				},
+				{
+					"name": "The end of an old road",
+					"text": "Exodus and Proverbs already command good to an enemy. Jesus states openly what they imply."
+				},
+				{
+					"name": "Private or public",
+					"text": "Some limit the command to personal enemies and leave armies and courts aside. Others, the peace churches among them, allow no such limit."
+				}
+			],
+			"history": [
+				"Early Christian writers quoted the command as a mark of their communities. Justin says that “we who hated and destroyed one another” now live together and pray for enemies. The Didache opens its way of life with it. How it was squared with armies is the subject of the study on <a href=\"/biblical-ethics/church-and-state/\">church and state</a>."
+			],
+			"assessment": {
+				"text": "Help for an enemy is commanded in the Torah. The command to love one, in those words, is found first in Matthew and Luke, and most scholars think that it goes back to Jesus.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"meier",
+				"hays",
+				"justin-apology-1",
+				"didache"
+			],
+			"related": [
+				"biblical-ethics/jewish-context",
+				"biblical-ethics/forgiveness-between-people",
+				"biblical-ethics/jesus-and-paul"
+			],
+			"quotes": [
+				[
+					"Proverbs 25:21",
+					"If your enemy is hungry, give him bread to eat"
+				],
+				[
+					"Romans 12:21",
+					"overcome evil with good"
+				],
+				[
+					"Matthew 5:44",
+					"Love your enemies and pray for those who persecute you"
+				],
+				[
+					"Luke 10:37",
+					"The one who showed him mercy"
+				],
+				[
+					"John 13:34",
+					"love one another"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "justice-and-the-poor",
+			"title": "Justice and the poor",
+			"question": "What do the poor have a right to?",
+			"summary": "Gleaning, debt release and daily wages in the Torah, the anger of the prophets, and giving as something owed.",
+			"passages": [
+				"Leviticus 19:9-10",
+				"Deuteronomy 15:7-11",
+				"Amos 5:21-24",
+				"Luke 4:18-19"
+			],
+			"see": [
+				"Leviticus 25:8-17",
+				"Isaiah 58:6-7",
+				"Jeremiah 22:13-16",
+				"James 5:1-4",
+				"Matthew 25:34-40"
+			],
+			"context": [
+				"The Torah treats help for the poor as law. The edge of the field belongs to them. Debts are released every seventh year, and a lender must not refuse because the year is near: “you shall open your hand to him”. Wages are due the same day.",
+				"The same chapter hopes that “there will be no poor among you” and admits a few verses later that “there will never cease to be poor in the land”. When Jesus says that the poor are always with you, he is quoting a verse that goes on to command giving.",
+				"The prophets measure worship by this. Through Amos God rejects feasts and songs and asks to “let justice roll down like waters”. In Isaiah 58 the fast God chooses is “to share your bread with the hungry”.",
+				"Luke has Jesus open his work with Isaiah’s “good news to the poor”. James tells rich landowners that the wages they kept back “are crying out against you”."
+			],
+			"words": [
+				"H6666",
+				"H4941",
+				"H0034",
+				"G4434"
+			],
+			"language": [
+				"In Deuteronomy the poor person is a brother. The word <a href=\"/lexicon/h0034/\"><em>evyon</em></a> means someone in need. Greek <a href=\"/lexicon/g4434/\"><em>ptōchos</em></a> is strong: a beggar, someone with nothing."
+			],
+			"readings": [
+				{
+					"name": "A right",
+					"text": "What is left in the field is not a gift from the owner. The poor may take it."
+				},
+				{
+					"name": "Charity",
+					"text": "The laws have no court to enforce them. They appeal to the giver’s heart and to God’s blessing."
+				},
+				{
+					"name": "A programme",
+					"text": "Some modern readers find in the jubilee of Leviticus 25 a model for ending debt and land loss. There is little evidence that it was ever carried out."
+				}
+			],
+			"history": [
+				"By the second century BCE giving had become a central religious act. Tobit tells his son, <a href=\"/bible/tobit/4/#v7\">“Give alms of thy substance”</a>, and Sirach says that <a href=\"/bible/sirach/3/#v30\">alms “maketh an atonement for sins”</a>. Gary Anderson has traced how Jews and Christians came to think of gifts to the poor as treasure laid up in heaven, the picture used in Matthew 6:20."
+			],
+			"assessment": {
+				"text": "The Bible makes provision for the poor a duty and calls failure to meet it injustice. It does not ask for equal wealth, and it mostly leaves enforcement to conscience and to God.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"houston",
+				"anderson-charity",
+				"barton-ethics",
+				"rhee"
+			],
+			"related": [
+				"biblical-ethics/hebrew-ethics",
+				"biblical-ethics/wealth-and-renunciation",
+				"biblical-ethics/community-of-goods"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 15:8",
+					"you shall open your hand to him"
+				],
+				[
+					"Deuteronomy 15:4",
+					"there will be no poor among you"
+				],
+				[
+					"Deuteronomy 15:11",
+					"there will never cease to be poor in the land"
+				],
+				[
+					"Amos 5:24",
+					"let justice roll down like waters"
+				],
+				[
+					"Isaiah 58:7",
+					"to share your bread with the hungry"
+				],
+				[
+					"Luke 4:18",
+					"good news to the poor"
+				],
+				[
+					"James 5:4",
+					"are crying out against you"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "forgiveness-between-people",
+			"title": "Forgiving one another",
+			"question": "Must people forgive without limit?",
+			"summary": "Seventy-seven times, but if he repents: forgiveness between people in the Gospels, in Sirach and in the Mishnah.",
+			"passages": [
+				"Matthew 18:21-22",
+				"Luke 17:3-4",
+				"Matthew 6:14-15",
+				"Genesis 50:19-21"
+			],
+			"see": [
+				"Matthew 18:23-35",
+				"Matthew 18:15-17",
+				"Mark 11:25",
+				"Colossians 3:13",
+				"Luke 23:34"
+			],
+			"context": [
+				"Peter offers seven times and is told “seventy-seven times”. The number turns round Genesis 4:24, where Lamech boasts of being avenged seventy-sevenfold. Luke’s version has a condition: “If your brother sins, rebuke him, and if he repents, forgive him”.",
+				"In the parable that follows in Matthew, a servant let off a huge debt has another man jailed for a small one, and the pardon is withdrawn. The point is stated without softening: God will do the same “if you do not forgive your brother from your heart”.",
+				"The Hebrew Bible has few scenes of one person forgiving another. The clearest is Joseph, who asks his brothers, “am I in the place of God?” and promises to feed them."
+			],
+			"words": [
+				"G0863",
+				"H5375",
+				"H5545",
+				"G5483"
+			],
+			"language": [
+				"Greek <a href=\"/lexicon/g0863/\"><em>aphiēmi</em></a> means to let go, and is used of debts. The Lord’s Prayer in Matthew has “debts”, and in Luke “sins”. Hebrew keeps one verb for God alone: <a href=\"/lexicon/h5545/\"><em>salach</em></a>, to pardon, never has a human subject in the Bible. For people it uses <a href=\"/lexicon/h5375/\"><em>nasa</em></a>, to lift or carry away."
+			],
+			"readings": [
+				{
+					"name": "Without condition",
+					"text": "Forgive whether or not the other is sorry, as Jesus does for those who crucify him in Luke 23:34."
+				},
+				{
+					"name": "On repentance",
+					"text": "Luke 17:3 sets the order: rebuke, repentance, pardon."
+				},
+				{
+					"name": "Between fellow members",
+					"text": "Matthew 18 deals with a “brother”. It also provides for putting out one who will not listen, so forgiveness does not remove discipline."
+				}
+			],
+			"history": [
+				"The link between forgiving and being forgiven is older than the Gospels. Sirach asks how someone who shows no mercy can <a href=\"/bible/sirach/28/#v4\">“ask forgiveness of his own sins”</a>. The Mishnah puts the duty on the offender: “for transgressions between a person and another, Yom Kippur does not atone until he appeases the other person”. The Testament of Gad says to forgive the one who confesses, and to forgive even one who does not, leaving vengeance to God."
+			],
+			"assessment": {
+				"text": "The sayings set no limit on how often. On whether repentance must come first, Matthew and Luke do not say the same thing, and Luke 23:34 is missing from some of the oldest manuscripts.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mishnah-yoma",
+				"testaments",
+				"talmud-yoma",
+				"sanders-jesus"
+			],
+			"related": [
+				"biblical-ethics/love-of-enemies",
+				"peccatism/repentance-and-forgiveness",
+				"saviourism/forgiveness-without-blood"
+			],
+			"quotes": [
+				[
+					"Matthew 18:22",
+					"seventy-seven times"
+				],
+				[
+					"Luke 17:3",
+					"If your brother sins, rebuke him, and if he repents, forgive him"
+				],
+				[
+					"Matthew 18:35",
+					"if you do not forgive your brother from your heart"
+				],
+				[
+					"Genesis 50:19",
+					"am I in the place of God?"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "wealth-and-renunciation",
+			"title": "Wealth and giving it up",
+			"question": "Does Jesus tell everyone to sell what they have?",
+			"summary": "The rich man, the camel and the widow’s coins, with Zacchaeus and the women who paid: a hard demand and who it was for.",
+			"passages": [
+				"Mark 10:21-25",
+				"Luke 12:33-34",
+				"Luke 14:33",
+				"Luke 19:8-9"
+			],
+			"see": [
+				"Matthew 6:19-24",
+				"Luke 8:1-3",
+				"Luke 16:19-31",
+				"Proverbs 30:8-9",
+				"Mark 12:41-44"
+			],
+			"context": [
+				"The words to the rich man are addressed to one person. Luke gives the disciples a general form: “Sell your possessions, and give to the needy”, and tells the crowds that “any one of you who does not renounce all that he has cannot be my disciple”.",
+				"Others in the same Gospel keep what they have. Zacchaeus gives half and is told that “salvation has come to this house”. A group of women supports Jesus “out of their means”. Martha has a house.",
+				"The Hebrew Bible usually counts wealth as a blessing, and also sees its danger. A prayer in Proverbs asks, “give me neither poverty nor riches”."
+			],
+			"words": [
+				"G3126",
+				"G4149",
+				"G2932"
+			],
+			"language": [
+				"The Gospels keep an Aramaic word for wealth, <a href=\"/lexicon/g3126/\"><em>mammon</em></a>, and speak of it as a master that people serve. In Mark 10:25 the camel and the needle are meant literally: it cannot be done. The story of a small gate in Jerusalem called the Needle’s Eye has no ancient evidence."
+			],
+			"readings": [
+				{
+					"name": "For all",
+					"text": "Every disciple should give up private property. Francis of Assisi took it so for himself and his brothers."
+				},
+				{
+					"name": "For some",
+					"text": "A counsel for those who seek perfection, following “If you would be perfect”, which only Matthew has."
+				},
+				{
+					"name": "Of the heart",
+					"text": "Be free of attachment, whatever you own."
+				}
+			],
+			"history": [
+				"Clement of Alexandria wrote for rich Christians about the year 200. Jesus, he said, does not tell the man to throw away his property but “bids him banish from his soul his notions about wealth”, and he asked how anyone could feed the hungry with nothing. Antony of Egypt heard the same verse read in church and gave his land away. Both readings have lasted."
+			],
+			"assessment": {
+				"text": "Luke reports both a general command to sell and disciples who do not. The heart reading is old and humane, but it was worked out for people who wished to keep their property, and the texts are blunter than it is.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"clement-rich-man",
+				"athanasius-antony",
+				"rhee",
+				"anderson-charity",
+				"hays"
+			],
+			"related": [
+				"biblical-ethics/justice-and-the-poor",
+				"biblical-ethics/asceticism",
+				"biblical-ethics/community-of-goods"
+			],
+			"quotes": [
+				[
+					"Luke 12:33",
+					"Sell your possessions, and give to the needy"
+				],
+				[
+					"Luke 14:33",
+					"any one of you who does not renounce all that he has cannot be my disciple"
+				],
+				[
+					"Luke 19:9",
+					"salvation has come to this house"
+				],
+				[
+					"Luke 8:3",
+					"out of their means"
+				],
+				[
+					"Proverbs 30:8",
+					"give me neither poverty nor riches"
+				],
+				[
+					"Matthew 19:21",
+					"If you would be perfect"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "asceticism",
+			"title": "Asceticism and the spiritual life",
+			"question": "Was Jesus an ascetic?",
+			"summary": "John came neither eating nor drinking; Jesus did both. Vows, fasting, celibacy and the desert, from the Nazirites to the monks.",
+			"passages": [
+				"Matthew 11:18-19",
+				"Matthew 19:10-12",
+				"Colossians 2:20-23",
+				"1 Timothy 4:1-5"
+			],
+			"see": [
+				"Numbers 6:1-8",
+				"Ecclesiastes 9:7",
+				"Mark 1:35",
+				"1 Corinthians 7:25-35",
+				"1 Corinthians 9:24-27"
+			],
+			"context": [
+				"The Hebrew Bible has fasts and temporary vows, such as the Nazirite’s, and it has “eat your bread with joy, and drink your wine with a merry heart”. Marriage and children are the normal hope.",
+				"Jesus is contrasted with John the Baptist on this point. John “came neither eating nor drinking”, while Jesus is called “A glutton and a drunkard”. Yet he has no home and no wife is ever mentioned, he prays alone at night, and he speaks of some who are “eunuchs for the sake of the kingdom of heaven”.",
+				"The letters pull two ways. Paul prefers the single life because “the appointed time has grown very short”. Colossians mocks the rules “Do not handle, Do not taste, Do not touch”, and First Timothy condemns those “who forbid marriage and require abstinence from foods”."
+			],
+			"words": [
+				"H5139",
+				"G2135",
+				"G1467",
+				"G3521"
+			],
+			"language": [
+				"Paul’s word for self-control, <a href=\"/lexicon/g1467/\"><em>enkrateuomai</em></a>, comes from athletics in 1 Corinthians 9:25. Our word “ascetic” has the same background: Greek askēsis is training. It does not occur in the New Testament."
+			],
+			"readings": [
+				{
+					"name": "A call for some",
+					"text": "Celibacy is a gift, not a rule: “Not everyone can receive this saying”."
+				},
+				{
+					"name": "A higher way",
+					"text": "From the second century on many Christians ranked virginity above marriage."
+				},
+				{
+					"name": "Against the grain",
+					"text": "The Reformers read Colossians and First Timothy as a verdict on vows and monasteries."
+				}
+			],
+			"history": [
+				"Jewish groups lived this way before the monks did. Philo describes Essenes who hold goods in common and avoid cities. In the late third century Antony went into the Egyptian desert. In the sixth Benedict wrote a rule that divides the day between prayer, reading and work, and calls the monastery a “school for the service of the Lord”. Peter Brown has shown how much early Christian renunciation meant to those who chose it, women as well as men."
+			],
+			"assessment": {
+				"text": "Jesus was celibate and homeless as far as the sources show, but he did not teach hardship as a good in itself, and his opponents noticed the difference from John. Monastic life draws on some of his sayings and on ideas from elsewhere.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"philo-good-person",
+				"athanasius-antony",
+				"benedict-rule",
+				"brown-body"
+			],
+			"related": [
+				"biblical-ethics/wealth-and-renunciation",
+				"biblical-ethics/religious-observance",
+				"biblical-ethics/pauline-ethics"
+			],
+			"quotes": [
+				[
+					"Ecclesiastes 9:7",
+					"eat your bread with joy, and drink your wine with a merry heart"
+				],
+				[
+					"Matthew 11:18",
+					"came neither eating nor drinking"
+				],
+				[
+					"Matthew 11:19",
+					"A glutton and a drunkard"
+				],
+				[
+					"Matthew 19:12",
+					"eunuchs for the sake of the kingdom of heaven"
+				],
+				[
+					"1 Corinthians 7:29",
+					"the appointed time has grown very short"
+				],
+				[
+					"Colossians 2:21",
+					"Do not handle, Do not taste, Do not touch"
+				],
+				[
+					"1 Timothy 4:3",
+					"who forbid marriage and require abstinence from foods"
+				],
+				[
+					"Matthew 19:11",
+					"Not everyone can receive this saying"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-and-the-law",
+			"title": "Jesus and the law of Moses",
+			"question": "Did Jesus change the commandments?",
+			"summary": "Not an iota will pass, and yet: divorce, oaths and an eye for an eye. Where Jesus tightens the law, and where he seems to replace it.",
+			"passages": [
+				"Matthew 5:17-19",
+				"Mark 10:2-9",
+				"Deuteronomy 24:1",
+				"Matthew 5:33-37"
+			],
+			"see": [
+				"Matthew 5:31-32",
+				"Matthew 19:3-9",
+				"Exodus 21:23-25",
+				"Numbers 30:2",
+				"Luke 16:16-18",
+				"1 Corinthians 7:10-11"
+			],
+			"context": [
+				"Matthew 5:18 is as strong as can be: “not an iota, not a dot, will pass from the Law until all is accomplished”. No law is broken by someone who controls anger or avoids lust, so the first contrasts in the Sermon are stricter than the law and do not contradict it.",
+				"Divorce is harder. Deuteronomy 24 assumes a man may write a certificate. Jesus says that Moses wrote this “Because of your hardness of heart” and appeals from Moses to creation: “What therefore God has joined together, let not man separate”. He sets one part of the Torah over another.",
+				"Oaths are similar. The law requires that oaths be kept, and in places that they be sworn. Jesus says, “Do not take an oath at all”. Someone who never swears breaks no vow, though a court could still demand an oath."
+			],
+			"words": [
+				"H3748",
+				"G0647",
+				"H7621",
+				"G3727"
+			],
+			"language": [
+				"Deuteronomy allows divorce over “some indecency”, in Hebrew ervat davar. The schools argued over the phrase. In the Mishnah the house of Shammai limits it to sexual wrongdoing, and the house of Hillel allows divorce even “because she burned or over-salted his dish”. The question put to Jesus in Matthew 19:3, whether a man may divorce “for any cause”, is that debate."
+			],
+			"readings": [
+				{
+					"name": "He upheld it",
+					"text": "He taught the law as it was meant from the start. Nothing he forbids is commanded by Moses."
+				},
+				{
+					"name": "He went beyond it",
+					"text": "He spoke on his own authority, and on divorce and oaths he took back what the law had allowed."
+				},
+				{
+					"name": "Matthew’s Jesus",
+					"text": "The verses on every iota reflect Matthew and his community, who kept the law. Mark and Luke have less of this, though Luke 16:17 is close."
+				}
+			],
+			"history": [
+				"The ban on divorce was a problem from the start. Paul cites it as the Lord’s and then adds a case of his own in 1 Corinthians 7:12-15. Matthew has an exception that Mark and Luke lack. James 5:12 repeats the ban on oaths without saying who gave it. Most churches have allowed oaths in court, and Quakers and Mennonites have refused them."
+			],
+			"assessment": {
+				"text": "Jesus did not reject the Torah, and on most points he asks for more than it does. On divorce he forbids what Deuteronomy permits. Since the same teaching is in Mark, in Paul and behind Matthew and Luke, it is among the best attested things he said.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"meier",
+				"mishnah-gittin",
+				"sanders-jesus",
+				"davies"
+			],
+			"related": [
+				"biblical-ethics/sermon-on-the-mount",
+				"biblical-ethics/religious-observance",
+				"peccatism/sin-and-law"
+			],
+			"quotes": [
+				[
+					"Matthew 5:18",
+					"not an iota, not a dot, will pass from the Law until all is accomplished"
+				],
+				[
+					"Mark 10:5",
+					"Because of your hardness of heart"
+				],
+				[
+					"Mark 10:9",
+					"What therefore God has joined together, let not man separate"
+				],
+				[
+					"Matthew 5:34",
+					"Do not take an oath at all"
+				],
+				[
+					"Matthew 19:3",
+					"for any cause"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "religious-institutions",
+			"title": "Temple, priests and teachers",
+			"question": "What did Jesus have against the religious leaders?",
+			"summary": "Tables overturned in the temple and woes against scribes: a protest in the line of the prophets, and how it was later misused.",
+			"passages": [
+				"Mark 11:15-17",
+				"Jeremiah 7:9-11",
+				"Matthew 23:2-4",
+				"Matthew 23:8-12"
+			],
+			"see": [
+				"Mark 12:38-44",
+				"Isaiah 1:11-17",
+				"Luke 11:37-52",
+				"Matthew 17:24-27",
+				"Acts 15:5"
+			],
+			"context": [
+				"The charge in the temple is made of two quotations. One is Isaiah’s hope for a house of prayer for all nations. The other is Jeremiah, who stood in the first temple and asked whether it had become “a den of robbers”. A den is where robbers go to feel safe. Jeremiah’s hearers did wrong outside and trusted the building to protect them.",
+				"Against the scribes he says that they “devour widows’ houses and for a pretense make long prayers”. In Matthew 23 the first complaint is that “they preach, but do not practice”, and the hearers are still told to do what they say, because they “sit on Moses’ seat”.",
+				"He tells his followers not to use titles: “you are not to be called rabbi, for you have one teacher, and you are all brothers”, and to “call no man your father on earth”."
+			],
+			"words": [
+				"G5273",
+				"G2411",
+				"G1122",
+				"G5330"
+			],
+			"language": [
+				"Greek <a href=\"/lexicon/g5273/\"><em>hypokritēs</em></a> meant an actor. In the Gospels it is a word for someone whose conduct and claims do not match."
+			],
+			"readings": [
+				{
+					"name": "Reform",
+					"text": "He wanted the temple used rightly. He taught in it, and in Matthew 17 he has the temple tax paid."
+				},
+				{
+					"name": "A sign of its end",
+					"text": "E. P. Sanders: overturning the tables acted out the destruction of the temple, which he expected God to replace."
+				},
+				{
+					"name": "Rejection",
+					"text": "He opposed priesthood and temple as such. This is a later Christian reading with little support in the first three Gospels."
+				}
+			],
+			"history": [
+				"The woes are sharp, and Matthew’s are sharper than Mark’s. Many scholars hear in them the quarrel of Matthew’s own community with other Jews after the temple fell in 70. Later Christians turned them against Jews as a people, with terrible results. In their setting they are criticism of teachers by another Jewish teacher, no harsher than Isaiah or Jeremiah. Jewish texts make the same charge: the Talmud, in Sotah 22b, lists kinds of Pharisee who act for show."
+			],
+			"assessment": {
+				"text": "The protest concerns conduct, above all exploiting the poor under cover of piety. It is not an attack on Judaism, and churches with titles, buildings and wealth have as much to fear from it as anyone.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders-jesus",
+				"sanders-practice",
+				"klawans",
+				"talmud-sotah"
+			],
+			"related": [
+				"biblical-ethics/religious-observance",
+				"biblical-ethics/community-of-goods",
+				"biblical-ethics/justice-and-the-poor"
+			],
+			"quotes": [
+				[
+					"Jeremiah 7:11",
+					"a den of robbers"
+				],
+				[
+					"Mark 12:40",
+					"devour widows’ houses and for a pretense make long prayers"
+				],
+				[
+					"Matthew 23:3",
+					"they preach, but do not practice"
+				],
+				[
+					"Matthew 23:2",
+					"sit on Moses’ seat"
+				],
+				[
+					"Matthew 23:8",
+					"you are not to be called rabbi, for you have one teacher, and you are all brothers"
+				],
+				[
+					"Matthew 23:9",
+					"call no man your father on earth"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "pauline-ethics",
+			"title": "The ethics of Paul",
+			"question": "If people are free from the law, why should they behave?",
+			"summary": "Paul’s answer to a question he was asked: Spirit, body and love of neighbour. What he took from the law and what he let go.",
+			"passages": [
+				"Romans 6:1-4",
+				"Galatians 5:13-14",
+				"Romans 13:8-10",
+				"1 Corinthians 13:4-7"
+			],
+			"see": [
+				"Galatians 5:16-23",
+				"Romans 12:9-21",
+				"1 Corinthians 6:12-20",
+				"Philippians 2:3-8",
+				"1 Thessalonians 4:1-8"
+			],
+			"context": [
+				"Paul’s critics drew the obvious conclusion from his gospel: “Are we to continue in sin that grace may abound?” His answer is that the baptised have died to sin and should “walk in newness of life”.",
+				"His ethics often argues from what has happened to what should follow. Christians have been set free, so they should not use freedom “as an opportunity for the flesh”. They live by the Spirit, whose fruit is “love, joy, peace, patience, kindness, goodness, faithfulness”. They are one body, so each should look to the others.",
+				"He says that believers are “not under the law”, and yet love is “the fulfilling of the law”, and he lists four of the Ten Commandments to show it. Circumcision, food and days he leaves open to conscience or refuses to impose."
+			],
+			"words": [
+				"G4151",
+				"G4561",
+				"G1657",
+				"G0026"
+			],
+			"language": [
+				"<a href=\"/lexicon/g4561/\"><em>Sarx</em></a>, “flesh”, is not simply the body. The works of the flesh in Galatians 5 include envy and strife. The body itself Paul calls “a temple of the Holy Spirit”."
+			],
+			"readings": [
+				{
+					"name": "Gift, then demand",
+					"text": "What God has done comes first and conduct follows from it. Victor Furnish made this the key to Paul."
+				},
+				{
+					"name": "Jewish norms for Gentiles",
+					"text": "On sex, idols and honesty Paul keeps the standards of the synagogue. What he drops are the marks that separate Jews from others."
+				},
+				{
+					"name": "Advice for a short time",
+					"text": "Much of 1 Corinthians 7 depends on his belief that “the present form of this world is passing away”."
+				}
+			],
+			"history": [
+				"Lists of vices and virtues like Paul’s are common in Greek moral writing and in Hellenistic Jewish books such as Wisdom. The household codes in Ephesians 5 and 6 and Colossians 3, on wives, children and slaves, also follow a Greek pattern. Many scholars think that those two letters were written by followers of Paul."
+			],
+			"assessment": {
+				"text": "Paul does not teach that conduct is indifferent. He grounds it in the Spirit and in love, and keeps much of the moral content of the Torah while denying that Gentiles are bound by the whole. Whether that position is consistent has been argued since Romans was first read.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"furnish",
+				"hays",
+				"sanders-law"
+			],
+			"related": [
+				"biblical-ethics/jesus-and-paul",
+				"biblical-ethics/ethics-and-salvation",
+				"saviourism/pauline-soteriology"
+			],
+			"quotes": [
+				[
+					"Romans 6:1",
+					"Are we to continue in sin that grace may abound?"
+				],
+				[
+					"Romans 6:4",
+					"walk in newness of life"
+				],
+				[
+					"Galatians 5:13",
+					"as an opportunity for the flesh"
+				],
+				[
+					"Galatians 5:22",
+					"love, joy, peace, patience, kindness, goodness, faithfulness"
+				],
+				[
+					"Galatians 5:18",
+					"not under the law"
+				],
+				[
+					"Romans 13:10",
+					"the fulfilling of the law"
+				],
+				[
+					"1 Corinthians 6:19",
+					"a temple of the Holy Spirit"
+				],
+				[
+					"1 Corinthians 7:31",
+					"the present form of this world is passing away"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "jesus-and-paul",
+			"title": "Jesus and Paul on how to live",
+			"question": "Did Paul teach the ethics of Jesus?",
+			"summary": "Where the letters echo Jesus, where Paul cites him by name, and where the two differ: a comparison in both directions.",
+			"passages": [
+				"1 Corinthians 7:10-12",
+				"Romans 12:14",
+				"Romans 14:14",
+				"1 Corinthians 9:14-15"
+			],
+			"see": [
+				"Matthew 5:44",
+				"Mark 7:15",
+				"Mark 10:11-12",
+				"Romans 13:8-10",
+				"Mark 12:28-31",
+				"Galatians 5:1-6",
+				"Matthew 5:17-20"
+			],
+			"context": [
+				"Paul rarely quotes Jesus. On conduct he appeals to the Lord twice in First Corinthians. On divorce he writes, “not I, but the Lord”, and marks the next advice as his own: “I, not the Lord”. On pay for preachers he cites a command of the Lord and then says that he has not made use of it.",
+				"Other lines sound like Jesus and do not say so. “Bless those who persecute you” is close to Luke 6:28. Paul’s summary of the law in love of neighbour matches Mark 12, though Paul leaves out love of God in that place. “nothing is unclean in itself” is near Mark 7:15, and Paul adds that he is “persuaded in the Lord Jesus”.",
+				"There are differences. Jesus in the first three Gospels speaks constantly of the kingdom of God, Paul seldom. Jesus tells a man who asks about eternal life to keep the commandments. Paul says that “one is justified by faith apart from works of the law”. Matthew’s Jesus warns against relaxing the least commandment, while Paul tells Gentiles that if they accept circumcision “Christ will be of no advantage to you”."
+			],
+			"words": [
+				"G2962",
+				"G3551",
+				"G0932",
+				"G1343"
+			],
+			"language": [
+				"When Paul says <a href=\"/lexicon/g2962/\"><em>the Lord</em></a> he usually means the risen Jesus, so “a command of the Lord” may be a saying handed down or, as some have argued, a word received by a prophet. In 1 Corinthians 7 it matches the Gospel tradition closely enough to make a saying likely."
+			],
+			"readings": [
+				{
+					"name": "One message",
+					"text": "Paul knew the teaching and applied it to Gentiles in cities. David Wenham collects the echoes and finds many."
+				},
+				{
+					"name": "Two religions",
+					"text": "William Wrede called Paul the second founder of Christianity: Jesus taught about God, Paul taught about Jesus."
+				},
+				{
+					"name": "Different questions",
+					"text": "Jesus spoke to Jews in Galilee and Judaea who already had the law. Paul wrote to former pagans who asked whether they needed it."
+				}
+			],
+			"history": [
+				"The question is modern in this form, but the tension is old. James 2:24 says that a person is justified “by works and not by faith alone”, and Second Peter admits that in Paul’s letters “There are some things in them that are hard to understand”. Paul himself says that he spent only fifteen days with Peter, three years after his call (Galatians 1:18)."
+			],
+			"assessment": {
+				"text": "On love, enemies, marriage and paying taxes the two agree closely. On the standing of the law they do not say the same thing, at least if Matthew reports Jesus rightly. How far the difference comes from their audiences is where the argument still lies.",
+				"confidence": "disputed",
+				"reception": "unknown"
+			},
+			"sources": [
+				"wenham",
+				"furnish",
+				"sanders-law",
+				"hays"
+			],
+			"related": [
+				"biblical-ethics/pauline-ethics",
+				"biblical-ethics/jesus-and-the-law",
+				"saviourism/salvation-according-to-jesus",
+				"saviourism/pauline-soteriology"
+			],
+			"quotes": [
+				[
+					"1 Corinthians 7:10",
+					"not I, but the Lord"
+				],
+				[
+					"1 Corinthians 7:12",
+					"I, not the Lord"
+				],
+				[
+					"Romans 12:14",
+					"Bless those who persecute you"
+				],
+				[
+					"Romans 14:14",
+					"nothing is unclean in itself"
+				],
+				[
+					"Romans 14:14",
+					"persuaded in the Lord Jesus"
+				],
+				[
+					"Romans 3:28",
+					"one is justified by faith apart from works of the law"
+				],
+				[
+					"Galatians 5:2",
+					"Christ will be of no advantage to you"
+				],
+				[
+					"James 2:24",
+					"by works and not by faith alone"
+				],
+				[
+					"2 Peter 3:16",
+					"There are some things in them that are hard to understand"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "ethics-and-salvation",
+			"title": "Conduct and salvation",
+			"question": "Does how people live decide whether they are saved?",
+			"summary": "Judged by works, saved by grace: texts from Ezekiel, Matthew, Paul and James that have to be read together.",
+			"passages": [
+				"Matthew 16:27",
+				"Romans 2:6-7",
+				"Ephesians 2:8-10",
+				"James 2:14-17"
+			],
+			"see": [
+				"Ezekiel 18:21-23",
+				"Matthew 7:21-23",
+				"Matthew 25:31-46",
+				"2 Corinthians 5:10",
+				"Philippians 2:12-13",
+				"Revelation 20:12"
+			],
+			"context": [
+				"That God judges by deeds is said almost everywhere in the Bible. Jesus says the Son of Man “will repay each person according to what he has done”. Paul agrees: God “will render to each one according to his works”. In Revelation the dead are judged “by what was written in the books, according to what they had done”.",
+				"That people are saved by grace is said as plainly. Ephesians calls salvation “the gift of God”, “not a result of works, so that no one may boast”. The next verse says what the gift is for: “created in Christ Jesus for good works”.",
+				"Paul can put both in one sentence: “work out your own salvation with fear and trembling”, “for it is God who works in you”. James, from the other side, says that faith without works “is dead”."
+			],
+			"words": [
+				"G2041",
+				"G5485",
+				"G4102",
+				"G1344"
+			],
+			"language": [
+				"Paul’s phrase is usually “works of the law”, and James writes only of <a href=\"/lexicon/g2041/\"><em>works</em></a>. James’s examples are food and clothing for the poor. Paul’s quarrel in Galatians is over circumcision and food. Part of the clash is about different works."
+			],
+			"readings": [
+				{
+					"name": "Works as fruit",
+					"text": "Good conduct shows that faith is real and earns nothing. This is the usual Protestant answer."
+				},
+				{
+					"name": "Faith working through love",
+					"text": "The Catholic answer: justification begins as a gift and grows through what people do with it."
+				},
+				{
+					"name": "Two judgements",
+					"text": "Some hold that works decide rewards, not salvation itself, citing 1 Corinthians 3:12-15."
+				},
+				{
+					"name": "Repentance and deeds",
+					"text": "Read without Paul, Ezekiel 18 and Matthew 25 ask for turning and for deeds, and say nothing further."
+				}
+			],
+			"history": [
+				"The Augsburg Confession of 1530 teaches that faith is bound to bring forth good fruits, and that no one should trust in them for forgiveness. Trent answered in 1547 that the justified grow in the righteousness they have received through good works. In 1999 Lutherans and Catholics signed a joint statement that says good works follow from justification and are its fruits. The hub on <a href=\"/saviourism/\">Saviourism</a> follows this debate in detail."
+			],
+			"assessment": {
+				"text": "No part of the New Testament says that conduct does not matter at the judgement. The disagreement is over whether it is the ground of the verdict or the evidence for it, and the texts do not all lean the same way.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"augsburg",
+				"trent-6",
+				"jddj",
+				"hays",
+				"sanders"
+			],
+			"related": [
+				"saviourism/faith-and-works",
+				"biblical-ethics/pauline-ethics",
+				"peccatism/repentance-and-forgiveness"
+			],
+			"quotes": [
+				[
+					"Matthew 16:27",
+					"will repay each person according to what he has done"
+				],
+				[
+					"Romans 2:6",
+					"will render to each one according to his works"
+				],
+				[
+					"Revelation 20:12",
+					"by what was written in the books, according to what they had done"
+				],
+				[
+					"Ephesians 2:8",
+					"the gift of God"
+				],
+				[
+					"Ephesians 2:9",
+					"not a result of works, so that no one may boast"
+				],
+				[
+					"Ephesians 2:10",
+					"created in Christ Jesus for good works"
+				],
+				[
+					"Philippians 2:12",
+					"work out your own salvation with fear and trembling"
+				],
+				[
+					"Philippians 2:13",
+					"for it is God who works in you"
+				],
+				[
+					"James 2:17",
+					"is dead"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "community-of-goods",
+			"title": "Common life and shared goods",
+			"question": "Did the first Christians hold property in common?",
+			"summary": "Acts describes believers who sold their land and shared. What was shared, for how long, and what later churches kept of it.",
+			"passages": [
+				"Acts 2:44-45",
+				"Acts 4:32-35",
+				"2 Corinthians 8:13-14"
+			],
+			"see": [
+				"Acts 5:1-11",
+				"Acts 6:1-6",
+				"Galatians 2:10",
+				"1 Corinthians 11:20-22",
+				"James 2:1-7"
+			],
+			"context": [
+				"Acts says that the believers in Jerusalem “had all things in common” and that “There was not a needy person among them”. The second line repeats the promise of Deuteronomy 15:4.",
+				"The giving was not forced. Peter tells Ananias about his land, “While it remained unsold, did it not remain your own?” His offence is the lie. Mary, the mother of John Mark, still has a house in Acts 12.",
+				"Paul organised a collection from his churches for the poor in Jerusalem. He asks for “that there may be fairness”, so that one group’s plenty meets another’s need. In Corinth he found the rich eating well at the common meal while others went hungry, and told them that it was not the Lord’s supper they were eating."
+			],
+			"words": [
+				"G2842",
+				"G2839",
+				"G2471",
+				"G1248"
+			],
+			"language": [
+				"<a href=\"/lexicon/g2842/\"><em>Koinōnia</em></a>, often “fellowship”, comes from <a href=\"/lexicon/g2839/\"><em>koinos</em></a>, common, and Paul uses it for the collection itself. In 2 Corinthians 8 the word translated fairness is <a href=\"/lexicon/g2471/\"><em>isotēs</em></a>, equality."
+			],
+			"readings": [
+				{
+					"name": "An event",
+					"text": "A short burst of generosity in one city, described by Luke with admiration."
+				},
+				{
+					"name": "An ideal",
+					"text": "Luke echoes a Greek saying that friends hold all things in common, and paints the first days as a golden age."
+				},
+				{
+					"name": "A rule",
+					"text": "Monks, and later the Hutterites, took Acts 2 and 4 as a pattern to be followed."
+				}
+			],
+			"history": [
+				"There were Jewish precedents: Philo says that the Essenes shared house, clothing and wages. In the second century Justin says that Christians “bring what we have into a common stock”, and Tertullian that “All things are common among us but our wives”. Both also describe regular voluntary gifts for orphans, prisoners and the sick, which suggests organised charity more than common ownership."
+			],
+			"assessment": {
+				"text": "Something of the kind happened in Jerusalem, and it was voluntary and partial. It did not become the rule of the churches. What lasted was a common fund for the poor.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"philo-good-person",
+				"justin-apology-1",
+				"tertullian-apology",
+				"rhee"
+			],
+			"related": [
+				"biblical-ethics/justice-and-the-poor",
+				"biblical-ethics/wealth-and-renunciation",
+				"biblical-ethics/household-and-slavery"
+			],
+			"quotes": [
+				[
+					"Acts 2:44",
+					"had all things in common"
+				],
+				[
+					"Acts 4:34",
+					"There was not a needy person among them"
+				],
+				[
+					"Acts 5:4",
+					"While it remained unsold, did it not remain your own?"
+				],
+				[
+					"2 Corinthians 8:14",
+					"that there may be fairness"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "household-and-slavery",
+			"title": "Household, slaves and equality",
+			"question": "Did the churches change the order of the household?",
+			"summary": "Neither slave nor free, and yet servants obey: baptism, the household codes, and what Christians did about slavery.",
+			"passages": [
+				"Galatians 3:28",
+				"Ephesians 6:5-9",
+				"1 Corinthians 7:21-23",
+				"Philemon 1:15-17"
+			],
+			"see": [
+				"Colossians 3:18-25",
+				"Ephesians 5:21-25",
+				"1 Peter 2:18-20",
+				"1 Timothy 6:1-2",
+				"Romans 16:1-7"
+			],
+			"context": [
+				"Paul says of the baptised that “there is neither slave nor free, there is no male and female”. The same body of letters tells slaves to obey “with fear and trembling” and wives to submit.",
+				"Greek advice on the household was usually addressed to its master. These codes speak to wives, children and slaves as well, and they give the master a duty: he is told to “stop your threatening, knowing that he who is both their Master and yours is in heaven”. They are not told to free anyone.",
+				"Paul’s advice to slaves in 1 Corinthians 7:21 ends with an unclear phrase. The ESV has “if you can gain your freedom, avail yourself of the opportunity”. Philemon is asked to receive Onesimus back “as a beloved brother”. Whether he is also asked to free him is left for him to work out."
+			],
+			"words": [
+				"G1401",
+				"G1658",
+				"G5293",
+				"G2962"
+			],
+			"language": [
+				"The Greek <a href=\"/lexicon/g1401/\"><em>doulos</em></a> means a slave, a person who could be bought and sold. The ESV’s “bondservant” is gentler than the word. In 1 Corinthians 7:21 the Greek says only “rather use it”, and readers from the early church on have supplied either freedom or slavery."
+			],
+			"readings": [
+				{
+					"name": "Spiritual equality only",
+					"text": "All are equal before God, and social ranks stay as they are."
+				},
+				{
+					"name": "A slow change from within",
+					"text": "Treating a slave as a brother made slavery impossible to defend in the end."
+				},
+				{
+					"name": "A step back",
+					"text": "Paul’s own letters are bolder, and the later ones brought churches into line with Roman households."
+				}
+			],
+			"history": [
+				"Christians owned slaves for centuries. Augustine held that slavery is “introduced by sin and not by nature”, which made it a wrong of this world and also something to be endured. Jennifer Glancy has shown how little the letters say about the sexual use of slaves, a danger that every slave in a Roman house faced. In the fight over abolition both sides quoted the New Testament."
+			],
+			"assessment": {
+				"text": "Galatians 3:28 was a baptismal statement with some effect on how people met and ate together. It did not lead the first churches to reject slavery or the authority of husbands. The later case against slavery drew on the verse, and went beyond what its first readers did with it.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"glancy",
+				"augustine-city-19",
+				"hays"
+			],
+			"related": [
+				"biblical-ethics/community-of-goods",
+				"biblical-ethics/pauline-ethics",
+				"biblical-ethics/church-and-state"
+			],
+			"quotes": [
+				[
+					"Galatians 3:28",
+					"there is neither slave nor free, there is no male and female"
+				],
+				[
+					"Ephesians 6:5",
+					"with fear and trembling"
+				],
+				[
+					"Ephesians 6:9",
+					"stop your threatening, knowing that he who is both their Master and yours is in heaven"
+				],
+				[
+					"1 Corinthians 7:21",
+					"if you can gain your freedom, avail yourself of the opportunity"
+				],
+				[
+					"Philemon 1:16",
+					"as a beloved brother"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		},
+		{
+			"id": "church-and-state",
+			"title": "War, power and the state",
+			"question": "May a Christian fight or rule?",
+			"summary": "Put away the sword, render to Caesar, be subject: the texts, the early refusals of military service, and the just war.",
+			"passages": [
+				"Mark 12:17",
+				"Romans 13:1-4",
+				"Matthew 26:52",
+				"Acts 5:29"
+			],
+			"see": [
+				"John 18:36",
+				"Luke 3:14",
+				"Luke 22:35-38",
+				"1 Peter 2:13-17",
+				"Revelation 13:1-10",
+				"Matthew 5:38-41"
+			],
+			"context": [
+				"The answer about the coin has been used on every side: “Render to Caesar the things that are Caesar’s, and to God the things that are God’s”. It does not say where the line runs.",
+				"Paul tells the Romans that the ruler “does not bear the sword in vain” and should be obeyed. Peter in Acts says, “We must obey God rather than men”. In Revelation 13 the empire is a beast from the sea. All three were written under the same empire.",
+				"On violence, Jesus tells a disciple that “all who take the sword will perish by the sword”, and in John he says, “My kingdom is not of this world”. Yet John the Baptist does not tell soldiers to leave the army, and Luke 22:36 has a puzzling order to buy a sword."
+			],
+			"words": [
+				"G1849",
+				"G3162",
+				"G2541",
+				"G1342"
+			],
+			"language": [
+				"The word for “authorities” in Romans 13:1 is <a href=\"/lexicon/g1849/\"><em>exousiai</em></a>, which can mean officials or, elsewhere in Paul, spiritual powers. In this chapter, with taxes in view, officials are meant."
+			],
+			"readings": [
+				{
+					"name": "Refusal",
+					"text": "Followers of Jesus do not kill, and so do not serve in armies. Mennonites, Quakers and others hold this."
+				},
+				{
+					"name": "Just war",
+					"text": "Force may be used by a lawful authority, for a just cause and with right intention."
+				},
+				{
+					"name": "Two kingdoms",
+					"text": "God rules the world by law and sword and the church by the gospel, and a Christian lives in both. This is Luther’s answer."
+				},
+				{
+					"name": "Christian society",
+					"text": "Church and state together should order public life. This was the common view from the fourth century to the seventeenth."
+				}
+			],
+			"history": [
+				"The Letter to Diognetus says that Christians obey the laws and live “in their own countries, but simply as sojourners”. Writers before Constantine were mostly against fighting. Tertullian says that the Lord, in disarming Peter, disarmed every soldier. Lactantius writes that it is never “lawful for a just man to engage in warfare”. There were Christians in the army all the same, or he would not have needed to argue.",
+				"Constantine changed the situation. Basil, in the fourth century, reports that killing in war was not counted as murder, yet advises soldiers whose hands are not clean to “abstain from communion for three years”. Augustine gave the just war its Christian form: “The real evils in war are love of violence”, cruelty and lust for power, not the fighting itself, and the wise man will still “lament the necessity of just wars”. In 1934 the Barmen Declaration used the claim of Christ over all of life against a state that wanted to rule the church."
+			],
+			"assessment": {
+				"text": "The sayings of Jesus lean clearly against violence by his followers. The New Testament has no teaching for Christians who govern, because there were none. The just war is a later answer to a question that the texts do not ask.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"diognetus",
+				"tertullian-idolatry",
+				"lactantius-6",
+				"basil-188",
+				"augustine-faustus-22",
+				"augustine-city-19",
+				"barmen",
+				"cadoux",
+				"hays"
+			],
+			"related": [
+				"biblical-ethics/love-of-enemies",
+				"biblical-ethics/household-and-slavery",
+				"biblical-ethics/kingdom-of-god"
+			],
+			"quotes": [
+				[
+					"Mark 12:17",
+					"Render to Caesar the things that are Caesar’s, and to God the things that are God’s"
+				],
+				[
+					"Romans 13:4",
+					"does not bear the sword in vain"
+				],
+				[
+					"Acts 5:29",
+					"We must obey God rather than men"
+				],
+				[
+					"Matthew 26:52",
+					"all who take the sword will perish by the sword"
+				],
+				[
+					"John 18:36",
+					"My kingdom is not of this world"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-24"
+		}
+	]
 }

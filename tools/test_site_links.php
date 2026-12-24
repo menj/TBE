@@ -16,8 +16,10 @@ if ( 'cli' !== PHP_SAPI ) {
 
 define( 'ABSPATH', __DIR__ . '/' );
 function add_filter() {}
-function esc_url( $u ) { return $u; }
-function home_url( $p = '' ) { return $GLOBALS['t_home'] . $p; }
+function esc_url( $u ) {
+	return $u; }
+function home_url( $p = '' ) {
+	return $GLOBALS['t_home'] . $p; }
 require __DIR__ . '/../inc/site-links.php';
 
 $fail = 0;
@@ -39,13 +41,13 @@ check( count( $m[0] ) >= 20, 'the templates and parts carry ' . count( $m[0] ) .
 
 foreach ( array( 'https://tbe.test', 'https://tbe.test/blog' ) as $home ) {
 	$GLOBALS['t_home'] = $home;
-	$out = tbe_site_links( $all );
+	$out               = tbe_site_links( $all );
 	check( ! preg_match( '~href="/[^/]~', $out ), "no root link is left under $home" );
 	check( false !== strpos( $out, 'href="' . $home . '/bible/interlinear/"' ) && false !== strpos( $out, 'href="' . $home . '/sources/"' ), "links point under $home" );
 	check( tbe_site_links( $out ) === $out, "a rewritten link is not rewritten again under $home" );
 }
 $GLOBALS['t_home'] = 'https://tbe.test/blog';
-$keep = '<a href="//cdn.test/bible/">x</a><a href="/wp-admin/">y</a><a href="/bibleish/">z</a><a href="#top">t</a>';
+$keep              = '<a href="//cdn.test/bible/">x</a><a href="/wp-admin/">y</a><a href="/bibleish/">z</a><a href="#top">t</a>';
 check( tbe_site_links( $keep ) === $keep, 'other hosts, other paths and fragments are left alone' );
 
 echo $fail ? "$fail failed\n" : "all passed\n";

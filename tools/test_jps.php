@@ -15,11 +15,14 @@ if ( 'cli' !== PHP_SAPI ) {
 }
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'TBE_DIR', dirname( __DIR__ ) );
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function apply_filters( $h, $v ) { return $v; }
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function apply_filters( $h, $v ) {
+	return $v; }
 function add_action() {}
 function add_filter() {}
-function __( $s ) { return $s; }
+function __( $s ) {
+	return $s; }
 require __DIR__ . '/../inc/bible.php';
 
 $fail = 0;
@@ -29,7 +32,13 @@ function check( $ok, $label ) {
 	$fail += $ok ? 0 : 1;
 }
 
-foreach ( array( 'genesis' => 50, 'exodus' => 40, 'leviticus' => 27, 'numbers' => 36, 'deuteronomy' => 34 ) as $book => $n ) {
+foreach ( array(
+	'genesis'     => 50,
+	'exodus'      => 40,
+	'leviticus'   => 27,
+	'numbers'     => 36,
+	'deuteronomy' => 34,
+) as $book => $n ) {
 	check( $n === count( glob( TBE_DIR . "/data/jps/$book/*.json" ) ), "$book: all $n JPS chapters" );
 }
 $ex8 = TBE_Bible::jps( 'exodus', 8 );

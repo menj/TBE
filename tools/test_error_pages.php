@@ -27,32 +27,49 @@ define( 'WP_CONTENT_DIR', $t_dir );
 $GLOBALS['t_opt'] = array();
 function add_action() {}
 function add_filter() {}
-function __( $s ) { return $s; }
-function tbe_setting() { return 1; }
-function get_stylesheet_directory_uri() { return empty( $GLOBALS['t_cdn'] ) ? $GLOBALS['t_root'] . '/wp-content/themes/TBE' : 'https://cdn.tbe.test/wp-content/themes/TBE'; }
-function home_url( $p = '' ) { return $GLOBALS['t_root'] . $p; }
-function content_url( $p = '' ) { return $GLOBALS['t_root'] . '/wp-content' . $p; }
-function is_multisite() { return $GLOBALS['t_multi'] ?? false; }
-function is_main_site() { return $GLOBALS['t_main'] ?? true; }
+function __( $s ) {
+	return $s; }
+function tbe_setting() {
+	return 1; }
+function get_stylesheet_directory_uri() {
+	return empty( $GLOBALS['t_cdn'] ) ? $GLOBALS['t_root'] . '/wp-content/themes/TBE' : 'https://cdn.tbe.test/wp-content/themes/TBE'; }
+function home_url( $p = '' ) {
+	return $GLOBALS['t_root'] . $p; }
+function content_url( $p = '' ) {
+	return $GLOBALS['t_root'] . '/wp-content' . $p; }
+function is_multisite() {
+	return $GLOBALS['t_multi'] ?? false; }
+function is_main_site() {
+	return $GLOBALS['t_main'] ?? true; }
 // A network: site ID => stylesheet. Site 1 is the main site; t_blog is the site the request runs on.
 $GLOBALS['t_sites'] = array();
 $GLOBALS['t_blog']  = 1;
-function get_main_site_id() { return 1; }
-function get_current_blog_id() { return $GLOBALS['t_blog']; }
-function get_blog_option( $id, $k ) { return $GLOBALS['t_sites'][ $id ] ?? 'twentytwentyfive'; }
+function get_main_site_id() {
+	return 1; }
+function get_current_blog_id() {
+	return $GLOBALS['t_blog']; }
+function get_blog_option( $id, $k ) {
+	return $GLOBALS['t_sites'][ $id ] ?? 'twentytwentyfive'; }
 function get_sites( $a ) {
 	$ids = array_keys( $GLOBALS['t_sites'] );
 	sort( $ids );
 	$ids = array_values( array_diff( $ids, $a['site__not_in'] ?? array() ) );
 	return array_slice( $ids, $a['offset'], $a['number'] );
 }
-function wp_mkdir_p( $d ) { return is_dir( $d ) || mkdir( $d, 0700, true ); }
+function wp_mkdir_p( $d ) {
+	return is_dir( $d ) || mkdir( $d, 0700, true ); }
 $GLOBALS['t_root'] = 'https://tbe.test';
-function wp_parse_url( $u, $c = -1 ) { return parse_url( $u, $c ); }
-function update_option( $k, $v ) { $GLOBALS['t_opt'][ $k ] = $v; return true; }
-function delete_option( $k ) { unset( $GLOBALS['t_opt'][ $k ] ); }
-function get_option( $k, $d = false ) { return $GLOBALS['t_opt'][ $k ] ?? $d; }
-function wp_delete_file( $p ) { @unlink( $p ); }
+function wp_parse_url( $u, $c = -1 ) {
+	return parse_url( $u, $c ); }
+function update_option( $k, $v ) {
+	$GLOBALS['t_opt'][ $k ] = $v;
+	return true; }
+function delete_option( $k ) {
+	unset( $GLOBALS['t_opt'][ $k ] ); }
+function get_option( $k, $d = false ) {
+	return $GLOBALS['t_opt'][ $k ] ?? $d; }
+function wp_delete_file( $p ) {
+	@unlink( $p ); }
 require __DIR__ . '/../inc/error-pages.php';
 
 // The font's version, from the theme's own Angel.woff2.
@@ -115,7 +132,11 @@ check( false !== strpos( tbe_htaccess_snippet(), 'ErrorDocument 404 /blog/wp-con
 $GLOBALS['t_multi'] = true;
 $GLOBALS['t_main']  = false;
 $GLOBALS['t_root']  = 'https://tbe.test/other';
-$GLOBALS['t_sites'] = array( 1 => 'TBE', 2 => 'TBE', 3 => 'TBE' );
+$GLOBALS['t_sites'] = array(
+	1 => 'TBE',
+	2 => 'TBE',
+	3 => 'TBE',
+);
 $GLOBALS['t_blog']  = 2;
 check( array() === tbe_install_dropins() && false !== strpos( (string) file_get_contents( "$t_dir/tbe-errors/404.html" ), 'href="/blog/"' ), 'a network subsite writes nothing over the main site\'s files' );
 // The subsite switches away while the main site and site 3 still run the theme: the shared files stay.
@@ -130,16 +151,21 @@ tbe_remove_dropins();
 check( file_exists( "$t_dir/tbe-errors/404.html" ), 'the main site switching away keeps the files while a subsite runs the theme' );
 // With the main site on another theme, one writer only: the lowest-ID subsite that runs this one.
 $GLOBALS['t_main']  = false;
-$GLOBALS['t_sites'] = array( 1 => 'twentytwentyfive', 2 => 'twentytwentyfive', 4 => 'TBE', 7 => 'TBE' );
+$GLOBALS['t_sites'] = array(
+	1 => 'twentytwentyfive',
+	2 => 'twentytwentyfive',
+	4 => 'TBE',
+	7 => 'TBE',
+);
 $GLOBALS['t_blog']  = 7;
 check( ! tbe_error_files_owner() && array() === tbe_install_dropins(), 'a higher-ID subsite does not write while a lower one runs the theme' );
 $GLOBALS['t_blog'] = 4;
 check( tbe_error_files_owner(), 'the lowest-ID subsite that runs the theme writes when the main site runs another' );
 check( 'written' === ( tbe_install_dropins()['tbe-errors/404.html'] ?? '' ) && false !== strpos( (string) file_get_contents( "$t_dir/tbe-errors/404.html" ), 'href="/other/"' ), 'that subsite writes the files with its own home address' );
 // A large network is paged: the only site running the theme sits past the first 500.
-$GLOBALS['t_sites'] = array_fill_keys( range( 1, 1203 ), 'twentytwentyfive' );
+$GLOBALS['t_sites']       = array_fill_keys( range( 1, 1203 ), 'twentytwentyfive' );
 $GLOBALS['t_sites'][1201] = 'TBE';
-$GLOBALS['t_blog']  = 1201;
+$GLOBALS['t_blog']        = 1201;
 check( 1201 === tbe_error_files_first_theme_site() && tbe_error_files_owner(), 'the site scan pages through every site' );
 $GLOBALS['t_blog'] = 2;
 check( tbe_error_files_in_use_elsewhere(), 'the in-use scan finds a site past the first 500' );

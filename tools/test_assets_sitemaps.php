@@ -28,31 +28,49 @@ $t_dir = sys_get_temp_dir() . '/tbe-assets-' . getmypid();
 define( 'TBE_DIR', $t_dir );
 define( 'TBE_URI', 'https://tbe.test/wp-content/themes/TBE' );
 
-$GLOBALS['t'] = array( 'hooks' => array(), 'styles' => array(), 'scripts' => array(), 'options' => array( 'blog_public' => '0' ), 'filters' => array() );
-function add_action( $h, $f, $p = 10 ) { $GLOBALS['t']['hooks'][ $h ][] = array( $f, $p ); }
-function add_filter( $h, $f, $p = 10 ) { $GLOBALS['t']['hooks'][ $h ][] = array( $f, $p ); }
-function apply_filters( $h, $v ) { return array_key_exists( $h, $GLOBALS['t']['filters'] ) ? $GLOBALS['t']['filters'][ $h ] : $v; }
+$GLOBALS['t'] = array(
+	'hooks'   => array(),
+	'styles'  => array(),
+	'scripts' => array(),
+	'options' => array( 'blog_public' => '0' ),
+	'filters' => array(),
+);
+function add_action( $h, $f, $p = 10 ) {
+	$GLOBALS['t']['hooks'][ $h ][] = array( $f, $p ); }
+function add_filter( $h, $f, $p = 10 ) {
+	$GLOBALS['t']['hooks'][ $h ][] = array( $f, $p ); }
+function apply_filters( $h, $v ) {
+	return array_key_exists( $h, $GLOBALS['t']['filters'] ) ? $GLOBALS['t']['filters'][ $h ] : $v; }
 function wp_enqueue_style( $h, $src = '', $deps = array(), $ver = false ) {
 	if ( '' !== $src ) {
 		$GLOBALS['t']['styles'][ $h ] = array( $src, $deps, $ver );
 	}
 	$GLOBALS['t']['enqueued'][] = $h;
 }
-function wp_register_style( $h, $src, $deps = array(), $ver = false ) { $GLOBALS['t']['styles'][ $h ] = array( $src, $deps, $ver ); }
+function wp_register_style( $h, $src, $deps = array(), $ver = false ) {
+	$GLOBALS['t']['styles'][ $h ] = array( $src, $deps, $ver ); }
 function wp_enqueue_script( $h, $src = '', $deps = array(), $ver = false, $args = array() ) {
 	if ( '' !== $src ) {
 		$GLOBALS['t']['scripts'][ $h ] = array( $src, $deps, $ver, $args );
 	}
 	$GLOBALS['t']['enqueued'][] = $h;
 }
-function wp_register_script( $h, $src, $deps = array(), $ver = false, $args = array() ) { $GLOBALS['t']['scripts'][ $h ] = array( $src, $deps, $ver, $args ); }
-function esc_url( $u ) { return (string) $u; }
-function wp_add_inline_style( $h, $css ) { $GLOBALS['t']['inline'][ $h ][] = $css; }
-function esc_url_raw( $u ) { return (string) $u; }
-function add_query_arg( $k, $v, $u ) { return $u . '?' . $k . '=' . $v; }
-function home_url( $p = '' ) { return 'https://tbe.test' . $p; }
-function get_option( $k, $d = false ) { return $GLOBALS['t']['options'][ $k ] ?? $d; }
-function get_sitemap_url( $name ) { return 'index' === $name ? 'https://tbe.test/wp-sitemap.xml' : false; }
+function wp_register_script( $h, $src, $deps = array(), $ver = false, $args = array() ) {
+	$GLOBALS['t']['scripts'][ $h ] = array( $src, $deps, $ver, $args ); }
+function esc_url( $u ) {
+	return (string) $u; }
+function wp_add_inline_style( $h, $css ) {
+	$GLOBALS['t']['inline'][ $h ][] = $css; }
+function esc_url_raw( $u ) {
+	return (string) $u; }
+function add_query_arg( $k, $v, $u ) {
+	return $u . '?' . $k . '=' . $v; }
+function home_url( $p = '' ) {
+	return 'https://tbe.test' . $p; }
+function get_option( $k, $d = false ) {
+	return $GLOBALS['t']['options'][ $k ] ?? $d; }
+function get_sitemap_url( $name ) {
+	return 'index' === $name ? 'https://tbe.test/wp-sitemap.xml' : false; }
 // WordPress's sitemap server, as core builds it: blog_public, then the wp_sitemaps_enabled filter.
 class T_Sitemaps {
 	public function sitemaps_enabled() {
@@ -63,10 +81,12 @@ class T_Sitemaps {
 		return $v;
 	}
 }
-function wp_sitemaps_get_server() { return new T_Sitemaps(); }
+function wp_sitemaps_get_server() {
+	return new T_Sitemaps(); }
 
 $fail = 0;
-function t_hash( $s ) { return hash( in_array( 'xxh3', hash_algos(), true ) ? 'xxh3' : 'crc32b', $s ); }
+function t_hash( $s ) {
+	return hash( in_array( 'xxh3', hash_algos(), true ) ? 'xxh3' : 'crc32b', $s ); }
 function check( $ok, $label ) {
 	global $fail;
 	echo ( $ok ? 'ok   ' : 'FAIL ' ) . $label . "\n";
@@ -108,7 +128,15 @@ touch( "$t_dir/assets/js/theme.js", 1700001200 );
 clearstatcache();
 tbe_enqueue_theme_script( 'tbe-theme', 'assets/js/theme.js', array(), array( 'in_footer' => false ) );
 check( array( TBE_URI . '/assets/js/theme.js', array(), t_hash( '//' ), array( 'in_footer' => false ) ) === $GLOBALS['t']['scripts']['tbe-theme'], 'a script goes out with its hash and its loading arguments' );
-tbe_enqueue_theme_script( 'tbe-reader', 'assets/js/reader.js', array(), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+tbe_enqueue_theme_script(
+	'tbe-reader',
+	'assets/js/reader.js',
+	array(),
+	array(
+		'in_footer' => true,
+		'strategy'  => 'defer',
+	)
+);
 check( false === $GLOBALS['t']['scripts']['tbe-reader'][0], 'a missing script leaves an empty handle, and no address that answers 404' );
 check( '' === tbe_font_preload( 'assets/fonts/SBL_BLit.woff2' ), 'no preload for a font that is not there yet' );
 file_put_contents( "$t_dir/assets/fonts/SBL_BLit.woff2", 'x' );
@@ -173,7 +201,7 @@ $fsrc = '<?php define( "ABSPATH", "/" ); define( "TBE_DIR", ' . var_export( $t_d
 	. ' require ' . var_export( __DIR__ . '/../inc/enqueue.php', true ) . '; require ' . var_export( __DIR__ . '/../inc/branding.php', true ) . ';'
 	. ' $_SERVER["HTTP_IF_NONE_MATCH"] = getenv( "T_INM" ) ?: ""; $_SERVER["REQUEST_METHOD"] = getenv( "T_HEAD" ) ? "HEAD" : "GET"; tbe_serve_favicon(); echo "fell-through";';
 file_put_contents( "$t_dir/fav.php", $fsrc );
-$run = static function ( $inm ) use ( $t_dir ) {
+$run      = static function ( $inm ) use ( $t_dir ) {
 	return (string) shell_exec( 'T_INM=' . escapeshellarg( $inm ) . ' ' . escapeshellarg( PHP_BINARY ) . ' ' . escapeshellarg( "$t_dir/fav.php" ) . ' 2>&1' );
 };
 $run_head = static function () use ( $t_dir ) {

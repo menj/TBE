@@ -25,9 +25,12 @@ function add_action() {}
 function apply_filters( $hook, $value ) {
 	return 'tbe_contextual_links_map' === $hook && isset( $GLOBALS['t_map'] ) ? $GLOBALS['t_map'] : $value;
 }
-function esc_attr( $s ) { return htmlspecialchars( (string) $s, ENT_QUOTES ); }
-function esc_url( $s ) { return (string) $s; }
-function wp_strip_all_tags( $s ) { return trim( strip_tags( (string) $s ) ); }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES ); }
+function esc_url( $s ) {
+	return (string) $s; }
+function wp_strip_all_tags( $s ) {
+	return trim( strip_tags( (string) $s ) ); }
 // Like WordPress: ASCII lower-cased, other letters percent-encoded, everything else a dash.
 function sanitize_title( $s ) {
 	$out = '';
@@ -36,10 +39,14 @@ function sanitize_title( $s ) {
 	}
 	return trim( (string) preg_replace( '/-+/', '-', $out ), '-' );
 }
-function wp_parse_url( $u, $c = -1 ) { return parse_url( (string) $u, $c ); } // phpcs:ignore WordPress.WP.AlternativeFunctions
-function home_url( $p = '' ) { return 'https://thebible.exposed' . $p; }
-function untrailingslashit( $s ) { return rtrim( (string) $s, '/' ); }
-function tbe_setting( $k ) { return $GLOBALS['t_set'][ $k ] ?? null; }
+function wp_parse_url( $u, $c = -1 ) {
+	return parse_url( (string) $u, $c ); } // phpcs:ignore WordPress.WP.AlternativeFunctions
+function home_url( $p = '' ) {
+	return 'https://thebible.exposed' . $p; }
+function untrailingslashit( $s ) {
+	return rtrim( (string) $s, '/' ); }
+function tbe_setting( $k ) {
+	return $GLOBALS['t_set'][ $k ] ?? null; }
 class WP_Post { public $post_content = ''; public $ID = 1; public $post_type = 'tbe_commentary'; } // phpcs:ignore
 require __DIR__ . '/../inc/article.php';
 require __DIR__ . '/../inc/toc.php';
@@ -80,19 +87,51 @@ check( '<h2>a</h2><h2>b</h2>' === tbe_article_insert_mid( '<h2>a</h2><h2>b</h2>'
 
 // Contextual links.
 $GLOBALS['t_map'] = array(
-	'sites' => array( 'boi' => 'https://bestofislam.org', 'injil' => 'https://injil.help' ),
+	'sites' => array(
+		'boi'   => 'https://bestofislam.org',
+		'injil' => 'https://injil.help',
+	),
 	'links' => array(
-		array( 'site' => 'boi', 'path' => '/trinity/', 'phrases' => array( 'Trinity', 'the Trinity' ) ),
-		array( 'site' => 'injil', 'path' => '/gospels/', 'phrases' => array( 'gospels' ) ),
-		array( 'site' => 'injil', 'path' => '/paul/', 'phrases' => array( 'Paul' ) ),
-		array( 'site' => 'injil', 'path' => '/john-3-16/', 'phrases' => array( 'John 3:16' ) ),
-		array( 'site' => 'boi', 'path' => '/tawhid/', 'phrases' => array( 'tawhid' ) ),
-		array( 'site' => 'boi', 'path' => '/salah/', 'phrases' => array( 'salah' ) ),
+		array(
+			'site'    => 'boi',
+			'path'    => '/trinity/',
+			'phrases' => array( 'Trinity', 'the Trinity' ),
+		),
+		array(
+			'site'    => 'injil',
+			'path'    => '/gospels/',
+			'phrases' => array( 'gospels' ),
+		),
+		array(
+			'site'    => 'injil',
+			'path'    => '/paul/',
+			'phrases' => array( 'Paul' ),
+		),
+		array(
+			'site'    => 'injil',
+			'path'    => '/john-3-16/',
+			'phrases' => array( 'John 3:16' ),
+		),
+		array(
+			'site'    => 'boi',
+			'path'    => '/tawhid/',
+			'phrases' => array( 'tawhid' ),
+		),
+		array(
+			'site'    => 'boi',
+			'path'    => '/salah/',
+			'phrases' => array( 'salah' ),
+		),
 	),
 );
-$GLOBALS['t_set'] = array( 'ctx_out' => 1, 'ctx_out_max' => 3, 'ctx_own_max' => 4, 'ctx_extra' => "scribes | /glossary/scribes/\nevil | https://evil.example/x" );
-$in  = '<p>The Trinity and the gospels.</p><p>Again the Trinity.</p><h2>Paul</h2><table><tr><td>Paul</td></tr></table><blockquote class="wp-block-quote"><p>Paul</p></blockquote><p><a href="/x">Paul</a> wrote; scribes copied, evil too.</p><p lang="grc">Paul</p>';
-$out = tbe_ctx_apply( $in, 'https://thebible.exposed/commentary/n/' );
+$GLOBALS['t_set'] = array(
+	'ctx_out'     => 1,
+	'ctx_out_max' => 3,
+	'ctx_own_max' => 4,
+	'ctx_extra'   => "scribes | /glossary/scribes/\nevil | https://evil.example/x",
+);
+$in               = '<p>The Trinity and the gospels.</p><p>Again the Trinity.</p><h2>Paul</h2><table><tr><td>Paul</td></tr></table><blockquote class="wp-block-quote"><p>Paul</p></blockquote><p><a href="/x">Paul</a> wrote; scribes copied, evil too.</p><p lang="grc">Paul</p>';
+$out              = tbe_ctx_apply( $in, 'https://thebible.exposed/commentary/n/' );
 check( 1 === substr_count( $out, 'bestofislam.org/trinity/' ), 'a target is linked once' );
 check( false !== strpos( $out, '<a class="tbe-ctx-link tbe-ctx-link--out" href="https://bestofislam.org/trinity/" rel="noopener">The Trinity</a>' ), 'the longest phrase wins, and an outbound link is marked' );
 check( false === strpos( $out, 'injil.help/gospels/' ), 'a paragraph gets one new link at most' );
@@ -104,15 +143,15 @@ check( false === strpos( $refs, '<a' ), 'a chapter and verse is never a contextu
 $attr = tbe_ctx_apply( '<p title="a > b tawhid">x</p>', 'https://thebible.exposed/commentary/n/' );
 check( '<p title="a > b tawhid">x</p>' === $attr, 'a ">" inside an attribute does not split the tag' );
 $GLOBALS['t_set']['ctx_out_max'] = 1;
-$capped = tbe_ctx_apply( '<p>tawhid</p><p>salah</p><p>gospels</p>', 'https://thebible.exposed/commentary/n/' );
+$capped                          = tbe_ctx_apply( '<p>tawhid</p><p>salah</p><p>gospels</p>', 'https://thebible.exposed/commentary/n/' );
 check( 1 === substr_count( $capped, 'tbe-ctx-link--out' ), 'the cap on outbound links holds' );
 $GLOBALS['t_set']['ctx_own_max'] = 0;
 $GLOBALS['t_set']['ctx_out_max'] = 3;
-$own0 = tbe_ctx_apply( '<p>scribes</p><p>tawhid</p>', 'https://thebible.exposed/commentary/n/' );
+$own0                            = tbe_ctx_apply( '<p>scribes</p><p>tawhid</p>', 'https://thebible.exposed/commentary/n/' );
 check( false === strpos( $own0, 'glossary/scribes' ) && 1 === substr_count( $own0, 'tbe-ctx-link--out' ), 'the cap on links to this site holds on its own' );
 $GLOBALS['t_set']['ctx_own_max'] = 4;
-$GLOBALS['t_set']['ctx_out'] = 0;
-$cold = tbe_ctx_apply( $in, 'https://thebible.exposed/commentary/n/' );
+$GLOBALS['t_set']['ctx_out']     = 0;
+$cold                            = tbe_ctx_apply( $in, 'https://thebible.exposed/commentary/n/' );
 check( false === strpos( $cold, 'bestofislam.org' ), 'outbound links switch off' );
 $self = tbe_ctx_apply( '<p>scribes</p>', 'https://thebible.exposed/glossary/scribes/' );
 check( false === strpos( $self, '<a' ), 'the page never links to itself' );

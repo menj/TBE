@@ -193,7 +193,7 @@ function tbe_view_search( array $request ): string {
 	}
 	$out .= '</section>';
 
-	$out .= tbe_hub_search_results( $terms );
+	$out .= tbe_words_search_note( $query ) . tbe_hub_search_results( $terms );
 
 	// Commentary.
 	$posts = new WP_Query(
