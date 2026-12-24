@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.10.68
+
+A concordance, word frequency, an encyclopedia and a search of four translations, 24 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **The concordance** at `/concordance/` (`inc/concordance.php`, `data/concordance/`, `tools/build_concordance.py`): every place a Hebrew or Greek word is used, with the words around it, its form and the ESV. A word is found by its English meaning, its Strong's number, or its spelling in Hebrew, Greek or plain letters. The places are counted by book.
+- **Grammar filters** (`inc/grammar.php`): kind of word, tense, voice, mood, person, case, gender and number for Greek; kind of word, stem, form, person, gender, number and state for Hebrew. They work on one word or on a whole book.
+- **Word frequency** at `/word-frequency/` (`inc/word-frequency.php`): the words of a testament, a book or a chapter by how often they are used, those that stand out there, and those used once in the testament.
+- **The Biblical Encyclopedia** at `/encyclopedia/` (`inc/encyclopedia.php`, `data/encyclopedia/`, `tools/build_encyclopedia.py`): 4,188 people, places, peoples, feasts and other names, with their verses, their names in Hebrew and Greek, their family and others of the same name; 224 have a description written for the site. The letters also list the subjects, studies, books and glossary terms of the site. The index of commentary stays and links to it.
+- **Search in other translations**: the KJV, the ASV, the WEB, or all four at once, with the translations that have the words and those that do not, and a choice of one book. A search also offers matching names and the Hebrew and Greek words.
+- **A rate limit** on the searches that cost the server most (`inc/rate-limit.php`): 60 a minute for each address, then status 429. Kept answers and people who can edit do not count. The filter `tbe_rate_limit` changes it.
+- Verse pages list the people and places the passage names; lexicon pages link to the concordance.
+- `/tbe-names-sitemap.xml`, with the encyclopedia entries that have a description or at least five verses. The others, and the pages that list everyone of one name, are `noindex, follow`.
+- A page of Codex Sinaiticus in Constantin von Tischendorf's printed edition on the Septuagint page, in the public domain, from Wikimedia Commons.
+- `tools/test_study_tools.php`; `test_site_map.php`, `test_lexicon.php` and `test_passages.php` cover the changes.
+
+### Changed
+- The results page of the Bible search shows every page number the same way as the concordance.
+
 ## 0.10.67
 
 Verse pages, a passage comparison and three more translations, 24 December 2026. Nothing removed, nothing renamed.

@@ -39,6 +39,11 @@ add_action(
 		add_rewrite_rule( '^theological-studies/?$', 'index.php?tbe_view=theology', 'top' );
 		add_rewrite_rule( '^(theology-proper|christology|pneumatology|biblical-anthropology|biblical-ethics|biblical-law|ecclesiology|bibliology|prophetology|eschatology)/?$', 'index.php?tbe_view=theology-section&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^saviorism(?:/([a-z0-9-]+))?/?$', 'index.php?tbe_view=saviorism&tbe_ms=$matches[1]', 'top' );
+		// The concordance, word frequency and the encyclopedia: its letters, its entries and the names several share (0.10.68).
+		add_rewrite_rule( '^concordance/?$', 'index.php?tbe_view=concordance', 'top' );
+		add_rewrite_rule( '^word-frequency/?$', 'index.php?tbe_view=word-frequency', 'top' );
+		add_rewrite_rule( '^encyclopedia/?$', 'index.php?tbe_view=encyclopedia', 'top' );
+		add_rewrite_rule( '^encyclopedia/([a-z0-9-]+)/?$', 'index.php?tbe_view=encyclopedia-entry&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sitemap/?$', 'index.php?tbe_view=sitemap', 'top' );
 		add_rewrite_rule( '^credits/?$', 'index.php?tbe_view=credits-old', 'top' );
 		add_rewrite_rule( '^septuagint/?$', 'index.php?tbe_view=lxx', 'top' );
@@ -72,8 +77,30 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'questions' === $view || 'compare' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
 		return $request = array( 'view' => $view );
+	}
+	if ( 'encyclopedia-entry' === $view ) {
+		$slug = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
+		if ( 1 === strlen( $slug ) && ctype_alpha( $slug ) ) {
+			return $request = array(
+				'view'   => 'encyclopedia-letter',
+				'letter' => $slug,
+			);
+		}
+		$entry = TBE_Encyclopedia::entry( $slug );
+		if ( $entry ) {
+			return $request = array(
+				'view'  => 'encyclopedia-entry',
+				'entry' => $entry,
+			);
+		}
+		$rows           = TBE_Encyclopedia::sharing( $slug );
+		return $request = $rows ? array(
+			'view' => 'encyclopedia-name',
+			'name' => tbe_encyclopedia_shared_name( $slug, $rows ),
+			'rows' => $rows,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'lexicon-entry' === $view ) {
 		$entry          = TBE_Lexicon::entry( (string) get_query_var( 'tbe_ms' ) );
@@ -175,7 +202,7 @@ function tbe_request(): ?array {
 			'view' => 'search',
 			'q'    => trim( sanitize_text_field( wp_unslash( (string) get_query_var( 'q' ) ) ) ),
 			'page' => isset( $_GET['pg'] ) ? max( 1, absint( $_GET['pg'] ) ) : 1, // phpcs:ignore WordPress.Security.NonceVerification
-		);
+		) + tbe_search_asked( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked there.
 	}
 	$slug = sanitize_key( (string) get_query_var( 'tbe_book' ) );
 	$book = TBE_Bible::book( $slug );
@@ -414,6 +441,27 @@ add_filter(
 				break;
 			case 'evidence-page':
 				$parts['title'] = (string) $request['proposition']['title'];
+				break;
+			case 'concordance':
+				$parts['title'] = __( 'Concordance', 'tbe-child' );
+				break;
+			case 'word-frequency':
+				$parts['title'] = __( 'Word frequency', 'tbe-child' );
+				break;
+			case 'encyclopedia':
+				$parts['title'] = __( 'Biblical Encyclopedia', 'tbe-child' );
+				break;
+			case 'encyclopedia-letter':
+				/* translators: %s: letter */
+				$parts['title'] = sprintf( __( 'Biblical Encyclopedia: %s', 'tbe-child' ), strtoupper( (string) $request['letter'] ) );
+				break;
+			case 'encyclopedia-name':
+				/* translators: %s: name that several people or places share */
+				$parts['title'] = sprintf( __( '%s: everyone of that name', 'tbe-child' ), (string) $request['name'] );
+				break;
+			case 'encyclopedia-entry':
+				/* translators: 1: name, 2: kind, such as man or place, 3: first verse */
+				$parts['title'] = sprintf( __( '%1$s in the Bible (%2$s, %3$s)', 'tbe-child' ), (string) $request['entry']['n'], mb_strtolower( TBE_Encyclopedia::kinds()[ $request['entry']['k'] ] ), tbe_encyclopedia_first( TBE_Encyclopedia::row( $request['entry']['slug'] ) ) );
 				break;
 			case 'compare':
 				$parts['title'] = __( 'Compare passages', 'tbe-child' );

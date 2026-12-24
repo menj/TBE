@@ -131,11 +131,21 @@ function tbe_passage_links( array $p ): array {
 			$study[] = array( TBE_Evidence::url( (string) $id ), (string) $proposition['statement'], __( 'Evidence', 'tbe-child' ) );
 		}
 	}
+	$names = array();
+	for ( $c = $p['c1']; $c <= $p['c2']; $c++ ) {
+		[ $from, $to ] = TBE_Passage::span( $p, $c );
+		for ( $v = $from; $v <= $to; $v++ ) {
+			foreach ( TBE_Encyclopedia::in_verse( $slug, $c, $v ) as $row ) {
+				$names[ $row[0] ] = array( TBE_Encyclopedia::url( (string) $row[0] ), (string) $row[1], mb_strtolower( TBE_Encyclopedia::kinds()[ $row[2] ] ) );
+			}
+		}
+	}
 	return array_filter(
 		array(
-			__( 'Other texts', 'tbe-child' ) => $texts,
-			__( 'Commentary', 'tbe-child' )  => $notes,
-			__( 'Studies', 'tbe-child' )     => $study,
+			__( 'Other texts', 'tbe-child' )       => $texts,
+			__( 'Commentary', 'tbe-child' )        => $notes,
+			__( 'Studies', 'tbe-child' )           => $study,
+			__( 'People and places', 'tbe-child' ) => array_slice( array_values( $names ), 0, 40 ),
 		)
 	);
 }

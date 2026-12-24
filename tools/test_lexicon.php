@@ -58,6 +58,12 @@ final class TBE_Interlinear { // phpcs:ignore
 	}
 }
 require __DIR__ . '/../inc/lexicon.php';
+if ( ! function_exists( 'add_query_arg' ) ) {
+	function add_query_arg( $a, $b ) {
+		return $b . '?' . implode( '&', array_map( static fn( $k, $v ) => "$k=$v", array_keys( $a ), $a ) ); }
+}
+require __DIR__ . '/../inc/concordance.php';
+require __DIR__ . '/../inc/word-frequency.php';
 
 $fail = 0;
 function check( $ok, $label ) {
