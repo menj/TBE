@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.66
+
+Nothing to do by hand. If you have quoted the site's Samaritan differences for Genesis 31 or 32, Exodus 8 or 22, Leviticus 6, Numbers 16, 17, 26 or 30, or Deuteronomy 12, 13, 23 or 29, check them again: some were compared with the wrong verse before this version. The same goes for the old totals (3,300 of meaning, 4,535 of spelling), which are now 3,007 and 4,676.
+
 ### To 0.10.65
 
 Read the 25 propositions at `/evidence/` before you point readers to them; they are in `data/evidence/propositions.json`, marked `"review": "pending"`, which does not show on the pages. The addresses answer once the update has run. WordPress pages with the addresses `/evidence/` or `/questions/` would be hidden: rename them first. The update gives the commentary entries that come with the theme their types; choose the types of your own entries in the editor, and the evidence and reception labels wherever you want them. If the footer or the home page has been edited in the Site Editor, add the two links there by hand.

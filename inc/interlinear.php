@@ -478,6 +478,9 @@ function tbe_view_interlinear( array $book, int $chapter ): string {
 			'words' => array(),
 			'notes' => '',
 		);
+		if ( isset( $dss['at'][ (string) $verse ] ) ) {
+			$show['notes'] = '<ul class="tbe-dss"><li class="tbe-dss__item">' . tbe_sp_elsewhere( $slug, (string) $dss['at'][ (string) $verse ] ) . '</li></ul>';
+		}
 		foreach ( $words as $idx => $w ) {
 			$line .= tbe_render_il_word( $w, $hebrew, $counts, $audio['words'][ $verse ][ $idx ] ?? null, $show['words'][ $idx ] ?? null );
 		}

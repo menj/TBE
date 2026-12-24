@@ -12,6 +12,10 @@ Writes data/sp/{book}/{chapter}.json for Genesis to Deuteronomy, in the format o
 tools/build_dss_variants.py, whose comparison it uses): each difference is of meaning or of spelling, and the
 interlinear marks them in the same way.
 
+The dataset numbers its verses as Hebrew Bibles do and the interlinear as English ones do, which differs in about a
+dozen chapters; align() puts each verse under its English number (0.10.66). Verses that stand elsewhere in the
+Samaritan text are named in "at".
+
 Usage:  python3 tools/build_sp_variants.py [--tf PATH/TO/tf/VERSION]
 """
 import argparse, difflib, glob, json, os, subprocess, sys, unicodedata
@@ -52,6 +56,40 @@ def slots(spec):
         a, _, b = part.partition("-")
         out += list(range(int(a), int(b or a) + 1))
     return out
+
+
+def align(verses):
+    """The verses keyed by their English numbers, from the table the JPS text uses (data/jps-versification.json)."""
+    rules = json.load(open(os.path.join(ROOT, "data", "jps-versification.json"), encoding="utf8"))
+    hebrew = {}  # English (book, chapter, verse) => Hebrew (chapter, verse)
+    for slug in BOOKS.values():
+        for ch, rule in rules.get(slug, {}).items():
+            if (slug, ch) in (("exodus", "20"), ("deuteronomy", "5")):
+                continue  # the dataset divides the Ten Commandments as the ESV does
+            last = max(v for b, c, v in verses if b == slug and c == int(ch))
+            shift = int(rule.get("shift", 0))
+            for v in range(1, last + abs(shift) + 1):
+                hebrew[(slug, int(ch), v)] = (int(ch), v + shift)
+            for v, at in rule.items():
+                if v != "shift" and at:
+                    hebrew[(slug, int(ch), int(v))] = tuple(int(x) for x in at.split(":"))
+    out, used = {}, {(b, c, v) for (b, _, _), (c, v) in hebrew.items()}
+    for key, pieces in verses.items():
+        if key not in hebrew and key not in used:
+            out[key] = pieces
+    for (slug, ch, v), (c, w) in hebrew.items():
+        if (slug, c, w) in verses:
+            out[(slug, ch, v)] = verses[(slug, c, w)]
+    # "After the plague" is Numbers 25:19 in Hebrew and the start of 26:1 in English.
+    out[("numbers", 26, 1)] = out.pop(("numbers", 25, 19)) + out[("numbers", 26, 1)]
+    if sum(len(p) for p in out.values()) != sum(len(p) for p in verses.values()):
+        sys.exit("align: words were lost or doubled")
+    return out
+
+
+# Verses of the Masoretic text that stand elsewhere in the Samaritan: the altar of incense follows the tabernacle's
+# furniture.
+ELSEWHERE = {("exodus", 30, v): "26:35" for v in range(1, 11)}
 
 
 def main():
@@ -106,6 +144,7 @@ def main():
         else:
             pieces.append({"t": letters})
         open_word = trailer.get(w, "") != ""  # a space or a stop after the word ends it; nothing joins it to the next
+    verses = align(verses)
     total = {"m": 0, "s": 0}
     for slug in BOOKS.values():
         files = sorted(glob.glob(os.path.join(ROOT, "data", "interlinear", slug, "*.json")), key=lambda p: int(os.path.basename(p)[:-5]))
@@ -116,7 +155,12 @@ def main():
             for vs in sorted(int(v) for v in mt_verses):
                 mt = mt_words(src, vs)
                 sp = verses.get((slug, ch, vs), [])
-                if not sp:
+                if (slug, ch, vs) in ELSEWHERE:
+                    out.setdefault("at", {})[str(vs)] = ELSEWHERE[(slug, ch, vs)]
+                    continue
+                if not sp:  # the Samaritan text has no such verse
+                    out["v"][str(vs)] = [{"k": "m", "t": "o", "mt": [0, len(mt)], "ds": "", "r": 0, "u": 0}]
+                    total["m"] += 1
                     continue
                 a = [spelling_form(t[1]) for t in mt]
                 b = [spelling_form(d["t"]) for d in sp]

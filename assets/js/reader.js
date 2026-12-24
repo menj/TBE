@@ -126,7 +126,7 @@
 			} );
 		} );
 
-		// Parallel view: Christian (ESV), Jewish (JPS 1917) or both; in the Septuagint, Greek, English or both.
+		// Parallel view: Christian (ESV), Jewish (JPS 1917), Samaritan or the first two; in the Septuagint, Greek, English or both.
 		// The choice is remembered, under the key the text names (data-tbe-view-store) or the ESV/JPS one.
 		var viewButtons = document.querySelectorAll( '[data-tbe-view-set]' );
 		var viewText = document.querySelector( '.tbe-text[data-tbe-view]' );

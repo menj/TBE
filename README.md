@@ -91,7 +91,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.65. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.66. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -292,6 +292,10 @@ On the Hebrew interlinear, words where a Dead Sea Scroll reads differently from 
 
 
 ## Samaritan Pentateuch (0.10.26)
+**The view (0.10.66).** `inc/samaritan.php` adds the Samaritan Hebrew to every chapter page of Genesis to Deuteronomy (`data-tbe-view="sp"`, a fourth button of `tbe_parallel_toolbar()`). The Hebrew is not stored: `data/sp/` holds every difference from the Masoretic words of `data/interlinear/`, spelling included, so `tbe_sp_verse()` rebuilds the verse from the two. All 5,842 verses were compared with the dataset and match; final letters are added for display.
+
+**Verse numbers (0.10.66).** The dataset numbers as Hebrew Bibles do. `align()` in the builder moves each verse to its English number with `data/jps-versification.json`, except in the Ten Commandments, which the dataset divides as the ESV does, and puts Numbers 25:19 at the start of 26:1. `"at"` in a chapter names verses that stand elsewhere in the Samaritan text.
+
 `tools/build_sp_variants.py` clones the CACCHT Samaritan Pentateuch dataset (github.com/DT-UCPH/sp; Stefan Schorch's edition of MS Dublin, Chester Beatty Library 751, and MS Garizim 1; CC BY-NC 4.0) into `tools/.cache/sp/`, reads its Text-Fabric files directly (no Text-Fabric library), folds the dataset's precomposed shin (U+FB2A), joins prefixes written with their word, and compares each verse with the Masoretic Hebrew of the interlinear using the Dead Sea Scrolls comparison (`tools/build_dss_variants.py`). It writes `data/sp/{book}/{chapter}.json` in the same format, with `"source": "sp"`. `tbe_dss_chapter()` reads a scroll first and the Samaritan Pentateuch second; `tbe_dss_is_sp()` tells them apart, so the button reads "Samaritan Pentateuch" and the notes say "the Samaritan text". The canon labels gain "Samaritan" for the Torah (`TBE_Canon::for_book()`).
 ## Lexicon (0.10.18)
 `/lexicon/` (`inc/lexicon.php`, class `TBE_Lexicon`; views `lexicon`, `lexicon-letter`, `lexicon-frequency`, `lexicon-entry`; query vars `tbe_lang` and `tbe_ms`) has a page per Strong's number at `/lexicon/{g|h}{number}/` (any of `g3056`, `G3056`, `h430` works; `TBE_Lexicon::normalise()`), lists by letter at `/lexicon/{greek|hebrew}/{letter name}/`, Metzger's frequency list at `/lexicon/greek/frequency/`, and a look-up box that answers `/lexicon/?n=…` with a 302 to the entry. The interlinear's Strong's numbers link to their entries (`tbe_il_strongs_links()`). An entry's structured data is a `DefinedTerm`.
