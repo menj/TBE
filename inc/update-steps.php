@@ -48,6 +48,12 @@ function tbe_update_steps(): array {
 			// Only the theme's own entries and posts are tagged, and running it again changes nothing more.
 			'repeatable' => true,
 		),
+		'note_types'          => array(
+			'label'      => __( 'Give the commentary entries their types', 'tbe-child' ),
+			'run'        => 'tbe_update_step_note_types',
+			// Only the theme's own entries that have no type yet; a type chosen by hand stays.
+			'repeatable' => true,
+		),
 		'clear_old_caches'    => array(
 			'label'      => __( 'Clear search caches from earlier versions', 'tbe-child' ),
 			'run'        => 'tbe_update_step_clear_old_caches',
@@ -69,6 +75,7 @@ function tbe_update_versions(): array {
 		'0.10.43' => array( 'site_content' ),
 		'0.10.48' => array( 'post_order_import' ),
 		'0.10.53' => array( 'post_tags' ),
+		'0.10.65' => array( 'note_types' ),
 	);
 }
 
@@ -224,6 +231,33 @@ function tbe_update_step_site_content( TBE_Update_Context $ctx ): void {
 		$ctx->row( $item['title'], 'page' === $type ? __( 'page drafted', 'tbe-child' ) : __( 'post drafted', 'tbe-child' ), 'change' );
 	}
 	update_option( 'tbe_site_content_made', array_values( array_unique( $made ) ), false );
+}
+
+/** Step: the theme's own commentary entries that have no type get the type of their pack and themes (0.10.65). */
+function tbe_update_step_note_types( TBE_Update_Context $ctx ): void {
+	tbe_seed_note_types();
+	$entries = array();
+	foreach ( tbe_packs() as $pack ) {
+		$entries += array_column( $pack['entries'], null, 'key' );
+	}
+	$ids     = get_posts(
+		array(
+			'post_type'      => 'tbe_commentary',
+			'post_status'    => 'any',
+			'posts_per_page' => -1,
+			'fields'         => 'ids',
+			'meta_key'       => 'tbe_pack_key', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- A one-off update step.
+		)
+	);
+	$changed = 0;
+	foreach ( $ids as $i => $id ) {
+		$ctx->progress( $i + 1, count( $ids ) );
+		$entry = $entries[ (string) get_post_meta( $id, 'tbe_pack_key', true ) ] ?? null;
+		if ( $entry && tbe_pack_set_types( (int) $id, $entry ) ) {
+			++$changed;
+		}
+	}
+	$ctx->row( __( 'Commentary entries', 'tbe-child' ), sprintf( /* translators: 1: changed, 2: all */ __( '%1$d of %2$d given a type', 'tbe-child' ), $changed, count( $ids ) ), $changed ? 'change' : '' );
 }
 
 /**

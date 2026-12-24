@@ -50,11 +50,18 @@ function tbe_linkify_references( $html ) {
 	return $html; }
 function tbe_commentary_for_chapter() {
 	return array(); }
+function wp_unslash( $s ) {
+	return $s; }
+function sanitize_text_field( $s ) {
+	return trim( strip_tags( (string) $s ) ); }
 require TBE_DIR . '/inc/bible.php';
 require TBE_DIR . '/inc/lexicon.php';
 require TBE_DIR . '/inc/search.php';
 require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
+require TBE_DIR . '/inc/filters.php';
+require TBE_DIR . '/inc/evidence.php';
+require TBE_DIR . '/inc/questions.php';
 
 $failures = 0;
 function check( bool $ok, string $what ): void {

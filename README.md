@@ -61,12 +61,16 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/post-order.php`, `inc/post-order-admin.php` | The hand-set order of a term's posts, its Reorder screens and the Post order tab |
 | `inc/gospels.php`, `data/gospels/` | The Gospel parallels at `/parallels/`: the table, the columns, the shared Greek words, the notes on where the Gospels differ and the chapter note |
 | `inc/words.php`, `data/gospels/words.json` | The Words of Jesus at `/words-of-jesus/`: the filters, the six pages, the chapter note and the search line |
+| `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
+| `inc/questions.php` | The questions index at `/questions/` |
+| `inc/filters.php` | The filter form the three lists share |
+| `inc/note-types.php` | The types of commentary, the evidence and reception labels and their editor box |
 | `inc/site-map.php`, `inc/site-map-provider.php` | The site map page `/sitemap/`, the theme's XML sitemap parts and the sitemap stylesheet |
 | `inc/seo.php` | Titles, descriptions, canonicals, robots and sharing tags on every page; defers to Rank Math or Yoast SEO |
 | `inc/hardening.php`, `inc/sitemaps.php`, `inc/dev-files.php` | Hardening and probes, sitemaps, and the dev-file clean-up |
 | `inc/hubs.php`, `data/hubs/` | The subject hubs at `/peccatism/` and `/saviourism/`: landing pages, studies, sources, the chapter note and the search section |
 | `inc/theology.php`, `data/hubs/` | Theological Studies at `/theological-studies/` and its ten one-page subjects |
-| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `words.css` (the Words of Jesus), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
+| `assets/css/` | `base.css` (tokens, chrome), `reader.css`, `scripture.css`, `components.css`, `interlinear.css`, `gospels.css` (the Gospel parallels), `hubs.css` (the subject hubs), `words.css` (the Words of Jesus), `filters.css` (the shared filter form), `evidence.css` (the evidence database and the questions index), `polish.css`, `mobile-first.css` (loaded last, phone patches) (loaded last), `article.css` (single commentary pages), `progress.css`, `social.css`, `login.css`, `admin.css` |
 | `assets/js/` | `reader.js`, `tooltips.js`, `interlinear.js`, `audio.js`, `article.js` (the sticky contents bar), `progress.js`, `admin.js`, `admin-entry.js`, `unlist-admin.js` |
 | `assets/fonts/`, `assets/img/`, `assets/audio/` | Fonts with their licences, brand and social images, recordings |
 | `data/esv/{book}/{chapter}.json` | Bundled ESV text, one file per chapter (1,189) |
@@ -87,7 +91,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.64. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.65. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -164,7 +168,7 @@ npm run lint
 |---|---|---|
 | 1 | Hero: the broken cross, the name, the tagline | The claim: textual criticism, critical commentary and reflection on the Bible (the tagline, Appearance → TBE). |
 | 2 | Passage search, in the hero | The reader's question: go straight to any passage or word. |
-| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" follows with Theological Studies, the two subject hubs and the Words of Jesus (0.10.62 to 0.10.64). |
+| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" follows with Theological Studies, the two subject hubs, the Words of Jesus, the evidence database and the questions index (0.10.62 to 0.10.65). |
 | 2a+ | "Popular passages" chips (`.tbe-passages`) and "Listen" cards (`.tbe-tiles--pair`) | Quick entry points: ten well-read chapters, and the two recorded readings (0.10.57). |
 | 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, manuscripts first, with proposals labelled (0.10.55). |
 | 3 | "Latest commentary", the six latest notes | The evidence. Its line says each note is filed under the passage it reads, so it can be checked against the text. |
@@ -378,6 +382,16 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Data.** `data/gospels/words.json`: `books`, each a list of units. A unit has `p` (a passage id of the Gospel parallels) or `t` (its own title), `c` (chapter), `v` (verse => `1` for the whole verse, or a list of `[start, end]`), `to` (letters of `TBE_Words::audiences()`), `w` (words) and `n` (notes as `[speaker|text|accounts, verse, text]`). The spans count Unicode characters in the ESV verse with its spaces collapsed, so a change to a verse in `data/esv/` means its spans must be looked at again; `tools/test_words.php` fails when one no longer opens and closes at a quotation mark.
 - **What is left out.** Someone else repeating his words, voices in Acts and Revelation the text does not give to him, and verses the ESV leaves out.
 - **Filters.** `q` (searches his words only), `book`, `to`, `beside` (how many Gospels have the passage), `notes` and `pg`. `tbe_words_query()` drops a value the form does not offer.
+
+## Evidence database and questions index (0.10.65)
+`/evidence/` (view `evidence`) lists the propositions, `/evidence/{id}/` (view `evidence-page`) is one of them, and `/questions/` (view `questions`) lists every question of Theological Studies and every study. The list pages work without script; `assets/js/evidence.js` only copies the summary.
+
+- **Data.** `data/evidence/propositions.json`. A proposition has `id`, `title`, `statement`, `summary` (158 characters at most), `subjects` (ids of Theological Studies), `evidence` (`ref`, `side`: `supports`, `qualifies` or `conflicts`, `note`), `words` (Strong's numbers), `language`, `variants` (`passage` is an id of the Manuscripts section or empty), `readings`, `assessment`, `questions` (`subject#question` or `subject/study`), `related`, `sources` and `updated`. A quotation in a note must stand word for word in the passage above it; `tools/test_evidence.php` checks this and every link.
+- **Evidence and reception** are separate everywhere, with the labels of `tbe_hub_labels()`: how well the texts bear a claim out, and how widely it is held.
+- **Filters.** `q`, `subject`, `book`, `evidence` and `reception`. `tbe_evidence_query()` drops a value the form does not offer.
+
+## Types of commentary (0.10.65)
+The taxonomy `tbe_type` on commentary entries has nine fixed terms (`tbe_note_types()`); editors choose among them, and nobody can add or delete one. The post meta `tbe_confidence` and `tbe_reception` hold the two labels, set in the box "Evidence and reception"; an entry without them shows none. `tbe_pack_types()` gives the entries of the theme's packs their types, and the update step `note_types` does it once for entries already on the site.
 
 ## Gospel parallels (0.10.49)
 `/parallels/` lists 366 passages in 18 sections, each with the verses Matthew, Mark, Luke and John give it; `/parallels/{n}-{title}/` sets them side by side. The site names no source for the table (owner decision, 18 December 2026).

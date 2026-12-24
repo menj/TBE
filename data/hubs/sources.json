@@ -986,5 +986,47 @@
 		"title": "Loving the Poor, Saving the Rich",
 		"publisher": "Baker Academic",
 		"year": "2012"
+	},
+	"metzger-text": {
+		"kind": "study",
+		"author": "Bruce M. Metzger and Bart D. Ehrman",
+		"title": "The Text of the New Testament",
+		"publisher": "Oxford University Press",
+		"year": "2005"
+	},
+	"metzger-commentary": {
+		"kind": "study",
+		"author": "Bruce M. Metzger",
+		"title": "A Textual Commentary on the Greek New Testament",
+		"publisher": "Deutsche Bibelgesellschaft",
+		"year": "1994"
+	},
+	"epp": {
+		"kind": "study",
+		"author": "Eldon Jay Epp",
+		"title": "Junia: The First Woman Apostle",
+		"publisher": "Fortress Press",
+		"year": "2005"
+	},
+	"harris-god": {
+		"kind": "study",
+		"author": "Murray J. Harris",
+		"title": "Jesus as God",
+		"publisher": "Baker",
+		"year": "1992"
+	},
+	"johnston": {
+		"kind": "study",
+		"author": "Philip S. Johnston",
+		"title": "Shades of Sheol",
+		"publisher": "Apollos",
+		"year": "2002"
+	},
+	"brown-death": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "The Death of the Messiah",
+		"publisher": "Doubleday",
+		"year": "1994"
 	}
 }

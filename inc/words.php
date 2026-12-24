@@ -196,35 +196,26 @@ final class TBE_Words {
 
 /** The filters in the address, each held to the values the form offers. '' stands for a filter that is not set. */
 function tbe_words_query( array $get ): array {
-	$value  = static fn( string $key ): string => isset( $get[ $key ] ) && is_string( $get[ $key ] ) ? sanitize_text_field( wp_unslash( $get[ $key ] ) ) : '';
-	$one_of = static fn( string $key, array $allowed ): string => in_array( $value( $key ), $allowed, true ) ? $value( $key ) : '';
 	return array(
-		'q'      => mb_substr( trim( $value( 'q' ) ), 0, 120, 'UTF-8' ),
-		'book'   => $one_of( 'book', array_keys( TBE_Words::PAGES ) ),
-		'to'     => $one_of( 'to', array_column( TBE_Words::audiences(), 0 ) ),
-		'beside' => $one_of( 'beside', array( '1', '2', '3', '4' ) ),
-		'notes'  => $one_of( 'notes', array( '1' ) ),
+		'q'      => tbe_filter_value( $get, 'q' ),
+		'book'   => tbe_filter_choice( $get, 'book', array_keys( TBE_Words::PAGES ) ),
+		'to'     => tbe_filter_choice( $get, 'to', array_column( TBE_Words::audiences(), 0 ) ),
+		'beside' => tbe_filter_choice( $get, 'beside', array( '1', '2', '3', '4' ) ),
+		'notes'  => tbe_filter_choice( $get, 'notes', array( '1' ) ),
 	);
 }
 
 /** The filter form. It works without script. */
 function tbe_words_form( array $filter ): string {
-	$select = static function ( string $name, string $label, array $options ) use ( $filter ): string {
-		$out = '<p class="tbe-words__field"><label for="tbe-words-' . $name . '">' . esc_html( $label ) . '</label><select id="tbe-words-' . $name . '" name="' . $name . '">';
-		foreach ( $options as $value => $text ) {
-			$out .= '<option value="' . esc_attr( (string) $value ) . '"' . ( (string) $value === $filter[ $name ] ? ' selected' : '' ) . '>' . esc_html( $text ) . '</option>';
-		}
-		return $out . '</select></p>';
-	};
-	$books  = array( '' => __( 'Every book', 'tbe-child' ) );
+	$books = array( '' => __( 'Every book', 'tbe-child' ) );
 	foreach ( array_keys( TBE_Words::PAGES ) as $page ) {
 		$books[ $page ] = TBE_Words::name( $page );
 	}
-	return '<form class="tbe-words__form" role="search" aria-label="' . esc_attr__( 'Words of Jesus', 'tbe-child' ) . '" method="get" action="' . esc_url( TBE_Words::url() ) . '#results">'
-		. '<p class="tbe-words__field tbe-words__field--wide"><label for="tbe-words-q">' . esc_html__( 'Words he uses', 'tbe-child' ) . '</label><input type="search" id="tbe-words-q" name="q" maxlength="120" value="' . esc_attr( $filter['q'] ) . '"></p>'
-		. $select( 'book', __( 'Book', 'tbe-child' ), $books )
-		. $select( 'to', __( 'Spoken to', 'tbe-child' ), array( '' => __( 'Anyone', 'tbe-child' ) ) + array_column( TBE_Words::audiences(), 1, 0 ) )
-		. $select(
+	$fields = tbe_filter_search( 'tbe-words-q', __( 'Words he uses', 'tbe-child' ), $filter['q'] )
+		. tbe_filter_select( 'tbe-words-book', 'book', __( 'Book', 'tbe-child' ), $books, $filter['book'] )
+		. tbe_filter_select( 'tbe-words-to', 'to', __( 'Spoken to', 'tbe-child' ), array( '' => __( 'Anyone', 'tbe-child' ) ) + array_column( TBE_Words::audiences(), 1, 0 ), $filter['to'] )
+		. tbe_filter_select(
+			'tbe-words-beside',
 			'beside',
 			__( 'Gospels that have the passage', 'tbe-child' ),
 			array(
@@ -233,10 +224,11 @@ function tbe_words_form( array $filter ): string {
 				'2' => __( 'Two Gospels', 'tbe-child' ),
 				'3' => __( 'Three Gospels', 'tbe-child' ),
 				'4' => __( 'All four', 'tbe-child' ),
-			)
-		)
-		. '<div class="tbe-words__foot"><p class="tbe-words__check"><input type="checkbox" id="tbe-words-notes" name="notes" value="1"' . ( '1' === $filter['notes'] ? ' checked' : '' ) . '> <label for="tbe-words-notes">' . esc_html__( 'Only passages with a note', 'tbe-child' ) . '</label></p>'
-		. '<p class="tbe-words__go"><button type="submit" class="tbe-btn tbe-btn--solid">' . esc_html__( 'Show passages', 'tbe-child' ) . '</button></p></div></form>';
+			),
+			$filter['beside']
+		);
+	$check  = '<p class="tbe-filter__check"><input type="checkbox" id="tbe-words-notes" name="notes" value="1"' . ( '1' === $filter['notes'] ? ' checked' : '' ) . '> <label for="tbe-words-notes">' . esc_html__( 'Only passages with a note', 'tbe-child' ) . '</label></p>';
+	return tbe_filter_form( __( 'Words of Jesus', 'tbe-child' ), TBE_Words::url(), $fields, __( 'Show passages', 'tbe-child' ), $check );
 }
 
 /**

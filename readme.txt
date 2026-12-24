@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.64
+Stable tag: 0.10.65
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -28,6 +28,8 @@ What a visitor gets:
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree.
 * Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
+* An evidence database at /evidence/: 25 propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, and an index of every question the studies answer at /questions/.
+* Commentary notes marked by type, such as textual or historical, with separate labels for the strength of the evidence and how widely a reading is held.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
 * Three colour schemes, or your own colours. The site is light only.
 
@@ -170,6 +172,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.65 =
+* The evidence database, at /evidence/: 25 propositions, each with the passages for it, those that qualify it and those that appear to conflict with it, the Hebrew and Greek words, the variants, the different readings, an assessment and the sources. A summary can be copied with one button.
+* The questions index, at /questions/: all 92 questions and studies in one list.
+* Choose a subject, a book, or how strong the evidence is, in both lists, and share the address of what you found.
+* Commentary notes have types, such as textual, historical or comparative. In the editor you can also say how strong the evidence is and how widely the reading is held.
 
 = 0.10.64 =
 * Biblical Ethics has 20 studies: the Hebrew Bible, the Judaism of the time, the Sermon on the Mount, the kingdom of God, love of enemies, forgiveness, wealth, the law of Moses, Paul, conduct and salvation, slavery, war and the state. Each quotes its passages and gives the different readings, their history, an assessment and the sources.
@@ -387,6 +395,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.65 =
+Read the 25 propositions at /evidence/ before you share them.
 
 = 0.10.64 =
 Read the 20 studies at /biblical-ethics/ and the notes at /words-of-jesus/ before you share them.

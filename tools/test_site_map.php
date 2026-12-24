@@ -129,6 +129,9 @@ require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/gospels.php';
 require TBE_DIR . '/inc/hubs.php';
 require TBE_DIR . '/inc/theology.php';
+require TBE_DIR . '/inc/filters.php';
+require TBE_DIR . '/inc/evidence.php';
+require TBE_DIR . '/inc/questions.php';
 require TBE_DIR . '/inc/words.php';
 require TBE_DIR . '/inc/interlinear.php';
 require TBE_DIR . '/inc/site-map.php';
@@ -160,6 +163,7 @@ check( str_contains( $page, 'href="https://thebible.exposed/parallels/"' ) && in
 $study = tbe_sitemap_urls( 'study' );
 check( 34 === count( preg_grep( '#/(?:peccatism|saviourism)/#', $study ) ) && ! preg_grep( '#/saviorism/#', $study ) && count( $study ) === count( array_unique( $study ) ), 'both subject hubs and their 32 studies are in the study sitemap once, and the other spelling is not' );
 check( 20 === count( preg_grep( '#/biblical-ethics/.#', $study ) ) && 7 === count( preg_grep( '#/words-of-jesus/#', $study ) ) && str_contains( $page, 'href="https://thebible.exposed/words-of-jesus/"' ), 'the studies of Biblical Ethics and the Words of Jesus are in the study sitemap' );
+check( 1 + count( TBE_Evidence::all() ) === count( preg_grep( '#/evidence/#', $study ) ) && in_array( 'https://thebible.exposed/questions/', $study, true ) && str_contains( $page, 'href="https://thebible.exposed/evidence/"' ) && str_contains( $page, 'href="https://thebible.exposed/questions/"' ), 'the evidence database and the questions index are in both' );
 check( in_array( 'https://thebible.exposed/theological-studies/', $study, true ) && in_array( 'https://thebible.exposed/christology/', $study, true ) && str_contains( $page, 'href="https://thebible.exposed/biblical-law/"' ), 'Theological Studies and its subjects are in both' );
 check( str_contains( $page, 'href="https://thebible.exposed/saviourism/ransom/"' ) && ! str_contains( $page, '/saviorism/' ), 'the studies are linked on the page' );
 

@@ -57,6 +57,12 @@ function tbe_render_reader(): string {
 			return tbe_view_theology_section( $request['section'] );
 		case 'hub-topic':
 			return tbe_view_hub_topic( $request['hub'], $request['topic'] );
+		case 'evidence':
+			return tbe_view_evidence( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_evidence_query().
+		case 'evidence-page':
+			return tbe_view_evidence_page( $request['proposition'] );
+		case 'questions':
+			return tbe_view_questions( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_evidence_query().
 		case 'words':
 			return tbe_view_words( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_words_query().
 		case 'words-page':
@@ -541,6 +547,7 @@ function tbe_render_box( WP_Post $entry, string $slug, int $chapter, bool $is_in
 			$chips .= '<span class="tbe-chip tbe-chip--' . esc_attr( $term->slug ) . '" data-tbe-tip="' . esc_attr( tbe_section_help( $term->slug ) ) . '" tabindex="0">' . esc_html( $term->name ) . '</span>';
 		}
 	}
+	$chips .= tbe_note_chips( $entry->ID );
 	if ( tbe_get_variants( $entry->ID ) ) {
 		$chips .= '<span class="tbe-chip tbe-chip--variants" data-tbe-tip="' . esc_attr__( 'This note includes a table of manuscript variants.', 'tbe-child' ) . '" tabindex="0">' . esc_html__( 'Variants', 'tbe-child' ) . '</span>';
 	}
@@ -614,6 +621,7 @@ function tbe_view_index(): string {
 	foreach ( array(
 		'post_tag'    => __( 'By tag', 'tbe-child' ),
 		'tbe_section' => __( 'By section', 'tbe-child' ),
+		'tbe_type'    => __( 'By type', 'tbe-child' ),
 	) as $taxonomy => $heading ) {
 		$terms = get_terms(
 			array(
