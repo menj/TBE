@@ -1,6 +1,6 @@
 <?php
 /**
- * Self-test for Historical Christianity (0.10.73, 0.10.74: inc/history.php, data/history/).
+ * Self-test for Historical Christianity (0.10.73, 0.10.74, 0.10.75: inc/history.php, inc/bible-history.php, data/history/).
  * Run: php tools/test_history.php
  *
  * WordPress is stubbed; the texts are the bundled ones. The test checks the councils, creeds, movements, timeline and writers:
@@ -59,7 +59,7 @@ function tbe_commentary_for_chapter() {
 	return array(); }
 function tbe_linkify_references( $html ) {
 	return $html; }
-foreach ( array( 'bible', 'septuagint', 'interlinear', 'dss', 'samaritan', 'manuscripts', 'text-comparisons', 'witnesses', 'gospels', 'gospel-tools', 'hubs', 'theology', 'filters', 'translations', 'passages', 'passage-page', 'evidence', 'difficulties', 'prophecies', 'lost-books', 'history', 'questions', 'which-bible', 'lexicon', 'encyclopedia', 'search' ) as $file ) {
+foreach ( array( 'bible', 'septuagint', 'interlinear', 'dss', 'samaritan', 'manuscripts', 'text-comparisons', 'witnesses', 'gospels', 'gospel-tools', 'hubs', 'theology', 'filters', 'translations', 'passages', 'passage-page', 'evidence', 'difficulties', 'prophecies', 'lost-books', 'history', 'bible-history', 'canon', 'further', 'questions', 'which-bible', 'lexicon', 'encyclopedia', 'search' ) as $file ) {
 	require TBE_DIR . '/inc/' . $file . '.php';
 }
 
@@ -103,7 +103,7 @@ foreach ( array_keys( TBE_History::names() ) as $list ) {
 		}
 	}
 }
-check( $count['councils'] >= 19 && 6 === $count['creeds'] && 15 === $count['movements'] && $count['timeline'] >= 34 && 34 === $count['fathers'], 'the lists are whole: ' . implode( ', ', $count ) );
+check( $count['councils'] >= 19 && 6 === $count['creeds'] && 15 === $count['movements'] && $count['timeline'] >= 34 && 34 === $count['fathers'] && 37 === $count['authors'] && 23 === $count['canon'] && 20 === $count['second-temple'], 'the lists are whole: ' . implode( ', ', $count ) );
 foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 	check( isset( TBE_History::kinds()[ $c['kind'] ] ) && ! array_diff( $c['accepted'], array_keys( TBE_History::churches() ) ), "$id: kind and churches" );
 	check( 'ecumenical' !== $c['kind'] || ! array_diff( array( 'catholic', 'orthodox' ), $c['accepted'] ), "$id: an ecumenical council is one that both count" );
@@ -115,6 +115,27 @@ foreach ( TBE_History::all( 'creeds' ) as $id => $c ) {
 foreach ( TBE_History::all( 'fathers' ) as $id => $w ) {
 	check( isset( TBE_History::periods()[ $w['period'] ], TBE_History::languages()[ $w['language'] ] ) && $w['life'] && $w['belief'] && $w['scripture'] && isset( $w['quote'] ), "$id: period, language and every section" );
 	check( $w['works'] && ! array_filter( $w['works'], static fn( $x ) => '' === $x['about'] || ( isset( $x['url'] ) && ! preg_match( '#^https://www\.newadvent\.org/fathers/[0-9]+\.htm$#', $x['url'] ) ) ), "$id: works" );
+}
+$covered = array();
+foreach ( TBE_History::all( 'authors' ) as $id => $a ) {
+	check( isset( tbe_author_parts()[ $a['part'] ], tbe_author_states()[ $a['status'] ] ) && $a['says'] && $a['tradition'] && $a['evidence'] && $a['views'], "$id: part, label and every section" );
+	$covered = array_merge( $covered, $a['books'] );
+}
+$bible = array_column( TBE_Bible::books(), 'slug' );
+check( count( $covered ) === count( $bible ) && ! array_diff( $bible, $covered ), 'the authorship pages cover each of the 66 books once' );
+$last = 0;
+foreach ( TBE_History::all( 'canon' ) as $id => $l ) {
+	check( $l['year'] >= $last && isset( tbe_canon_parts()[ $l['part'] ], $labels[ $l['confidence'] ] ) && ( ! isset( $l['ot'] ) && ! isset( $l['nt'] ) || '' !== ( $l['short'] ?? '' ) ), "$id: in order, with a part and evidence" );
+	check( ! array_diff( array_merge( array_values( $l['ot'] ?? array() ), array_values( $l['nt'] ?? array() ) ), array( 'yes', 'disputed', 'reading', 'no', 'silent' ) ), "$id: the marks in the tables" );
+	$last = $l['year'];
+	$to   = explode( '/', ( $l['link'] ?? 'which-bible' ) . '/' );
+	$own  = array( 'patristic-library' => 'fathers', 'councils' => 'councils', 'early-christian-movements' => 'movements', 'who-wrote-the-bible' => 'authors' ); // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound
+	check( isset( $own[ $to[0] ] ) ? null !== TBE_History::get( $own[ $to[0] ], $to[1] ) : ( 'bible' === $to[0] ? null !== TBE_Further::book( $to[1] ) : in_array( $to[0], array( 'which-bible', 'manuscripts' ), true ) ), "$id: link " . implode( '/', $to ) );
+}
+check( 'silent' === TBE_History::get( 'canon', 'cyril' )['nt']['revelation'] && ! array_diff( array_slice( TBE_History::get( 'canon', 'athanasius' )['nt'], 0, 8 ), array( 'yes' ) ), 'Cyril passes over Revelation, and Athanasius has all twenty-seven' );
+foreach ( TBE_History::all( 'second-temple' ) as $id => $w ) {
+	check( isset( tbe_temple_kinds()[ $w['kind'] ], $labels[ $w['confidence'] ] ) && '' !== $w['bearing'] && '' !== $w['language'], "$id: kind, language and bearing" );
+	check( ! isset( $w['read'] ) || 'septuagint' === $w['read'] || null !== TBE_Further::book( substr( $w['read'], 6 ) ), "$id: the text to read" );
 }
 $last = 0;
 foreach ( TBE_History::all( 'timeline' ) as $id => $e ) {
@@ -132,6 +153,9 @@ $pages = array(
 	'movements' => tbe_view_movements( array() ),
 	'timeline'  => tbe_view_doctrine( array() ),
 	'fathers'   => tbe_view_fathers( array() ),
+	'authors'   => tbe_view_authors( array() ),
+	'canon'     => tbe_view_canon( array() ),
+	'temple'    => tbe_view_second_temple( array() ),
 );
 foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 	$pages[ "council $id" ] = tbe_view_council( $c );
@@ -141,6 +165,9 @@ foreach ( TBE_History::all( 'movements' ) as $id => $m ) {
 }
 foreach ( TBE_History::all( 'fathers' ) as $id => $w ) {
 	$pages[ "father $id" ] = tbe_view_father( $w );
+}
+foreach ( TBE_History::all( 'authors' ) as $id => $a ) {
+	$pages[ "author $id" ] = tbe_view_author( $a );
 }
 foreach ( $pages as $name => $page ) {
 	preg_match_all( '/ id="([^"]+)"/', $page, $m );
@@ -153,14 +180,19 @@ check( str_contains( tbe_view_councils( array( 'q' => 'zzzz' ) ), 'Nothing match
 check( $pages['councils'] === tbe_view_councils( array( 'kind' => 'nonsense' ) ), 'an unknown filter value is ignored' );
 check( str_contains( tbe_view_doctrine( array( 'strand' => 'spirit' ) ), 'gregory-spirit' ) && ! str_contains( tbe_view_doctrine( array( 'strand' => 'spirit' ) ), 'marcion-canon' ), 'the timeline filters by subject' );
 check( array( 'ephrem' ) === array_keys( TBE_History::filter( 'fathers', '', array( 'language' => 'syriac' ) ) ) && str_contains( tbe_view_fathers( array( 'period' => 'later' ) ), 'patristic-library/leo/' ), 'the writers filter by language and period' );
+check( str_contains( tbe_view_authors( array( 'status' => 'accepted' ) ), 'who-wrote-the-bible/ezekiel/' ) && ! str_contains( tbe_view_authors( array( 'status' => 'accepted' ) ), 'who-wrote-the-bible/daniel/' ), 'the books filter by the author today' );
+check( str_contains( tbe_view_canon( array( 'part' => 'hebrew' ) ), 'id="josephus"' ) && ! str_contains( tbe_view_canon( array( 'part' => 'hebrew' ) ), '<table' ) && 2 === substr_count( $pages['canon'], '<table' ), 'the lists filter by part, and the whole page has two tables' );
+check( str_contains( tbe_view_second_temple( array( 'kind' => 'community' ) ), 'id="temple-scroll"' ) && 20 === substr_count( $pages['temple'], 'class="tbe-history__entry"' ), 'the Second Temple writings filter by kind' );
+check( str_contains( tbe_author_line( TBE_Bible::book( 'hebrews' ) ), 'who-wrote-the-bible/hebrews/' ), 'the page of a book leads to who wrote it' );
 check( str_contains( tbe_history_search_items( array( 'Marcion' ) ), '/early-christian-movements/marcionites/' ) && '' === tbe_history_search_items( array() ), 'the search finds a movement' );
 check( str_contains( tbe_hub_chapter_note( 'proverbs', 8 ), '/councils/nicaea-325/' ), 'Proverbs 8 lists the council of Nicaea' );
 
 // The wiring.
 foreach ( array(
-	'functions.php'             => "'history'",
+	'functions.php'             => "'bible-history'",
 	'inc/routes.php'            => "'^history-of-doctrine/?$'",
-	'inc/reader.php'            => 'tbe_view_doctrine(',
+	'inc/reader.php'            => 'tbe_view_second_temple(',
+	'inc/which-bible.php'       => "TBE_History::url( 'canon' )",
 	'inc/seo.php'               => "'doctrine'",
 	'inc/schema.php'            => 'TBE_History::names()',
 	'inc/site-map.php'          => 'TBE_History::url(',

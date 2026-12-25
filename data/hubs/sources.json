@@ -2811,5 +2811,287 @@
 		"title": "John Chrysostom and the Jews",
 		"publisher": "University of California Press",
 		"year": "1983"
+	},
+	"talmud-bava-batra": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Bava Batra 14b to 15a",
+		"year": "about 500",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Bava_Batra.14b"
+	},
+	"mishnah-yadayim": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Yadayim 3:5",
+		"year": "about 200",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Mishnah_Yadayim.3.5"
+	},
+	"josephus-apion": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Against Apion, book 1",
+		"year": "about 95",
+		"publisher": "Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/2849"
+	},
+	"irenaeus-3-1": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies 3.1",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103301.htm"
+	},
+	"eusebius-4": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Church History, book 4",
+		"year": "about 325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/250104.htm"
+	},
+	"eusebius-6": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Church History, book 6",
+		"year": "about 325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/250106.htm"
+	},
+	"eusebius-7-25": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Church History 7.25, on Dionysius of Alexandria",
+		"year": "about 325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/250107.htm"
+	},
+	"laodicea": {
+		"kind": "primary",
+		"author": "Council of Laodicea",
+		"title": "Canons 59 and 60",
+		"year": "about 363",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3806.htm"
+	},
+	"apostolic-canons": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "The Apostolic Canons, canon 85",
+		"year": "about 380",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3820.htm"
+	},
+	"gregory-list": {
+		"kind": "primary",
+		"author": "Gregory of Nazianzus",
+		"title": "Poem on the Books of Scripture",
+		"year": "about 385",
+		"publisher": "Bible Research",
+		"url": "http://www.bible-researcher.com/gregory.html"
+	},
+	"augustine-doctrine-2": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "On Christian Doctrine, book 2",
+		"year": "about 397",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/12022.htm"
+	},
+	"rufinus-creed": {
+		"kind": "primary",
+		"author": "Rufinus of Aquileia",
+		"title": "Commentary on the Apostles’ Creed",
+		"year": "about 404",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2711.htm"
+	},
+	"carthage-canons": {
+		"kind": "primary",
+		"author": "Council of Carthage",
+		"title": "Code of Canons, canon 24",
+		"year": "419",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3816.htm"
+	},
+	"john-damascus-4": {
+		"kind": "primary",
+		"author": "John of Damascus",
+		"title": "Exposition of the Faith, book 4",
+		"year": "about 740",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/33044.htm"
+	},
+	"luther-james": {
+		"kind": "primary",
+		"author": "Martin Luther",
+		"title": "Preface to the Epistles of St. James and St. Jude",
+		"year": "1522",
+		"publisher": "Bible Research",
+		"url": "http://www.bible-researcher.com/antilegomena.html"
+	},
+	"fourth-ezra": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "4 Ezra 14 (2 Esdras 14)",
+		"year": "about 100",
+		"publisher": "The Bible Exposed",
+		"url": "https://thebible.exposed/bible/4-ezra/12/"
+	},
+	"attridge": {
+		"kind": "study",
+		"author": "Harold W. Attridge",
+		"title": "The Epistle to the Hebrews",
+		"publisher": "Fortress Press",
+		"year": "1989"
+	},
+	"aune-revelation": {
+		"kind": "study",
+		"author": "David E. Aune",
+		"title": "Revelation 1–5",
+		"publisher": "Word",
+		"year": "1997"
+	},
+	"baden": {
+		"kind": "study",
+		"author": "Joel S. Baden",
+		"title": "The Composition of the Pentateuch",
+		"publisher": "Yale University Press",
+		"year": "2012"
+	},
+	"brown-introduction": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "An Introduction to the New Testament",
+		"publisher": "Doubleday",
+		"year": "1997"
+	},
+	"charlesworth-otp": {
+		"kind": "study",
+		"author": "James H. Charlesworth (editor)",
+		"title": "The Old Testament Pseudepigrapha",
+		"publisher": "Doubleday",
+		"year": "1983"
+	},
+	"collins-introduction": {
+		"kind": "study",
+		"author": "John J. Collins",
+		"title": "Introduction to the Hebrew Bible",
+		"publisher": "Fortress Press",
+		"year": "2004"
+	},
+	"ehrman-forgery": {
+		"kind": "study",
+		"author": "Bart D. Ehrman",
+		"title": "Forgery and Counterforgery",
+		"publisher": "Oxford University Press",
+		"year": "2013"
+	},
+	"elliott-peter": {
+		"kind": "study",
+		"author": "John H. Elliott",
+		"title": "1 Peter",
+		"publisher": "Doubleday",
+		"year": "2000"
+	},
+	"fox-proverbs": {
+		"kind": "study",
+		"author": "Michael V. Fox",
+		"title": "Proverbs 1–9",
+		"publisher": "Doubleday",
+		"year": "2000"
+	},
+	"greenberg": {
+		"kind": "study",
+		"author": "Moshe Greenberg",
+		"title": "Ezekiel 1–20",
+		"publisher": "Doubleday",
+		"year": "1983"
+	},
+	"lim": {
+		"kind": "study",
+		"author": "Timothy H. Lim",
+		"title": "The Formation of the Jewish Canon",
+		"publisher": "Yale University Press",
+		"year": "2013"
+	},
+	"lincoln": {
+		"kind": "study",
+		"author": "Andrew T. Lincoln",
+		"title": "Ephesians",
+		"publisher": "Word",
+		"year": "1990"
+	},
+	"marshall-pastorals": {
+		"kind": "study",
+		"author": "I. Howard Marshall",
+		"title": "The Pastoral Epistles",
+		"publisher": "T&T Clark",
+		"year": "1999"
+	},
+	"mcdonald": {
+		"kind": "study",
+		"author": "Lee Martin McDonald",
+		"title": "The Biblical Canon: Its Origin, Transmission, and Authority",
+		"publisher": "Hendrickson",
+		"year": "2007"
+	},
+	"nickelsburg": {
+		"kind": "study",
+		"author": "George W. E. Nickelsburg",
+		"title": "Jewish Literature between the Bible and the Mishnah",
+		"publisher": "Fortress Press",
+		"year": "2005"
+	},
+	"noth": {
+		"kind": "study",
+		"author": "Martin Noth",
+		"title": "The Deuteronomistic History",
+		"publisher": "JSOT Press",
+		"year": "1981"
+	},
+	"pope-song": {
+		"kind": "study",
+		"author": "Marvin H. Pope",
+		"title": "Song of Songs",
+		"publisher": "Doubleday",
+		"year": "1977"
+	},
+	"porten": {
+		"kind": "study",
+		"author": "Bezalel Porten (editor)",
+		"title": "The Elephantine Papyri in English",
+		"publisher": "Brill",
+		"year": "1996"
+	},
+	"sasson-jonah": {
+		"kind": "study",
+		"author": "Jack M. Sasson",
+		"title": "Jonah",
+		"publisher": "Doubleday",
+		"year": "1990"
+	},
+	"seow": {
+		"kind": "study",
+		"author": "C. L. Seow",
+		"title": "Ecclesiastes",
+		"publisher": "Doubleday",
+		"year": "1997"
+	},
+	"vanderkam-introduction": {
+		"kind": "study",
+		"author": "James C. VanderKam",
+		"title": "An Introduction to Early Judaism",
+		"publisher": "Eerdmans",
+		"year": "2001"
+	},
+	"vermes": {
+		"kind": "study",
+		"author": "Geza Vermes",
+		"title": "The Complete Dead Sea Scrolls in English",
+		"publisher": "Allen Lane",
+		"year": "1997"
 	}
 }

@@ -62,6 +62,7 @@ require_once dirname( __DIR__ ) . '/inc/pictures.php';
 require __DIR__ . '/../inc/canon.php';
 require __DIR__ . '/../inc/further.php';
 require __DIR__ . '/../inc/manuscripts.php';
+require __DIR__ . '/../inc/history.php';
 require __DIR__ . '/../inc/which-bible.php';
 
 $fail = 0;

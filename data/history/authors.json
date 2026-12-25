@@ -1,0 +1,1720 @@
+{
+	"_note": "Who wrote the books of the Bible (0.10.75). Read by inc/history.php and inc/bible-history.php; checked by tools/test_history.php.",
+	"entries": [
+		{
+			"id": "torah",
+			"title": "Genesis to Numbers",
+			"books": [
+				"genesis",
+				"exodus",
+				"leviticus",
+				"numbers"
+			],
+			"part": "law",
+			"date": "Brought together by about 400 BC",
+			"status": "doubted",
+			"summary": "Four books without an author’s name. Tradition gives them to Moses. Most scholars see several older works joined into one.",
+			"says": [
+				"The books speak of Moses as “he”. They say that he wrote down certain things, such as a body of laws and a list of camps. They never say that he wrote the whole."
+			],
+			"tradition": [
+				"The Talmud gives the five books to Moses, and most Jews and Christians believed this until the seventeenth century. The rabbis already argued about the last eight verses, which tell of his death."
+			],
+			"evidence": [
+				"Some stories are told twice with different names for God and different details.",
+				"Some remarks look back from a later time: a list of kings is said to come from before Israel had one.",
+				"Laws on the same subject differ from book to book, as on slaves and on where to sacrifice."
+			],
+			"views": [
+				"For about a century most scholars divided the books among four sources, known as J, E, D and P. Many now doubt that J and E were complete books, and speak of priestly and other writings joined in stages.",
+				"Many Jewish and Christian believers still hold that Moses wrote them, with small additions by later hands."
+			],
+			"quote": {
+				"text": "Moses wrote his own book, i.e., the Torah, and the portion of Balaam in the Torah, and the book of Job.",
+				"source": "talmud-bava-batra"
+			},
+			"passages": [
+				"Genesis 36:31",
+				"Genesis 12:6",
+				"Exodus 24:4"
+			],
+			"assessment": {
+				"text": "That the books grew over time from more than one hand is about as widely agreed as anything in the field. How many hands, and when, is not agreed at all. Some of the material may be very old.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"friedman",
+				"baden",
+				"collins-introduction",
+				"levinson"
+			],
+			"related": [
+				"deuteronomy",
+				"joshua-judges"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "deuteronomy",
+			"title": "Deuteronomy",
+			"books": [
+				"deuteronomy"
+			],
+			"part": "law",
+			"date": "Seventh century BC, in the main",
+			"status": "doubted",
+			"summary": "The speeches of Moses before his death. Many link the book to the law scroll found in the temple in the time of King Josiah.",
+			"says": [
+				"The book says that Moses wrote “this law” and gave it to the priests. A narrator speaks before and after him, and tells of his burial."
+			],
+			"tradition": [
+				"Moses was held to be the author, and Joshua of the last verses."
+			],
+			"evidence": [
+				"It asks for a single place of sacrifice, which is what Josiah enforced after a law book was found in 622 BC.",
+				"Its style is its own, and is found again in the books from Joshua to Kings.",
+				"Its covenant form is close to treaties of the Assyrian kings of the seventh century."
+			],
+			"views": [
+				"Most scholars hold that a first form of it was written not long before Josiah, and enlarged in the exile.",
+				"Others point to older treaties and think that much of it goes back to an early time."
+			],
+			"passages": [
+				"Deuteronomy 31:9",
+				"Deuteronomy 34:5-6",
+				"2 Kings 22:8"
+			],
+			"assessment": {
+				"text": "The link with Josiah’s scroll was already made by ancient Christian writers and remains the best clue to a date. The verses on the death of Moses show that even in tradition the book had more than one writer.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"levinson",
+				"collins-introduction",
+				"friedman"
+			],
+			"related": [
+				"torah",
+				"kings"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "joshua-judges",
+			"title": "Joshua and Judges",
+			"books": [
+				"joshua",
+				"judges"
+			],
+			"part": "history",
+			"date": "Seventh to sixth century BC",
+			"status": "anonymous",
+			"summary": "Two books without a named author. Tradition gave them to Joshua and Samuel. They seem to belong to one long history that ends with the exile.",
+			"says": [
+				"Joshua is said to have written some words in a book of the law. Neither book says who wrote it."
+			],
+			"tradition": [
+				"The Talmud says that Joshua wrote his own book and Samuel wrote Judges."
+			],
+			"evidence": [
+				"Joshua tells of the death of Joshua, and uses the phrase “to this day” for things long past.",
+				"Judges knows of an exile from the land and looks back to a time before there were kings."
+			],
+			"views": [
+				"Many follow Martin Noth, who in 1943 argued that Deuteronomy to Kings is one history, put together in the exile from older sources. Others think of a first edition under Josiah.",
+				"Some conservative scholars hold to much earlier dates."
+			],
+			"passages": [
+				"Joshua 24:26",
+				"Judges 18:30",
+				"Judges 21:25"
+			],
+			"assessment": {
+				"text": "Nobody knows who wrote them. The common style is a strong sign of common editing, and the stories used are certainly older than the editors.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"noth",
+				"collins-introduction"
+			],
+			"related": [
+				"samuel",
+				"kings",
+				"deuteronomy"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ruth",
+			"title": "Ruth",
+			"books": [
+				"ruth"
+			],
+			"part": "history",
+			"date": "Uncertain: from the kings to the Persian period",
+			"status": "anonymous",
+			"summary": "A short story about a Moabite woman who becomes an ancestor of David. It gives no author, and its date is an open question.",
+			"says": [
+				"It is set in the days of the judges and explains an old custom that its readers no longer knew."
+			],
+			"tradition": [
+				"The Talmud gives it to Samuel."
+			],
+			"evidence": [
+				"It ends with the family line of David, so it can hardly be older than his time.",
+				"Its kind view of a foreign wife has been read as an answer to Ezra, who sent such wives away."
+			],
+			"views": [
+				"Some date it to the early kings because of its good classical Hebrew. Others place it after the exile."
+			],
+			"passages": [
+				"Ruth 4:7"
+			],
+			"assessment": {
+				"text": "The evidence points both ways and there is too little of it. The writer’s skill is clear, and the name is lost. Some have suggested a woman, which cannot be shown or ruled out.",
+				"confidence": "uncertain"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"collins-introduction"
+			],
+			"related": [
+				"joshua-judges",
+				"ezra-nehemiah"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "samuel",
+			"title": "1 and 2 Samuel",
+			"books": [
+				"1-samuel",
+				"2-samuel"
+			],
+			"part": "history",
+			"date": "Edited in the seventh or sixth century BC",
+			"status": "anonymous",
+			"summary": "The story of Samuel, Saul and David. Samuel dies before the first book ends, so he cannot have written them.",
+			"says": [
+				"The books name no author. Chronicles speaks of records by Samuel, Nathan and Gad."
+			],
+			"tradition": [
+				"The Talmud gives the book to Samuel and says that Gad and Nathan finished it."
+			],
+			"evidence": [
+				"Some events are told twice, such as how David met Saul.",
+				"The story of David’s court has the detail of someone close to it.",
+				"The Greek version and a scroll from Qumran have a text that often differs from the Hebrew Bible."
+			],
+			"views": [
+				"Most think of older stories, some perhaps from near David’s time, taken into the larger history.",
+				"Others think that the court story is later fiction of a high order."
+			],
+			"passages": [
+				"1 Samuel 25:1",
+				"1 Chronicles 29:29"
+			],
+			"assessment": {
+				"text": "The name of the book is not the name of its author. How near its sources stood to the events is one of the main disputes in the history of Israel.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"mccarter-2",
+				"cross-samuel",
+				"noth"
+			],
+			"related": [
+				"kings",
+				"joshua-judges",
+				"chronicles"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "kings",
+			"title": "1 and 2 Kings",
+			"books": [
+				"1-kings",
+				"2-kings"
+			],
+			"part": "history",
+			"date": "Finished after 561 BC",
+			"status": "anonymous",
+			"summary": "The history of the kings from Solomon to the fall of Jerusalem. The last event told is of 561 BC, so it was finished in or after the exile.",
+			"says": [
+				"The writer names books that were used, among them the chronicles of the kings of Israel and of Judah. The writer gives no name."
+			],
+			"tradition": [
+				"The Talmud gives it to Jeremiah."
+			],
+			"evidence": [
+				"It ends with a king of Judah let out of prison in Babylon.",
+				"It judges each king by the law of Deuteronomy.",
+				"Several kings are known from Assyrian and Babylonian records."
+			],
+			"views": [
+				"One view has a first edition under Josiah and a second in the exile. Another has a single writer in the exile."
+			],
+			"passages": [
+				"2 Kings 25:27"
+			],
+			"assessment": {
+				"text": "The date of the last hand is as certain as such things can be. Jeremiah would have been very old by then, and nothing in the book points to him.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"noth",
+				"cogan",
+				"haran-chronicles"
+			],
+			"related": [
+				"samuel",
+				"chronicles",
+				"jeremiah"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "chronicles",
+			"title": "1 and 2 Chronicles",
+			"books": [
+				"1-chronicles",
+				"2-chronicles"
+			],
+			"part": "history",
+			"date": "About 400 to 300 BC",
+			"status": "anonymous",
+			"summary": "A second telling of the history of Judah, written long after the first. It uses Samuel and Kings and changes them.",
+			"says": [
+				"It names many sources and no author. It ends with Cyrus of Persia, who let the Jews go home."
+			],
+			"tradition": [
+				"The Talmud gives it to Ezra, with Nehemiah finishing it."
+			],
+			"evidence": [
+				"Family lists run several generations after the exile.",
+				"Large parts repeat Samuel and Kings word for word, and other parts are left out, such as David’s sin with Bathsheba."
+			],
+			"views": [
+				"It was long thought to be by the writer of Ezra and Nehemiah. Since the 1960s many have argued that the two works differ too much in outlook."
+			],
+			"passages": [
+				"2 Chronicles 36:22-23"
+			],
+			"assessment": {
+				"text": "It is our clearest case inside the Bible of one book rewriting another. The date is broad but safe. The author was most likely a member of the temple staff in Jerusalem.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"japhet",
+				"collins-introduction"
+			],
+			"related": [
+				"samuel",
+				"kings",
+				"ezra-nehemiah"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ezra-nehemiah",
+			"title": "Ezra and Nehemiah",
+			"books": [
+				"ezra",
+				"nehemiah"
+			],
+			"part": "history",
+			"date": "About 400 to 300 BC",
+			"status": "part",
+			"summary": "Once a single book. It contains first person accounts by Ezra and Nehemiah, set in a frame by a later editor.",
+			"says": [
+				"Nehemiah speaks as “I” in much of his part, and Ezra in some of his. Other parts speak of them as “he”."
+			],
+			"tradition": [
+				"Ezra was held to be the author."
+			],
+			"evidence": [
+				"The accounts of Nehemiah are widely accepted as his own words.",
+				"Letters of Persian kings are quoted in Aramaic.",
+				"A list of high priests runs to about 400 BC or later."
+			],
+			"views": [
+				"Most accept the memoir of Nehemiah. The words of Ezra are more debated: some think that an editor composed them."
+			],
+			"passages": [
+				"Nehemiah 1:1",
+				"Ezra 7:6"
+			],
+			"assessment": {
+				"text": "Nehemiah’s own account is one of the few pieces of the Old Testament that nearly everyone gives to the person named. The book as a whole is by someone later.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"blenkinsopp-ezra",
+				"talmud-bava-batra",
+				"collins-introduction"
+			],
+			"related": [
+				"chronicles",
+				"ruth"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "esther",
+			"title": "Esther",
+			"books": [
+				"esther"
+			],
+			"part": "history",
+			"date": "About 400 to 200 BC",
+			"status": "anonymous",
+			"summary": "A tale of the Persian court that explains the feast of Purim. The author is not named, and the Hebrew text never mentions God.",
+			"says": [
+				"It says that Mordecai recorded events and that Esther confirmed the feast in writing. It does not say that either wrote the book."
+			],
+			"tradition": [
+				"The Talmud gives it to the men of the Great Assembly. Others in antiquity named Mordecai."
+			],
+			"evidence": [
+				"The writer knows Persian words and customs, and looks back at the reign of the king.",
+				"No other source knows of a queen Esther.",
+				"The Greek version adds six passages, with prayers."
+			],
+			"views": [
+				"Many read it as a historical tale and not a record. Others defend a core of history."
+			],
+			"passages": [
+				"Esther 9:32"
+			],
+			"assessment": {
+				"text": "It is a book by a Jew who knew Persia well and wrote after its great days or in them. No copy of it was found among the scrolls of Qumran.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"levenson-esther",
+				"collins-introduction"
+			],
+			"related": [
+				"ruth",
+				"daniel"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "job",
+			"title": "Job",
+			"books": [
+				"job"
+			],
+			"part": "writings",
+			"date": "Sixth to fourth century BC, most likely",
+			"status": "anonymous",
+			"summary": "A great poem on the suffering of the innocent, set within a short story in prose. No one knows who wrote it.",
+			"says": [
+				"It gives no author and no date. Its hero lives in the land of Uz, outside Israel."
+			],
+			"tradition": [
+				"The Talmud says Moses, and then lists other views, one of which is that Job never lived and is a parable."
+			],
+			"evidence": [
+				"The Hebrew is the hardest in the Bible, with many rare words.",
+				"The prose and the poetry use different names for God.",
+				"The speeches of Elihu are not answered by anyone, and may have been added."
+			],
+			"views": [
+				"Most place it near or after the exile. Older dates have also been defended."
+			],
+			"passages": [
+				"Job 1:1"
+			],
+			"assessment": {
+				"text": "The question of who wrote it is hopeless on the present evidence. That it is a poem about a man, and not a record of speeches, was already allowed for in the Talmud.",
+				"confidence": "uncertain"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"collins-introduction"
+			],
+			"related": [
+				"psalms",
+				"ecclesiastes"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "psalms",
+			"title": "Psalms",
+			"books": [
+				"psalms"
+			],
+			"part": "writings",
+			"date": "From the time of the kings to after the exile",
+			"status": "part",
+			"summary": "A hymn book of 150 pieces, gathered over centuries. Seventy-three of them carry the name of David in the Hebrew.",
+			"says": [
+				"The headings name David, Asaph, the sons of Korah, Solomon, Moses and others. The Hebrew of the heading can mean by David, for him or about him."
+			],
+			"tradition": [
+				"The Talmud says that David wrote it with ten elders. The New Testament quotes psalms as David’s."
+			],
+			"evidence": [
+				"At least one psalm was plainly written in the exile in Babylon.",
+				"One heading speaks of the prayers of David as ended, and more psalms with his name come after it.",
+				"The scrolls of Qumran have some psalms in another order, with others added."
+			],
+			"views": [
+				"Many think that the headings were added later. Some hold that a few psalms go back to David himself, since he was known as a musician."
+			],
+			"passages": [
+				"Psalm 72:20",
+				"Psalm 137:1"
+			],
+			"assessment": {
+				"text": "The book has many authors by its own account. Which psalms, if any, are by David cannot be proved, and the headings show what later readers believed.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"craigie",
+				"ulrich",
+				"collins-introduction"
+			],
+			"related": [
+				"proverbs",
+				"job"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "proverbs",
+			"title": "Proverbs",
+			"books": [
+				"proverbs"
+			],
+			"part": "writings",
+			"date": "Collected from the kings to after the exile",
+			"status": "part",
+			"summary": "Several collections in one book. It names Solomon, Agur, the mother of King Lemuel, and the scribes of King Hezekiah.",
+			"says": [
+				"Three headings name Solomon. One says that Hezekiah’s men copied part of it, some two hundred years after him. Two others name people of whom nothing is known."
+			],
+			"tradition": [
+				"The Talmud gives the writing down to Hezekiah and his men."
+			],
+			"evidence": [
+				"One part is very close to the Egyptian Teaching of Amenemope.",
+				"The long poems at the start are usually held to be the latest part."
+			],
+			"views": [
+				"Most see Solomon as the patron of wisdom writing and not the author. Others accept a core from his court."
+			],
+			"passages": [
+				"Proverbs 25:1",
+				"Proverbs 30:1"
+			],
+			"assessment": {
+				"text": "The book tells us openly that it is a collection. That a neighbour’s wisdom could be taken into it shows how freely wisdom travelled.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"fox-proverbs",
+				"collins-introduction"
+			],
+			"related": [
+				"ecclesiastes",
+				"song-of-songs",
+				"psalms"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ecclesiastes",
+			"title": "Ecclesiastes",
+			"books": [
+				"ecclesiastes"
+			],
+			"part": "writings",
+			"date": "About 450 to 200 BC",
+			"status": "doubted",
+			"summary": "The words of one called the Preacher, a son of David and king in Jerusalem. The language is that of a much later time.",
+			"says": [
+				"The speaker is called Qohelet in Hebrew. Solomon is never named. After the first two chapters the speaker no longer talks as a king."
+			],
+			"tradition": [
+				"Solomon was held to be the author, and the Talmud gives the writing down to Hezekiah’s men."
+			],
+			"evidence": [
+				"It has words borrowed from Persian, and grammar like that of later Hebrew.",
+				"A second voice speaks about the Preacher at the end."
+			],
+			"views": [
+				"Nearly all scholars place it in the Persian or the Greek period. A few defend Solomon."
+			],
+			"passages": [
+				"Ecclesiastes 1:1"
+			],
+			"assessment": {
+				"text": "Solomon seems to be a part that the writer plays, and drops. Martin Luther had doubts about Solomon too. The rabbis debated whether the book was holy, and kept it.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"mishnah-yadayim",
+				"seow",
+				"collins-introduction"
+			],
+			"related": [
+				"proverbs",
+				"song-of-songs"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "song-of-songs",
+			"title": "Song of Songs",
+			"books": [
+				"song-of-solomon"
+			],
+			"part": "writings",
+			"date": "Uncertain: tenth to third century BC",
+			"status": "doubted",
+			"summary": "Love poems between a woman and a man. The heading links them with Solomon, who is spoken of and hardly speaks.",
+			"says": [
+				"The first line can mean that the song is by Solomon, for him or about him."
+			],
+			"tradition": [
+				"Solomon was held to be the author."
+			],
+			"evidence": [
+				"It has a word borrowed from Persian and other late forms.",
+				"Egyptian love songs of a much earlier time are like it.",
+				"God is not plainly named in it."
+			],
+			"views": [
+				"Many see a collection of songs put together after the exile. Others see one poet, early or late."
+			],
+			"quote": {
+				"text": "all the writings are holy but the Song of Songs is the holy of holies",
+				"source": "mishnah-yadayim"
+			},
+			"passages": [
+				"Song of Solomon 1:1"
+			],
+			"assessment": {
+				"text": "No date can be proved. The rabbis debated its place among the holy books and Akiva defended it with great warmth. Jews and Christians have long read it as a picture of the love of God.",
+				"confidence": "uncertain"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"mishnah-yadayim",
+				"pope-song",
+				"collins-introduction"
+			],
+			"related": [
+				"ecclesiastes",
+				"proverbs"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "isaiah",
+			"title": "Isaiah",
+			"books": [
+				"isaiah"
+			],
+			"part": "prophets",
+			"date": "From about 740 BC to after 500 BC",
+			"status": "part",
+			"summary": "One book, and by most accounts the work of at least three periods: Isaiah of Jerusalem, a prophet of the exile, and voices after it.",
+			"says": [
+				"The heading names Isaiah son of Amoz, who lived in the time of the Assyrians. He is not named after chapter 39."
+			],
+			"tradition": [
+				"Isaiah was held to be the author of all of it. The New Testament quotes both halves under his name. In the twelfth century Abraham Ibn Ezra hinted at a second writer."
+			],
+			"evidence": [
+				"From chapter 40 Jerusalem lies in ruins and Babylon is the enemy.",
+				"Cyrus of Persia, who lived 150 years after Isaiah, is named as already at work.",
+				"The last chapters speak to people who are back in the land."
+			],
+			"views": [
+				"Nearly all critical scholars divide the book after chapter 39, and most again after 55.",
+				"Others hold to one author, who by God’s gift foresaw Cyrus by name."
+			],
+			"passages": [
+				"Isaiah 1:1",
+				"Isaiah 45:1"
+			],
+			"assessment": {
+				"text": "The case for more than one author is very strong and does not rest on a denial of prophecy: the later chapters do not foretell the exile, they take it for granted. The great scroll from Qumran has the whole book as one.",
+				"confidence": "established"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"blenkinsopp-isaiah-1",
+				"blenkinsopp-isaiah-2",
+				"motyer",
+				"childs-isaiah"
+			],
+			"related": [
+				"jeremiah",
+				"the-twelve"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "jeremiah",
+			"title": "Jeremiah",
+			"books": [
+				"jeremiah"
+			],
+			"part": "prophets",
+			"date": "About 600 to 500 BC, with later growth",
+			"status": "part",
+			"summary": "The Bible’s fullest account of how a prophet’s book was made: dictated to Baruch, burnt by a king, and written again with additions.",
+			"says": [
+				"It says that Baruch wrote at the dictation of Jeremiah, and that many similar words were added to the second scroll. One line marks where his words end."
+			],
+			"tradition": [
+				"Jeremiah was held to be the author, also of Kings and Lamentations."
+			],
+			"evidence": [
+				"The Greek version is about an eighth shorter and has another order.",
+				"Hebrew scrolls of both forms were found at Qumran.",
+				"Stories about Jeremiah are told by someone else."
+			],
+			"views": [
+				"Most accept a core of his poems, and see the prose sermons as the work of later pupils. How large the core is remains in dispute."
+			],
+			"passages": [
+				"Jeremiah 36:4",
+				"Jeremiah 51:64"
+			],
+			"assessment": {
+				"text": "Two editions of the book were in use before the time of Jesus, and we have both. That is hard evidence that prophetic books went on growing.",
+				"confidence": "established"
+			},
+			"sources": [
+				"lundbom",
+				"tov",
+				"ulrich",
+				"talmud-bava-batra"
+			],
+			"related": [
+				"kings",
+				"lamentations",
+				"ezekiel"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "lamentations",
+			"title": "Lamentations",
+			"books": [
+				"lamentations"
+			],
+			"part": "writings",
+			"date": "Soon after 586 BC",
+			"status": "anonymous",
+			"summary": "Five poems on the ruin of Jerusalem. The Hebrew names no author. The Greek Bible adds that Jeremiah sang them.",
+			"says": [
+				"The poems do not say who wrote them."
+			],
+			"tradition": [
+				"The Talmud and the Greek and Latin Bibles give them to Jeremiah."
+			],
+			"evidence": [
+				"The grief is fresh, as if from people who saw it.",
+				"Some lines do not fit Jeremiah, who had told the people not to trust in Egypt or the king."
+			],
+			"views": [
+				"Most think of one or more poets in the ruined land."
+			],
+			"passages": [
+				"Lamentations 1:1"
+			],
+			"assessment": {
+				"text": "The date is safer than the author. The link with Jeremiah is old, and may have grown from a line in Chronicles that he lamented King Josiah.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"talmud-bava-batra",
+				"collins-introduction"
+			],
+			"related": [
+				"jeremiah",
+				"psalms"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ezekiel",
+			"title": "Ezekiel",
+			"books": [
+				"ezekiel"
+			],
+			"part": "prophets",
+			"date": "About 593 to 570 BC, with later editing",
+			"status": "accepted",
+			"summary": "The visions of a priest taken to Babylon. More than any other large prophetic book it reads as the work of one mind.",
+			"says": [
+				"He speaks as “I” and dates his visions with care."
+			],
+			"tradition": [
+				"The Talmud says that the men of the Great Assembly wrote it down."
+			],
+			"evidence": [
+				"The dates, the style and the view of things are the same from end to end.",
+				"The Greek version is shorter, and an early copy of it has some chapters in another order."
+			],
+			"views": [
+				"Some hold that nearly all of it is his. Others find the hand of a school of pupils in much of it."
+			],
+			"passages": [
+				"Ezekiel 1:3"
+			],
+			"assessment": {
+				"text": "That Ezekiel stands behind the book is widely accepted. How much was added to it is debated.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"greenberg",
+				"talmud-bava-batra",
+				"collins-introduction"
+			],
+			"related": [
+				"jeremiah",
+				"isaiah",
+				"daniel"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "daniel",
+			"title": "Daniel",
+			"books": [
+				"daniel"
+			],
+			"part": "prophets",
+			"date": "Finished about 165 BC",
+			"status": "doubted",
+			"summary": "Stories of a Jew at the court of Babylon, and visions given to him. The visions fit the crisis of 167 to 164 BC very closely.",
+			"says": [
+				"The stories speak of Daniel as “he”. In the visions he speaks as “I”. Half the book is in Hebrew and half in Aramaic."
+			],
+			"tradition": [
+				"Daniel was held to have written it in the sixth century BC. The pagan Porphyry argued in the third century AD that it came from the time of Antiochus. The Hebrew Bible puts it among the Writings and not the Prophets."
+			],
+			"evidence": [
+				"Chapter 11 follows the wars of the Greek kings step by step, and then goes wrong about the death of Antiochus.",
+				"It has Greek names for musical instruments.",
+				"It calls Belshazzar king and Nebuchadnezzar his father, and neither was so."
+			],
+			"views": [
+				"Nearly all critical scholars date the visions to 167 to 164 BC, and the stories somewhat earlier.",
+				"Others defend a sixth century date and place the end of chapter 11 in the future."
+			],
+			"passages": [
+				"Daniel 7:1",
+				"Daniel 11:40"
+			],
+			"assessment": {
+				"text": "The point at which chapter 11 stops being right is the best evidence for the date of any book in the Hebrew Bible. Copies from Qumran are only a few decades later.",
+				"confidence": "established"
+			},
+			"sources": [
+				"collins-daniel",
+				"collins",
+				"talmud-bava-batra"
+			],
+			"related": [
+				"ezekiel",
+				"esther"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "the-twelve",
+			"title": "The Twelve Prophets",
+			"books": [
+				"hosea",
+				"joel",
+				"amos",
+				"obadiah",
+				"micah",
+				"nahum",
+				"habakkuk",
+				"zephaniah",
+				"haggai",
+				"malachi"
+			],
+			"part": "prophets",
+			"date": "From about 750 to after 450 BC",
+			"status": "part",
+			"summary": "Twelve short books kept on one scroll. Ten are treated here. Most hold words of the prophet named, with additions by those who kept them.",
+			"says": [
+				"Each opens with a name, and many with the reign of a king. Malachi means my messenger and may be a title."
+			],
+			"tradition": [
+				"The Talmud says that the men of the Great Assembly wrote them down."
+			],
+			"evidence": [
+				"Amos and Hosea fit the last years of the northern kingdom.",
+				"Haggai dates his words to the day, in 520 BC.",
+				"Hopeful endings, as in Amos, seem to speak after the fall of Jerusalem."
+			],
+			"views": [
+				"Hardly anyone doubts that Amos, Hosea, Micah and Haggai were real prophets whose words are here. Joel and Obadiah have no date, and scholars differ by centuries."
+			],
+			"passages": [
+				"Hosea 1:1",
+				"Amos 7:12-14",
+				"Malachi 1:1"
+			],
+			"assessment": {
+				"text": "The words of Amos are probably the oldest of the prophets to be written down as a book. Each of the ten has its own history, and this page can give only the outline.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"andersen-hosea",
+				"andersen-micah",
+				"talmud-bava-batra",
+				"collins-introduction"
+			],
+			"related": [
+				"jonah",
+				"zechariah",
+				"isaiah"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "jonah",
+			"title": "Jonah",
+			"books": [
+				"jonah"
+			],
+			"part": "prophets",
+			"date": "About 500 to 300 BC",
+			"status": "anonymous",
+			"summary": "A story about a prophet, not a book of his words. The prophet is named in Kings. The writer of the story is not named.",
+			"says": [
+				"It speaks of Jonah as “he” and holds only one line of his preaching."
+			],
+			"tradition": [
+				"Jonah, who lived in the eighth century BC, was taken to be the author."
+			],
+			"evidence": [
+				"Nineveh is spoken of as a thing of the past.",
+				"The Hebrew has late words and turns of phrase.",
+				"No Assyrian record knows of the city’s repentance."
+			],
+			"views": [
+				"Most read it as a teaching story from after the exile. Others take it as history, often because Jesus speaks of Jonah."
+			],
+			"passages": [
+				"Jonah 1:1"
+			],
+			"assessment": {
+				"text": "The book never claims to be by Jonah. Its lesson about God’s mercy to a hated city does not depend on the date.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"sasson-jonah",
+				"collins-introduction",
+				"talmud-bava-batra"
+			],
+			"related": [
+				"the-twelve",
+				"zechariah"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "zechariah",
+			"title": "Zechariah",
+			"books": [
+				"zechariah"
+			],
+			"part": "prophets",
+			"date": "520 BC, and later for chapters 9 to 14",
+			"status": "part",
+			"summary": "Eight chapters of visions dated to 520 to 518 BC, and six more that have no name or date and seem to be by others.",
+			"says": [
+				"The first part names Zechariah and gives dates. New headings come at chapter 9 and chapter 12."
+			],
+			"tradition": [
+				"Zechariah was held to be the author of all. Matthew quotes a line of chapter 11 as Jeremiah’s."
+			],
+			"evidence": [
+				"The temple and its leaders fill the first part and are missing from the second.",
+				"Greece is named as an enemy in chapter 9."
+			],
+			"views": [
+				"Most divide the book after chapter 8. Some defend one author, writing the last part in old age."
+			],
+			"passages": [
+				"Zechariah 9:1"
+			],
+			"assessment": {
+				"text": "The division was first proposed in the seventeenth century, partly to defend Matthew’s reference to Jeremiah. The first part is among the most safely dated texts in the Bible.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"meyers",
+				"collins-introduction",
+				"talmud-bava-batra"
+			],
+			"related": [
+				"the-twelve",
+				"isaiah"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "matthew",
+			"title": "Matthew",
+			"books": [
+				"matthew"
+			],
+			"part": "gospels",
+			"date": "About 80 to 90",
+			"status": "doubted",
+			"summary": "A Gospel without an author’s name in the text. Early writers gave it to the apostle Matthew. It is written in Greek and uses Mark.",
+			"says": [
+				"The tax collector called Matthew is spoken of as “he”. Mark and Luke call the same man Levi. The titles of the Gospels were added later."
+			],
+			"tradition": [
+				"Papias says that Matthew put together the sayings in the Hebrew language. Later writers all repeat this."
+			],
+			"evidence": [
+				"It takes over some nine tenths of Mark, often word for word in Greek.",
+				"It does not read like a translation from Hebrew or Aramaic.",
+				"An apostle would hardly need to borrow the account of his own call from someone who was not there."
+			],
+			"views": [
+				"Most hold that the author was a Jewish follower of Jesus whose name is lost.",
+				"Others think that Matthew wrote an earlier collection that was used in it, or defend him as the author."
+			],
+			"quote": {
+				"text": "Matthew also issued a written Gospel among the Hebrews in their own dialect, while Peter and Paul were preaching at Rome",
+				"source": "irenaeus-3-1"
+			},
+			"passages": [
+				"Matthew 9:9"
+			],
+			"assessment": {
+				"text": "What Papias describes does not match the book that we have. That is a serious difficulty for the tradition, and nearly all later witnesses rest on him.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"papias",
+				"irenaeus-3-1",
+				"davies-allison",
+				"brown-introduction"
+			],
+			"related": [
+				"mark",
+				"luke-acts"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "mark",
+			"title": "Mark",
+			"books": [
+				"mark"
+			],
+			"part": "gospels",
+			"date": "About 65 to 75",
+			"status": "anonymous",
+			"summary": "The earliest Gospel, by most accounts. Tradition says that Mark wrote down what he had heard from Peter. The text gives no name.",
+			"says": [
+				"The book opens without saying who is writing."
+			],
+			"tradition": [
+				"Papias, on the word of an elder, says that Mark was the interpreter of Peter and wrote accurately but not in order."
+			],
+			"evidence": [
+				"Mark was not an apostle, so the name is not one that people would be quick to invent.",
+				"The writer explains Jewish customs, not always exactly, and is unclear about places in Galilee.",
+				"Peter is shown in a poor light."
+			],
+			"views": [
+				"Some accept the link with Peter. Many others accept the name at most, and see in the book traditions from many people."
+			],
+			"quote": {
+				"text": "Mark having become the interpreter of Peter, wrote down accurately whatsoever he remembered.",
+				"source": "papias"
+			},
+			"passages": [
+				"Mark 1:1",
+				"1 Peter 5:12-13"
+			],
+			"assessment": {
+				"text": "The tradition is early and could be right about the name. That the book is simply Peter’s memory is harder to hold, because its material seems to have passed through many hands.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"papias",
+				"marcus-mark",
+				"bauckham-eyewitnesses",
+				"brown-introduction"
+			],
+			"related": [
+				"matthew",
+				"luke-acts",
+				"peter-1"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "luke-acts",
+			"title": "Luke and Acts",
+			"books": [
+				"luke",
+				"acts"
+			],
+			"part": "gospels",
+			"date": "About 80 to 100",
+			"status": "anonymous",
+			"summary": "Two volumes by one writer, who had not seen the events of the Gospel and says so. Tradition names Luke, a companion of Paul.",
+			"says": [
+				"The preface says that others wrote before, and that the reports came from eyewitnesses. In parts of Acts the story is told as “we”."
+			],
+			"tradition": [
+				"Irenaeus and the Muratorian list name Luke the physician."
+			],
+			"evidence": [
+				"Both books are addressed to Theophilus, and their style is the same.",
+				"The “we” passages suggest a companion of Paul, or a travel diary that was used.",
+				"Acts differs from Paul’s letters about his visits to Jerusalem and never mentions that he wrote letters."
+			],
+			"views": [
+				"Scholars are fairly evenly divided about Luke. That one person wrote both is accepted by almost all."
+			],
+			"passages": [
+				"Luke 1:1-3",
+				"Acts 16:10"
+			],
+			"assessment": {
+				"text": "The writer tells us how the Gospel was made: from earlier accounts, by research. Whether the writer travelled with Paul is an open question.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"irenaeus-3-1",
+				"muratorian",
+				"fitzmyer-luke",
+				"fitzmyer-acts",
+				"brown-introduction"
+			],
+			"related": [
+				"mark",
+				"matthew",
+				"paul-undisputed"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "john",
+			"title": "John",
+			"books": [
+				"john"
+			],
+			"part": "gospels",
+			"date": "About 90 to 110",
+			"status": "doubted",
+			"summary": "A Gospel that rests on the witness of a disciple whom it does not name. Tradition says that he was the apostle John.",
+			"says": [
+				"It speaks of “the disciple whom Jesus loved”. At the end a group says of him that “we know that his testimony is true”, so others had a hand in the book."
+			],
+			"tradition": [
+				"Irenaeus says that John the disciple published it at Ephesus. The Alogi, a group in the second century, are said to have rejected it."
+			],
+			"evidence": [
+				"The last chapter comes after what looks like an ending.",
+				"The style and the speeches of Jesus differ widely from the other three.",
+				"It knows places in Jerusalem well."
+			],
+			"views": [
+				"Many think of a community that kept the witness of a disciple and wrote in stages. Others see one author, whether the apostle, another John called the elder, or a disciple from Jerusalem."
+			],
+			"quote": {
+				"text": "John, the disciple of the Lord, who also had leaned upon His breast, did himself publish a Gospel during his residence at Ephesus in Asia.",
+				"source": "irenaeus-3-1"
+			},
+			"passages": [
+				"John 21:24"
+			],
+			"assessment": {
+				"text": "By its own words the book as it stands is not from the disciple’s hand alone. Whether he was the son of Zebedee is a guess that the text does not make.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"irenaeus-3-1",
+				"brown-john",
+				"bauckham-eyewitnesses",
+				"brown-introduction"
+			],
+			"related": [
+				"johannine-letters",
+				"revelation"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "paul-undisputed",
+			"title": "Romans and six other letters of Paul",
+			"books": [
+				"romans",
+				"1-corinthians",
+				"2-corinthians",
+				"galatians",
+				"philippians",
+				"1-thessalonians",
+				"philemon"
+			],
+			"part": "paul",
+			"date": "About 50 to 60",
+			"status": "accepted",
+			"summary": "Seven letters that almost every scholar accepts as Paul’s own. They are the oldest Christian writings that we have.",
+			"says": [
+				"All seven name Paul. He used scribes, and one of them, Tertius, greets the readers of Romans. He signs Galatians in large letters of his own."
+			],
+			"tradition": [
+				"They were accepted from the start, and were in Marcion’s collection by about 140."
+			],
+			"evidence": [
+				"The style, the quarrels and the plans in them fit one man and one time.",
+				"Second Corinthians may be made up of two or more letters.",
+				"Two verses on women in 1 Corinthians 14 stand in different places in some manuscripts, and may be an addition."
+			],
+			"views": [
+				"A few in the nineteenth century denied that Paul wrote any letters. No serious case for this is made now."
+			],
+			"passages": [
+				"Romans 16:22",
+				"Galatians 6:11"
+			],
+			"assessment": {
+				"text": "This is the firmest ground in the New Testament. It is worth noting that its oldest writer had not met Jesus in his lifetime.",
+				"confidence": "established"
+			},
+			"sources": [
+				"brown-introduction",
+				"muratorian",
+				"fee",
+				"metzger-canon"
+			],
+			"related": [
+				"colossians-ephesians",
+				"thessalonians-2",
+				"pastorals",
+				"luke-acts"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "colossians-ephesians",
+			"title": "Colossians and Ephesians",
+			"books": [
+				"colossians",
+				"ephesians"
+			],
+			"part": "paul",
+			"date": "About 60 to 90",
+			"status": "doubted",
+			"summary": "Two letters that name Paul and are close to each other. Many doubt that he wrote them, Ephesians more than Colossians.",
+			"says": [
+				"Both name Paul as the writer and speak of him as a prisoner."
+			],
+			"tradition": [
+				"Both were accepted as Paul’s without question in the ancient Church. Marcion knew Ephesians as a letter to Laodicea."
+			],
+			"evidence": [
+				"The sentences are long and the words often new.",
+				"Believers are said to have been raised with Christ already, where Romans speaks of the future.",
+				"Ephesians uses much of Colossians, and some of the oldest copies lack the words “in Ephesus”."
+			],
+			"views": [
+				"On Colossians opinion is close to even. On Ephesians most critical scholars think of a pupil of Paul, and a strong minority defends him."
+			],
+			"passages": [
+				"Colossians 4:16",
+				"Ephesians 1:1"
+			],
+			"assessment": {
+				"text": "If Paul did not write them, someone wrote in his name soon after him. Whether readers at the time knew this is disputed.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"lincoln",
+				"brown-introduction",
+				"ehrman-forgery"
+			],
+			"related": [
+				"paul-undisputed",
+				"pastorals"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "thessalonians-2",
+			"title": "2 Thessalonians",
+			"books": [
+				"2-thessalonians"
+			],
+			"part": "paul",
+			"date": "About 51, or 80 to 100",
+			"status": "doubted",
+			"summary": "A letter that warns against a letter falsely sent in Paul’s name. Scholars are divided on whether it is one itself.",
+			"says": [
+				"It names Paul, Silvanus and Timothy, and says that his own handwriting is the sign of every letter."
+			],
+			"tradition": [
+				"It was accepted as Paul’s in the ancient Church."
+			],
+			"evidence": [
+				"It follows the outline of the first letter closely.",
+				"The first letter expects the end suddenly. This one says that certain signs must come first."
+			],
+			"views": [
+				"About as many defend it as doubt it. Those who defend it think of a second letter sent soon after the first."
+			],
+			"passages": [
+				"2 Thessalonians 2:2",
+				"2 Thessalonians 3:17"
+			],
+			"assessment": {
+				"text": "The letter proves one thing whichever view is right: letters forged in the name of Paul were a known problem early on.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"ehrman-forgery",
+				"brown-introduction"
+			],
+			"related": [
+				"paul-undisputed",
+				"colossians-ephesians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "pastorals",
+			"title": "1 and 2 Timothy and Titus",
+			"books": [
+				"1-timothy",
+				"2-timothy",
+				"titus"
+			],
+			"part": "paul",
+			"date": "About 80 to 120",
+			"status": "doubted",
+			"summary": "Three letters on how to run a church, written in the name of Paul. Most critical scholars hold that he did not write them.",
+			"says": [
+				"Each names Paul, and gives personal details, such as a cloak left behind at Troas."
+			],
+			"tradition": [
+				"They were accepted as Paul’s from the late second century. Marcion’s collection did not have them."
+			],
+			"evidence": [
+				"About a third of the words are not found in Paul’s other letters.",
+				"They know bishops and deacons, and widows on a list.",
+				"They are hard to fit into what is known of Paul’s life."
+			],
+			"views": [
+				"Most place them after his death. Some think that a helper wrote more freely for him, or that real notes were used. Others defend Paul."
+			],
+			"passages": [
+				"1 Timothy 1:1",
+				"2 Timothy 4:13"
+			],
+			"assessment": {
+				"text": "The case against Paul is stronger here than for any other letter in his name. The limits that these letters set on women have been laid down as his ever since.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"marshall-pastorals",
+				"ehrman-forgery",
+				"brown-introduction",
+				"metzger-canon"
+			],
+			"related": [
+				"paul-undisputed",
+				"colossians-ephesians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "hebrews",
+			"title": "Hebrews",
+			"books": [
+				"hebrews"
+			],
+			"part": "letters",
+			"date": "About 60 to 95",
+			"status": "anonymous",
+			"summary": "A sermon sent as a letter, without a name. It came into the Bible as Paul’s, and hardly any scholar today thinks that it is his.",
+			"says": [
+				"It names no author. The writer heard the message from others who had heard the Lord, and knows Timothy."
+			],
+			"tradition": [
+				"The East took it as Paul’s and the West long did not. Tertullian named Barnabas. Origen knew of claims for Clement and for Luke."
+			],
+			"evidence": [
+				"The Greek is the best in the New Testament and unlike Paul’s.",
+				"Paul says that he had his message from no man, and this writer had it from others."
+			],
+			"views": [
+				"Barnabas, Apollos and Priscilla have all been proposed. None can be shown."
+			],
+			"quote": {
+				"text": "But who wrote the epistle, in truth, God knows.",
+				"source": "eusebius-6"
+			},
+			"passages": [
+				"Hebrews 2:3",
+				"Hebrews 13:23"
+			],
+			"assessment": {
+				"text": "Origen’s answer is still the best one. The book shows that a writing could be received on the strength of a name that it does not claim.",
+				"confidence": "established"
+			},
+			"sources": [
+				"eusebius-6",
+				"jerome-illustrious",
+				"attridge",
+				"brown-introduction"
+			],
+			"related": [
+				"paul-undisputed",
+				"james"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "james",
+			"title": "James",
+			"books": [
+				"james"
+			],
+			"part": "letters",
+			"date": "About 45 to 62, or 70 to 100",
+			"status": "doubted",
+			"summary": "A letter of practical advice from James, a servant of God. The brother of Jesus is meant, and scholars are divided on whether he wrote it.",
+			"says": [
+				"The writer gives only the name James and claims no kinship with Jesus."
+			],
+			"tradition": [
+				"Origen is among the first to quote it by name. Eusebius lists it among the disputed books. Luther put it at the end of his New Testament."
+			],
+			"evidence": [
+				"The Greek is good, which is not what one expects from Galilee.",
+				"It is close to sayings of Jesus without naming him as their source.",
+				"It seems to answer a slogan about faith that is known from Paul."
+			],
+			"views": [
+				"Some defend James, perhaps with a scribe. Others think that a later teacher wrote in his name."
+			],
+			"quote": {
+				"text": "I do not regard it as the writing of an apostle; and my reasons follow.",
+				"source": "luther-james"
+			},
+			"passages": [
+				"James 1:1"
+			],
+			"assessment": {
+				"text": "The evidence is balanced. If it is by James, it is a rare voice from the family of Jesus, and it knows nothing of a death for sins.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"eusebius-3",
+				"luther-james",
+				"allison-james",
+				"painter"
+			],
+			"related": [
+				"jude",
+				"peter-1",
+				"hebrews"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "peter-1",
+			"title": "1 Peter",
+			"books": [
+				"1-peter"
+			],
+			"part": "letters",
+			"date": "About 62 to 95",
+			"status": "doubted",
+			"summary": "A letter of comfort to Christians in Asia Minor who suffer for their name. It says that it is by Peter, and many doubt it.",
+			"says": [
+				"It names Peter, and says that he wrote through Silvanus from Babylon, which means Rome."
+			],
+			"tradition": [
+				"It was accepted by all in the ancient Church."
+			],
+			"evidence": [
+				"The Greek is polished and the Bible quoted is the Greek one.",
+				"Acts calls Peter a man without schooling.",
+				"Rome is called Babylon in other writings only after the temple fell in 70."
+			],
+			"views": [
+				"Some hold that Silvanus gave it its good Greek. Many think that a circle at Rome wrote in Peter’s name after his death."
+			],
+			"passages": [
+				"1 Peter 5:12-13"
+			],
+			"assessment": {
+				"text": "Much turns on how freely a helper could write. The letter was known early and never doubted in antiquity, which counts for something.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"eusebius-3",
+				"elliott-peter",
+				"brown-introduction",
+				"ehrman-forgery"
+			],
+			"related": [
+				"peter-2",
+				"mark",
+				"james"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "peter-2",
+			"title": "2 Peter",
+			"books": [
+				"2-peter"
+			],
+			"part": "letters",
+			"date": "About 100 to 140",
+			"status": "doubted",
+			"summary": "The book of the New Testament whose author is most widely doubted. It names Peter, and was already questioned in the ancient Church.",
+			"says": [
+				"It names Simeon Peter, says that he saw the glory of Jesus on the mountain, and speaks of his coming death."
+			],
+			"tradition": [
+				"Origen says that it is doubtful. Eusebius says that it does not belong to the canon. Jerome reports that many denied it."
+			],
+			"evidence": [
+				"It takes over most of Jude.",
+				"It speaks of Paul’s letters as a collection and ranks them with the scriptures.",
+				"It answers people who ask why the end has not come, since the fathers have died.",
+				"Its style is unlike that of the first letter."
+			],
+			"views": [
+				"Nearly all critical scholars, and many conservative ones, think that it was written in Peter’s name. A minority defends him."
+			],
+			"quote": {
+				"text": "He wrote two epistles which are called Catholic, the second of which, on account of its difference from the first in style, is considered by many not to be by him.",
+				"source": "jerome-illustrious"
+			},
+			"passages": [
+				"2 Peter 1:14",
+				"2 Peter 3:15-16"
+			],
+			"assessment": {
+				"text": "The doubts are ancient and the reasons are strong. A letter that says it is by an eyewitness, and is not, raises a question that every view of the canon has to face.",
+				"confidence": "established"
+			},
+			"sources": [
+				"eusebius-3",
+				"eusebius-6",
+				"jerome-illustrious",
+				"bauckham-jude",
+				"ehrman-forgery"
+			],
+			"related": [
+				"peter-1",
+				"jude"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "jude",
+			"title": "Jude",
+			"books": [
+				"jude"
+			],
+			"part": "letters",
+			"date": "About 50 to 100",
+			"status": "doubted",
+			"summary": "A short attack on false teachers by Jude, a brother of James. It quotes the book of Enoch as prophecy.",
+			"says": [
+				"It names Jude, a servant of Jesus Christ and brother of James."
+			],
+			"tradition": [
+				"The Muratorian list accepts it. Eusebius lists it as disputed. Some rejected it because it used Enoch."
+			],
+			"evidence": [
+				"It knows Jewish writings outside the Bible in detail.",
+				"It speaks of the words of the apostles as something to be remembered.",
+				"The Greek is good."
+			],
+			"views": [
+				"Some accept that Jude, brother of Jesus, wrote it. Others think of a later writer using his name."
+			],
+			"passages": [
+				"Jude 1:1",
+				"Jude 1:14"
+			],
+			"assessment": {
+				"text": "Jude is an odd name to borrow, since he was little known. That speaks for him, and the case is open.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"muratorian",
+				"eusebius-3",
+				"jerome-illustrious",
+				"bauckham-jude"
+			],
+			"related": [
+				"james",
+				"peter-2"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "johannine-letters",
+			"title": "1, 2 and 3 John",
+			"books": [
+				"1-john",
+				"2-john",
+				"3-john"
+			],
+			"part": "letters",
+			"date": "About 95 to 110",
+			"status": "anonymous",
+			"summary": "Three letters close in style to the Gospel of John. The first has no name, and the other two are from one called the elder.",
+			"says": [
+				"The first claims to pass on what “we have heard”. The second and third are from “the elder”. No John is named."
+			],
+			"tradition": [
+				"The first was accepted by all. The other two were doubted, and some gave them to a different John."
+			],
+			"evidence": [
+				"The language is that of the Gospel, with small and steady differences.",
+				"They deal with people who have left the group and who deny that Jesus came in the flesh."
+			],
+			"views": [
+				"Many give all three to one elder in the circle from which the Gospel came. Others hold that the writer of the Gospel wrote them."
+			],
+			"passages": [
+				"1 John 1:1",
+				"2 John 1:1"
+			],
+			"assessment": {
+				"text": "They come from the same circle as the Gospel. The names on them are the work of later readers.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"eusebius-3",
+				"eusebius-6",
+				"brown-epistles",
+				"brown-introduction"
+			],
+			"related": [
+				"john",
+				"revelation"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "revelation",
+			"title": "Revelation",
+			"books": [
+				"revelation"
+			],
+			"part": "letters",
+			"date": "About 95, with older parts perhaps",
+			"status": "accepted",
+			"summary": "Visions of a prophet named John on the island of Patmos. A bishop in the third century already argued that he was not the apostle.",
+			"says": [
+				"The writer gives the name John four times, and never says that he is an apostle or had known Jesus."
+			],
+			"tradition": [
+				"Justin and Irenaeus took him for the apostle. Dionysius of Alexandria compared the Greek with that of the Gospel and disagreed."
+			],
+			"evidence": [
+				"The Greek is rough and quite unlike that of the Gospel.",
+				"He speaks of the twelve apostles as figures of the past.",
+				"Irenaeus dates the visions to the end of Domitian’s reign."
+			],
+			"views": [
+				"Most accept that a John wrote it who was a prophet and otherwise unknown. Some defend the apostle."
+			],
+			"quote": {
+				"text": "that this book is the work of one John, I do not deny",
+				"source": "eusebius-7-25"
+			},
+			"passages": [
+				"Revelation 1:1",
+				"Revelation 1:9"
+			],
+			"assessment": {
+				"text": "It is the only book among those given to John that names him. He was a John, and almost certainly not the writer of the Gospel. We mark the name as accepted, and the apostle as doubtful.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"eusebius-7-25",
+				"aune-revelation",
+				"brown-introduction"
+			],
+			"related": [
+				"john",
+				"johannine-letters"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}

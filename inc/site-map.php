@@ -166,7 +166,7 @@ function tbe_sitemap_urls( string $part ): array {
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
-	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'prophecies/prophecies.json', 'lost/books.json', 'history/councils.json', 'history/creeds.json', 'history/movements.json', 'history/timeline.json', 'history/fathers.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json' ), $hubs ) as $file ) {
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'prophecies/prophecies.json', 'lost/books.json', 'history/councils.json', 'history/creeds.json', 'history/movements.json', 'history/timeline.json', 'history/fathers.json', 'history/authors.json', 'history/canon.json', 'history/second-temple.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -451,6 +451,9 @@ function tbe_view_site_map(): string {
 		array( TBE_Prophecies::url(), __( 'Messianic prophecies', 'tbe-child' ), __( 'In their own setting and as they were read later', 'tbe-child' ) ),
 		array( TBE_Lost::url(), __( 'Lost books', 'tbe-child' ), __( 'Writings that the Bible names, and what became of them', 'tbe-child' ) ),
 		array( TBE_History::url( 'timeline' ), __( 'History of Christian doctrine', 'tbe-child' ), __( 'A timeline from Paul to 1870, in the words of the writers', 'tbe-child' ) ),
+		array( TBE_History::url( 'authors' ), __( 'Who wrote the Bible?', 'tbe-child' ), __( 'The authorship of every book', 'tbe-child' ) ),
+		array( TBE_History::url( 'canon' ), __( 'The canon of scripture', 'tbe-child' ), __( 'How the list of books was made, list by list', 'tbe-child' ) ),
+		array( TBE_History::url( 'second-temple' ), __( 'Second Temple Judaism', 'tbe-child' ), __( 'Jewish writings between the Testaments', 'tbe-child' ) ),
 		array( TBE_History::url( 'fathers' ), __( 'Patristic Library', 'tbe-child' ), __( 'The early Christian writers, and where to read them', 'tbe-child' ) ),
 		array( TBE_History::url( 'councils' ), __( 'Councils of the Church', 'tbe-child' ), __( 'What each decided, and which churches accept it', 'tbe-child' ) ),
 		array( TBE_History::url( 'creeds' ), __( 'The creeds compared', 'tbe-child' ), __( 'Six texts side by side', 'tbe-child' ) ),

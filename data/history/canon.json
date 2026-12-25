@@ -1,0 +1,770 @@
+{
+	"_note": "How the list of the Bible’s books was fixed (0.10.75). `ot` and `nt` say what a list does with the books that lists differ on: yes, disputed, reading, no, silent. Read by inc/history.php and inc/bible-history.php; checked by tools/test_history.php.",
+	"lists": [
+		{
+			"id": "josephus",
+			"year": 95,
+			"date": "About 95",
+			"part": "hebrew",
+			"title": "Josephus counts twenty-two books",
+			"summary": "The first writer to give a number for the books of the Jews. He names none of them singly, so his list has to be guessed.",
+			"text": "He counts five books of Moses, thirteen of the prophets and four of hymns and advice, and says that later histories were not trusted in the same way. The count fits the present Hebrew Bible if some books are joined. He writes as if the matter were long settled. Others of his time counted twenty-four.",
+			"quote": {
+				"text": "For we have not an innumerable multitude of books among us, disagreeing from and contradicting one another",
+				"source": "josephus-apion"
+			},
+			"passages": [
+				"Luke 24:44"
+			],
+			"confidence": "established",
+			"sources": [
+				"josephus-apion",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "fourth-ezra",
+			"year": 100,
+			"date": "About 100",
+			"part": "hebrew",
+			"title": "Twenty-four books for all, seventy for the wise",
+			"summary": "A Jewish vision written after the fall of the temple says that Ezra restored the scriptures, and that most of them were kept back.",
+			"text": "Ezra dictates the lost books for forty days. Twenty-four are to be published, and seventy more are for the wise alone. So the writer knew a public list of twenty-four, and thought other books were its equal or better. The book itself is scripture in the Ethiopian Church.",
+			"link": "bible/4-ezra",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"fourth-ezra",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "marcion",
+			"year": 140,
+			"date": "About 140",
+			"part": "new",
+			"title": "Marcion makes the first known list",
+			"summary": "A teacher at Rome used one Gospel and ten letters of Paul, and nothing else. It is the first Christian collection that we know of.",
+			"text": "He rejected the Old Testament altogether. His Gospel was close to Luke and shorter. Whether the churches made their own list in answer to him, or had begun already, is debated.",
+			"link": "early-christian-movements/marcionites",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"irenaeus-1-27",
+				"lieu",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "melito",
+			"year": 170,
+			"date": "About 170",
+			"part": "hebrew",
+			"title": "Melito travels east to learn the list",
+			"summary": "The oldest Christian list of the Old Testament. A bishop of Sardis had to go to the East to find out which books belonged to it.",
+			"text": "He names the books of the Hebrew Bible and leaves out Esther. The words “Wisdom also” may be another name for Proverbs or the Wisdom of Solomon. That a leading bishop needed to ask shows that the answer was not common knowledge.",
+			"short": "Melito",
+			"ot": {
+				"esther": "silent",
+				"baruch": "silent",
+				"tobit": "silent",
+				"judith": "silent",
+				"wisdom": "disputed",
+				"sirach": "silent",
+				"maccabees": "silent"
+			},
+			"quote": {
+				"text": "I learned accurately the books of the Old Testament, and send them to you as written below.",
+				"source": "eusebius-4"
+			},
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"eusebius-4",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "irenaeus",
+			"year": 180,
+			"date": "About 180",
+			"part": "new",
+			"title": "Irenaeus insists on four Gospels",
+			"summary": "The first writer to say that there must be four Gospels, no more and no fewer.",
+			"text": "He argues from the four winds and the four living creatures. The argument suggests that not everyone agreed. He quotes most of the New Testament, and calls the Shepherd of Hermas scripture.",
+			"link": "patristic-library/irenaeus",
+			"passages": [
+				"Revelation 4:7"
+			],
+			"confidence": "established",
+			"sources": [
+				"irenaeus-3-11",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "mishnah",
+			"year": 200,
+			"date": "Told of about 100, written about 200",
+			"part": "hebrew",
+			"title": "The rabbis debate the Song of Songs",
+			"summary": "The Mishnah records an argument on whether two books were holy, long after most of the Hebrew Bible was fixed.",
+			"text": "A holy book was said to make the hands unclean. The rabbis disagreed about Ecclesiastes and the Song of Songs. An older theory had a council at Jamnia close the Hebrew Bible about the year 90. Few hold it now: the sources tell of a discussion and not of a council that voted on a list.",
+			"quote": {
+				"text": "The Song of Songs and Kohelet (Ecclesiastes) defile the hands.",
+				"source": "mishnah-yadayim"
+			},
+			"link": "who-wrote-the-bible/song-of-songs",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"mishnah-yadayim",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "muratorian",
+			"year": 200,
+			"date": "About 200, or the fourth century",
+			"part": "new",
+			"title": "The Muratorian list",
+			"summary": "A list in poor Latin found in Milan in 1740. It is the oldest list of the New Testament, unless it is two hundred years later.",
+			"text": "The start is lost. What is left names Luke as the third Gospel, John, Acts and thirteen letters of Paul. It counts Jude, two letters of John and the Wisdom of Solomon, and it takes the Apocalypse of Peter with a caution. It does not mention Hebrews, James or the letters of Peter.",
+			"short": "Muratorian list",
+			"nt": {
+				"hebrews": "silent",
+				"james": "silent",
+				"1-peter": "silent",
+				"2-peter": "silent",
+				"1-john": "yes",
+				"2-3-john": "disputed",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "reading"
+			},
+			"quote": {
+				"text": "We receive only the apocalypses of John and Peter",
+				"source": "muratorian"
+			},
+			"passages": [],
+			"confidence": "disputed",
+			"sources": [
+				"muratorian",
+				"metzger-canon",
+				"mcdonald"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "origen",
+			"year": 240,
+			"date": "About 240",
+			"part": "whole",
+			"title": "Origen reports what is doubted",
+			"summary": "He gives the twenty-two books of the Hebrews, and says plainly which Christian letters were not accepted by all.",
+			"text": "One letter of Peter is acknowledged and the second is doubtful. The second and third of John are doubted by some. God alone knows who wrote Hebrews. He also puts the Maccabees outside the Hebrew count. We have the lists through Eusebius.",
+			"short": "Origen",
+			"ot": {
+				"esther": "yes",
+				"baruch": "silent",
+				"tobit": "silent",
+				"judith": "silent",
+				"wisdom": "silent",
+				"sirach": "silent",
+				"maccabees": "no"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "silent",
+				"1-peter": "yes",
+				"2-peter": "disputed",
+				"1-john": "yes",
+				"2-3-john": "disputed",
+				"jude": "silent",
+				"revelation": "yes",
+				"hermas": "silent"
+			},
+			"quote": {
+				"text": "has left one acknowledged epistle; perhaps also a second, but this is doubtful",
+				"source": "eusebius-6"
+			},
+			"link": "patristic-library/origen",
+			"passages": [
+				"2 Peter 1:1"
+			],
+			"confidence": "established",
+			"sources": [
+				"eusebius-6",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "eusebius",
+			"year": 325,
+			"date": "About 325",
+			"part": "new",
+			"title": "Eusebius sorts the books in classes",
+			"summary": "A historian at the time of Nicaea lists the books as accepted, disputed and rejected. Six of our books are not safely in the first class.",
+			"text": "James, Jude, second Peter and second and third John are disputed, though many knew them. Revelation is put among the accepted and among the rejected, if it seem proper. The Shepherd, Barnabas and the Apocalypse of Peter are rejected as not genuine.",
+			"short": "Eusebius",
+			"nt": {
+				"hebrews": "yes",
+				"james": "disputed",
+				"1-peter": "yes",
+				"2-peter": "disputed",
+				"1-john": "yes",
+				"2-3-john": "disputed",
+				"jude": "disputed",
+				"revelation": "disputed",
+				"hermas": "no"
+			},
+			"quote": {
+				"text": "Among the disputed writings, which are nevertheless recognized by many, are extant the so-called epistle of James and that of Jude",
+				"source": "eusebius-3"
+			},
+			"link": "patristic-library/eusebius",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"eusebius-3",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "codex-sinaiticus",
+			"year": 350,
+			"date": "About 330 to 360",
+			"part": "whole",
+			"title": "The great Bibles in one volume",
+			"summary": "The oldest nearly complete Greek Bibles hold books that are in no Bible today, and do not agree with each other.",
+			"text": "Codex Sinaiticus has the letter of Barnabas and the Shepherd of Hermas after Revelation. Codex Alexandrinus, of the fifth century, has two letters of Clement. Both have books in the Old Testament that the Hebrew Bible lacks. Whether the scribes thought all of them equal we cannot tell.",
+			"link": "manuscripts",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"parker-manuscripts",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "cyril",
+			"year": 350,
+			"date": "About 350",
+			"part": "whole",
+			"title": "Cyril of Jerusalem leaves out Revelation",
+			"summary": "He taught those about to be baptised a list of twenty-two books of the Old Testament and twenty-six of the New.",
+			"text": "He names fourteen letters of Paul and seven others. Revelation is missing, and what is not read in church is not to be read at home either. He warns against a Gospel of Thomas, which he takes to be by followers of Mani.",
+			"short": "Cyril",
+			"ot": {
+				"esther": "yes",
+				"baruch": "yes",
+				"tobit": "silent",
+				"judith": "silent",
+				"wisdom": "silent",
+				"sirach": "silent",
+				"maccabees": "silent"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "silent",
+				"hermas": "silent"
+			},
+			"quote": {
+				"text": "Of these read the two and twenty books, but have nothing to do with the apocryphal writings.",
+				"source": "cyril-catechetical-4"
+			},
+			"link": "patristic-library/cyril-of-jerusalem",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"cyril-catechetical-4",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "laodicea",
+			"year": 363,
+			"date": "About 363",
+			"part": "whole",
+			"title": "The list of Laodicea",
+			"summary": "A church council in Asia Minor allowed only approved books to be read. The list joined to its rules may have been added later.",
+			"text": "The list has twenty-six books in the New Testament and leaves out Revelation. The translator of the canons calls the list of very doubtful genuineness, since several old copies do not have it.",
+			"short": "Laodicea",
+			"ot": {
+				"esther": "yes",
+				"baruch": "yes",
+				"tobit": "silent",
+				"judith": "silent",
+				"wisdom": "silent",
+				"sirach": "silent",
+				"maccabees": "silent"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "silent",
+				"hermas": "silent"
+			},
+			"passages": [],
+			"confidence": "disputed",
+			"sources": [
+				"laodicea",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athanasius",
+			"year": 367,
+			"date": "367",
+			"part": "whole",
+			"title": "The first list of our twenty-seven books",
+			"summary": "In his Easter letter the bishop of Alexandria names the New Testament exactly as we have it. No earlier list does.",
+			"text": "His Old Testament has twenty-two books. It takes in Baruch and leaves out Esther, which is put with Wisdom, Sirach, Judith and Tobit. These may be read by beginners, and so may the Teaching of the Apostles and the Shepherd. The rest he calls inventions of heretics.",
+			"short": "Athanasius",
+			"ot": {
+				"esther": "reading",
+				"baruch": "yes",
+				"tobit": "reading",
+				"judith": "reading",
+				"wisdom": "reading",
+				"sirach": "reading",
+				"maccabees": "silent"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "reading"
+			},
+			"quote": {
+				"text": "In these alone is proclaimed the doctrine of godliness. Let no man add to these, neither let him take ought from these.",
+				"source": "athanasius-39"
+			},
+			"link": "patristic-library/athanasius",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"athanasius-39",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "apostolic-canons",
+			"year": 380,
+			"date": "About 380",
+			"part": "whole",
+			"title": "A list in the name of the apostles",
+			"summary": "A Syrian collection of church rules, said to be by the apostles, counts two letters of Clement and its own eight books as scripture.",
+			"text": "It leaves out Revelation. It counts three books of Maccabees, and gives Sirach to the young to learn. The rule was received in the Greek Church in 692, but its Constitutions were set aside as altered by heretics.",
+			"short": "Apostolic Canons",
+			"ot": {
+				"esther": "yes",
+				"baruch": "silent",
+				"tobit": "silent",
+				"judith": "disputed",
+				"wisdom": "silent",
+				"sirach": "reading",
+				"maccabees": "yes"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "silent",
+				"hermas": "silent"
+			},
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"apostolic-canons",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "gregory",
+			"year": 385,
+			"date": "About 385",
+			"part": "whole",
+			"title": "Gregory of Nazianzus puts the list in verse",
+			"summary": "A poem to help the memory. It has the twenty-two books without Esther, and the New Testament without Revelation.",
+			"text": "He ends by saying that anything beyond these is not genuine. So two friends of the same faith, he and Athanasius, had lists that differ on Revelation less than twenty years apart.",
+			"short": "Gregory",
+			"ot": {
+				"esther": "no",
+				"baruch": "silent",
+				"tobit": "silent",
+				"judith": "silent",
+				"wisdom": "silent",
+				"sirach": "silent",
+				"maccabees": "silent"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "no",
+				"hermas": "silent"
+			},
+			"quote": {
+				"text": "And if there are any beyond these, they are not genuine.",
+				"source": "gregory-list"
+			},
+			"link": "patristic-library/gregory-of-nazianzus",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"gregory-list",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "augustine",
+			"year": 397,
+			"date": "About 397",
+			"part": "whole",
+			"title": "Augustine gives the longer Old Testament",
+			"summary": "He counts forty-four books in the Old Testament, with Tobit, Judith, Wisdom, Sirach and Maccabees among them.",
+			"text": "Where churches differ, he says, a reader should prefer the books received by all, and then those received by more churches and by greater ones. The Latin councils of Hippo and Carthage took the same list. It is the list that Trent later made binding.",
+			"short": "Augustine",
+			"ot": {
+				"esther": "yes",
+				"baruch": "silent",
+				"tobit": "yes",
+				"judith": "yes",
+				"wisdom": "yes",
+				"sirach": "yes",
+				"maccabees": "yes"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "silent"
+			},
+			"link": "patristic-library/augustine",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"augustine-doctrine-2",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "rufinus",
+			"year": 404,
+			"date": "About 404",
+			"part": "whole",
+			"title": "Rufinus keeps a middle class",
+			"summary": "He separates canonical books from those that he calls ecclesiastical, which may be read in church but prove no doctrine.",
+			"text": "Wisdom, Sirach, Tobit, Judith and Maccabees are in the middle class, and so is the Shepherd. Jerome drew the same line. The Latin Church went the other way with Augustine, and the Reformers later went back to Jerome.",
+			"short": "Rufinus",
+			"ot": {
+				"esther": "yes",
+				"baruch": "silent",
+				"tobit": "reading",
+				"judith": "reading",
+				"wisdom": "reading",
+				"sirach": "reading",
+				"maccabees": "reading"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "reading"
+			},
+			"quote": {
+				"text": "there are also other books which our fathers call not Canonical but Ecclesiastical",
+				"source": "rufinus-creed"
+			},
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"rufinus-creed",
+				"kelly-jerome"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "carthage",
+			"year": 419,
+			"date": "419",
+			"part": "whole",
+			"title": "The rule of the African Church",
+			"summary": "A council at Carthage repeats the longer list and asks the bishop of Rome to confirm it.",
+			"text": "It has twenty-seven books in the New Testament and the longer Old Testament. It was a council for Africa and not for the whole Church. No council of the undivided Church ever drew up a list of its own.",
+			"short": "Carthage",
+			"ot": {
+				"esther": "yes",
+				"baruch": "silent",
+				"tobit": "yes",
+				"judith": "yes",
+				"wisdom": "yes",
+				"sirach": "yes",
+				"maccabees": "yes"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "silent"
+			},
+			"quote": {
+				"text": "these are the things which we have received from our fathers to be read in church",
+				"source": "carthage-canons"
+			},
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"carthage-canons",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "peshitta",
+			"year": 430,
+			"date": "By about 430",
+			"part": "new",
+			"title": "The Syriac Bible has twenty-two books",
+			"summary": "The standard New Testament of the Syriac churches had no second Peter, second or third John, Jude or Revelation.",
+			"text": "The five were translated later, and the West Syrian churches took them in. The Church of the East has kept to the twenty-two in its readings. So there is an ancient church whose New Testament is not the usual one to this day.",
+			"short": "Peshitta",
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "no",
+				"1-john": "yes",
+				"2-3-john": "no",
+				"jude": "no",
+				"revelation": "no",
+				"hermas": "silent"
+			},
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"metzger-canon",
+				"brock"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "john-of-damascus",
+			"year": 740,
+			"date": "About 740",
+			"part": "whole",
+			"title": "John of Damascus adds the Canons of the Apostles",
+			"summary": "More than three hundred years after Athanasius a leading Greek teacher still had a list of his own.",
+			"text": "His New Testament has the twenty-seven books, and with them the canons said to be by Clement. In the Old Testament he keeps to twenty-two. Wisdom and Sirach are good books, he says, but are not counted.",
+			"short": "John of Damascus",
+			"ot": {
+				"esther": "yes",
+				"baruch": "silent",
+				"tobit": "silent",
+				"judith": "silent",
+				"wisdom": "no",
+				"sirach": "no",
+				"maccabees": "silent"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "silent"
+			},
+			"quote": {
+				"text": "These are virtuous and noble, but are not counted nor were they placed in the ark.",
+				"source": "john-damascus-4"
+			},
+			"link": "patristic-library/john-of-damascus",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"john-damascus-4",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "luther",
+			"year": 1522,
+			"date": "1522",
+			"part": "whole",
+			"title": "Luther moves four books to the end",
+			"summary": "In his German New Testament he set Hebrews, James, Jude and Revelation apart and gave them no number in the contents.",
+			"text": "He did not take them out. He said that James was not by an apostle and contradicts Paul. In his whole Bible of 1534 the books that are not in Hebrew stand between the Testaments as useful to read, and not equal to scripture. Later Protestant Bibles often leave them out.",
+			"short": "Luther",
+			"ot": {
+				"esther": "yes",
+				"baruch": "reading",
+				"tobit": "reading",
+				"judith": "reading",
+				"wisdom": "reading",
+				"sirach": "reading",
+				"maccabees": "reading"
+			},
+			"nt": {
+				"hebrews": "disputed",
+				"james": "disputed",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "disputed",
+				"revelation": "disputed",
+				"hermas": "silent"
+			},
+			"quote": {
+				"text": "it is flatly against St. Paul and all the rest of Scripture in ascribing justification to works",
+				"source": "luther-james"
+			},
+			"link": "who-wrote-the-bible/james",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"luther-james",
+				"metzger-canon"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "trent",
+			"year": 1546,
+			"date": "1546",
+			"part": "whole",
+			"title": "Trent makes the list a matter of faith",
+			"summary": "The first council to name every book and to put those who reject any of them under a curse. It binds Catholics alone.",
+			"text": "It has seventy-three books, with Tobit, Judith, Wisdom, Sirach, Baruch and two of Maccabees. The Council of Florence had given the same list in 1442, without the curse. The vote at Trent was not unanimous: some abstained and some were against the curse.",
+			"short": "Trent",
+			"ot": {
+				"esther": "yes",
+				"baruch": "yes",
+				"tobit": "yes",
+				"judith": "yes",
+				"wisdom": "yes",
+				"sirach": "yes",
+				"maccabees": "yes"
+			},
+			"nt": {
+				"hebrews": "yes",
+				"james": "yes",
+				"1-peter": "yes",
+				"2-peter": "yes",
+				"1-john": "yes",
+				"2-3-john": "yes",
+				"jude": "yes",
+				"revelation": "yes",
+				"hermas": "silent"
+			},
+			"link": "councils/trent",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"trent-4",
+				"jedin"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "today",
+			"year": 2000,
+			"date": "Today",
+			"part": "whole",
+			"title": "Churches still differ",
+			"summary": "Protestants count 66 books, Catholics 73, Orthodox churches more, and the Ethiopian Church 81. All of them call it the Bible.",
+			"text": "The four Gospels, Acts, the letters of Paul, first Peter and first John were hardly ever in doubt. Around that centre the edges moved for centuries, and in the Old Testament they are not closed. The lists were made by churches, one after another, and none of them is found in the Bible itself.",
+			"link": "which-bible",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"metzger-canon",
+				"mcdonald",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}

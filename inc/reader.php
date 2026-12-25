@@ -91,6 +91,14 @@ function tbe_render_reader(): string {
 			return tbe_view_movements( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
 		case 'movement':
 			return tbe_view_movement( $request['movement'] );
+		case 'authors':
+			return tbe_view_authors( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
+		case 'author':
+			return tbe_view_author( $request['author'] );
+		case 'canon':
+			return tbe_view_canon( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
+		case 'second-temple':
+			return tbe_view_second_temple( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
 		case 'fathers':
 			return tbe_view_fathers( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
 		case 'father':
@@ -316,6 +324,7 @@ function tbe_view_book( array $book ): string {
 	$out .= '<h1 class="tbe-title">' . esc_html( $book['name'] ) . '</h1>';
 	$out .= tbe_book_subtitle( $book );
 	$out .= tbe_canon_line( $book );
+	$out .= tbe_author_line( $book );
 
 	foreach ( tbe_commentary_for_book( $book['slug'] ) as $entry ) {
 		$out .= tbe_render_box( $entry, $book['slug'], 0, true );

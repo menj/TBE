@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.75
+
+Open an admin screen once, so the new addresses work. A WordPress page with the address `/who-wrote-the-bible/`, `/canon-of-scripture/` or `/second-temple-judaism/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, the new links do not show there until you add them or reset the template.
+
 ### To 0.10.74
 
 Open an admin screen once, so the new addresses work. A WordPress page with the address `/patristic-library/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, the new links do not show there until you add them or reset the template.
