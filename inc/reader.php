@@ -442,8 +442,10 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	$class = 'tbe-text' . ( tbe_setting( 'verse_numbers' ) ? '' : ' tbe-hide-numbers' );
 	$jps   = TBE_Bible::jps( $slug, $chapter );
 	$sp    = $jps ? tbe_sp_column( $slug, $chapter ) : array();
-	$out  .= ( $jps ? tbe_parallel_toolbar( (bool) $sp ) : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . ( $jps ? ' data-tbe-view="esv"' : '' ) . '>' . ( $sp ? tbe_sp_intro( $slug, $chapter ) : '' ) . ( $jps ? tbe_parallel_head() : '' ) . tbe_render_verses( $verses, $starts, $covered, $slug, $chapter, $jps, $sp ) . '</div>';
-	$out  .= tbe_render_chapter_nav( $slug, $chapter );
+	// The Torah opens in the Samaritan Hebrew alone (owner decision, 20 December 2026); the reader's own choice is kept under its own key.
+	$view = $sp ? 'spo' : 'esv';
+	$out .= ( $jps ? tbe_parallel_toolbar( (bool) $sp, $view ) : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . ( $jps ? ' data-tbe-view="' . esc_attr( $view ) . '"' . ( $sp ? ' data-tbe-view-store="tbe-view-torah"' : '' ) : '' ) . '>' . ( $sp ? tbe_sp_intro( $slug, $chapter ) : '' ) . ( $jps ? tbe_parallel_head() : '' ) . tbe_render_verses( $verses, $starts, $covered, $slug, $chapter, $jps, $sp ) . '</div>';
+	$out .= tbe_render_chapter_nav( $slug, $chapter );
 	return $out . '</div>';
 }
 
@@ -459,24 +461,26 @@ function tbe_reader_toolbar(): string {
 		. '</div>';
 }
 
-/** Choose the text: the Christian (ESV), the Jewish (JPS 1917), the Samaritan Hebrew beside the ESV, or the first two side by side. */
-function tbe_parallel_toolbar( bool $samaritan = false ): string {
+/** Choose the text: the Samaritan Hebrew alone (the Torah's default) or beside the ESV, the Christian (ESV), the Jewish (JPS 1917), or the last two side by side. */
+function tbe_parallel_toolbar( bool $samaritan = false, string $current = 'esv' ): string {
 	$views = array(
+		'spo'  => __( 'Samaritan · Hebrew', 'tbe-child' ),
 		'esv'  => __( 'Christian · ESV', 'tbe-child' ),
 		'jps'  => __( 'Jewish · JPS 1917', 'tbe-child' ),
-		'sp'   => __( 'Samaritan · Hebrew', 'tbe-child' ),
+		'sp'   => __( 'Samaritan beside ESV', 'tbe-child' ),
 		'both' => __( 'Side by side', 'tbe-child' ),
 	);
 	$tips  = array(
+		'spo'  => __( 'The Samaritan Hebrew alone, with what differs explained', 'tbe-child' ),
 		'sp'   => __( 'The Samaritan Hebrew beside the ESV, with what differs explained', 'tbe-child' ),
 		'both' => __( 'The Christian and the Jewish text in two columns', 'tbe-child' ),
 	);
 	if ( ! $samaritan ) {
-		unset( $views['sp'] );
+		unset( $views['spo'], $views['sp'] );
 	}
 	$out = '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Text', 'tbe-child' ) . '">';
 	foreach ( $views as $key => $label ) {
-		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( 'esv' === $key ? 'true' : 'false' ) . '"' . ( isset( $tips[ $key ] ) ? ' data-tbe-tip="' . esc_attr( $tips[ $key ] ) . '"' : '' ) . '>' . esc_html( $label ) . '</button>';
+		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( $current === $key ? 'true' : 'false' ) . '"' . ( isset( $tips[ $key ] ) ? ' data-tbe-tip="' . esc_attr( $tips[ $key ] ) . '"' : '' ) . '>' . esc_html( $label ) . '</button>';
 	}
 	return $out . '</div>';
 }

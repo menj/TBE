@@ -20,6 +20,13 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.81
+
+Nothing to do by hand. Torah chapters open in the Samaritan Hebrew; a visitor who chose ESV or JPS before is not carried over and can choose again.
+
+### To 0.10.80
+
+Nothing to do by hand. A new book, the Diatessaron, appears under "Once read as scripture" on the book list.
 ### To 0.10.79
 
 Nothing to do by hand. The wider home page is in the stylesheet, so it also applies when the home page has been edited in the Site Editor. If a page cache is in use, clear it once.

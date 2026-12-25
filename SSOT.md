@@ -155,6 +155,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Alan Bunning and the Center for New Testament Restoration for the manuscripts data, on the Sources page and on every manuscripts page, with the CC BY-SA 4.0 licence. The licence requires it.
 - MENJ as translator of 4 Baruch, on the book; in structured data the translator is the site's author Person, Mohd Elfie Nieshaem Juferi (`site_author` on the translator in `data/further/4-baruch.json`).
 - M. R. James as translator of the Epistle to the Laodiceans, on the book.
+- Hope W. Hogg as translator of the Diatessaron (from the Arabic, 1896), on the book.
 - J. K. Elliott as translator and Bart D. Ehrman's *Lost Scriptures* (Oxford University Press) as the source of the Ethiopic Apocalypse of Peter, on the Sources page and on the book.
 - Sir Lancelot Brenton for the Septuagint's Greek text and English translation (public domain, eBible.org), on the Sources page, on the Septuagint's front page and book pages, and under each of its chapters.
 - Sir Lancelot Brenton (3 and 4 Maccabees, Psalm 151) and earlychristianwritings.com (the transcription of Lightfoot's Apostolic Fathers and James's Acts of Paul), on the Sources page and on each book.

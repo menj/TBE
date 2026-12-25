@@ -265,9 +265,23 @@
 .tbe-sp__note { display: block; margin-top: 0.3rem; font: 0.85rem/1.55 var(--tbe-ui); color: var(--tbe-muted); text-align: start; text-indent: 0; }
 .tbe-sp__note:last-child { margin-bottom: 0.7rem; }
 .tbe-sp__note bdi { font-family: "SBL Hebrew", "SBL BibLit", serif; font-size: 1.2em; color: var(--tbe-ink); }
-.tbe-text[data-tbe-view="sp"] .tbe-sp-intro { display: block; margin-bottom: 1.5rem; padding: 1rem 1.2rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); font: 0.92rem/1.6 var(--tbe-ui); }
+.tbe-text:is([data-tbe-view="sp"], [data-tbe-view="spo"]) .tbe-sp-intro { display: block; margin-bottom: 1.5rem; padding: 1rem 1.2rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); font: 0.92rem/1.6 var(--tbe-ui); }
 .tbe-sp-intro p { margin: 0; }
 .tbe-sp-intro p + p { margin-top: 0.5rem; font-size: 0.85rem; }
+/* The Samaritan Hebrew alone (the Torah's default): the ESV and the Jewish text are hidden, the Samaritan column fills the line. */
+.tbe-text[data-tbe-view="spo"] .tbe-vt,
+.tbe-text[data-tbe-view="spo"] .tbe-pv { display: none; }
+.tbe-text[data-tbe-view="spo"] .tbe-sp { display: block; min-width: 0; }
+.tbe-text[data-tbe-view="spo"] .tbe-para, .tbe-text[data-tbe-view="spo"] .tbe-poem { display: block; margin: 0; }
+.tbe-text[data-tbe-view="spo"] .tbe-verse {
+	display: block;
+	position: relative;
+	margin: 0 0 0.9em;
+	padding: 0.1em 0 0.1em 1.6rem;
+	border-bottom: 1px solid color-mix(in srgb, var(--tbe-line) 55%, transparent);
+}
+.tbe-text[data-tbe-view="spo"] .tbe-verse > .tbe-vn { position: absolute; left: 0; top: 0.45em; }
+.tbe-text[data-tbe-view="spo"] .tbe-mark { position: absolute; right: 0; top: 0; }
 @media (max-width: 760px) {
 	.tbe-text[data-tbe-view="sp"] .tbe-sp { padding-inline-start: 0.9rem; border-inline-start: 2px solid var(--tbe-gold); }
 }
@@ -396,6 +410,8 @@
 .tbe-booklist--planned li > a { flex-direction: row; }
 .tbe-further__credit { max-width: 42rem; margin: 0 auto 1.6rem; font-size: 0.9rem; }
 .tbe-further__heading { font-style: italic; text-align: center; color: var(--tbe-muted); margin-block: 0 1.2rem; }
+.tbe-further__background { max-width: 40rem; margin: 0 auto 1.6rem; }
+.tbe-further__background p { margin: 0 0 1rem; }
 .tbe-further__names { max-width: 34rem; margin: 0 auto 1.4rem; padding: 0.9rem 1.1rem; border: 1px solid var(--tbe-line); border-radius: 0.4rem; color: var(--tbe-muted); font-size: 0.95rem; }
 .tbe-further__names-title { margin: 0 0 0.4rem; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tbe-accent); }
 .tbe-further__names ul { margin: 0 0 0.5rem; padding-left: 1.1rem; }

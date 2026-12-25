@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.79
+Stable tag: 0.10.81
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -195,6 +195,11 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 
 == Changelog ==
 
+= 0.10.81 =
+* The Torah (Genesis to Deuteronomy) opens in the Samaritan Hebrew. A button puts the Samaritan text beside the ESV, and the ESV and the Jewish text are one click away. Your choice is remembered.
+
+= 0.10.80 =
+* The Diatessaron, Tatian's single Gospel made from the four, can be read in full (Hope W. Hogg's translation from the Arabic), with a background page on how the Syriac-speaking churches used it and why it was suppressed.
 = 0.10.79 =
 * The sections of the home page are all as wide as the header and the commentary cards.
 
@@ -416,6 +421,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 = 0.10.26 =
 * Hebrew lexicon pages give the full Brown-Driver-Briggs article.
 * The Epistle to the Laodiceans can be read (M. R. James).
+* The Diatessaron can be read (Hope W. Hogg, from the Arabic).
 * Genesis 1 and 2 link to a six-version Polyglot of the Creation story (PDF).
 * The Hebrew interlinear of Genesis to Deuteronomy marks where the Samaritan Pentateuch differs from the Masoretic text.
 * 1, 2 and 3 Meqabyan of the Ethiopian Orthodox canon can be read, in the English translation from Ge'ez made on Wikisource.
@@ -498,6 +504,11 @@ The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
 
+= 0.10.81 =
+Nothing to do by hand. Torah chapters now open in the Samaritan Hebrew.
+
+= 0.10.80 =
+Nothing to do by hand. A new book, the Diatessaron, is under Books once read as scripture.
 = 0.10.79 =
 A wider home page. Nothing to do by hand.
 
