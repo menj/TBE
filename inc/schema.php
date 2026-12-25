@@ -532,7 +532,7 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'councils', 'creeds', 'movements', 'doctrine', 'fathers' ), true ) ) {
+	} elseif ( $request && in_array( $request['view'], array( 'councils', 'creeds', 'movements', 'doctrine', 'fathers', 'authors', 'canon', 'second-temple' ), true ) ) {
 		$list    = 'doctrine' === $request['view'] ? 'timeline' : $request['view'];
 		$trail[] = array( TBE_History::names()[ $list ], TBE_History::url( $list ) );
 		$parts   = array();
@@ -550,7 +550,7 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy', 'council', 'movement', 'father' ), true ) ) {
+	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy', 'council', 'movement', 'father', 'author' ), true ) ) {
 		// One article on several passages, on one verse in several texts, or on one narrative in several writers.
 		$each = $request[ $request['view'] ];
 		if ( 'comparison' === $request['view'] ) {

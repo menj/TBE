@@ -88,6 +88,15 @@ function tbe_view_which_bible(): string {
 	$out .= '</tbody></table></div>';
 	$out .= '<p>' . wp_kses_post( sprintf( /* translators: %s: link to the book list */ __( 'Each tradition’s list, with the books beyond the 66 that can be read here, is on %s.', 'tbe-child' ), $link( TBE_Bible::url() . '#deuterocanon', __( 'the book list', 'tbe-child' ) ) ) ) . '</p>';
 
+	$out .= '<p>' . wp_kses_post(
+		sprintf(
+			/* translators: 1: link to the canon page, 2: link to the authorship pages */
+			__( 'The New Testament is not the same everywhere either: the old Syriac Bible has twenty-two books and not twenty-seven. %1$s sets the ancient lists side by side, and %2$s takes the books one by one.', 'tbe-child' ),
+			$link( TBE_History::url( 'canon' ), TBE_History::names()['canon'] ),
+			$link( TBE_History::url( 'authors' ), TBE_History::names()['authors'] )
+		)
+	) . '</p>';
+
 	// 2. Which text?
 	$out .= '<h2 class="tbe-ornament" id="text">' . esc_html__( 'Which text?', 'tbe-child' ) . '</h2>';
 	$out .= '<p>' . wp_kses_post(

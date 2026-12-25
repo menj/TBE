@@ -137,6 +137,7 @@ function tbe_seo_route_description( array $request ): string {
 		case 'council':
 		case 'movement':
 		case 'father':
+		case 'author':
 			return (string) $request[ $request['view'] ]['summary'];
 		case 'prophecy':
 			return (string) $request['prophecy']['summary'];
@@ -175,6 +176,9 @@ function tbe_seo_route_description( array $request ): string {
 		'councils'           => __( 'Church councils from Jerusalem to the Second Vatican Council: what each decided, who called it, who was there and which churches accept it.', 'tbe-child' ),
 		'creeds'             => __( 'The Apostles’ Creed, the Creed of Nicaea, the Nicene Creed, the Athanasian Creed and two older ones: their texts, and a table that sets them side by side.', 'tbe-child' ),
 		'movements'          => __( 'Ebionites, Marcionites, Arians and twelve other early Christian groups: what each taught, what our evidence is, and what became of them.', 'tbe-child' ),
+		'authors'            => __( 'Who wrote each of the 66 books of the Bible: what the book says of its author, what tradition says, what the evidence shows, and what scholars hold.', 'tbe-child' ),
+		'canon'              => __( 'How the list of the Bible’s books was fixed: Josephus, the Muratorian list, Eusebius, Athanasius, Luther and Trent compared, book by book.', 'tbe-child' ),
+		'second-temple'      => __( 'Jewish writings between the Testaments: 1 Enoch, Jubilees, the Dead Sea Scrolls, Philo, Josephus, 4 Ezra and more, and why they matter for the Bible.', 'tbe-child' ),
 		'fathers'            => __( 'The Church Fathers from Clement of Rome to John of Damascus: 34 writers, what each believed about God, Christ and scripture, and links to their works.', 'tbe-child' ),
 		'doctrine'           => __( 'A timeline of Christian doctrine from Paul to 1870: the Trinity, who Jesus is, the Bible and salvation, with the words of the writers.', 'tbe-child' ),
 		'lost-books'         => __( 'Books that the Bible and the Qur’an name and that are lost or not identified, from Jashar to the letter to Laodicea: what is known, and what is proposed.', 'tbe-child' ),

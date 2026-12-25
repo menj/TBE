@@ -1,5 +1,6 @@
 /*
- * Historical Christianity (0.10.73): /councils/, /creeds/, /early-christian-movements/ and /history-of-doctrine/.
+ * Historical Christianity (0.10.73): /councils/, /creeds/, /early-christian-movements/ and /history-of-doctrine/;
+ * later also /patristic-library/, /who-wrote-the-bible/, /canon-of-scripture/ and /second-temple-judaism/.
  * The cards, tables and forms are those of hubs.css, filters.css and evidence.css.
  */
 
@@ -22,15 +23,18 @@
 .tbe-history__text p { margin: 0 0 0.5rem; }
 .tbe-history__text p:last-child { margin-bottom: 0; }
 .tbe-history__creeds { min-width: 64rem; }
+.tbe-history__lists { min-width: 42rem; }
+.tbe-history__lists th, .tbe-history__lists td { padding-inline: 0.45rem; font-size: 0.88rem; }
+.tbe-history__lists thead th { font-size: 0.7rem; letter-spacing: 0.02em; }
 
 .tbe-history__timeline { margin: 1.5rem 0 2.5rem; padding: 0; list-style: none; border-inline-start: 2px solid var(--tbe-line); }
 .tbe-history__entry { position: relative; margin: 0; padding: 0 0 2rem; padding-inline-start: 1.5rem; scroll-margin-top: 5rem; }
 .tbe-history__entry::before { content: ""; position: absolute; inset-inline-start: -6px; top: 0.4rem; width: 10px; height: 10px; background: var(--tbe-gold); border-radius: 50%; }
 .tbe-history__entry:target::before { background: var(--tbe-accent); }
-.tbe-history__entry h3 { margin: 0.1rem 0 0.4rem; font-size: 1.25rem; line-height: 1.35; }
+.tbe-history__entry h2, .tbe-history__entry h3 { margin: 0.1rem 0 0.4rem; font-size: 1.25rem; line-height: 1.35; }
 .tbe-history__entry > p { margin: 0.5rem 0; }
 
 @media print {
-	.tbe-history__creeds { min-width: 0; }
+	.tbe-history__creeds, .tbe-history__lists { min-width: 0; }
 	.tbe-history__entry, .tbe-history__quote { break-inside: avoid; }
 }

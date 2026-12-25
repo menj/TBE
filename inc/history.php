@@ -2,9 +2,10 @@
 /**
  * Historical Christianity (0.10.73): the councils at /councils/, the creeds at /creeds/, the early Christian movements
  * at /early-christian-movements/ and a timeline of doctrine at /history-of-doctrine/. Since 0.10.74 also the early
- * Christian writers of the Patristic Library, at /patristic-library/.
+ * Christian writers of the Patristic Library, at /patristic-library/. Since 0.10.75 the class also reads the lists of
+ * inc/bible-history.php: who wrote each book, the lists of the Bible's books, and the Second Temple writings.
  *
- * Data: data/history/{councils,creeds,movements,timeline,fathers}.json; the sources are those of data/hubs/sources.json.
+ * Data: data/history/{councils,creeds,movements,timeline,fathers,authors,canon,second-temple}.json; the sources are those of data/hubs/sources.json.
  * tools/test_history.php checks the lists, the links, the quotations of scripture and the prose rules. The filters
  * are GET fields (inc/filters.php); a filtered list has the canonical address of the page.
  *
@@ -17,11 +18,14 @@ final class TBE_History {
 
 	/** The lists: file and key => address. */
 	private const LISTS = array(
-		'councils'  => array( 'councils', '/councils/' ),
-		'creeds'    => array( 'creeds', '/creeds/' ),
-		'movements' => array( 'movements', '/early-christian-movements/' ),
-		'timeline'  => array( 'entries', '/history-of-doctrine/' ),
-		'fathers'   => array( 'writers', '/patristic-library/' ),
+		'councils'      => array( 'councils', '/councils/' ),
+		'creeds'        => array( 'creeds', '/creeds/' ),
+		'movements'     => array( 'movements', '/early-christian-movements/' ),
+		'timeline'      => array( 'entries', '/history-of-doctrine/' ),
+		'fathers'       => array( 'writers', '/patristic-library/' ),
+		'authors'       => array( 'entries', '/who-wrote-the-bible/' ),
+		'canon'         => array( 'lists', '/canon-of-scripture/' ),
+		'second-temple' => array( 'writings', '/second-temple-judaism/' ),
 	);
 
 	/** The view of one entry => its list, for the lists whose entries have pages of their own. */
@@ -29,6 +33,7 @@ final class TBE_History {
 		'council'  => 'councils',
 		'movement' => 'movements',
 		'father'   => 'fathers',
+		'author'   => 'authors',
 	);
 
 	/** @return array<string,array> Every entry of a list by id, in the order of the file. */
@@ -56,11 +61,14 @@ final class TBE_History {
 	/** @return array<string,string> The names of the lists. */
 	public static function names(): array {
 		return array(
-			'timeline'  => __( 'History of Christian doctrine', 'tbe-child' ),
-			'councils'  => __( 'Councils of the Church', 'tbe-child' ),
-			'creeds'    => __( 'The creeds compared', 'tbe-child' ),
-			'movements' => __( 'Early Christian movements', 'tbe-child' ),
-			'fathers'   => __( 'Patristic Library', 'tbe-child' ),
+			'timeline'      => __( 'History of Christian doctrine', 'tbe-child' ),
+			'councils'      => __( 'Councils of the Church', 'tbe-child' ),
+			'creeds'        => __( 'The creeds compared', 'tbe-child' ),
+			'movements'     => __( 'Early Christian movements', 'tbe-child' ),
+			'fathers'       => __( 'Patristic Library', 'tbe-child' ),
+			'authors'       => __( 'Who wrote the Bible?', 'tbe-child' ),
+			'canon'         => __( 'The canon of scripture', 'tbe-child' ),
+			'second-temple' => __( 'Second Temple Judaism', 'tbe-child' ),
 		);
 	}
 
@@ -123,7 +131,7 @@ final class TBE_History {
 		array_walk_recursive(
 			$entry,
 			static function ( $value, $key ) use ( &$words ): void {
-				if ( is_string( $value ) && ! in_array( $key, array( 'id', 'sources', 'related', 'review', 'updated', 'link', 'url' ), true ) ) {
+				if ( is_string( $value ) && ! in_array( $key, array( 'id', 'sources', 'related', 'review', 'updated', 'link', 'url', 'books', 'part', 'status', 'read' ), true ) ) {
 					$words[] = $value;
 				}
 			}
@@ -198,7 +206,12 @@ function tbe_history_points( array $items ): string {
 function tbe_history_cards( string $name, array $entries ): string {
 	$out = '<ul class="tbe-hub__cards">';
 	foreach ( $entries as $id => $entry ) {
-		$kind = 'councils' === $name ? ' · ' . TBE_History::kinds()[ $entry['kind'] ][0] : '';
+		$kind = '';
+		if ( 'councils' === $name ) {
+			$kind = ' · ' . TBE_History::kinds()[ $entry['kind'] ][0];
+		} elseif ( 'authors' === $name ) {
+			$kind = ' · ' . tbe_author_states()[ $entry['status'] ][0];
+		}
 		$out .= '<li><a class="tbe-hub__card" href="' . esc_url( TBE_History::url( $name, (string) $id ) ) . '"><span class="tbe-history__when">' . esc_html( $entry['date'] . $kind ) . '</span><span class="tbe-hub__cardtitle">' . esc_html( (string) $entry['title'] ) . '</span><span class="tbe-hub__cardtext">' . esc_html( (string) $entry['summary'] ) . '</span></a></li>';
 	}
 	return $out . '</ul>';
@@ -269,14 +282,15 @@ function tbe_view_councils( array $get ): string {
 /** A page of one council or movement: the parts both have, round the sections of its own. */
 function tbe_history_page( string $name, array $entry, string $sub, string $facts, string $body ): string {
 	if ( $entry['passages'] ) {
-		$body .= '<h2 class="tbe-ornament" id="passages">' . ( 'fathers' === $name ? esc_html__( 'Passages to read beside this', 'tbe-child' ) : esc_html__( 'Passages in the debate', 'tbe-child' ) ) . '</h2><ul class="tbe-history__passages">' . implode( '', array_map( static fn( $ref ) => '<li>' . tbe_hub_passage( (string) $ref ) . '</li>', $entry['passages'] ) ) . '</ul>';
+		$body .= '<h2 class="tbe-ornament" id="passages">' . ( in_array( $name, array( 'fathers', 'authors' ), true ) ? esc_html__( 'Passages to read beside this', 'tbe-child' ) : esc_html__( 'Passages in the debate', 'tbe-child' ) ) . '</h2><ul class="tbe-history__passages">' . implode( '', array_map( static fn( $ref ) => '<li>' . tbe_hub_passage( (string) $ref ) . '</li>', $entry['passages'] ) ) . '</ul>';
 	}
 	$body .= tbe_history_assessment( $entry['assessment'] ) . '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related pages', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">';
 	foreach ( $entry['related'] as $id ) {
 		$other = TBE_History::get( $name, (string) $id );
 		$body .= $other ? '<li><a href="' . esc_url( TBE_History::url( $name, (string) $id ) ) . '">' . esc_html( (string) $other['title'] ) . '</a> <span class="tbe-muted">' . esc_html( (string) $other['date'] ) . '</span></li>' : '';
 	}
-	$body .= '<li><a href="' . esc_url( TBE_History::url( 'timeline' ) ) . '">' . esc_html( TBE_History::names()['timeline'] ) . '</a></li></ul>'
+	$list  = 'authors' === $name ? 'canon' : 'timeline';
+	$body .= '<li><a href="' . esc_url( TBE_History::url( $list ) ) . '">' . esc_html( TBE_History::names()[ $list ] ) . '</a></li></ul>'
 		. '<h2 class="tbe-ornament" id="sources">' . esc_html__( 'Sources', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $entry['sources'] );
 	$pages = array();
 	foreach ( TBE_History::all( $name ) as $id => $each ) {
@@ -454,13 +468,13 @@ function tbe_view_creeds(): string {
 	) . tbe_hub_contents( $out ) . $out . '<h2 class="tbe-ornament" id="sources">' . esc_html__( 'Sources', 'tbe-child' ) . '</h2>' . tbe_hub_sources( $sources ) . tbe_history_related( 'creeds', array( 'theology-proper/jesus-and-the-shema' ) ) . '</div>';
 }
 
-/** One entry of the timeline. */
-function tbe_history_entry( array $e ): string {
+/** One entry of the timeline or of the lists of books. @param string $label What it is about. */
+function tbe_history_entry( array $e, string $label ): string {
 	$more = '';
 	if ( isset( $e['link'] ) ) {
 		$more = '<p class="tbe-history__source"><a href="' . esc_url( home_url( '/' . $e['link'] . '/' ) ) . '">' . esc_html__( 'Read more on this site', 'tbe-child' ) . '<span class="screen-reader-text">: ' . esc_html( (string) $e['title'] ) . '</span></a></p>';
 	}
-	return '<li class="tbe-history__entry" id="' . esc_attr( (string) $e['id'] ) . '"><p class="tbe-history__when">' . esc_html( $e['date'] . ' · ' . TBE_History::strands()[ $e['strand'] ] ) . '</p><h3>' . esc_html( (string) $e['title'] ) . '</h3>'
+	return '<li class="tbe-history__entry" id="' . esc_attr( (string) $e['id'] ) . '"><p class="tbe-history__when">' . esc_html( $e['date'] . ' · ' . $label ) . '</p><h3>' . esc_html( (string) $e['title'] ) . '</h3>'
 		. '<p>' . esc_html( (string) $e['summary'] ) . '</p>' . tbe_history_quote( $e ) . tbe_hub_text( (string) $e['text'] ) . tbe_hub_refs( (array) ( $e['passages'] ?? array() ) ) . $more
 		. '<details class="tbe-history__source"><summary>' . esc_html__( 'Evidence and sources', 'tbe-child' ) . '<span class="screen-reader-text">: ' . esc_html( (string) $e['title'] ) . '</span></summary><p>' . esc_html__( 'Evidence:', 'tbe-child' ) . ' ' . esc_html( tbe_hub_labels()['confidence'][ $e['confidence'] ] ?? '' ) . '</p>' . tbe_hub_sources( (array) $e['sources'] ) . '</details></li>';
 }
@@ -481,7 +495,7 @@ function tbe_view_doctrine( array $get ): string {
 	foreach ( $periods as $id => [ $from, $to, $name ] ) {
 		$part = array_filter( $found, static fn( $e ) => $e['year'] >= $from && $e['year'] <= $to );
 		if ( $part ) {
-			$body .= '<h2 class="tbe-ornament" id="' . esc_attr( $id ) . '">' . esc_html( $name ) . '</h2><ol class="tbe-history__timeline">' . implode( '', array_map( 'tbe_history_entry', $part ) ) . '</ol>';
+			$body .= '<h2 class="tbe-ornament" id="' . esc_attr( $id ) . '">' . esc_html( $name ) . '</h2><ol class="tbe-history__timeline">' . implode( '', array_map( static fn( $e ) => tbe_history_entry( $e, TBE_History::strands()[ $e['strand'] ] ), $part ) ) . '</ol>';
 		}
 	}
 	return tbe_history_head(

@@ -73,6 +73,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/difficulties.php`, `data/difficulties/difficulties.json` | The biblical difficulties at `/difficulties/`: the entries, their filters and pages |
 | `inc/lost-books.php`, `data/lost/books.json`, `assets/css/lost-books.css` | The lost books at `/lost-books/`: the writings, their filters and the page |
 | `inc/history.php`, `data/history/`, `assets/css/history.css` | Historical Christianity: the councils, the creeds, the early movements, the timeline of doctrine and the Patristic Library |
+| `inc/bible-history.php` (0.10.75) | Who wrote each book, the canon lists and the Second Temple writings |
 | `inc/prophecies.php`, `data/prophecies/prophecies.json` | The Messianic prophecies at `/prophecies/`: the entries, their filters and pages |
 | `inc/gospel-tools.php`, `data/gospels/narratives.json` | The tools of the Gospel parallels: translations, the Greek in line, files to download, and the comparisons at `/parallels/crucifixion/` and `/parallels/resurrection/` |
 | `inc/witnesses.php`, `data/manuscripts/witnesses.json` | The manuscripts themselves at `/manuscripts/witnesses/` |
@@ -107,7 +108,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.74. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.75. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -438,7 +439,7 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 
 ## Historical Christianity (0.10.73)
 
-Five lists, one class (`TBE_History` in `inc/history.php`), one stylesheet (`assets/css/history.css`), no script of their own.
+Eight lists, one class (`TBE_History` in `inc/history.php`), one stylesheet (`assets/css/history.css`), no script of their own.
 
 | Address | View | Data |
 | --- | --- | --- |
@@ -447,8 +448,12 @@ Five lists, one class (`TBE_History` in `inc/history.php`), one stylesheet (`ass
 | `/creeds/` | `creeds` | `data/history/creeds.json`; each creed has an anchor |
 | `/early-christian-movements/`, `/early-christian-movements/{id}/` | `movements`, `movement` | `data/history/movements.json` |
 | `/patristic-library/`, `/patristic-library/{id}/` (0.10.74) | `fathers`, `father` | `data/history/fathers.json` |
+| `/who-wrote-the-bible/`, `/who-wrote-the-bible/{id}/` (0.10.75) | `authors`, `author` | `data/history/authors.json` |
+| `/canon-of-scripture/#{id}` (0.10.75) | `canon` | `data/history/canon.json` |
+| `/second-temple-judaism/#{id}` (0.10.75) | `second-temple` | `data/history/second-temple.json` |
 
-- **Filters.** `q` on the councils, movements and timeline; `kind` and `church` on the councils; `strand` on the timeline; `q`, `period` and `language` on the Patristic Library.
+- **Filters.** `q` on the councils, movements and timeline; `kind` and `church` on the councils; `strand` on the timeline; `q`, `period` and `language` on the Patristic Library; `q`, `part` and `status` on the authorship list; `q` and `part` on the canon; `q` and `kind` on the Second Temple writings.
+- **Authorship and canon.** Views in `inc/bible-history.php`. `books` in `authors.json` holds the slugs that an entry covers: each of the 66 exactly once. `ot` and `nt` in `canon.json` hold `yes`, `disputed`, `reading`, `no` or `silent` for each book that the lists differ on.
 - **Writers.** `period` is `apostolic`, `second`, `third`, `fourth` or `later`; `language` is `greek`, `latin` or `syriac`. Each of the `works` has `title`, `about` and, where a free English text exists, `url`.
 - **Councils.** `kind` is `first`, `ecumenical`, `western`, `regional` or `disputed`. `accepted` lists the churches that hold to it: `catholic`, `orthodox`, `oriental`, `east`, `protestant`. `ecumenical` is kept for the seven that the Catholic and Orthodox churches both count.
 - **Quotations.** `quote` has `text` and `source`, an id in `data/hubs/sources.json` that the entry also lists in `sources`. The editions are not bundled, so compare a new quotation with the edition before you add it. The texts of the creeds are the older English versions; words in square brackets are the translator's.

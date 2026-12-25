@@ -1,0 +1,438 @@
+{
+	"_note": "Jewish writings of the Second Temple period (0.10.75). Read by inc/history.php and inc/bible-history.php; checked by tools/test_history.php.",
+	"writings": [
+		{
+			"id": "elephantine",
+			"title": "The Elephantine papyri",
+			"date": "Fifth century BC",
+			"kind": "documents",
+			"language": "Aramaic",
+			"summary": "Letters and contracts of Jewish soldiers on an island in the Nile, who had a temple of their own to the God of Israel.",
+			"text": "They swear by Yaho, keep a Passover, and ask Jerusalem for help when their temple is destroyed in 410 BC. The papers never quote a law of Moses.",
+			"bearing": "They are the only Jewish papers in quantity from the time of Ezra. They show a practice that does not know, or does not follow, the rule of one temple.",
+			"passages": [
+				"Deuteronomy 12:13-14"
+			],
+			"confidence": "established",
+			"sources": [
+				"porten",
+				"toorn"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "enoch",
+			"title": "1 Enoch",
+			"date": "Third century BC to first century AD",
+			"kind": "apocalypse",
+			"language": "Aramaic, whole only in Ge’ez",
+			"summary": "Five books in one: fallen angels, the courses of the stars, dreams of history, and a judge called the Son of Man.",
+			"text": "Angels come down, take wives and teach evil, and so bring on the flood. Aramaic copies of most parts were found at Qumran. The part on the Son of Man was not among them, and is usually dated to about the time of Jesus.",
+			"bearing": "Jude quotes it as prophecy. It is the best evidence that the title Son of Man could be used of a heavenly judge.",
+			"read": "bible/1-enoch",
+			"held": "Scripture in the Ethiopian and Eritrean Orthodox churches",
+			"passages": [
+				"Jude 1:14-15",
+				"Daniel 7:13",
+				"Genesis 6:1-4"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg",
+				"vanderkam",
+				"collins"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "aramaic-levi",
+			"title": "The Aramaic Levi Document",
+			"date": "Third century BC",
+			"kind": "retelling",
+			"language": "Aramaic",
+			"summary": "A first person account by Levi, who is made priest in a vision. It survives in pieces from Qumran and Cairo.",
+			"text": "Levi learns the rules of sacrifice from Isaac. The writing was a source for Jubilees or shared one with it, and for the Testament of Levi.",
+			"bearing": "It shows how much was told of the fathers that is not in Genesis, and that priests traced their rules to a time before Moses.",
+			"passages": [
+				"Malachi 2:4-5"
+			],
+			"confidence": "probable",
+			"sources": [
+				"nickelsburg",
+				"vermes"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "sirach",
+			"title": "Sirach, or Ben Sira",
+			"date": "About 180 BC",
+			"kind": "wisdom",
+			"language": "Hebrew, and Greek by his grandson",
+			"summary": "Advice from a teacher in Jerusalem, and the only book of its kind whose author signs his name.",
+			"text": "His grandson’s preface, of about 130 BC, speaks of the Law, the Prophets and the other books. Two thirds of the Hebrew has been recovered since 1896.",
+			"bearing": "The preface is the first sign of a Bible in three parts, with the third not yet named. The Talmud quotes the book, although it is not in the Hebrew Bible.",
+			"read": "bible/sirach",
+			"held": "Scripture for Catholics and Orthodox",
+			"passages": [
+				"Luke 24:44"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "tobit",
+			"title": "Tobit",
+			"date": "Third or second century BC",
+			"kind": "story",
+			"language": "Aramaic or Hebrew, and Greek",
+			"summary": "The tale of a blind man in Nineveh, his son, an angel in disguise and a demon.",
+			"text": "Five copies were found at Qumran, four in Aramaic and one in Hebrew. The book has a good deal to say of prayer, burial and gifts to the poor.",
+			"bearing": "It shows Jewish life outside the land, and a belief in angels with names, before the New Testament.",
+			"read": "bible/tobit",
+			"held": "Scripture for Catholics and Orthodox",
+			"passages": [
+				"Daniel 10:13"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "jubilees",
+			"title": "Jubilees",
+			"date": "About 160 to 150 BC",
+			"kind": "retelling",
+			"language": "Hebrew, whole only in Ge’ez",
+			"summary": "Genesis and part of Exodus told again by an angel to Moses, with the time counted in periods of forty-nine years.",
+			"text": "The fathers keep the feasts and the Sabbath before Sinai. The year has 364 days. More than a dozen copies were found at Qumran, more than of most books in the Hebrew Bible.",
+			"bearing": "It rewrites scripture and claims to be revealed itself. The line between the Bible and what came from it was not yet where it is now.",
+			"read": "bible/jubilees",
+			"held": "Scripture in the Ethiopian and Eritrean Orthodox churches",
+			"passages": [
+				"Exodus 24:12"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg",
+				"jubilees",
+				"vanderkam-introduction"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "community-rule",
+			"title": "The Community Rule",
+			"date": "About 100 BC",
+			"kind": "community",
+			"language": "Hebrew",
+			"summary": "The rule of a strict Jewish group whose books were hidden in caves near Qumran. Copies differ from one another.",
+			"text": "Members share their goods, eat together and are taught that two spirits rule mankind, one of light and one of darkness. They wait for a prophet and for two messiahs, of Aaron and of Israel.",
+			"bearing": "It proves that talk of light and darkness, common meals and shared goods had Jewish roots before the Church. No scroll mentions Jesus or his followers.",
+			"passages": [
+				"Acts 4:32",
+				"Deuteronomy 18:18"
+			],
+			"confidence": "established",
+			"sources": [
+				"vermes",
+				"collins-scepter",
+				"vanderkam-introduction"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "temple-scroll",
+			"title": "The Temple Scroll",
+			"date": "Second century BC",
+			"kind": "community",
+			"language": "Hebrew",
+			"summary": "The longest scroll from Qumran, over eight metres. It gives laws for a temple as if God were speaking.",
+			"text": "Where Deuteronomy says that the LORD commands, this scroll often has God say “I”. It joins laws from several books into one.",
+			"bearing": "It shows that a law of Moses could still be written anew, and be put in God’s own mouth, in the second century BC.",
+			"passages": [
+				"Deuteronomy 17:14-15"
+			],
+			"confidence": "established",
+			"sources": [
+				"vermes",
+				"levinson",
+				"nickelsburg"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "pesharim",
+			"title": "The commentaries from Qumran",
+			"date": "First century BC",
+			"kind": "community",
+			"language": "Hebrew",
+			"summary": "The first known commentaries on the Bible. They explain each verse as speaking of the writer’s own time.",
+			"text": "The one on Habakkuk reads the prophet as foretelling a Teacher of Righteousness and his enemy, a Wicked Priest, and the coming of Rome.",
+			"bearing": "The New Testament reads the prophets in much the same way. The method was a shared one, and it was not the only one.",
+			"passages": [
+				"Habakkuk 2:4"
+			],
+			"confidence": "established",
+			"sources": [
+				"vermes",
+				"collins-scepter",
+				"fitzmyer-one"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "maccabees",
+			"title": "1 and 2 Maccabees",
+			"date": "About 130 to 60 BC",
+			"kind": "history",
+			"language": "Hebrew, lost, for the first; Greek",
+			"summary": "Two histories of the revolt against Antiochus, who set up a pagan altar in the temple in 167 BC.",
+			"text": "The first praises the family that won. The second tells of martyrs who hope to rise again, and of prayer and an offering for the dead.",
+			"bearing": "They give the background to Daniel and to the feast of Dedication in John. The second has been used to support prayer for the dead, and Protestants reject it.",
+			"read": "bible/1-maccabees",
+			"held": "Scripture for Catholics and Orthodox",
+			"passages": [
+				"Daniel 11:31",
+				"John 10:22"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg",
+				"levenson"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "aristeas",
+			"title": "The Letter of Aristeas",
+			"date": "Second century BC",
+			"kind": "history",
+			"language": "Greek",
+			"summary": "The legend of how the Law was put into Greek at Alexandria by seventy-two men sent from Jerusalem.",
+			"text": "It is written as if by a courtier of the king and is in fact by a Jew of later date. Later tellers made the work a miracle, with each man writing the same words.",
+			"bearing": "It is where the name Septuagint comes from. It speaks only of the five books of Moses: the rest were translated later by others.",
+			"passages": [],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg",
+				"charlesworth-otp",
+				"tov"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "psalms-of-solomon",
+			"title": "The Psalms of Solomon",
+			"date": "About 50 BC",
+			"kind": "wisdom",
+			"language": "Greek, from Hebrew",
+			"summary": "Eighteen psalms written after the Roman general Pompey took Jerusalem in 63 BC. The last two describe a king to come.",
+			"text": "The king is a son of David, taught by God and free from sin. He drives out the nations and rules by the word of his mouth. He is called the anointed, and is a man.",
+			"bearing": "It is the clearest picture of the Messiah from before Jesus. He is not divine, does not suffer and does not die.",
+			"passages": [
+				"Psalm 2:9",
+				"Isaiah 11:4"
+			],
+			"confidence": "established",
+			"sources": [
+				"collins-scepter",
+				"fitzmyer-one",
+				"nickelsburg"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "wisdom-of-solomon",
+			"title": "The Wisdom of Solomon",
+			"date": "First century BC or first century AD",
+			"kind": "wisdom",
+			"language": "Greek",
+			"summary": "A Jew in Egypt speaks in the name of Solomon. The souls of the just are in the hand of God, and Wisdom shares his throne.",
+			"text": "It joins the Bible to Greek thought and holds that the soul lives on. Wisdom is a breath of God’s power and the image of his goodness.",
+			"bearing": "Hebrews describes the Son in words very close to these. Paul’s attack on idols in Romans follows the same line of argument.",
+			"read": "bible/wisdom",
+			"held": "Scripture for Catholics and Orthodox",
+			"passages": [
+				"Hebrews 1:3",
+				"Romans 1:20"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg",
+				"dunn-christology"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "philo",
+			"title": "The works of Philo",
+			"date": "About 20 BC to AD 50",
+			"kind": "history",
+			"language": "Greek",
+			"summary": "A Jewish thinker of Alexandria who lived at the time of Jesus and never mentions him. Most of his books explain the law of Moses.",
+			"text": "He finds Greek philosophy in the Bible by reading it as allegory. He writes of a Logos, or word, of God, which he can call a second god and the firstborn son.",
+			"bearing": "He shows that such words could be used by a Jew who held firmly that God is one. Christians kept his books, and the rabbis do not name him.",
+			"passages": [
+				"John 1:1"
+			],
+			"confidence": "established",
+			"sources": [
+				"philo-decalogue",
+				"dunn-christology",
+				"vanderkam-introduction"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "testament-of-moses",
+			"title": "The Testament of Moses",
+			"date": "First century AD",
+			"kind": "apocalypse",
+			"language": "Latin, from Greek",
+			"summary": "Moses tells Joshua what will happen to Israel. The one copy breaks off, and has no story of his burial.",
+			"text": "It speaks of a man named Taxo who would die with his seven sons and not break the law. God himself then comes to judge, and no messiah is named.",
+			"bearing": "Ancient readers say that Jude took the quarrel over the body of Moses from a book of this kind.",
+			"read": "bible/testament-of-moses",
+			"passages": [
+				"Jude 1:9"
+			],
+			"confidence": "probable",
+			"sources": [
+				"nickelsburg",
+				"bauckham-jude"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "josephus",
+			"title": "The works of Josephus",
+			"date": "About 75 to 100",
+			"kind": "history",
+			"language": "Greek",
+			"summary": "A priest and general who went over to the Romans, and wrote the history of the war and of his people.",
+			"text": "He describes Pharisees, Sadducees and Essenes, and tells of John the Baptist and of the death of James. The passage on Jesus has been touched up by Christians, and most scholars think that something of his own lies beneath.",
+			"bearing": "Nearly all that we know of the land in the time of Jesus comes from him. He retells the Bible with changes that suit his readers.",
+			"passages": [
+				"Matthew 14:3-4"
+			],
+			"confidence": "established",
+			"sources": [
+				"josephus-18",
+				"josephus-antiquities",
+				"josephus-apion",
+				"vanderkam-introduction"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "fourth-ezra",
+			"title": "4 Ezra",
+			"date": "About 100",
+			"kind": "apocalypse",
+			"language": "Latin and others, from Hebrew",
+			"summary": "A Jew asks God why Babylon thrives and Israel suffers, after Rome destroyed the temple.",
+			"text": "The angel’s answers do not satisfy him for a long time. The Messiah reigns for four hundred years and then dies, with everyone else, before the judgment. Adam’s sin has made the heart of all people weak.",
+			"bearing": "It is the nearest thing in Jewish writing to Paul on Adam, and it does not reach the same answer. Here the Messiah saves no one from sin.",
+			"read": "bible/4-ezra",
+			"held": "Scripture in the Ethiopian and Eritrean Orthodox churches",
+			"passages": [
+				"Romans 5:12"
+			],
+			"confidence": "established",
+			"sources": [
+				"collins",
+				"nickelsburg",
+				"fourth-ezra"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "second-baruch",
+			"title": "2 Baruch",
+			"date": "About 100",
+			"kind": "apocalypse",
+			"language": "Syriac, from Greek",
+			"summary": "Baruch, the scribe of Jeremiah, mourns the temple and is told how to live without it.",
+			"text": "It is close to 4 Ezra and more hopeful. The law is what is left, and it is enough. Each of us, it says, has become our own Adam.",
+			"bearing": "It is a Jewish answer to the idea that Adam’s sin condemns his children, given within a lifetime of Paul.",
+			"passages": [
+				"Ezekiel 18:20"
+			],
+			"confidence": "established",
+			"sources": [
+				"collins",
+				"nickelsburg",
+				"charlesworth-otp"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "testaments-twelve",
+			"title": "The Testaments of the Twelve Patriarchs",
+			"date": "Second century AD, from older parts",
+			"kind": "retelling",
+			"language": "Greek",
+			"summary": "The last words of the sons of Jacob, on envy, lust and love of neighbour. Christians kept them and changed them.",
+			"text": "Clearly Christian lines speak of God taking a body. Whether the whole is a Jewish work with additions or a Christian one from Jewish sources has been argued for a century.",
+			"bearing": "It joins love of God and love of neighbour, as Jesus does. Because its history is uncertain, it is weak evidence for what Jews believed before him.",
+			"passages": [
+				"Mark 12:29-31"
+			],
+			"confidence": "disputed",
+			"sources": [
+				"testaments",
+				"nickelsburg"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "greek-scriptures",
+			"title": "The Septuagint",
+			"date": "Third to first century BC",
+			"kind": "translation",
+			"language": "Greek",
+			"summary": "The Greek Bible of the Jews outside the land, and then of the Church. The New Testament mostly quotes it.",
+			"text": "It was made by many hands over some two hundred years. In places, as in Jeremiah and Samuel, it follows a Hebrew text unlike the one we have.",
+			"bearing": "Several proofs in the New Testament work only in the Greek wording, such as “virgin” in Isaiah. The oldest full copies are Christian ones and hold more books than the Hebrew Bible.",
+			"read": "septuagint",
+			"passages": [
+				"Matthew 1:23",
+				"Isaiah 7:14"
+			],
+			"confidence": "established",
+			"sources": [
+				"tov",
+				"ulrich",
+				"lim"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}

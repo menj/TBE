@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.75
+
+How the Bible came to be, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Who wrote the Bible?** at `/who-wrote-the-bible/` and `/who-wrote-the-bible/{book}/` (`data/history/authors.json`): 37 pages that cover all 66 books. Each keeps apart what the book says, what tradition says, the evidence and what scholars hold. The list filters by words, part of the Bible and how the author stands today. The page of each book links to it.
+- **The canon of scripture** at `/canon-of-scripture/` (`data/history/canon.json`): 23 steps from Josephus to today, with two tables that set the ancient lists side by side for the books that they differ on.
+- **Second Temple Judaism** at `/second-temple-judaism/` (`data/history/second-temple.json`): 20 Jewish writings, what they are, why they matter for the Bible, and where to read them on this site.
+- The views are in `inc/bible-history.php`; the lists are read by `TBE_History`. Thirty-eight sources, ancient and modern.
+
+### Changed
+- `/which-bible/` links to the canon and authorship pages, and names the twenty-two books of the Syriac New Testament.
+- The five Ethiopian books marked as not on the site yet (Zena Ayhud, Sinodos, Book of the Covenant, Ethiopic Clement and Ethiopic Didascalia) say which editions and translations exist.
+
 ## 0.10.74
 
 The Patristic Library, 25 December 2026. Nothing removed, nothing renamed.
