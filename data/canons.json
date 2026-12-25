@@ -494,7 +494,8 @@
    "id": "suhuf",
    "title": "Books proposed as the Scrolls of Abraham and Moses",
    "traditions": [],
-   "intro": "The Qur'an twice names the Scrolls (Suhuf) of Abraham and Moses (53:36-37, 87:18-19), a scripture no longer known. Scholars have put forward these surviving Jewish books as what the name may have meant; some take the Scrolls of Moses to be simply the Torah, which is on this site as Genesis to Deuteronomy. None of these identifications is settled, and none of these books is counted as scripture by any church or by Judaism.",
+   "intro": "The Qur'an twice names the Scrolls (Suhuf) of Abraham and Moses (53:36-37, 87:18-19), a scripture no longer known. These surviving Jewish books have been proposed as what the name may have meant. The evidence for each is weak: none has the sayings that the Qur'an quotes from the Scrolls. Some take the Scrolls of Moses to be the Torah, and others take the name to mean the older scriptures as a whole. None of these books is counted as scripture by any church or by Judaism.",
+   "link": ["/prophetology/scrolls-of-abraham-and-moses/", "The evidence, book by book"],
    "books": [
     {
      "slug": "testament-of-abraham",
@@ -503,7 +504,7 @@
      "badge": "Proposed as the Scrolls of Abraham",
      "language": "Greek",
      "status": "available",
-     "note": "A Jewish book of about the first century, kept in a longer and a shorter Greek version: Abraham resists death, is shown the world and the judgement of souls, and is taken up. Proposed as the Scrolls of Abraham because it was known in Muhammad's time."
+     "note": "A Jewish book of about the first century, kept in a longer and a shorter Greek version: Abraham resists death, is shown the world and the judgement of souls, and is taken up. In favour: it is an old book about Abraham with a judgement by deeds. Against: it tells a story about him and does not claim to be a book given to him."
     },
     {
      "slug": "sefer-yetzirah",
@@ -512,7 +513,7 @@
      "badge": "Proposed as the Scrolls of Abraham",
      "language": "Hebrew",
      "status": "available",
-     "note": "A short Hebrew book on the making of the world through the ten numbers and the twenty-two letters. Its last section and Jewish tradition ascribe its teaching to Abraham."
+     "note": "A short Hebrew book on the making of the world through the ten numbers and the twenty-two letters. In favour: its last section and Jewish tradition ascribe its teaching to Abraham. Against: it has nothing of what the Qur'an quotes."
     },
     {
      "slug": "testament-of-moses",
@@ -521,7 +522,7 @@
      "badge": "Proposed as the Scrolls of Moses",
      "language": "Latin",
      "status": "available",
-     "note": "Moses' last words to Joshua, foretelling Israel's history to the end of days, from the first century; it survives in one Latin manuscript that breaks off."
+     "note": "Moses' last words to Joshua, foretelling Israel's history to the end of days, from the first century. In favour: it claims to be words of Moses. Against: it is a forecast of history, not a law or a book given to him. It survives in one Latin manuscript that breaks off."
     },
     {
      "slug": "apocalypse-of-moses",
@@ -530,7 +531,7 @@
      "badge": "Proposed as the Scrolls of Moses",
      "language": "Greek",
      "status": "available",
-     "note": "The life and death of Adam and Eve, presented as revealed to Moses."
+     "note": "The life and death of Adam and Eve, presented as revealed to Moses. In favour: that heading. Against: the rest of the book does not speak of Moses at all."
     }
    ]
   }

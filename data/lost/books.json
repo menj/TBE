@@ -1,0 +1,619 @@
+{
+	"_note": "Writings the Bible and the Qur’an name that are lost, found again or not identified (0.10.72). Read by inc/lost-books.php; checked by tools/test_lost_books.php.",
+	"review": "pending",
+	"updated": "2026-12-25",
+	"books": [
+		{
+			"id": "wars-of-the-lord",
+			"title": "The Book of the Wars of the LORD",
+			"group": "early",
+			"state": "quoted",
+			"refs": [
+				"Numbers 21:14"
+			],
+			"quran": "",
+			"summary": "A book of poems about the early wars, quoted once for the border of Moab.",
+			"text": "A few words are quoted to show where the border ran: “Waheb in Suphah, and the valleys of the Arnon”. They are poetry, and hard to translate. Nothing else of the book is known.",
+			"identified": "It is usually taken for a collection of war songs. The Greek translation does not read a title here. It has “Therefore it is said in a book, A war of the Lord has set on fire Zoob”.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"levine-numbers",
+				"steiner-wars"
+			]
+		},
+		{
+			"id": "jashar",
+			"title": "The Book of Jashar",
+			"group": "early",
+			"state": "quoted",
+			"refs": [
+				"Joshua 10:12-13",
+				"2 Samuel 1:17-18"
+			],
+			"quran": "",
+			"summary": "A book of songs, named for the day the sun stood still and for David’s lament over Saul.",
+			"text": "Two poems are said to stand in it: the words of Joshua to the sun and moon, and the lament of David over Saul and Jonathan. Jashar means “upright”.",
+			"identified": "It was a collection of songs, still known in the time of the kings. In the Greek of 1 Kings 8:53 a short poem of Solomon is said to be in “the book of the song”. In Hebrew the words for “song” and “upright” differ only in the order of their letters, so this may be the same book. The works sold under the name of Jashar today are later: a Hebrew story book printed in Venice in 1625, and a forgery of 1751.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"mccarter-2",
+				"cogan"
+			]
+		},
+		{
+			"id": "book-of-the-covenant",
+			"title": "The Book of the Covenant",
+			"group": "early",
+			"state": "preserved",
+			"refs": [
+				"Exodus 24:7"
+			],
+			"quran": "",
+			"summary": "The book that Moses read to the people at Sinai.",
+			"text": "Moses reads it aloud, and the people answer: “All that the LORD has spoken we will do, and we will be obedient”.",
+			"identified": "It is not lost if, as most think, it is the group of laws in Exodus 20:22 to 23:33. Scholars call those chapters the Book of the Covenant for this reason.",
+			"confidence": "probable",
+			"read": "/bible/exodus/21/",
+			"sources": [
+				"stackert"
+			]
+		},
+		{
+			"id": "samuel-on-kingship",
+			"title": "Samuel’s book on the kingship",
+			"group": "early",
+			"state": "lost",
+			"refs": [
+				"1 Samuel 10:25"
+			],
+			"quran": "",
+			"summary": "The rights and duties of the king, written down when Saul was chosen.",
+			"text": "Samuel “wrote them in a book and laid it up before the LORD”. The Bible does not give the text.",
+			"identified": "Some compare the law of the king in Deuteronomy 17, or the warning of Samuel two chapters earlier. Neither is said to be this book.",
+			"confidence": "uncertain",
+			"read": "",
+			"sources": [
+				"toorn"
+			]
+		},
+		{
+			"id": "acts-of-solomon",
+			"title": "The Book of the Acts of Solomon",
+			"group": "royal",
+			"state": "lost",
+			"refs": [
+				"1 Kings 11:41"
+			],
+			"quran": "",
+			"summary": "The source that 1 Kings names for the reign of Solomon.",
+			"text": "It held “the rest of the acts of Solomon, and all that he did, and his wisdom”. The stories of his wisdom may come from it.",
+			"identified": "Perhaps it was a work that joined royal records with stories about the wise king.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"cogan",
+				"haran-chronicles"
+			]
+		},
+		{
+			"id": "chronicles-of-israel",
+			"title": "The Chronicles of the Kings of Israel",
+			"group": "royal",
+			"state": "lost",
+			"refs": [
+				"1 Kings 14:19"
+			],
+			"quran": "",
+			"summary": "Named again and again for the kings of the northern kingdom.",
+			"text": "For nearly every king of the north the writer sends the reader to this book. It told “how he warred and how he reigned”.",
+			"identified": "It is not the biblical book of Chronicles, which was written later and passes over most of the northern kings. Whether it was the royal record itself or a history made from it is disputed.",
+			"confidence": "established",
+			"read": "",
+			"sources": [
+				"haran-chronicles",
+				"cogan"
+			]
+		},
+		{
+			"id": "chronicles-of-judah",
+			"title": "The Chronicles of the Kings of Judah",
+			"group": "royal",
+			"state": "lost",
+			"refs": [
+				"1 Kings 14:29"
+			],
+			"quran": "",
+			"summary": "The matching book for the kings of Jerusalem.",
+			"text": "The writer of Kings asks: “are they not written in the Book of the Chronicles of the Kings of Judah?” He took what served his purpose and left the rest.",
+			"identified": "Like the book for Israel, it was a separate work, and is not our Chronicles.",
+			"confidence": "established",
+			"read": "",
+			"sources": [
+				"haran-chronicles",
+				"cogan"
+			]
+		},
+		{
+			"id": "kings-of-judah-and-israel",
+			"title": "The Book of the Kings of Judah and Israel",
+			"group": "royal",
+			"state": "uncertain",
+			"refs": [
+				"2 Chronicles 16:11",
+				"2 Chronicles 24:27"
+			],
+			"quran": "",
+			"summary": "The book Chronicles names most often, under several titles.",
+			"text": "Chronicles speaks of the “Book of the Kings of Judah and Israel”, and once of “the Story of the Book of the Kings”.",
+			"identified": "It may be the biblical book of Kings, which Chronicles follows closely, or a longer version of it that is lost. Japhet weighs both.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "chronicles-of-david",
+			"title": "The Chronicles of King David",
+			"group": "royal",
+			"state": "lost",
+			"refs": [
+				"1 Chronicles 27:24"
+			],
+			"quran": "",
+			"summary": "A royal register that left out the number of the census.",
+			"text": "Joab’s count of the people was not finished, and “the number was not entered in the chronicles of King David”.",
+			"identified": "By its name, an official record of the court.",
+			"confidence": "uncertain",
+			"read": "",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "chronicles-of-media-and-persia",
+			"title": "The Chronicles of Media and Persia",
+			"group": "royal",
+			"state": "lost",
+			"refs": [
+				"Esther 2:23",
+				"Esther 10:2"
+			],
+			"quran": "",
+			"summary": "The Persian court record that the book of Esther points to.",
+			"text": "The plot against the king is written there, and later the honour given to Mordecai.",
+			"identified": "Persian kings did keep records; Ezra 6 tells of a search in one. No such chronicle has been found. Many read Esther as a story, and then the reference is part of the story.",
+			"confidence": "uncertain",
+			"read": "",
+			"sources": [
+				"levenson-esther"
+			]
+		},
+		{
+			"id": "samuel-nathan-gad",
+			"title": "The Chronicles of Samuel, Nathan and Gad",
+			"group": "prophets",
+			"state": "uncertain",
+			"refs": [
+				"1 Chronicles 29:29"
+			],
+			"quran": "",
+			"summary": "Three prophets named as the writers of David’s story.",
+			"text": "David’s acts “from first to last” are said to be written in the words of the seer Samuel, the prophet Nathan and the seer Gad.",
+			"identified": "They may be three lost works. Many think that the writer means the books of Samuel, where all three prophets appear, and names the parts after them.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "ahijah-shemaiah-iddo",
+			"title": "The writings of Ahijah, Shemaiah and Iddo",
+			"group": "prophets",
+			"state": "uncertain",
+			"refs": [
+				"2 Chronicles 9:29",
+				"2 Chronicles 12:15",
+				"2 Chronicles 13:22"
+			],
+			"quran": "",
+			"summary": "Prophets named as sources for Solomon and the first kings of Judah.",
+			"text": "Chronicles names the “prophecy of Ahijah the Shilonite”, the “visions of Iddo the seer”, the chronicles of Shemaiah and “the story of the prophet Iddo”.",
+			"identified": "Ahijah and Shemaiah appear in the book of Kings, so the writer may mean parts of Kings. Iddo does not appear there under that name.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "jehu-son-of-hanani",
+			"title": "The Chronicles of Jehu",
+			"group": "prophets",
+			"state": "uncertain",
+			"refs": [
+				"2 Chronicles 20:34"
+			],
+			"quran": "",
+			"summary": "A prophet’s account that had already been taken into a larger book.",
+			"text": "The acts of Jehoshaphat are in the chronicles of Jehu, “which are recorded in the Book of the Kings of Israel”.",
+			"identified": "The verse shows how such titles work: the writing of a prophet could be a section of a longer book.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "isaiah-on-the-kings",
+			"title": "Isaiah’s accounts of Uzziah and Hezekiah",
+			"group": "prophets",
+			"state": "uncertain",
+			"refs": [
+				"2 Chronicles 26:22",
+				"2 Chronicles 32:32"
+			],
+			"quran": "",
+			"summary": "Histories of two kings under the name of Isaiah.",
+			"text": "Uzziah’s acts “Isaiah the prophet the son of Amoz wrote”. Hezekiah’s are in “the vision of Isaiah the prophet”.",
+			"identified": "The second may be Isaiah 36 to 39, which tells the story of Hezekiah in nearly the words of Kings. The book of Isaiah has no history of Uzziah.",
+			"confidence": "disputed",
+			"read": "/bible/isaiah/36/",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "chronicles-of-the-seers",
+			"title": "The Chronicles of the Seers",
+			"group": "prophets",
+			"state": "lost",
+			"refs": [
+				"2 Chronicles 33:18-19"
+			],
+			"quran": "",
+			"summary": "Named for the prayer of the wicked king Manasseh, who repented.",
+			"text": "The prayer, his sin and his turning are “written in the Chronicles of the Seers”. The prayer itself is not quoted.",
+			"identified": "The <a href=\"/bible/prayer-of-manasseh/\">Prayer of Manasseh</a> on this site was written later to supply what the verse mentions.",
+			"confidence": "established",
+			"read": "/bible/prayer-of-manasseh/",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "laments-for-josiah",
+			"title": "The Laments for Josiah",
+			"group": "prophets",
+			"state": "lost",
+			"refs": [
+				"2 Chronicles 35:25"
+			],
+			"quran": "",
+			"summary": "Songs of mourning for the last good king, one of them by Jeremiah.",
+			"text": "Jeremiah “uttered a lament for Josiah”, and the singers used it “to this day”.",
+			"identified": "The book of Lamentations mourns the city of Jerusalem and does not name Josiah. It is a different work, though the verse may have helped to give Lamentations to Jeremiah.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"japhet"
+			]
+		},
+		{
+			"id": "burnt-scroll-of-jeremiah",
+			"title": "The scrolls of Jeremiah",
+			"group": "prophets",
+			"state": "replaced",
+			"refs": [
+				"Jeremiah 36:32",
+				"Jeremiah 51:60",
+				"Jeremiah 51:63"
+			],
+			"quran": "",
+			"summary": "One scroll burned by a king and written again, and one sunk in the Euphrates.",
+			"text": "King Jehoiakim cut up and burned the first scroll. Jeremiah dictated it again, “And many similar words were added to them”. Another scroll, against Babylon, was read out there, tied to a stone and thrown into the river.",
+			"identified": "The words of the first are thought to lie within Jeremiah 1 to 25. This is the only place where the Bible describes how a book of a prophet was made, lost and made longer.",
+			"confidence": "probable",
+			"read": "/bible/jeremiah/36/",
+			"sources": [
+				"toorn",
+				"tov"
+			]
+		},
+		{
+			"id": "songs-and-proverbs-of-solomon",
+			"title": "Solomon’s songs and proverbs",
+			"group": "prophets",
+			"state": "lost",
+			"refs": [
+				"1 Kings 4:32-33"
+			],
+			"quran": "",
+			"summary": "Three thousand proverbs and more than a thousand songs.",
+			"text": "Solomon “spoke 3,000 proverbs, and his songs were 1,005”. He also spoke of trees, beasts, birds and fish.",
+			"identified": "The book of Proverbs has under a thousand sayings, and names other authors for some of them. The numbers may be meant to show the greatness of the king more than to describe a library.",
+			"confidence": "uncertain",
+			"read": "",
+			"sources": [
+				"cogan"
+			]
+		},
+		{
+			"id": "book-of-the-chronicles-of-levi",
+			"title": "The register of the Levites",
+			"group": "royal",
+			"state": "lost",
+			"refs": [
+				"Nehemiah 12:23"
+			],
+			"quran": "",
+			"summary": "A list of the heads of the Levites down to the Persian period.",
+			"text": "The heads of the houses of Levi “were written in the Book of the Chronicles until the days of Johanan the son of Eliashib”.",
+			"identified": "It was a temple register. Our books of Chronicles have lists of Levites, but they do not run down to Johanan in this way.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"blenkinsopp-ezra"
+			]
+		},
+		{
+			"id": "first-letter-to-corinth",
+			"title": "An earlier letter to Corinth",
+			"group": "letters",
+			"state": "lost",
+			"refs": [
+				"1 Corinthians 5:9"
+			],
+			"quran": "",
+			"summary": "The letter that Paul wrote before the one called First Corinthians.",
+			"text": "Paul says “I wrote to you in my letter not to associate with sexually immoral people”. So First Corinthians is at least the second.",
+			"identified": "Some think that a piece of it survives in 2 Corinthians 6:14 to 7:1, which breaks into its context. Most count it as lost.",
+			"confidence": "established",
+			"read": "",
+			"sources": [
+				"fee"
+			]
+		},
+		{
+			"id": "letter-of-tears",
+			"title": "The letter written with tears",
+			"group": "letters",
+			"state": "uncertain",
+			"refs": [
+				"2 Corinthians 2:4",
+				"2 Corinthians 7:8"
+			],
+			"quran": "",
+			"summary": "A painful letter between the two that we have.",
+			"text": "Paul wrote “out of much affliction and anguish of heart and with many tears”. For a time he was sorry that he had sent it.",
+			"identified": "It may be lost, or it may be 2 Corinthians 10 to 13, whose tone is much harsher than the chapters before. An older view takes it to be First Corinthians.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"furnish-corinthians"
+			]
+		},
+		{
+			"id": "letter-from-laodicea",
+			"title": "The letter from Laodicea",
+			"group": "letters",
+			"state": "uncertain",
+			"refs": [
+				"Colossians 4:16"
+			],
+			"quran": "",
+			"summary": "A letter that the church at Colossae was told to read.",
+			"text": "Paul asks them to “read the letter from Laodicea”.",
+			"identified": "It may be lost. Marcion knew our Ephesians under the name of Laodiceans, and some think he was right. A short Latin <a href=\"/bible/laodiceans/\">Epistle to the Laodiceans</a> was put together later from phrases of Paul, and stood in many Latin Bibles. A list of the second or a later century, the Muratorian Fragment, already calls a letter to the Laodiceans forged.",
+			"confidence": "disputed",
+			"read": "/bible/laodiceans/",
+			"sources": [
+				"muratorian",
+				"metzger-canon"
+			]
+		},
+		{
+			"id": "letter-of-third-john",
+			"title": "The letter Diotrephes ignored",
+			"group": "letters",
+			"state": "uncertain",
+			"refs": [
+				"3 John 1:9"
+			],
+			"quran": "",
+			"summary": "A letter from the elder to a church that would not listen.",
+			"text": "The elder says “I have written something to the church”, and complains that Diotrephes does not accept it.",
+			"identified": "It is lost, unless it is the letter we call Second John.",
+			"confidence": "uncertain",
+			"read": "",
+			"sources": [
+				"brown-epistles"
+			]
+		},
+		{
+			"id": "earlier-accounts-of-jesus",
+			"title": "The accounts before Luke",
+			"group": "letters",
+			"state": "uncertain",
+			"refs": [
+				"Luke 1:1-2"
+			],
+			"quran": "",
+			"summary": "Many had written about Jesus before Luke did.",
+			"text": "Luke says that “many have undertaken to compile a narrative”. He names none of them.",
+			"identified": "Mark was almost certainly one. Most scholars think that Luke also used a collection of sayings now lost, which they call Q. Others explain the shared sayings by Luke’s use of Matthew.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"fitzmyer-luke",
+				"metzger-canon"
+			]
+		},
+		{
+			"id": "enoch",
+			"title": "The prophecy of Enoch",
+			"group": "quoted",
+			"state": "preserved",
+			"refs": [
+				"Jude 1:14-15"
+			],
+			"quran": "",
+			"summary": "A prophecy quoted by Jude, from a book that was lost to the West and found again.",
+			"text": "Jude quotes Enoch, “the seventh from Adam”, on the coming judgement.",
+			"identified": "The words are from <a href=\"/bible/1-enoch/2/\">1 Enoch</a>. The whole book survived in the Bible of the Ethiopian Church, and pieces in Aramaic were found at Qumran. Jude calls these words a prophecy.",
+			"confidence": "established",
+			"read": "/bible/1-enoch/2/",
+			"sources": [
+				"collins",
+				"vanderkam"
+			]
+		},
+		{
+			"id": "assumption-of-moses",
+			"title": "The dispute over the body of Moses",
+			"group": "quoted",
+			"state": "partly",
+			"refs": [
+				"Jude 1:9"
+			],
+			"quran": "",
+			"summary": "Michael and the devil argue over a grave that Deuteronomy says no one knows.",
+			"text": "Jude writes of the archangel Michael “disputing about the body of Moses”. The Hebrew Bible does not have the story.",
+			"identified": "Origen says that it comes from a book called the Ascension of Moses. The <a href=\"/bible/testament-of-moses/\">Testament of Moses</a> on this site may be part of that book. Its one manuscript breaks off before the death of Moses, so the scene is missing.",
+			"confidence": "probable",
+			"read": "/bible/testament-of-moses/",
+			"sources": [
+				"origen-principles-3",
+				"bauckham-jude"
+			]
+		},
+		{
+			"id": "jannes-and-jambres",
+			"title": "Jannes and Jambres",
+			"group": "quoted",
+			"state": "partly",
+			"refs": [
+				"2 Timothy 3:8"
+			],
+			"quran": "",
+			"summary": "The names of the magicians of Egypt, which Exodus does not give.",
+			"text": "The letter says that “Jannes and Jambres opposed Moses”. Exodus speaks of the magicians and leaves them without names.",
+			"identified": "The names were known to Jews and pagans of the time. A book about the two existed, and pieces of it in Greek survive on papyrus. Whether the writer of the letter had read it is not known.",
+			"confidence": "probable",
+			"read": "",
+			"sources": [
+				"pietersma"
+			]
+		},
+		{
+			"id": "what-no-eye-has-seen",
+			"title": "“What no eye has seen”",
+			"group": "quoted",
+			"state": "uncertain",
+			"refs": [
+				"1 Corinthians 2:9"
+			],
+			"quran": "",
+			"summary": "Paul quotes as scripture words that no book of the Bible has.",
+			"text": "Paul writes “as it is written”, the usual way to introduce scripture. The closest passage is Isaiah 64:4, and it says something else.",
+			"identified": "Origen said that the words are from an Apocalypse of Elijah. Jerome denied it. Paul may be quoting Isaiah freely, or a text we do not have.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"fee",
+				"james-lost"
+			]
+		},
+		{
+			"id": "spirit-that-yearns",
+			"title": "The scripture in James",
+			"group": "quoted",
+			"state": "uncertain",
+			"refs": [
+				"James 4:5"
+			],
+			"quran": "",
+			"summary": "A saying called Scripture that cannot be found.",
+			"text": "James asks whether “the Scripture says” in vain that God “yearns jealously over the spirit that he has made to dwell in us”.",
+			"identified": "No book of the Bible has these words. They may be a summary of what scripture teaches, or come from a lost book.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"allison-james"
+			]
+		},
+		{
+			"id": "rivers-of-living-water",
+			"title": "Rivers of living water",
+			"group": "quoted",
+			"state": "uncertain",
+			"refs": [
+				"John 7:38"
+			],
+			"quran": "",
+			"summary": "Jesus names a scripture that has not been identified.",
+			"text": "The words are “Out of his heart will flow rivers of living water”, given “as the Scripture has said”.",
+			"identified": "Several passages about water from the rock or from the temple are proposed, such as Isaiah 44:3 and Zechariah 14:8. None has this wording.",
+			"confidence": "disputed",
+			"read": "",
+			"sources": [
+				"brown-john"
+			]
+		},
+		{
+			"id": "he-shall-be-called-a-nazarene",
+			"title": "“He would be called a Nazarene”",
+			"group": "quoted",
+			"state": "uncertain",
+			"refs": [
+				"Matthew 2:23"
+			],
+			"quran": "",
+			"summary": "Matthew points to the prophets for words that none of them has.",
+			"text": "Matthew says it was “spoken by the prophets”. Nazareth is never named in the Hebrew Bible.",
+			"identified": "Most look for a play on words, with the branch of Isaiah 11:1, in Hebrew <em>netser</em>, or with the Nazirite of Judges 13. The plural “prophets” may mean the sense of several passages.",
+			"confidence": "disputed",
+			"read": "/prophecies/",
+			"sources": [
+				"davies-allison",
+				"brown-birth"
+			]
+		},
+		{
+			"id": "scrolls-of-abraham-and-moses",
+			"title": "The Scrolls of Abraham and Moses",
+			"group": "quran",
+			"state": "uncertain",
+			"refs": [],
+			"quran": "53:36–37 and 87:18–19",
+			"summary": "Two scriptures named in the Qur’an, one of them given to Abraham.",
+			"text": "The Qur’an says that they taught that no one bears another’s burden, and that the life to come is better and more lasting.",
+			"identified": "They may be lost writings, the Torah, or a name for the older scriptures. Several Jewish books have been proposed. None can be shown to be the Scrolls. The <a href=\"/prophetology/scrolls-of-abraham-and-moses/\">study of the Scrolls</a> sets out the evidence.",
+			"confidence": "uncertain",
+			"read": "/prophetology/scrolls-of-abraham-and-moses/",
+			"sources": [
+				"sinai-najm",
+				"allison-testament"
+			]
+		},
+		{
+			"id": "the-gospel-given-to-jesus",
+			"title": "The Injil",
+			"group": "quran",
+			"state": "uncertain",
+			"refs": [],
+			"quran": "3:3, 5:46 and 57:27",
+			"summary": "The scripture that the Qur’an says was given to Jesus.",
+			"text": "The Qur’an speaks of one Injil, given to Jesus as the Torah was given to Moses. The New Testament has four Gospels, written about Jesus by others.",
+			"identified": "Many Muslims hold that it was a book now lost, whose teaching survives in part in the Gospels. Others take it for the message Jesus preached, or for the Gospel the Christians had. The New Testament does not say that Jesus wrote or was given a book. The Arabic word goes back to the Greek <em>euangelion</em>, good news.",
+			"confidence": "disputed",
+			"read": "/parallels/",
+			"sources": [
+				"griffith"
+			]
+		}
+	]
+}

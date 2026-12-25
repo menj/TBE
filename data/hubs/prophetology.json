@@ -2,7 +2,7 @@
 	"id": "prophetology",
 	"name": "Prophetology",
 	"subtitle": "Prophets, Their Calling and Their Words",
-	"description": "Prophets in the Bible in 19 studies: how they are called and tested, the prophet like Moses, the Paraclete, and Ishmael and his descendants.",
+	"description": "Prophets in the Bible in 20 studies: how they are called and tested, the prophet like Moses, the Paraclete, and Ishmael and his descendants.",
 	"intro": [
 		"Prophetology is the study of prophets: how they are called, what they say and how they were tested. The Hebrew Bible knows court prophets, bands of prophets, women prophets such as Deborah and Huldah, and prophets whose words fill whole books."
 	],
@@ -274,6 +274,7 @@
 				"prophets-and-the-spirit",
 				"women-prophets",
 				"prophets-beyond-israel",
+				"scrolls-of-abraham-and-moses",
 				"the-end-of-prophecy"
 			]
 		}
@@ -1408,7 +1409,10 @@
 				]
 			],
 			"review": "pending",
-			"updated": "2026-12-25"
+			"updated": "2026-12-25",
+			"elsewhere": [
+				"ishmael-ancestor"
+			]
 		},
 		{
 			"id": "calling-of-a-prophet",
@@ -1986,6 +1990,116 @@
 				[
 					"1 Corinthians 13:8-10",
 					"when the perfect comes"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "scrolls-of-abraham-and-moses",
+			"title": "The Scrolls of Abraham and Moses",
+			"question": "What were the Scrolls that the Qur’an names?",
+			"summary": "The Qur’an quotes the Scrolls of Abraham and Moses. What it says they taught, where the Bible says the same, and which books have been proposed.",
+			"passages": [
+				"Genesis 26:5",
+				"Deuteronomy 31:24-26",
+				"Ezekiel 18:20",
+				"1 Samuel 2:6-7"
+			],
+			"see": [
+				"Genesis 18:19",
+				"Genesis 20:7",
+				"Exodus 24:4",
+				"Exodus 34:27",
+				"Deuteronomy 24:16",
+				"Galatians 6:5",
+				"1 Corinthians 3:13-14",
+				"Psalm 62:12",
+				"Matthew 6:19-20"
+			],
+			"context": [
+				"The Qur’an names “the Scrolls of Abraham and Moses” twice (Qur’an 53:36-37 and 87:18-19). In both places it says what they taught. No one bears the burden of another, and a person has what they worked for. God gives life and death. The life to come is better and more lasting.",
+				"The Bible says that Moses wrote. He “wrote down all the words of the LORD” at Sinai, and at the end finished “writing the words of this law in a book”. It never says that Abraham wrote or was given a book. It calls him a prophet, and says that he “kept my charge, my commandments, my statutes, and my laws”.",
+				"The teachings themselves have clear parallels. “The son shall not suffer for the iniquity of the father”, says Ezekiel. Hannah sings: “The LORD kills and brings to life”, and “The LORD makes poor and makes rich”. Paul writes that “each will have to bear his own load”. The Gospel speaks of treasure “where neither moth nor rust destroys”."
+			],
+			"words": [
+				"H5612",
+				"H4039"
+			],
+			"language": [
+				"The Arabic <em>suhuf</em> is the plural of <em>sahifa</em>, a written sheet. The Hebrew <a href=\"/lexicon/h5612/\"><em>sefer</em></a> covers a letter, a deed or a scroll, and <a href=\"/lexicon/h4039/\"><em>megillah</em></a> is a roll."
+			],
+			"readings": [
+				{
+					"name": "Lost scriptures",
+					"text": "The usual Muslim view: writings revealed to Abraham and to Moses. Ibn Kathir explains the verses so, and takes the teaching just before Qur’an 87:18 as part of what they said. No copy of them is known."
+				},
+				{
+					"name": "The Torah",
+					"text": "Others take the Scrolls of Moses to be the Torah itself, which leaves only those of Abraham without a book."
+				},
+				{
+					"name": "A surviving Jewish book",
+					"text": "The <a href=\"/bible/testament-of-abraham/\">Testament of Abraham</a> and <a href=\"/bible/sefer-yetzirah/\">Sefer Yetzirah</a> have been put forward for Abraham, and the <a href=\"/bible/testament-of-moses/\">Testament of Moses</a> and the <a href=\"/bible/apocalypse-of-moses/\">Apocalypse of Moses</a> for Moses. The <a href=\"/bible/jubilees/\">Book of Jubilees</a>, given to Moses by an angel, and the Apocalypse of Abraham have been considered too."
+				},
+				{
+					"name": "A name for the older scriptures",
+					"text": "Nicolai Sinai looks at these books and finds another answer more likely. The lines that follow in Qur’an 53 are close to the Bible, 1 Samuel and Paul among them, and not to the books under Abraham’s name. He takes the phrase as a loose name for the biblical writings."
+				}
+			],
+			"history": [
+				"How well do the proposed books fit? The Testament of Abraham does weigh each soul by its own deeds, but Abraham’s prayer saves a soul whose deeds are even. It is a story about him, not a book given to him. Sefer Yetzirah is about letters and numbers, and has nothing of what the Qur’an quotes. The Testament of Moses is a forecast of history. The Apocalypse of Moses tells of the death of Adam and Eve, and its first line alone connects it with Moses."
+			],
+			"assessment": {
+				"text": "No surviving book can be shown to be the Scrolls. Of the four books on this site, none has the sayings that the Qur’an quotes from them, though the Testament of Abraham shares the idea of a judgement by deeds. The Bible does hold close parallels, in Ezekiel, Samuel and Paul. Whether that points to lost writings or to a name for scripture as a whole depends on how one reads the Qur’an.",
+				"confidence": "uncertain",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"sinai-najm",
+				"allison-testament",
+				"ibn-kathir"
+			],
+			"related": [
+				"prophetology/calling-of-a-prophet",
+				"prophetology/the-prophets-commission",
+				"peccatism/inherited-guilt"
+			],
+			"elsewhere": [
+				"scrolls"
+			],
+			"quotes": [
+				[
+					"Exodus 24:4",
+					"wrote down all the words of the LORD"
+				],
+				[
+					"Deuteronomy 31:24-26",
+					"writing the words of this law in a book"
+				],
+				[
+					"Genesis 26:5",
+					"kept my charge, my commandments, my statutes, and my laws"
+				],
+				[
+					"Ezekiel 18:20",
+					"The son shall not suffer for the iniquity of the father"
+				],
+				[
+					"1 Samuel 2:6-7",
+					"The LORD kills and brings to life"
+				],
+				[
+					"1 Samuel 2:6-7",
+					"The LORD makes poor and makes rich"
+				],
+				[
+					"Galatians 6:5",
+					"each will have to bear his own load"
+				],
+				[
+					"Matthew 6:19-20",
+					"where neither moth nor rust destroys"
 				]
 			],
 			"review": "pending",

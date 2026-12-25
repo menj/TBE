@@ -1,0 +1,50 @@
+{
+	"_note": "Pages of other sites that a study can point to (0.10.72), by id. Shown under \"Read elsewhere\", with the name of the site and what kind of site it is. Each was read before it was listed.",
+	"sites": {
+		"bismika-allahuma": {
+			"name": "Bismika Allahuma",
+			"about": "a Muslim site that argues for Islam"
+		},
+		"islamic-dilemma": {
+			"name": "Islamic Dilemma",
+			"about": "a Muslim site that argues for Islam"
+		}
+	},
+	"pages": {
+		"tawhid": {
+			"site": "bismika-allahuma",
+			"title": "The Concept of Tawhid in Islam: The Oneness of Allah and Its Divisions",
+			"url": "https://bismikaallahuma.org/tawhid-in-islam/"
+		},
+		"same-god": {
+			"site": "bismika-allahuma",
+			"title": "Worshipping the Same or a Different God? Sura al-Kafirun and the Missionary “Error”",
+			"url": "https://bismikaallahuma.org/worshipping-same-or-different-god/"
+		},
+		"salat": {
+			"site": "bismika-allahuma",
+			"title": "The Islamic Prayer and Its Importance in the Muslim Religious Consciousness",
+			"url": "https://bismikaallahuma.org/islamic-prayer/"
+		},
+		"trinity-development": {
+			"site": "bismika-allahuma",
+			"title": "The Historical Development of the Trinity: An Analysis",
+			"url": "https://bismikaallahuma.org/development-of-trinity/"
+		},
+		"ishmael-ancestor": {
+			"site": "bismika-allahuma",
+			"title": "Ishmael, Ancestor of the Prophet Muhammad",
+			"url": "https://bismikaallahuma.org/ishmael-father-muhammad/"
+		},
+		"scrolls": {
+			"site": "islamic-dilemma",
+			"title": "The scrolls of Abraham and Moses, and forgiveness without blood",
+			"url": "https://islamicdilemma.info/2026/10/scrolls-of-abraham-and-moses-forgiveness-without-blood/"
+		},
+		"did-jesus-claim": {
+			"site": "islamic-dilemma",
+			"title": "Did Jesus claim to be God? The Gospel passages read in full",
+			"url": "https://islamicdilemma.info/2026/10/did-jesus-claim-to-be-god/"
+		}
+	}
+}

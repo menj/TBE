@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.71
+Stable tag: 0.10.72
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -28,7 +28,9 @@ What a visitor gets:
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree. Each passage can be read in four translations, with the Greek of two Gospels set in line, and saved as a file.
 * The crucifixion and the resurrection compared point by point, at /parallels/crucifixion/ and /parallels/resurrection/.
 * The manuscripts themselves, at /manuscripts/witnesses/: 31 papyri, codices and Hebrew scrolls, with their dates, where they were found, where they are and what they have at the disputed places.
-* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches. Prophetology has 19, on the prophet like Moses, the Paraclete, Ishmael and his descendants, and prophets and their calling.
+* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches. Prophetology has 20, on the prophet like Moses, the Paraclete, Ishmael and his descendants, prophets and their calling, and the Scrolls of Abraham and Moses. Theology Proper has 8, on the unity of God in the Bible and in the three traditions.
+* Worship and Practice at /worship/: 14 studies of prayer, prostration, fasting, food, circumcision, washing, alms and pilgrimage in the Bible, and what Jews, Christians and Muslims made of them.
+* Lost books at /lost-books/: 33 writings that the Bible and the Qur'an name and that are lost, found again or not identified.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
 * A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
@@ -181,6 +183,13 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.72 =
+* Worship and Practice, at /worship/: 14 studies, among them prostration, the hours and direction of prayer, fasting, pork, blood, wine and circumcision, with a table that compares the practices.
+* Theology Proper has 8 studies on the unity of God: the Shema, other gods, images, what worship means, to whom Jesus prayed, and whether Jews, Christians and Muslims worship the same God.
+* Lost books, at /lost-books/: 33 writings such as the Book of Jashar, the Book of the Wars of the LORD and the letter from Laodicea, with what is known of each.
+* A study of the Scrolls of Abraham and Moses weighs each book that has been proposed, and the book list gives the case for and against each.
+* Some studies link to pages on other sites, with the kind of site named.
 
 = 0.10.71 =
 * Messianic prophecies, at /prophecies/: 32 passages such as Isaiah 7:14, Isaiah 53, Psalm 22 and Daniel 9. Each page gives the passage in its own time, what the New Testament does with it, how it has been read, the text and its translation, and an assessment.
@@ -442,6 +451,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.72 =
+New pages at /worship/, /lost-books/ and under /theology-proper/. Open an admin screen once after the upload.
 
 = 0.10.71 =
 New pages at /prophecies/ and under /prophetology/. Open an admin screen once after the upload.

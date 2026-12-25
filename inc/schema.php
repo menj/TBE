@@ -510,10 +510,14 @@ function tbe_ld_graph(): array {
 				),
 			);
 		}
-	} elseif ( $request && in_array( $request['view'], array( 'difficulties', 'prophecies' ), true ) ) {
-		$class   = 'prophecies' === $request['view'] ? 'TBE_Prophecies' : 'TBE_Difficulties';
-		$trail[] = array( 'prophecies' === $request['view'] ? __( 'Messianic prophecies', 'tbe-child' ) : __( 'Biblical difficulties', 'tbe-child' ), $class::url() );
-		$parts   = array();
+	} elseif ( $request && in_array( $request['view'], array( 'difficulties', 'prophecies', 'lost-books' ), true ) ) {
+		[ $class, $list ] = array(
+			'difficulties' => array( 'TBE_Difficulties', __( 'Biblical difficulties', 'tbe-child' ) ),
+			'prophecies'   => array( 'TBE_Prophecies', __( 'Messianic prophecies', 'tbe-child' ) ),
+			'lost-books'   => array( 'TBE_Lost', __( 'Lost books', 'tbe-child' ) ),
+		)[ $request['view'] ];
+		$trail[]          = array( $list, $class::url() );
+		$parts            = array();
 		foreach ( array_values( $class::all() ) as $i => $each ) {
 			$parts[] = array(
 				'@type'    => 'ListItem',

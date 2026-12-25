@@ -168,6 +168,7 @@ function tbe_seo_route_description( array $request ): string {
 		'witnesses'          => __( 'The New Testament papyri, the great codices and the Hebrew manuscripts behind this site: their dates, where they were found, and where they are now.', 'tbe-child' ),
 		'difficulties'       => __( 'Places where two passages of the Bible do not seem to agree, with the proposed harmonies, the critical responses, the manuscripts and an assessment.', 'tbe-child' ),
 		'prophecies'         => __( 'Old Testament passages read of the Messiah: each in its own setting, in the New Testament, and as Jewish, Christian, Muslim and critical readers see it.', 'tbe-child' ),
+		'lost-books'         => __( 'Books that the Bible and the Qur’an name and that are lost or not identified, from Jashar to the letter to Laodicea: what is known, and what is proposed.', 'tbe-child' ),
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'concordance'        => __( 'Every place a Hebrew or Greek word of the Bible is used: search by meaning, Strong\'s number or grammar, and see the word, its form and the verse.', 'tbe-child' ),
 		'word-frequency'     => __( 'How often each Hebrew and Greek word is used in a testament, a book or a chapter of the Bible, and which words stand out there.', 'tbe-child' ),

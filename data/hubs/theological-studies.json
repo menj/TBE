@@ -4,7 +4,8 @@
 	"description": "Theological Studies: twelve subjects in biblical theology, from God, Christ and the Spirit to sin, salvation, law and the last things, with the texts.",
 	"intro": [
 		"These twelve sections ask the questions of theology and answer them from the texts. Each gives the passages, the main readings, and the site’s own assessment, with the strength of the evidence kept apart from how widely a view is held.",
-		"Four of them have more: <a href=\"/peccatism/\">Peccatism</a>, the study of sin, and <a href=\"/saviourism/\">Saviourism</a>, the study of salvation, have a page for each study. <a href=\"/biblical-ethics/\">Biblical Ethics</a> has its four questions and 20 studies under them, and <a href=\"/prophetology/\">Prophetology</a> has 19."
+		"Five of them have more: <a href=\"/peccatism/\">Peccatism</a>, the study of sin, and <a href=\"/saviourism/\">Saviourism</a>, the study of salvation, have a page for each study. <a href=\"/biblical-ethics/\">Biblical Ethics</a> has its four questions and 20 studies under them, <a href=\"/prophetology/\">Prophetology</a> has 20, and <a href=\"/theology-proper/\">Theology Proper</a> has 8.",
+		"What people did when they prayed, fasted, ate and gave has a collection of its own: <a href=\"/worship/\">Worship and Practice</a>."
 	],
 	"groups": [
 		{
@@ -40,5 +41,5 @@
 			]
 		}
 	],
-	"updated": "2026-12-24"
+	"updated": "2026-12-25"
 }

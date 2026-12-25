@@ -26,6 +26,7 @@ add_action(
 		add_rewrite_rule( '^difficulties/?$', 'index.php?tbe_view=difficulties', 'top' );
 		add_rewrite_rule( '^difficulties/([a-z0-9-]+)/?$', 'index.php?tbe_view=difficulty&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^prophecies/?$', 'index.php?tbe_view=prophecies', 'top' );
+		add_rewrite_rule( '^lost-books/?$', 'index.php?tbe_view=lost-books', 'top' );
 		add_rewrite_rule( '^prophecies/([a-z0-9-]+)/?$', 'index.php?tbe_view=prophecy&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^manuscripts/([a-z0-9-]+)/?$', 'index.php?tbe_view=manuscript&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^parallels/?$', 'index.php?tbe_view=gospels', 'top' );
@@ -40,8 +41,8 @@ add_action(
 		add_rewrite_rule( '^sources/?$', 'index.php?tbe_view=credits', 'top' );
 		add_rewrite_rule( '^which-bible/?$', 'index.php?tbe_view=which-bible', 'top' );
 		// The subject hubs, and the other spelling of the second one (0.10.62).
-		add_rewrite_rule( '^(peccatism|saviourism)/?$', 'index.php?tbe_view=hub&tbe_ms=$matches[1]', 'top' );
-		add_rewrite_rule( '^(peccatism|saviourism|biblical-ethics|prophetology)/([a-z0-9-]+)/?$', 'index.php?tbe_view=hub-topic&tbe_book=$matches[1]&tbe_ms=$matches[2]', 'top' );
+		add_rewrite_rule( '^(peccatism|saviourism|worship)/?$', 'index.php?tbe_view=hub&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^(peccatism|saviourism|worship|biblical-ethics|prophetology|theology-proper)/([a-z0-9-]+)/?$', 'index.php?tbe_view=hub-topic&tbe_book=$matches[1]&tbe_ms=$matches[2]', 'top' );
 		// Theological Studies: the landing page and its ten one-page subjects (0.10.63).
 		add_rewrite_rule( '^theological-studies/?$', 'index.php?tbe_view=theology', 'top' );
 		add_rewrite_rule( '^(theology-proper|christology|pneumatology|biblical-anthropology|biblical-ethics|biblical-law|ecclesiology|bibliology|prophetology|eschatology)/?$', 'index.php?tbe_view=theology-section&tbe_ms=$matches[1]', 'top' );
@@ -84,7 +85,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'encyclopedia-entry' === $view ) {
@@ -492,6 +493,9 @@ add_filter(
 				break;
 			case 'prophecies':
 				$parts['title'] = __( 'Messianic prophecies', 'tbe-child' );
+				break;
+			case 'lost-books':
+				$parts['title'] = __( 'Lost books of the Bible', 'tbe-child' );
 				break;
 			case 'prophecy':
 				$parts['title'] = (string) $request['prophecy']['title'];

@@ -1,0 +1,19 @@
+/*
+ * The lost books, /lost-books/ (0.10.72). The filter form, the key and the status line are those of filters.css and evidence.css.
+ */
+
+.tbe-lost__group { margin: 2.5rem 0 1rem; font-size: 1.35rem; scroll-margin-top: 5rem; }
+.tbe-lost__entry { margin: 0 0 1rem; padding: 1.15rem 1.25rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); scroll-margin-top: 5rem; }
+.tbe-lost__entry:target { border-color: var(--tbe-accent); }
+.tbe-lost__entry h3 { margin: 0; font-size: 1.2rem; line-height: 1.35; }
+.tbe-lost__entry h4 { margin: 1rem 0 0.25rem; font-family: var(--tbe-ui); font-size: 0.85rem; font-weight: 600; color: var(--tbe-muted); }
+.tbe-lost__entry p { margin: 0.6rem 0; }
+.tbe-lost__entry .tbe-lost__state { margin: 0.25rem 0 0; font-family: var(--tbe-ui); font-size: 0.82rem; color: var(--tbe-muted); }
+.tbe-lost__entry .tbe-chips { margin: 0.5rem 0; }
+.tbe-lost__summary { font-style: italic; }
+.tbe-lost__read, .tbe-lost__sources { font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-lost__sources summary { cursor: pointer; }
+
+@media print {
+	.tbe-lost__entry { break-inside: avoid; }
+}

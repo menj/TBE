@@ -1,11 +1,11 @@
 <?php
 /**
- * The two subject hubs (0.10.62): Peccatism, the study of sin, at /peccatism/, and Saviourism, the study of
- * salvation, at /saviourism/. Each hub has a landing page and one page for each study, /peccatism/{study}/.
+ * The subject hubs: Peccatism, the study of sin, at /peccatism/, and Saviourism, the study of salvation, at
+ * /saviourism/ (0.10.62), and Worship and Practice at /worship/ (0.10.72). Each hub has a landing page and one page for each study, /peccatism/{study}/.
  * The other spelling, /saviorism/, answers with one 301 to the same page under /saviourism/.
  *
- * Data: data/hubs/peccatism.json and data/hubs/saviourism.json (the hubs and their studies) and
- * data/hubs/sources.json (the sources they cite, by id). A study names its passages; their text is read from the
+ * Data: data/hubs/{hub}.json (the hubs and their studies), data/hubs/sources.json (the sources they cite, by id)
+ * and data/hubs/elsewhere.json (pages of other sites that a study can point to, 0.10.72). A study names its passages; their text is read from the
  * bundled ESV when the page is drawn, so a quotation block can never differ from it. Phrases quoted inside the
  * prose are listed in the study's "quotes", and tools/test_hubs.php checks each one against the ESV.
  *
@@ -17,10 +17,10 @@ defined( 'ABSPATH' ) || exit;
 final class TBE_Hubs {
 
 	/** The hubs, in the order they are listed. */
-	public const IDS = array( 'peccatism', 'saviourism' );
+	public const IDS = array( 'peccatism', 'saviourism', 'worship' );
 
 	/** One-page subjects of Theological Studies (inc/theology.php) that have studies under them too (0.10.64). */
-	public const SUBJECTS = array( 'biblical-ethics', 'prophetology' );
+	public const SUBJECTS = array( 'biblical-ethics', 'prophetology', 'theology-proper' );
 
 	private static function read( string $name ): array {
 		static $cache = array();
@@ -98,6 +98,17 @@ final class TBE_Hubs {
 
 	public static function source( string $id ): ?array {
 		return self::read( 'sources' )[ $id ] ?? null;
+	}
+
+	/** A page of another site with its site, or null. */
+	public static function elsewhere( string $id ): ?array {
+		$list = self::read( 'elsewhere' );
+		$page = $list['pages'][ $id ] ?? null;
+		$site = $page ? $list['sites'][ $page['site'] ] ?? null : null;
+		return $site ? $page + array(
+			'name'  => $site['name'],
+			'about' => $site['about'],
+		) : null;
 	}
 
 	public static function url( string $hub, string $topic = '' ): string {
@@ -291,6 +302,15 @@ function tbe_hub_related( array $paths ): string {
 	return '' === $items ? '' : '<ul class="tbe-hub__list">' . $items . '</ul>';
 }
 
+/** Pages of other sites on the same question, each with its site and what kind of site it is. '' when there are none. @param string[] $ids */
+function tbe_hub_elsewhere( array $ids ): string {
+	$items = '';
+	foreach ( array_filter( array_map( array( 'TBE_Hubs', 'elsewhere' ), $ids ) ) as $page ) {
+		$items .= '<li><a href="' . esc_url( (string) $page['url'] ) . '" rel="external noopener">' . esc_html( (string) $page['title'] ) . '</a> <span class="tbe-muted">' . esc_html( $page['name'] . ', ' . $page['about'] ) . '</span></li>';
+	}
+	return '' === $items ? '' : '<h2 class="tbe-ornament" id="elsewhere">' . esc_html__( 'Read elsewhere', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">' . $items . '</ul>';
+}
+
 /** The studies of a hub or subject as cards, under the titles of its groups. */
 function tbe_hub_cards( array $hub ): string {
 	$id     = (string) $hub['id'];
@@ -420,10 +440,14 @@ function tbe_view_hub( array $hub ): string {
 	}
 	$body .= '</div>' . tbe_hub_cards( $hub );
 
-	$body .= '<h2 class="tbe-ornament" id="words">' . esc_html__( 'Hebrew and Greek words', 'tbe-child' ) . '</h2>' . tbe_hub_words( (array) $hub['words'] );
-	$body .= '<h2 class="tbe-ornament" id="compared">' . esc_html( 'saviourism' === $id ? __( 'Theories of atonement compared', 'tbe-child' ) : __( 'The traditions compared', 'tbe-child' ) ) . '</h2>' . tbe_hub_table( (array) $hub['table'] );
-	$body .= '<h2 class="tbe-ornament" id="timeline">' . esc_html__( 'Timeline', 'tbe-child' ) . '</h2>' . tbe_hub_timeline( (array) $hub['timeline'] );
-	$body .= '<h2 class="tbe-ornament" id="reading">' . esc_html__( 'Further reading', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $hub['further'] );
+	$body    .= '<h2 class="tbe-ornament" id="words">' . esc_html__( 'Hebrew and Greek words', 'tbe-child' ) . '</h2>' . tbe_hub_words( (array) $hub['words'] );
+	$compared = array(
+		'saviourism' => __( 'Theories of atonement compared', 'tbe-child' ),
+		'worship'    => __( 'The practices compared', 'tbe-child' ),
+	);
+	$body    .= '<h2 class="tbe-ornament" id="compared">' . esc_html( $compared[ $id ] ?? __( 'The traditions compared', 'tbe-child' ) ) . '</h2>' . tbe_hub_table( (array) $hub['table'] );
+	$body    .= '<h2 class="tbe-ornament" id="timeline">' . esc_html__( 'Timeline', 'tbe-child' ) . '</h2>' . tbe_hub_timeline( (array) $hub['timeline'] );
+	$body    .= '<h2 class="tbe-ornament" id="reading">' . esc_html__( 'Further reading', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $hub['further'] );
 
 	$out  = '<div class="tbe-reader tbe-hub">';
 	$out .= tbe_theology_eyebrow( (string) $hub['academic'] );
@@ -462,6 +486,7 @@ function tbe_view_hub_topic( array $hub, array $topic ): string {
 		$body .= '<h2 class="tbe-ornament" id="notes">' . esc_html__( 'Commentary on these verses', 'tbe-child' ) . '</h2>' . $notes;
 	}
 	$body .= '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related studies', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">' . tbe_hub_related_items( (array) $topic['related'] ) . tbe_evidence_items( TBE_Evidence::for_question( $id . '/' . $topic['id'] ) ) . '</ul>';
+	$body .= tbe_hub_elsewhere( (array) ( $topic['elsewhere'] ?? array() ) );
 	$body .= '<h2 class="tbe-ornament" id="sources">' . esc_html__( 'Sources', 'tbe-child' ) . '</h2>' . tbe_hub_sources( (array) $topic['sources'] );
 
 	$out  = '<div class="tbe-reader tbe-hub tbe-hub--study">';
@@ -496,6 +521,9 @@ function tbe_hub_chapter_note( string $book, int $chapter ): string {
 	}
 	foreach ( TBE_Prophecies::for_chapter( $book, $chapter ) as $id => $prophecy ) {
 		$rows[] = array( TBE_Prophecies::url( (string) $id ), (string) $prophecy['title'], __( 'Prophecies', 'tbe-child' ) );
+	}
+	foreach ( TBE_Lost::for_chapter( $book, $chapter ) as $id => $lost ) {
+		$rows[] = array( TBE_Lost::url( (string) $id ), (string) $lost['title'], __( 'Lost books', 'tbe-child' ) );
 	}
 	foreach ( TBE_Gospel_Tools::for_chapter( $book, $chapter ) as $id => $narrative ) {
 		$rows[] = array( TBE_Gospels::url( (string) $id ), (string) $narrative['title'], __( 'Gospel parallels', 'tbe-child' ) );
@@ -546,6 +574,6 @@ function tbe_hub_search_results( array $terms ): string {
 	foreach ( $terms ? array_slice( TBE_Evidence::filter( array_merge( tbe_evidence_query( array() ), array( 'q' => implode( ' ', array_map( static fn( $t ) => '"' . $t . '"', $terms ) ) ) ) ), 0, 10 ) : array() as $id => $p ) {
 		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Evidence::url( (string) $id ) ) . '">' . esc_html( (string) $p['statement'] ) . '</a> <span class="tbe-muted">' . esc_html__( 'Evidence', 'tbe-child' ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $p['summary'], $terms ) . '</span></li>';
 	}
-	$items .= tbe_difficulties_search_items( $terms ) . tbe_prophecies_search_items( $terms ) . tbe_witnesses_search_items( $terms );
+	$items .= tbe_difficulties_search_items( $terms ) . tbe_prophecies_search_items( $terms ) . tbe_lost_search_items( $terms ) . tbe_witnesses_search_items( $terms );
 	return '' === $items ? '' : '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the studies', 'tbe-child' ) . '</h2><ul class="tbe-hits tbe-hits--notes">' . $items . '</ul></section>';
 }

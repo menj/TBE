@@ -1,0 +1,1650 @@
+{
+	"id": "worship",
+	"name": "Worship and Practice",
+	"academic": "Liturgical Studies",
+	"also": "Biblical worship, religious practices",
+	"subtitle": "Prayer, Fasting, Food and Circumcision in the Bible and After It",
+	"description": "Biblical worship and practice in 14 studies: prayer, prostration, fasting, clean food, blood, wine, circumcision, washing, alms and pilgrimage.",
+	"intro": [
+		"These studies ask what people in the Bible did when they worshipped: how they prayed, when they fasted, what they ate and how they marked their bodies and their year.",
+		"Each one begins with the passages. It then follows the practice into Judaism, the churches and Islam, and among the Samaritans where the evidence allows. A practice can be old and widespread without being commanded, so the studies keep the two questions apart."
+	],
+	"groups": [
+		{
+			"title": "Prayer",
+			"topics": [
+				"prostration",
+				"hours-of-prayer",
+				"direction-of-prayer",
+				"washing-before-prayer"
+			]
+		},
+		{
+			"title": "Fasting and giving",
+			"topics": [
+				"fasting",
+				"almsgiving"
+			]
+		},
+		{
+			"title": "Food and drink",
+			"topics": [
+				"clean-and-unclean",
+				"pork",
+				"blood",
+				"wine"
+			]
+		},
+		{
+			"title": "The body and the calendar",
+			"topics": [
+				"circumcision",
+				"circumcision-and-paul",
+				"pilgrimage",
+				"head-covering"
+			]
+		}
+	],
+	"questions": [
+		{
+			"q": "How did people in the Bible pray?",
+			"a": "Standing, kneeling and face down, with hands raised, and often at set times. Many turned toward the temple. No law fixes the posture, the hours or the direction for everyone.",
+			"topics": [
+				"prostration",
+				"hours-of-prayer",
+				"direction-of-prayer",
+				"washing-before-prayer"
+			]
+		},
+		{
+			"q": "Did Jesus keep the practices of the law?",
+			"a": "The Gospels show him circumcised, going up to the feasts, praying and fasting. He disputes how some rules are applied. Whether he set any aside is debated.",
+			"topics": [
+				"circumcision",
+				"pilgrimage",
+				"fasting",
+				"clean-and-unclean"
+			]
+		},
+		{
+			"q": "When did the churches stop keeping the food laws?",
+			"a": "In stages. The apostles asked Gentile believers to avoid blood and what had been strangled. Paul taught that no food is unclean in itself. Some churches still keep part of the old rules.",
+			"topics": [
+				"clean-and-unclean",
+				"pork",
+				"blood"
+			]
+		},
+		{
+			"q": "Is circumcision for Israel alone?",
+			"a": "Genesis gives it to the whole house of Abraham, Ishmael included, and Jeremiah names other peoples who practised it. For Israel it became the sign of the covenant.",
+			"topics": [
+				"circumcision",
+				"circumcision-and-paul"
+			]
+		},
+		{
+			"q": "Which practices do Jews, Christians and Muslims share?",
+			"a": "Prayer at set times, fasting and giving to the poor are found in all three. Food rules, circumcision and a direction of prayer are shared by Jews and Muslims, and by some Christians.",
+			"topics": [
+				"hours-of-prayer",
+				"fasting",
+				"almsgiving",
+				"direction-of-prayer",
+				"pork"
+			]
+		}
+	],
+	"words": [
+		[
+			"H7812",
+			"To bow down to the ground, to worship."
+		],
+		[
+			"H6419",
+			"To pray."
+		],
+		[
+			"H6684",
+			"To fast."
+		],
+		[
+			"H6031",
+			"To afflict, to humble: used for the fast of the Day of Atonement."
+		],
+		[
+			"H4135",
+			"To circumcise."
+		],
+		[
+			"H2931",
+			"Unclean."
+		],
+		[
+			"H2889",
+			"Clean, pure."
+		],
+		[
+			"G4352",
+			"To bow down before, to worship."
+		],
+		[
+			"G4336",
+			"To pray."
+		],
+		[
+			"G3522",
+			"To fast."
+		],
+		[
+			"G4061",
+			"Circumcision."
+		]
+	],
+	"table": {
+		"first": "Practice",
+		"columns": [
+			"Hebrew Bible",
+			"Judaism",
+			"Christianity",
+			"Islam"
+		],
+		"rows": [
+			[
+				"Prayer",
+				"Morning, evening and noon in some texts",
+				"Three daily prayers",
+				"No fixed number for all; hours for clergy and monks",
+				"Five daily prayers",
+				[]
+			],
+			[
+				"Posture",
+				"Standing, kneeling, face down",
+				"Standing, with bows",
+				"Standing, kneeling; prostration in the East",
+				"Standing, bowing, prostration, sitting",
+				[]
+			],
+			[
+				"Direction",
+				"The temple",
+				"Jerusalem",
+				"East, by custom; now mostly none",
+				"Mecca",
+				[]
+			],
+			[
+				"Fasting",
+				"The Day of Atonement; others in need",
+				"Two full fasts and some shorter ones",
+				"Lent and other days, by church",
+				"Ramadan, from dawn to sunset",
+				[]
+			],
+			[
+				"Pork",
+				"Forbidden",
+				"Forbidden",
+				"Allowed in most churches; forbidden in the Ethiopian Church",
+				"Forbidden",
+				[]
+			],
+			[
+				"Blood",
+				"Forbidden to all from Noah on",
+				"Forbidden",
+				"Forbidden in Acts 15; still so in the Orthodox churches",
+				"Forbidden",
+				[]
+			],
+			[
+				"Wine",
+				"Allowed; not for priests on duty or Nazirites",
+				"Allowed and used in worship",
+				"Allowed in most churches and used at the Lord’s table",
+				"Forbidden",
+				[]
+			],
+			[
+				"Circumcision",
+				"On the eighth day",
+				"On the eighth day",
+				"Not required; kept by Copts and Ethiopians",
+				"Practised by all; no fixed day",
+				[]
+			],
+			[
+				"Pilgrimage",
+				"Three times a year",
+				"Not since the Temple fell",
+				"A free devotion",
+				"Once in life, for those able",
+				[]
+			]
+		]
+	},
+	"timeline": [
+		[
+			"Before 1000 BCE",
+			"Circumcision is practised in Egypt and among peoples of Syria.",
+			"/worship/circumcision/"
+		],
+		[
+			"586 BCE",
+			"The first temple falls. Daniel is shown praying toward the ruined city.",
+			"/worship/direction-of-prayer/"
+		],
+		[
+			"About 49",
+			"The apostles meet over circumcision and food for Gentile believers.",
+			"/worship/circumcision-and-paul/"
+		],
+		[
+			"70",
+			"The Romans destroy the Temple. Offerings and pilgrimage as the law commands them end.",
+			"/worship/pilgrimage/"
+		],
+		[
+			"About 100",
+			"The Didache sets fasts on Wednesday and Friday and prayer three times a day.",
+			"/worship/fasting/"
+		],
+		[
+			"About 200",
+			"The Mishnah is written down, with the hours of prayer. Tertullian writes On Prayer.",
+			"/worship/hours-of-prayer/"
+		],
+		[
+			"325",
+			"The Council of Nicaea asks for standing prayer on Sundays.",
+			"/worship/prostration/"
+		],
+		[
+			"624",
+			"By Muslim tradition, the direction of prayer moves from Jerusalem to Mecca.",
+			"/worship/direction-of-prayer/"
+		]
+	],
+	"further": [
+		"bradshaw",
+		"reif",
+		"freidenreich",
+		"gruber",
+		"thiessen"
+	],
+	"topics": [
+		{
+			"id": "prostration",
+			"title": "Prostration in prayer",
+			"question": "Did people in the Bible pray with their faces to the ground?",
+			"summary": "Abraham, Moses, Joshua, Ezra’s people and Jesus all pray face down. What the Hebrew and Greek words describe, and why the posture became rare.",
+			"passages": [
+				"Genesis 17:3",
+				"Joshua 5:14",
+				"Nehemiah 8:6",
+				"Matthew 26:39"
+			],
+			"see": [
+				"Exodus 34:8",
+				"Numbers 20:6",
+				"1 Kings 8:54",
+				"1 Kings 18:42",
+				"2 Chronicles 20:18",
+				"Psalm 95:6",
+				"Mark 11:25",
+				"Luke 18:11-13",
+				"Mark 14:35",
+				"Luke 22:41",
+				"1 Corinthians 14:25",
+				"Revelation 7:11"
+			],
+			"context": [
+				"Falling on the face before God runs through the whole Bible. “Then Abram fell on his face” when God spoke to him. “Moses quickly bowed his head toward the earth and worshiped”. When Ezra blessed God, the people “worshiped the LORD with their faces to the ground”.",
+				"In Gethsemane Jesus “fell on his face and prayed”, as Matthew tells it. Mark says he “fell on the ground”, and Luke that he “knelt down and prayed”. In Paul’s day a visitor to the church at Corinth might do the same: “falling on his face, he will worship God”.",
+				"It was not the only posture. Solomon “had knelt with hands outstretched toward heaven”. Jesus says “whenever you stand praying”, and both men in his story of the Pharisee and the tax collector stand."
+			],
+			"words": [
+				"H7812",
+				"H3766",
+				"G4352",
+				"G4098"
+			],
+			"language": [
+				"<a href=\"/lexicon/h7812/\"><em>shachah</em></a>, the usual Hebrew word that the ESV gives as “worship”, means to bow down to the ground. The Greek <a href=\"/lexicon/g4352/\"><em>proskyneō</em></a> is close to it. In both languages the word for worship began as the name of a movement of the body."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Prostration belonged above all to the Temple. In the daily prayer it became a bow. The Talmud reports of Abaye and Rava that they leaned their heads and did not lie flat on the ground (Berakhot 34b). A full prostration is still made on the Day of Atonement."
+				},
+				{
+					"name": "Christian",
+					"text": "Kneeling was common, and standing was the rule on Sundays. The Council of Nicaea asked for prayer to be made standing on the Lord’s Day and through the days of Pentecost (canon 20). Eastern churches keep full prostrations, mostly in Lent."
+				},
+				{
+					"name": "Muslim",
+					"text": "Bowing and prostration are fixed parts of each daily prayer (Qur’an 22:77). The Qur’an asks Mary to prostrate and bow with those who bow (Qur’an 3:43)."
+				}
+			],
+			"history": [
+				"Tertullian, about 200, writes that Christians differed over kneeling on the Sabbath, and that his own church avoided it only on the day of the resurrection and at Pentecost."
+			],
+			"assessment": {
+				"text": "Prostration is well attested as a way to pray in both Testaments, Jesus included. No text commands it for daily prayer, and none sets it aside. Judaism and most churches moved to other postures for reasons that came later.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"gruber",
+				"talmud-berakhot-34",
+				"nicaea-20",
+				"tertullian-prayer",
+				"bradshaw"
+			],
+			"related": [
+				"worship/hours-of-prayer",
+				"worship/direction-of-prayer",
+				"theology-proper/what-worship-means"
+			],
+			"quotes": [
+				[
+					"Genesis 17:3",
+					"Then Abram fell on his face"
+				],
+				[
+					"Exodus 34:8",
+					"Moses quickly bowed his head toward the earth and worshiped"
+				],
+				[
+					"Nehemiah 8:6",
+					"worshiped the LORD with their faces to the ground"
+				],
+				[
+					"Matthew 26:39",
+					"fell on his face and prayed"
+				],
+				[
+					"Mark 14:35",
+					"fell on the ground"
+				],
+				[
+					"Luke 22:41",
+					"knelt down and prayed"
+				],
+				[
+					"1 Corinthians 14:25",
+					"falling on his face, he will worship God"
+				],
+				[
+					"1 Kings 8:54",
+					"had knelt with hands outstretched toward heaven"
+				],
+				[
+					"Mark 11:25",
+					"whenever you stand praying"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25",
+			"elsewhere": [
+				"salat"
+			]
+		},
+		{
+			"id": "hours-of-prayer",
+			"title": "Set times of prayer",
+			"question": "Does the Bible have fixed hours of prayer?",
+			"summary": "Daniel prays three times a day and Peter keeps the ninth hour. How set times grew in Judaism, in the early Church and in Islam.",
+			"passages": [
+				"Daniel 6:10",
+				"Psalm 55:17",
+				"Acts 3:1",
+				"Acts 10:9"
+			],
+			"see": [
+				"Psalm 119:164",
+				"Acts 2:46",
+				"1 Thessalonians 5:17",
+				"Luke 11:1-4",
+				"Exodus 29:38-39"
+			],
+			"context": [
+				"Daniel “got down on his knees three times a day and prayed”, and he did so “as he had done previously”: it was a habit. A psalm says “Evening and morning and at noon I utter my complaint”. Another counts higher: “Seven times a day I praise you”.",
+				"The apostles keep Jewish hours. Peter and John go to the temple “at the hour of prayer, the ninth hour”, in the middle of the afternoon. That was the time of the evening offering. Peter prays on a roof “about the sixth hour”, which is noon.",
+				"No law in the Torah fixes a number of daily prayers. Paul’s advice to “pray without ceasing” names no hours."
+			],
+			"words": [
+				"H8605",
+				"H6419",
+				"G4335"
+			],
+			"language": [
+				"The Greek of Acts 3:1 says “the hour of prayer” with the article, <a href=\"/lexicon/g4335/\"><em>proseuchē</em></a>: a known time that needed no explanation."
+			],
+			"readings": [
+				{
+					"name": "From the patriarchs",
+					"text": "One rabbi taught that Abraham, Isaac and Jacob each began one of the three daily prayers (Berakhot 26b)."
+				},
+				{
+					"name": "From the offerings",
+					"text": "Another derived the times from the daily offerings in the Temple. The same page of the Talmud finds a way to hold both."
+				},
+				{
+					"name": "Christian",
+					"text": "The Didache asks for the Lord’s Prayer three times a day. Tertullian recommends the third, sixth and ninth hours, and grants that no command requires them."
+				},
+				{
+					"name": "Muslim",
+					"text": "Prayer is prescribed at set times (Qur’an 4:103). The five daily prayers are fixed by the practice of the Prophet, and Qur’an 11:114, 17:78 and 30:17-18 are read as pointing to them."
+				}
+			],
+			"history": [
+				"The Mishnah, about 200, still debates how late each prayer may be said. In the churches the hours grew into the daily offices of monks and clergy."
+			],
+			"assessment": {
+				"text": "Prayer at set times, three a day in the clearest case, was Jewish practice before Christianity, and the first Christians kept it. The Bible shows it as a custom and does not lay it down as a law.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mishnah-berakhot",
+				"talmud-berakhot-26",
+				"didache",
+				"tertullian-prayer",
+				"bradshaw",
+				"reif"
+			],
+			"related": [
+				"worship/prostration",
+				"worship/direction-of-prayer",
+				"worship/fasting"
+			],
+			"quotes": [
+				[
+					"Daniel 6:10",
+					"got down on his knees three times a day and prayed"
+				],
+				[
+					"Daniel 6:10",
+					"as he had done previously"
+				],
+				[
+					"Psalm 55:17",
+					"Evening and morning and at noon I utter my complaint"
+				],
+				[
+					"Psalm 119:164",
+					"Seven times a day I praise you"
+				],
+				[
+					"Acts 3:1",
+					"at the hour of prayer, the ninth hour"
+				],
+				[
+					"Acts 10:9",
+					"about the sixth hour"
+				],
+				[
+					"1 Thessalonians 5:17",
+					"pray without ceasing"
+				],
+				[
+					"Acts 3:1",
+					"the hour of prayer"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25",
+			"elsewhere": [
+				"salat"
+			]
+		},
+		{
+			"id": "direction-of-prayer",
+			"title": "The direction of prayer",
+			"question": "Where did people in the Bible face when they prayed?",
+			"summary": "Toward the temple, toward Jerusalem, or toward no place at all: Solomon, Daniel, Ezekiel and the Samaritan woman on where to pray.",
+			"passages": [
+				"1 Kings 8:29-30",
+				"Daniel 6:10",
+				"John 4:20-24"
+			],
+			"see": [
+				"1 Kings 8:48",
+				"Ezekiel 8:16",
+				"Psalm 5:7",
+				"Psalm 138:2",
+				"Jonah 2:4"
+			],
+			"context": [
+				"Solomon asks God to hear his people “when they pray toward this place”. If they are carried off to another land they are to pray “toward their land”, the city and the house. Daniel does so in Babylon, at “windows in his upper chamber open toward Jerusalem”.",
+				"To face the other way could be a sin. Ezekiel sees men “with their backs to the temple of the LORD, and their faces toward the east, worshiping the sun”.",
+				"The Samaritan woman raises the dispute between her people and the Jews: “Our fathers worshiped on this mountain”. Jesus answers that the hour is coming “when neither on this mountain nor in Jerusalem will you worship the Father”."
+			],
+			"words": [
+				"H6419",
+				"H4217",
+				"G4352"
+			],
+			"language": [
+				"The Hebrew of 1 Kings 8 says to pray “to” or “toward” this place, with the plain preposition <a href=\"/lexicon/h0413/\"><em>el</em></a>. In verse 48 the same wish covers land, city and house."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Mishnah asks one who prays to turn toward the Temple, or at least to direct the heart to it (Berakhot 4:5). Synagogues are built to face Jerusalem."
+				},
+				{
+					"name": "Samaritan",
+					"text": "Samaritans pray toward Mount Gerizim, which they hold to be the chosen place."
+				},
+				{
+					"name": "Christian",
+					"text": "Many read John 4 as the end of holy places. In practice the early churches prayed toward the east, and Tertullian had to deny that this was worship of the sun."
+				},
+				{
+					"name": "Muslim",
+					"text": "Muhammad and his followers first faced Jerusalem, and were then told to turn to the Sacred Mosque in Mecca (Qur’an 2:142-150). The hadith gives sixteen or seventeen months (Bukhari 40)."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "Praying toward one place is a biblical custom, tied to the temple. John 4 looks beyond it and does not name a new direction. Jews, Samaritans, eastern Christians and Muslims each kept a direction of their own.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mishnah-berakhot",
+				"cogan",
+				"tertullian-apology",
+				"bukhari-40",
+				"pummer"
+			],
+			"related": [
+				"worship/prostration",
+				"worship/hours-of-prayer",
+				"worship/pilgrimage"
+			],
+			"quotes": [
+				[
+					"1 Kings 8:29-30",
+					"when they pray toward this place"
+				],
+				[
+					"1 Kings 8:48",
+					"toward their land"
+				],
+				[
+					"Daniel 6:10",
+					"windows in his upper chamber open toward Jerusalem"
+				],
+				[
+					"Ezekiel 8:16",
+					"with their backs to the temple of the LORD, and their faces toward the east, worshiping the sun"
+				],
+				[
+					"John 4:20-24",
+					"Our fathers worshiped on this mountain"
+				],
+				[
+					"John 4:20-24",
+					"when neither on this mountain nor in Jerusalem will you worship the Father"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "washing-before-prayer",
+			"title": "Washing before prayer",
+			"question": "Must one wash before coming to God?",
+			"summary": "Priests wash hands and feet before the altar, and Mark describes hand-washing before meals. What the water was for, and who had to use it.",
+			"passages": [
+				"Exodus 30:18-21",
+				"Exodus 40:31-32",
+				"Mark 7:3-4"
+			],
+			"see": [
+				"Exodus 3:5",
+				"Leviticus 15:13",
+				"Numbers 19:11-12",
+				"Psalm 24:3-4",
+				"Isaiah 1:15-16",
+				"John 13:10",
+				"1 Timothy 2:8",
+				"Hebrews 10:22"
+			],
+			"context": [
+				"A bronze basin stood between the tent and the altar. The priests “shall wash their hands and their feet” with its water before they serve, “so that they may not die”. This was a law for priests.",
+				"Everyone else washed after certain things made them unclean, such as a discharge or contact with the dead. Such a person “shall bathe his body in fresh water and shall be clean”.",
+				"The prophets use washing as a picture. “Wash yourselves; make yourselves clean”, says Isaiah, and goes on to speak of doing right. The psalm asks for “clean hands and a pure heart”. Moses is also told to “take your sandals off your feet” on holy ground."
+			],
+			"words": [
+				"H7364",
+				"H2889",
+				"G3538"
+			],
+			"language": [
+				"<a href=\"/lexicon/h7364/\"><em>rachats</em></a> is the ordinary word for washing the body. The Greek <a href=\"/lexicon/g3538/\"><em>niptō</em></a>, used in Mark 7:3 and John 13, is for washing a part of it, such as the hands or feet."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Hands are washed before bread and before the morning prayer, a practice the rabbis built on the law for priests."
+				},
+				{
+					"name": "Christian",
+					"text": "Water is above all for baptism. Tertullian asks what sense there is in going to prayer with washed hands and a foul spirit. A basin for the hands and holy water at the door kept the older custom in part."
+				},
+				{
+					"name": "Muslim",
+					"text": "Washing the face, the arms and the feet and wiping the head comes before prayer (Qur’an 5:6). Moses is told to take off his sandals in the Qur’an as well (Qur’an 20:12)."
+				}
+			],
+			"history": [
+				"Many stepped baths from the time of the Second Temple have been dug up in Jerusalem and Judea, some of them close to the Temple Mount."
+			],
+			"assessment": {
+				"text": "The Torah commands washing before service at the altar, and after impurity. It does not command it before every prayer. Later practice in Judaism and Islam carries the rule for priests, or one like it, to all who pray.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom-leviticus",
+				"klawans",
+				"sanders-practice",
+				"tertullian-prayer"
+			],
+			"related": [
+				"worship/prostration",
+				"worship/clean-and-unclean",
+				"biblical-ethics/religious-observance"
+			],
+			"quotes": [
+				[
+					"Exodus 30:18-21",
+					"shall wash their hands and their feet"
+				],
+				[
+					"Exodus 30:18-21",
+					"so that they may not die"
+				],
+				[
+					"Leviticus 15:13",
+					"shall bathe his body in fresh water and shall be clean"
+				],
+				[
+					"Isaiah 1:15-16",
+					"Wash yourselves; make yourselves clean"
+				],
+				[
+					"Psalm 24:3-4",
+					"clean hands and a pure heart"
+				],
+				[
+					"Exodus 3:5",
+					"take your sandals off your feet"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "fasting",
+			"title": "Fasting",
+			"question": "When and why do people in the Bible fast?",
+			"summary": "One yearly fast is commanded; many others mark grief, danger or repentance. Isaiah’s test of a true fast, and what Jesus said about it.",
+			"passages": [
+				"Leviticus 16:29-31",
+				"Isaiah 58:5-7",
+				"Matthew 6:16-18",
+				"Matthew 9:14-15"
+			],
+			"see": [
+				"Exodus 34:28",
+				"Zechariah 8:19",
+				"Jonah 3:5-8",
+				"Luke 18:12",
+				"Acts 13:2-3",
+				"Matthew 4:2",
+				"Esther 4:16"
+			],
+			"context": [
+				"The Torah commands one fast each year, on the Day of Atonement: “you shall afflict yourselves and shall do no work”. After the exile four more days recalled the fall of Jerusalem, and Zechariah promises that they will become “seasons of joy and gladness”.",
+				"Other fasts answer an event. The people of Nineveh “called for a fast and put on sackcloth”, animals included. Isaiah says what makes a fast worth keeping: “to loose the bonds of wickedness” and “to share your bread with the hungry”.",
+				"Jesus fasts for “forty days and forty nights”, as Moses did. He says “when you fast”, not if. Asked why his disciples do not, he answers that days will come when the bridegroom is taken away, “and then they will fast”."
+			],
+			"words": [
+				"H6684",
+				"H6685",
+				"H6031",
+				"G3522"
+			],
+			"language": [
+				"Leviticus does not use the word for fasting, <a href=\"/lexicon/h6684/\"><em>tsum</em></a>. It says to “afflict yourselves”, with <a href=\"/lexicon/h6031/\"><em>anah</em></a>. Jewish tradition has always understood this as going without food and drink."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Day of Atonement and the Ninth of Av are full fasts, from one evening to the next. The other fasts are shorter."
+				},
+				{
+					"name": "Christian",
+					"text": "The Didache fasts on Wednesday and Friday, so as not to fast on the days of “the hypocrites”. The fast before Easter grew into Lent. Many Protestants leave fasting to each person."
+				},
+				{
+					"name": "Muslim",
+					"text": "Fasting is prescribed, as it was for those who came before (Qur’an 2:183), from dawn to sunset through Ramadan. Eating and drinking at night is allowed (Qur’an 2:187)."
+				}
+			],
+			"history": [
+				"David Lambert argues that fasting in the Hebrew Bible was first a way to appeal to God in distress, and was read as a sign of inner repentance only later."
+			],
+			"assessment": {
+				"text": "Jesus fasted, expected his followers to fast and set no days for it. The fixed days of Jews, Christians and Muslims all come from the communities’ own law and practice, with the Day of Atonement as the one fast in the Torah.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"lambert",
+				"didache",
+				"milgrom-leviticus",
+				"mishnah-taanit",
+				"sanders-practice"
+			],
+			"related": [
+				"worship/almsgiving",
+				"worship/hours-of-prayer",
+				"biblical-ethics/religious-observance"
+			],
+			"quotes": [
+				[
+					"Leviticus 16:29-31",
+					"you shall afflict yourselves and shall do no work"
+				],
+				[
+					"Zechariah 8:19",
+					"seasons of joy and gladness"
+				],
+				[
+					"Jonah 3:5-8",
+					"called for a fast and put on sackcloth"
+				],
+				[
+					"Isaiah 58:5-7",
+					"to loose the bonds of wickedness"
+				],
+				[
+					"Isaiah 58:5-7",
+					"to share your bread with the hungry"
+				],
+				[
+					"Exodus 34:28",
+					"forty days and forty nights"
+				],
+				[
+					"Matthew 6:16-18",
+					"when you fast"
+				],
+				[
+					"Matthew 9:14-15",
+					"and then they will fast"
+				],
+				[
+					"Leviticus 16:29-31",
+					"afflict yourselves"
+				],
+				[
+					"Matthew 6:16-18",
+					"the hypocrites"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "almsgiving",
+			"title": "Almsgiving and tithes",
+			"question": "Is giving to the poor a duty or a kindness?",
+			"summary": "The Torah gives the poor a share by law, and Jesus asks for alms given in secret. How giving became one of the marks of piety.",
+			"passages": [
+				"Deuteronomy 14:28-29",
+				"Deuteronomy 15:11",
+				"Matthew 6:1-4"
+			],
+			"see": [
+				"Leviticus 19:9-10",
+				"Daniel 4:27",
+				"Luke 11:41",
+				"Luke 18:12",
+				"Acts 10:2",
+				"2 Corinthians 9:7"
+			],
+			"context": [
+				"In the law every third year the tithe stays in the town. The Levite, the sojourner, the fatherless and the widow “shall come and eat and be filled”. The command to the owner is direct: “You shall open wide your hand to your brother”.",
+				"In the Gospel giving stands beside prayer and fasting. Jesus says “when you give to the needy”, and warns against doing it “to be seen by” others. Cornelius, a Roman, is praised because he “gave alms generously to the people, and prayed continually to God”."
+			],
+			"words": [
+				"H6666",
+				"G1654"
+			],
+			"language": [
+				"The Hebrew <a href=\"/lexicon/h6666/\"><em>tsedaqah</em></a> means righteousness, and in later Hebrew it is the ordinary word for alms. The Greek <a href=\"/lexicon/g1654/\"><em>eleēmosynē</em></a>, from the word for mercy, gave English the word alms."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Charity is an obligation with rules of its own. The word itself says that it is a matter of justice."
+				},
+				{
+					"name": "Christian",
+					"text": "Paul wants gifts to be free: “not reluctantly or under compulsion”. Many churches later took up the tithe again."
+				},
+				{
+					"name": "Muslim",
+					"text": "Zakat is a fixed duty, named beside prayer again and again (Qur’an 2:43). Its receivers are listed (Qur’an 9:60), and free gifts come on top. Secret giving is called better for the giver (Qur’an 2:271)."
+				}
+			],
+			"history": [
+				"Gary Anderson traces the idea that alms lay up treasure in heaven from late books of the Hebrew Bible through Tobit and Ben Sira to the rabbis and the Church."
+			],
+			"assessment": {
+				"text": "The Torah makes a share for the poor a matter of law, and Jesus takes for granted that his hearers give. The three traditions agree on the duty, and differ on whether its amount is fixed.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"anderson-charity",
+				"houston",
+				"sanders-practice"
+			],
+			"related": [
+				"worship/fasting",
+				"biblical-ethics/justice-and-the-poor",
+				"biblical-ethics/wealth-and-renunciation"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 14:28-29",
+					"shall come and eat and be filled"
+				],
+				[
+					"Deuteronomy 15:11",
+					"You shall open wide your hand to your brother"
+				],
+				[
+					"Matthew 6:1-4",
+					"when you give to the needy"
+				],
+				[
+					"Matthew 6:1-4",
+					"to be seen by"
+				],
+				[
+					"Acts 10:2",
+					"gave alms generously to the people, and prayed continually to God"
+				],
+				[
+					"2 Corinthians 9:7",
+					"not reluctantly or under compulsion"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "clean-and-unclean",
+			"title": "Clean and unclean food",
+			"question": "Do the food laws still stand?",
+			"summary": "Leviticus 11 divides the animals. Mark, Acts and Paul each treat the rule in another way, and Jews, Christians and Muslims drew different lines.",
+			"passages": [
+				"Leviticus 11:44-45",
+				"Acts 10:13-15",
+				"Romans 14:14",
+				"Acts 15:28-29"
+			],
+			"see": [
+				"Genesis 9:3-4",
+				"Mark 7:18-19",
+				"Acts 10:28",
+				"1 Corinthians 8:8",
+				"1 Corinthians 10:25",
+				"1 Timothy 4:3-4",
+				"Matthew 15:20"
+			],
+			"context": [
+				"The list of animals in Leviticus 11 ends with its reason: “be holy, for I am holy”. The rule marks Israel off. Noah had been told “Every moving thing that lives shall be food for you”, with blood as the one exception.",
+				"In Acts Peter has “never eaten anything that is common or unclean”, some years after the death of Jesus. He hears a voice: “What God has made clean, do not call common”. He himself explains the vision as being about people: “I should not call any person common or unclean”.",
+				"Paul goes further: “nothing is unclean in itself”. The letter from Jerusalem still asks believers from the nations to keep away from food offered to idols, from blood and from what has been strangled."
+			],
+			"words": [
+				"H2931",
+				"H2889",
+				"G2839",
+				"G0169"
+			],
+			"language": [
+				"Acts 10 uses two words: <a href=\"/lexicon/g2839/\"><em>koinos</em></a>, common, and <a href=\"/lexicon/g0169/\"><em>akathartos</em></a>, unclean. The second is the usual Greek word for the forbidden animals. The first is used for clean food that has lost its purity."
+			],
+			"readings": [
+				{
+					"name": "Ended in Christ",
+					"text": "Mark’s comment that he “declared all foods clean”, the vision of Peter and Paul’s letters together end the food laws. Most churches hold this."
+				},
+				{
+					"name": "Ended for Gentiles",
+					"text": "The laws were never meant for the nations. Jews who followed Jesus went on keeping them, as Peter did."
+				},
+				{
+					"name": "Muslim",
+					"text": "Food is lawful unless it is named: what died of itself, blood, pork, and what was offered to another than God (Qur’an 2:173, 5:3). Some of the stricter rules had been a penalty for Israel (Qur’an 4:160, 6:146), and Jesus made part of them lawful (Qur’an 3:50)."
+				}
+			],
+			"history": [
+				"The Ethiopian Orthodox Church keeps the food rules of the Torah in large part to this day. Freidenreich shows how each community used food to say who belonged to it."
+			],
+			"assessment": {
+				"text": "Peter’s surprise in Acts 10 is hard to explain if Jesus had already ended the food laws in public. The change came in the churches of the Gentiles, over a generation, and it was disputed while it happened.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom-leviticus",
+				"freidenreich",
+				"sanders-jesus",
+				"fitzmyer-acts",
+				"ullendorff"
+			],
+			"related": [
+				"worship/pork",
+				"worship/blood",
+				"biblical-ethics/religious-observance"
+			],
+			"quotes": [
+				[
+					"Leviticus 11:44-45",
+					"be holy, for I am holy"
+				],
+				[
+					"Genesis 9:3-4",
+					"Every moving thing that lives shall be food for you"
+				],
+				[
+					"Acts 10:13-15",
+					"never eaten anything that is common or unclean"
+				],
+				[
+					"Acts 10:13-15",
+					"What God has made clean, do not call common"
+				],
+				[
+					"Acts 10:28",
+					"I should not call any person common or unclean"
+				],
+				[
+					"Romans 14:14",
+					"nothing is unclean in itself"
+				],
+				[
+					"Mark 7:18-19",
+					"declared all foods clean"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "pork",
+			"title": "Pork",
+			"question": "Why is the pig forbidden in the Bible?",
+			"summary": "Two laws forbid the pig and Isaiah condemns those who eat it. The reasons people have given, and how the rule came to be dropped or kept.",
+			"passages": [
+				"Leviticus 11:7-8",
+				"Deuteronomy 14:8",
+				"Isaiah 66:17"
+			],
+			"see": [
+				"Isaiah 65:4",
+				"Matthew 8:30-32",
+				"Luke 15:15-16",
+				"2 Peter 2:22",
+				"Acts 15:19-20"
+			],
+			"context": [
+				"The law gives one reason: the pig “parts the hoof and is cloven-footed but does not chew the cud”. It is “unclean to you”. The animal stands in a list with the camel and the hare, and gets no special blame.",
+				"Isaiah does single it out. People who sanctify themselves in gardens and are “eating pig’s flesh and the abomination and mice” will come to an end. Here pork belongs to forbidden worship.",
+				"In the Gospels pigs are kept by Gentiles, or by a son who has lost everything and is sent “to feed pigs”. The letter of the apostles in Acts 15 names blood and strangled meat, and does not name pork."
+			],
+			"words": [
+				"H2386",
+				"H2931"
+			],
+			"language": [
+				"<a href=\"/lexicon/h2386/\"><em>chazir</em></a> occurs seven times in the Hebrew Bible. Two are the laws. The others are in Psalms, Proverbs and Isaiah."
+			],
+			"readings": [
+				{
+					"name": "Health",
+					"text": "Maimonides, a physician, thought that the forbidden foods were unwholesome and called the pig filthy. The Bible does not say this."
+				},
+				{
+					"name": "Order",
+					"text": "Mary Douglas argued that unclean animals are those that do not fit their class: the pig has the hoof of a clean animal and not the chewing."
+				},
+				{
+					"name": "Boundary",
+					"text": "The rule set Israel apart from its neighbours. When the Greeks tried to break the Jews, they made them eat pork (2 Maccabees 6 and 7), and the rule became a sign of loyalty."
+				},
+				{
+					"name": "Muslim",
+					"text": "Pork is unlawful (Qur’an 2:173, 5:3, 6:145), and 6:145 calls it unclean."
+				}
+			],
+			"history": [
+				"Animal bones show that pigs were rare in most of the hill country in the Iron Age and common in some Philistine cities. Pigs were rare at many other inland sites too, so their absence alone does not prove an Israelite village."
+			],
+			"assessment": {
+				"text": "The ban is clear in the Torah and is never withdrawn by name in the New Testament. Most churches hold that it ended with the food laws as a whole. Jews, Muslims, Ethiopian Orthodox and Seventh-day Adventists still keep it.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom-leviticus",
+				"douglas",
+				"maimonides-guide-3-48",
+				"sapir-hen",
+				"freidenreich"
+			],
+			"related": [
+				"worship/clean-and-unclean",
+				"worship/blood",
+				"worship/circumcision"
+			],
+			"quotes": [
+				[
+					"Leviticus 11:7-8",
+					"parts the hoof and is cloven-footed but does not chew the cud"
+				],
+				[
+					"Leviticus 11:7-8",
+					"unclean to you"
+				],
+				[
+					"Isaiah 66:17",
+					"eating pig’s flesh and the abomination and mice"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "blood",
+			"title": "Blood in food",
+			"question": "Is eating blood forbidden to everyone?",
+			"summary": "The ban on blood is given to Noah, to Israel and again to Gentile believers in Acts 15. Who still keeps it, and why others stopped.",
+			"passages": [
+				"Genesis 9:3-4",
+				"Leviticus 17:10-12",
+				"Acts 15:19-20"
+			],
+			"see": [
+				"Deuteronomy 12:23-24",
+				"1 Samuel 14:32-33",
+				"Acts 21:25",
+				"John 6:53-56",
+				"1 Corinthians 10:25"
+			],
+			"context": [
+				"Noah receives all animals as food with one limit: “you shall not eat flesh with its life, that is, its blood”. In Leviticus the rule covers “the strangers who sojourn among them” as well as Israel. The reason is that “the life of the flesh is in the blood”.",
+				"When the apostles free Gentile believers from the law, they keep this rule. They are “to abstain from the things polluted by idols, and from sexual immorality, and from what has been strangled, and from blood”."
+			],
+			"words": [
+				"H1818",
+				"G0129"
+			],
+			"language": [
+				"The Hebrew <a href=\"/lexicon/h1818/\"><em>dam</em></a> and the Greek <a href=\"/lexicon/g0129/\"><em>haima</em></a> are the plain words for blood. “Strangled” in Acts means meat from which the blood was not drained."
+			],
+			"readings": [
+				{
+					"name": "Binding on all",
+					"text": "The rule was given to Noah before there was an Israel, and the apostles repeat it. The Orthodox churches still forbid blood by canon."
+				},
+				{
+					"name": "A rule for a time",
+					"text": "Augustine wrote that the apostles wanted to spare Jewish believers, and that the churches of his day no longer kept it. Most western Christians agree."
+				},
+				{
+					"name": "Jewish",
+					"text": "Meat is slaughtered, drained and salted. The rabbis count a law about living flesh among the commandments given to all the children of Noah."
+				},
+				{
+					"name": "Muslim",
+					"text": "Blood poured out is unlawful, beside carrion and pork (Qur’an 6:145)."
+				}
+			],
+			"history": [
+				"In 177 a Christian woman under torture at Lyons asked how people who were not even allowed to eat the blood of animals could eat children (Eusebius, Church History 5.1). The rule was still kept there."
+			],
+			"assessment": {
+				"text": "Few biblical food rules have a wider reach: this one stands in the covenant with Noah, in the law and in the letter of the apostles. The western Church let it lapse, and the reason given was that its purpose had passed.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom-leviticus",
+				"eusebius-5",
+				"augustine-faustus-32",
+				"fitzmyer-acts"
+			],
+			"related": [
+				"worship/clean-and-unclean",
+				"worship/pork",
+				"saviourism/blood-atonement"
+			],
+			"quotes": [
+				[
+					"Genesis 9:3-4",
+					"you shall not eat flesh with its life, that is, its blood"
+				],
+				[
+					"Leviticus 17:10-12",
+					"the strangers who sojourn among them"
+				],
+				[
+					"Leviticus 17:10-12",
+					"the life of the flesh is in the blood"
+				],
+				[
+					"Acts 15:19-20",
+					"to abstain from the things polluted by idols, and from sexual immorality, and from what has been strangled, and from blood"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "wine",
+			"title": "Wine and strong drink",
+			"question": "Does the Bible allow wine?",
+			"summary": "Wine gladdens the heart and wine is a mocker. Priests on duty and Nazirites go without it, and Jesus drank it. What the texts allow and forbid.",
+			"passages": [
+				"Proverbs 20:1",
+				"Leviticus 10:9",
+				"Numbers 6:3",
+				"Psalm 104:15"
+			],
+			"see": [
+				"Genesis 9:20-21",
+				"Jeremiah 35:6-7",
+				"Isaiah 5:11",
+				"Luke 1:15",
+				"Luke 7:33-34",
+				"John 2:9-10",
+				"Ephesians 5:18",
+				"1 Timothy 5:23"
+			],
+			"context": [
+				"The Bible praises wine and warns of it. It is given “to gladden the heart of man”. It is also “a mocker, strong drink a brawler”.",
+				"Some people do without it. Priests may “Drink no wine or strong drink” when they enter the tent of meeting. A Nazirite “shall separate himself from wine and strong drink”. The Rechabites obey their ancestor: “You shall not drink wine, neither you nor your sons forever”. John the Baptist “must not drink wine or strong drink”.",
+				"Jesus came “eating and drinking”, and was called a drunkard for it. In John his first sign turns water into wine. The letters forbid drunkenness and not wine: “do not get drunk with wine”."
+			],
+			"words": [
+				"H3196",
+				"G3631"
+			],
+			"language": [
+				"<a href=\"/lexicon/h3196/\"><em>yayin</em></a> is fermented wine: Noah gets drunk on it. The Greek <a href=\"/lexicon/g3631/\"><em>oinos</em></a> is the same drink. The view that “good” wine in the Bible was unfermented juice has no support in either word."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Wine is part of the Sabbath and of Passover. Drunkenness is a disgrace."
+				},
+				{
+					"name": "Christian",
+					"text": "Most churches use wine at the Lord’s table and ask for measure. Since the nineteenth century many Protestants have abstained altogether."
+				},
+				{
+					"name": "Muslim",
+					"text": "The Qur’an first grants that wine has some use and says that the harm is greater (Qur’an 2:219), then forbids prayer while drunk (Qur’an 4:43), then forbids it (Qur’an 5:90-91)."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The Bible allows wine and condemns drunkenness. Abstaining is a mark of special holiness, for a priest on duty or a person under a vow. It is not a rule for everyone.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"milgrom-leviticus",
+				"blenkinsopp-isaiah-1",
+				"meier"
+			],
+			"related": [
+				"worship/clean-and-unclean",
+				"biblical-ethics/asceticism"
+			],
+			"quotes": [
+				[
+					"Psalm 104:15",
+					"to gladden the heart of man"
+				],
+				[
+					"Proverbs 20:1",
+					"a mocker, strong drink a brawler"
+				],
+				[
+					"Leviticus 10:9",
+					"Drink no wine or strong drink"
+				],
+				[
+					"Numbers 6:3",
+					"shall separate himself from wine and strong drink"
+				],
+				[
+					"Jeremiah 35:6-7",
+					"You shall not drink wine, neither you nor your sons forever"
+				],
+				[
+					"Luke 1:15",
+					"must not drink wine or strong drink"
+				],
+				[
+					"Luke 7:33-34",
+					"eating and drinking"
+				],
+				[
+					"Ephesians 5:18",
+					"do not get drunk with wine"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "circumcision",
+			"title": "Circumcision",
+			"question": "Whose covenant is circumcision the sign of?",
+			"summary": "God commands it of Abraham and all his house, and Ishmael is circumcised the same day. The law, the neighbours of Israel, and the heart.",
+			"passages": [
+				"Genesis 17:10-14",
+				"Genesis 17:23-26",
+				"Leviticus 12:3",
+				"Jeremiah 9:25-26"
+			],
+			"see": [
+				"Exodus 4:24-26",
+				"Joshua 5:2-5",
+				"Deuteronomy 10:16",
+				"Genesis 34:22",
+				"Luke 2:21",
+				"Genesis 21:4"
+			],
+			"context": [
+				"Genesis 17 calls circumcision “a sign of the covenant between me and you”. It is for “Every male among you”, slaves included, on the eighth day. A male who is not circumcised “shall be cut off from his people”.",
+				"Abraham was ninety-nine and Ishmael thirteen when they were circumcised, “that very day”. Isaac was the first to be circumcised on the eighth day. The chapter gives the sign to the whole house, and says that the covenant itself will be established with Isaac.",
+				"Israel was not alone in it. Jeremiah names Egypt, Edom, Ammon, Moab and the people of the desert as circumcised “merely in the flesh”. Deuteronomy asks for more: “Circumcise therefore the foreskin of your heart”."
+			],
+			"words": [
+				"H4135",
+				"G4061"
+			],
+			"language": [
+				"<a href=\"/lexicon/h4135/\"><em>mul</em></a> is used of the body and of the heart alike. The word for foreskin is also used of lips and ears that do not work as they should (Exodus 6:12, Jeremiah 6:10)."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The commandment stands, on the eighth day, and overrides the Sabbath. It is the sign that marks a son as belonging to the covenant."
+				},
+				{
+					"name": "Christian",
+					"text": "Jesus was circumcised “at the end of eight days”. For most churches baptism took the place of the sign. Coptic and Ethiopian Christians still circumcise."
+				},
+				{
+					"name": "Muslim",
+					"text": "Circumcision follows the practice of Abraham. It is known from the hadith, which counts it among the acts of natural cleanliness (Bukhari 5889), and is not mentioned in the Qur’an."
+				},
+				{
+					"name": "Critical",
+					"text": "Many scholars give Genesis 17 to the priestly writers of the exile. In Babylon, where men were not circumcised, an old custom became the mark of a people."
+				}
+			],
+			"history": [
+				"Egyptian reliefs and texts show circumcision long before Israel. There it was done to boys near manhood, as with Ishmael at thirteen."
+			],
+			"assessment": {
+				"text": "The Bible itself says that Ishmael bore the sign and that Israel’s neighbours practised it. What sets Israel apart in the text is the eighth day, and the meaning given to the act.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"bernat",
+				"sasson",
+				"thiessen",
+				"wenham-genesis",
+				"bukhari-5889"
+			],
+			"related": [
+				"worship/circumcision-and-paul",
+				"prophetology/the-blessing-of-ishmael",
+				"prophetology/hagar-and-ishmael"
+			],
+			"quotes": [
+				[
+					"Genesis 17:10-14",
+					"a sign of the covenant between me and you"
+				],
+				[
+					"Genesis 17:10-14",
+					"Every male among you"
+				],
+				[
+					"Genesis 17:10-14",
+					"shall be cut off from his people"
+				],
+				[
+					"Genesis 17:23-26",
+					"that very day"
+				],
+				[
+					"Jeremiah 9:25-26",
+					"merely in the flesh"
+				],
+				[
+					"Deuteronomy 10:16",
+					"Circumcise therefore the foreskin of your heart"
+				],
+				[
+					"Luke 2:21",
+					"at the end of eight days"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "circumcision-and-paul",
+			"title": "Paul and circumcision",
+			"question": "Did Paul abolish circumcision?",
+			"summary": "He refused it for Gentiles, circumcised Timothy, and told the circumcised to stay as they were. How the first great dispute was settled.",
+			"passages": [
+				"Acts 15:1",
+				"Galatians 5:2-6",
+				"1 Corinthians 7:18-19",
+				"Romans 2:28-29"
+			],
+			"see": [
+				"Acts 15:5",
+				"Acts 16:3",
+				"Acts 21:20-24",
+				"Philippians 3:2-3",
+				"Romans 3:1-2",
+				"Romans 4:11"
+			],
+			"context": [
+				"Teachers from Judea told the believers at Antioch: “Unless you are circumcised according to the custom of Moses, you cannot be saved”. Some believers who were Pharisees said the same. The meeting in Jerusalem decided otherwise for Gentiles.",
+				"Paul’s words to Gentiles are sharp: “if you accept circumcision, Christ will be of no advantage to you”. In a calmer letter he tells each person to stay as they were called, and adds “neither circumcision counts for anything nor uncircumcision, but keeping the commandments of God”.",
+				"Yet he took Timothy, whose mother was Jewish, “and circumcised him because of the Jews”. When he is told of a rumour that he teaches Jews not to circumcise their children, Acts treats it as false."
+			],
+			"words": [
+				"G4061",
+				"G4059"
+			],
+			"language": [
+				"<a href=\"/lexicon/g4061/\"><em>peritomē</em></a> can mean the act, the state, or the Jewish people. In Philippians 3 Paul plays on it: those who insist “mutilate the flesh”, while “we are the circumcision”."
+			],
+			"readings": [
+				{
+					"name": "It ended for all",
+					"text": "The true sign is now “a matter of the heart, by the Spirit”, and baptism replaces the old one. This became the teaching of the Church."
+				},
+				{
+					"name": "Gentiles only",
+					"text": "Paul never tells Jews to give it up. Matthew Thiessen and others argue that he thought it useless for Gentiles because it could not make them sons of Abraham."
+				},
+				{
+					"name": "Muslim",
+					"text": "Many Muslim writers see here a break by Paul with a command that Genesis calls everlasting and that Jesus had received himself."
+				}
+			],
+			"history": [
+				"By the time of Justin, about 160, Christians who still kept the law of Moses were a minority, and some believers would not share a table with them."
+			],
+			"assessment": {
+				"text": "Paul refused circumcision for Gentiles, and that much is certain. That he abolished it for Jews goes beyond his letters and against Acts. The rule for the whole Church came later, when few Jews were left in it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"thiessen",
+				"sanders-law",
+				"fitzmyer-acts",
+				"justin-trypho-47"
+			],
+			"related": [
+				"worship/circumcision",
+				"saviourism/pauline-soteriology",
+				"biblical-ethics/jesus-and-the-law"
+			],
+			"quotes": [
+				[
+					"Acts 15:1",
+					"Unless you are circumcised according to the custom of Moses, you cannot be saved"
+				],
+				[
+					"Galatians 5:2-6",
+					"if you accept circumcision, Christ will be of no advantage to you"
+				],
+				[
+					"1 Corinthians 7:18-19",
+					"neither circumcision counts for anything nor uncircumcision, but keeping the commandments of God"
+				],
+				[
+					"Acts 16:3",
+					"and circumcised him because of the Jews"
+				],
+				[
+					"Philippians 3:2-3",
+					"mutilate the flesh"
+				],
+				[
+					"Philippians 3:2-3",
+					"we are the circumcision"
+				],
+				[
+					"Romans 2:28-29",
+					"a matter of the heart, by the Spirit"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "pilgrimage",
+			"title": "Pilgrimage",
+			"question": "Did the Bible command pilgrimage?",
+			"summary": "Three times a year Israel was to appear before God at the chosen place. Jesus and Paul went up too. What became of the duty.",
+			"passages": [
+				"Deuteronomy 16:16",
+				"Luke 2:41",
+				"Acts 20:16"
+			],
+			"see": [
+				"Exodus 23:14-17",
+				"Psalm 84:5",
+				"Psalm 122:1",
+				"Isaiah 2:3",
+				"Acts 24:11",
+				"Zechariah 14:16"
+			],
+			"context": [
+				"The command is short: “Three times a year all your males shall appear before the LORD your God at the place that he will choose”. The feasts are Unleavened Bread, Weeks and Booths. No one is to come “empty-handed”.",
+				"The psalms keep the mood of the journey: “in whose heart are the highways to Zion”, and “I was glad when they said to me”. The parents of Jesus “went to Jerusalem every year at the Feast of the Passover”.",
+				"Paul hurries “to be at Jerusalem, if possible, on the day of Pentecost”. He says before the governor that he “went up to worship in Jerusalem”. The prophets expect all nations to come one day."
+			],
+			"words": [
+				"H2282",
+				"G1859"
+			],
+			"language": [
+				"The Hebrew for these feasts is <a href=\"/lexicon/h2282/\"><em>chag</em></a>. It is related to the Arabic word <em>hajj</em>, the pilgrimage to Mecca. The two languages share the root, and the sense of a festival kept by going to a holy place."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Since the Temple fell in 70 the offerings have ceased, and the duty with them. The Western Wall is still visited at the three feasts."
+				},
+				{
+					"name": "Samaritan",
+					"text": "Samaritans go up Mount Gerizim at the three feasts to this day."
+				},
+				{
+					"name": "Christian",
+					"text": "No journey is commanded. From the fourth century many travelled to the places of the life of Jesus."
+				},
+				{
+					"name": "Muslim",
+					"text": "The pilgrimage to the House in Mecca is a duty once in life for those who are able (Qur’an 3:97). The Qur’an tells of Abraham calling people to it (Qur’an 22:26-29)."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The Torah commands pilgrimage to one sanctuary, and the first followers of Jesus still went. Deuteronomy does not name the place. Jews and Samaritans have disagreed about it ever since.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"sanders-practice",
+				"pummer",
+				"japhet"
+			],
+			"related": [
+				"worship/direction-of-prayer",
+				"worship/almsgiving"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 16:16",
+					"Three times a year all your males shall appear before the LORD your God at the place that he will choose"
+				],
+				[
+					"Psalm 84:5",
+					"in whose heart are the highways to Zion"
+				],
+				[
+					"Psalm 122:1",
+					"I was glad when they said to me"
+				],
+				[
+					"Luke 2:41",
+					"went to Jerusalem every year at the Feast of the Passover"
+				],
+				[
+					"Acts 20:16",
+					"to be at Jerusalem, if possible, on the day of Pentecost"
+				],
+				[
+					"Acts 24:11",
+					"went up to worship in Jerusalem"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "head-covering",
+			"title": "Covering the head",
+			"question": "Did women in the Bible cover their heads?",
+			"summary": "Rebekah takes her veil, and Paul asks women to cover their heads when they pray. What the texts require, of whom, and when.",
+			"passages": [
+				"1 Corinthians 11:5-6",
+				"Genesis 24:65"
+			],
+			"see": [
+				"1 Corinthians 11:4",
+				"1 Corinthians 11:13-16",
+				"Numbers 5:18",
+				"Exodus 28:40",
+				"Isaiah 47:2",
+				"1 Timothy 2:9"
+			],
+			"context": [
+				"Rebekah covers herself when she sees Isaac: “she took her veil and covered herself”. The story does not say that she wore it all the time. In the rite of Numbers 5 the priest shall “unbind the hair of the woman’s head”, which suggests that a married woman’s hair was normally bound up.",
+				"Paul writes about worship. A wife “who prays or prophesies with her head uncovered dishonors her head”. A man should not cover his. He argues from creation, from “the angels” and from what is “proper”, and ends with the custom of the churches: “we have no such practice”."
+			],
+			"words": [
+				"H6809",
+				"G2619"
+			],
+			"language": [
+				"Paul’s verb is <a href=\"/lexicon/g2619/\"><em>katakalyptō</em></a>, to cover. Some take him to mean hair worn up instead of loose, since he says that long hair is given to a woman “for a covering”. Most read a cloth over the head."
+			],
+			"readings": [
+				{
+					"name": "A lasting rule",
+					"text": "Women cover their heads in church. This was common practice in most churches until the twentieth century, and it still is in many eastern ones."
+				},
+				{
+					"name": "A custom of the time",
+					"text": "Paul deals with what was decent in a Roman city. The principle is modesty, and its form changes."
+				},
+				{
+					"name": "Jewish",
+					"text": "Married women cover their hair. The rabbis take the rule from Numbers 5. Men cover their heads too, by a later custom."
+				},
+				{
+					"name": "Muslim",
+					"text": "Believing women are asked to draw their head coverings over their chests (Qur’an 24:31), and men and women alike to lower their gaze."
+				}
+			],
+			"history": [
+				"Tertullian wrote a whole book, On the Veiling of Virgins, to argue that unmarried women should cover their heads in church as well."
+			],
+			"assessment": {
+				"text": "Paul asks for a head covering in prayer and gives reasons he thinks are more than local. Whether they bind now is a question of how his letters are used. That he meant it is not in much doubt.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"fee",
+				"tertullian-veiling",
+				"mishnah-ketubot"
+			],
+			"related": [
+				"worship/circumcision",
+				"worship/prostration",
+				"prophetology/women-prophets"
+			],
+			"quotes": [
+				[
+					"Genesis 24:65",
+					"she took her veil and covered herself"
+				],
+				[
+					"Numbers 5:18",
+					"unbind the hair of the woman’s head"
+				],
+				[
+					"1 Corinthians 11:5-6",
+					"who prays or prophesies with her head uncovered dishonors her head"
+				],
+				[
+					"1 Corinthians 11:13-16",
+					"we have no such practice"
+				],
+				[
+					"1 Corinthians 11:13-16",
+					"for a covering"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	],
+	"review": "pending",
+	"updated": "2026-12-25"
+}

@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.72
+
+Worship and practice, the unity of God, and the lost books, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Worship and Practice** at `/worship/` (`data/hubs/worship.json`): 14 studies in the shape of the other hubs, on prostration, the hours and the direction of prayer, washing, fasting, almsgiving, clean and unclean food, pork, blood, wine, circumcision, Paul and circumcision, pilgrimage and covering the head. The landing page compares nine practices in the Hebrew Bible, Judaism, Christianity and Islam.
+- **Eight studies under Theology Proper** at `/theology-proper/{study}/`: the Shema, other gods and the divine council, God without an image, Jesus and the one God, what worship means, to whom Jesus prayed, whether the three traditions worship the same God, and their teachings of unity compared.
+- **The lost books** at `/lost-books/` (`inc/lost-books.php`, `data/lost/books.json`): 33 writings that the Bible and the Qur'an name, each with what is left of it, what it may have been, the evidence and the sources. It filters by words, state and book.
+- **The Scrolls of Abraham and Moses** at `/prophetology/scrolls-of-abraham-and-moses/`: what the Qur'an says of them, where the Bible says the same, and how well each proposed book fits.
+- **Read elsewhere**: a study can point to pages of other sites, with the kind of site named (`data/hubs/elsewhere.json`).
+- Chapters, verse pages, the Bible search, the site map, the XML sitemap, the questions index, the footer and the home page link to the new pages.
+- Fifty-four sources, ancient and modern, and `tools/test_lost_books.php`.
+
+### Changed
+- The book list gives the case for and against each book proposed as the Scrolls of Abraham and Moses, and links to the study.
+
 ## 0.10.71
 
 The Messianic prophecies, and nineteen studies under Prophetology, 25 December 2026. Nothing removed, nothing renamed.

@@ -2,7 +2,7 @@
 	"id": "theology-proper",
 	"name": "Theology Proper",
 	"subtitle": "The God of the Bible: Unity, Name and Character",
-	"description": "Theology proper studies God in the Bible: whether there is one God, what his name means, whether he changes his mind, and where the Trinity comes from.",
+	"description": "The God of the Bible in four questions and 8 studies: one God or many, his name, images, what worship means, and the unity of God in three traditions.",
 	"intro": [
 		"Theology proper is the academic name for the study of God himself, apart from the study of Jesus, the Spirit or salvation.",
 		"The Bible was written over many centuries, and its writers do not all speak about God in the same way. The questions below set their statements side by side."
@@ -241,5 +241,865 @@
 		]
 	],
 	"review": "pending",
-	"updated": "2026-12-24"
+	"updated": "2026-12-25",
+	"groups": [
+		{
+			"title": "One God in the Bible",
+			"topics": [
+				"the-shema",
+				"gods-beside-god",
+				"god-without-image",
+				"jesus-and-the-shema"
+			]
+		},
+		{
+			"title": "Worship and prayer",
+			"topics": [
+				"what-worship-means",
+				"to-whom-jesus-prayed"
+			]
+		},
+		{
+			"title": "The three traditions",
+			"topics": [
+				"the-same-god",
+				"unity-compared"
+			]
+		}
+	],
+	"topics": [
+		{
+			"id": "the-shema",
+			"title": "The Shema",
+			"question": "What does it mean that the LORD is one?",
+			"summary": "“Hear, O Israel” is recited daily by Jews and was called the greatest commandment by Jesus. The four ways to translate it, and what each says.",
+			"passages": [
+				"Deuteronomy 6:4-9",
+				"Mark 12:28-34"
+			],
+			"see": [
+				"Deuteronomy 4:39",
+				"Zechariah 14:9",
+				"1 Corinthians 8:4-6",
+				"James 2:19",
+				"Romans 3:29-30"
+			],
+			"context": [
+				"The verse opens a speech of Moses: “Hear, O Israel: The LORD our God, the LORD is one”. What follows is a command to love him with everything one has, to teach the words to children, and to speak of them at home and on the road.",
+				"Asked for the first commandment of all, Jesus begins with the same verse. The scribe agrees, “he is one, and there is no other besides him”, and Jesus tells him: “You are not far from the kingdom of God”. On this point the two share one creed.",
+				"The rest of the New Testament repeats it. Paul writes “God is one”, and so does James, who adds that this is not enough: “Even the demons believe”."
+			],
+			"words": [
+				"H0259",
+				"H3068",
+				"G1520"
+			],
+			"language": [
+				"The Hebrew has four words and no verb: the LORD, our God, the LORD, <a href=\"/lexicon/h0259/\"><em>echad</em></a>. It can be read “the LORD is our God, the LORD is one”, “the LORD our God is one LORD”, or “the LORD is our God, the LORD alone”. <a href=\"/lexicon/h0259/\"><em>Echad</em></a> is the ordinary number one. It can count a group, as in “one people”, and the unity is then in the noun and not in the number."
+			],
+			"readings": [
+				{
+					"name": "God alone for Israel",
+					"text": "The verse asks for loyalty: the LORD and no other is Israel’s God. The command to love him follows from it. Many modern scholars read it so."
+				},
+				{
+					"name": "God is one in himself",
+					"text": "Later Jewish teachers read it as a statement about God’s being. Maimonides taught a unity without parts, unlike any other."
+				},
+				{
+					"name": "Christian",
+					"text": "God is one, and Father, Son and Spirit are that one God. Some argue that <em>echad</em> leaves room for this. The word by itself does not show it."
+				},
+				{
+					"name": "Muslim",
+					"text": "“Your God is one God” (Qur’an 2:163) says the same, and Qur’an 112 sets it out: one, with no child, no parent and no equal."
+				}
+			],
+			"history": [
+				"The Nash Papyrus, a leaf from Egypt of about the second century BCE, has the Ten Commandments with the Shema after them. The two were already used together."
+			],
+			"assessment": {
+				"text": "In its place the verse first asks Israel for undivided loyalty. By the time of Jesus it was the confession that there is one God, and he gives it as his own answer.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"macdonald",
+				"smith-monotheism",
+				"maimonides-principles",
+				"bauckham"
+			],
+			"related": [
+				"theology-proper/gods-beside-god",
+				"theology-proper/jesus-and-the-shema",
+				"theology-proper/unity-compared"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 6:4-9",
+					"Hear, O Israel"
+				],
+				[
+					"Deuteronomy 6:4-9",
+					"Hear, O Israel: The LORD our God, the LORD is one"
+				],
+				[
+					"Mark 12:28-34",
+					"he is one, and there is no other besides him"
+				],
+				[
+					"Mark 12:28-34",
+					"You are not far from the kingdom of God"
+				],
+				[
+					"James 2:19",
+					"Even the demons believe"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "gods-beside-god",
+			"title": "Other gods and the divine council",
+			"question": "Does the Hebrew Bible believe in other gods?",
+			"summary": "Some passages speak of many gods, and others say that there is only one. How both came to stand in the same Bible.",
+			"passages": [
+				"Deuteronomy 32:8-9",
+				"Psalm 82:1",
+				"Isaiah 44:6-8"
+			],
+			"see": [
+				"Exodus 15:11",
+				"Psalm 89:6-7",
+				"Psalm 95:3",
+				"Psalm 97:7",
+				"Judges 11:24",
+				"Deuteronomy 4:35",
+				"Isaiah 45:5-7",
+				"1 Kings 18:39"
+			],
+			"context": [
+				"Some passages speak of gods in the plural and do not explain them away. God “has taken his place in the divine council”. He is “a great King above all gods”. Jephthah says to the king of Ammon: “Will you not possess what Chemosh your god gives you to possess?”",
+				"In Deuteronomy 32 the Most High divides the nations “according to the number of the sons of God”, and Israel is the LORD’s portion. This is the text of a scroll from Qumran and close to the Greek. The standard Hebrew text has “the sons of Israel”.",
+				"Other passages leave no room. Moses says of the LORD that “there is no other besides him”. In Isaiah God says: “I am the first and I am the last; besides me there is no god”."
+			],
+			"words": [
+				"H0430",
+				"H0410",
+				"H5945"
+			],
+			"language": [
+				"<a href=\"/lexicon/h0430/\"><em>elohim</em></a> is plural in form. With a singular verb it means God, and with a plural verb gods. The same word can be used of angels, of spirits of the dead and of judges, by some readings."
+			],
+			"readings": [
+				{
+					"name": "Angels or judges",
+					"text": "The gods of these passages are heavenly servants or human rulers. Jewish and Christian readers have mostly read them so."
+				},
+				{
+					"name": "A belief that grew",
+					"text": "Israel first worshipped one God among others, then came to deny that there were any others. Most historians date the clear denial to the time of the exile."
+				},
+				{
+					"name": "Practical monotheism",
+					"text": "Bauckham and others answer that the LORD was always in a class of his own, as the only creator and ruler, whatever other beings were called."
+				},
+				{
+					"name": "Muslim",
+					"text": "All prophets taught that there is one God (Qur’an 21:25), and people fell away from it. Traces of other gods in the texts belong to that falling away."
+				}
+			],
+			"history": [
+				"Tablets from Ugarit on the coast of Syria, of about 1200 BCE, describe a council of the gods under El. The language of the psalms has close parallels there."
+			],
+			"assessment": {
+				"text": "The Hebrew Bible keeps both ways of speaking. Its latest and clearest voices deny that any other god exists. That an older way of speaking lies behind them is the best account of the evidence.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"smith-monotheism",
+				"macdonald",
+				"bauckham",
+				"tov"
+			],
+			"related": [
+				"theology-proper/the-shema",
+				"theology-proper/god-without-image",
+				"theology-proper/unity-compared"
+			],
+			"quotes": [
+				[
+					"Psalm 82:1",
+					"has taken his place in the divine council"
+				],
+				[
+					"Psalm 95:3",
+					"a great King above all gods"
+				],
+				[
+					"Judges 11:24",
+					"Will you not possess what Chemosh your god gives you to possess?"
+				],
+				[
+					"Deuteronomy 32:8-9",
+					"according to the number of the sons of God"
+				],
+				[
+					"Deuteronomy 4:35",
+					"there is no other besides him"
+				],
+				[
+					"Isaiah 44:6-8",
+					"I am the first and I am the last; besides me there is no god"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "god-without-image",
+			"title": "God without an image",
+			"question": "Can God be seen or pictured?",
+			"summary": "No form was seen at Sinai, yet Moses and the elders saw God. The ban on images, the cherubim, and what each tradition made of it.",
+			"passages": [
+				"Exodus 20:3-6",
+				"Deuteronomy 4:15-16",
+				"Isaiah 40:18"
+			],
+			"see": [
+				"Exodus 24:10",
+				"Exodus 33:20",
+				"Ezekiel 1:26",
+				"Exodus 25:18",
+				"2 Kings 18:4",
+				"1 Kings 12:28",
+				"1 Kings 8:27",
+				"1 Timothy 6:16",
+				"John 1:18",
+				"Colossians 1:15"
+			],
+			"context": [
+				"The commandment forbids “a carved image, or any likeness”, and says “You shall not bow down to them or serve them”. Deuteronomy gives the reason: “you saw no form on the day that the LORD spoke to you at Horeb”. Isaiah asks, “To whom then will you liken God”.",
+				"Other texts do speak of a form. The elders of Israel “saw the God of Israel”. Ezekiel sees on the throne “a likeness with a human appearance”, and guards his words. God tells Moses: “man shall not see me and live”.",
+				"Images were made too. Moses is told to make “two cherubim of gold” and a serpent of bronze. King Hezekiah later “broke in pieces the bronze serpent”, because the people made offerings to it."
+			],
+			"words": [
+				"H6459",
+				"H6754",
+				"H8544"
+			],
+			"language": [
+				"<a href=\"/lexicon/h6459/\"><em>pesel</em></a> is an image that has been cut or carved. <a href=\"/lexicon/h8544/\"><em>temunah</em></a>, form or likeness, is the word Deuteronomy uses for what was not seen."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "God has no body. Maimonides made this one of his principles and explained the hands and eyes of God in the Bible as figures of speech."
+				},
+				{
+					"name": "Christian",
+					"text": "The unseen God has been seen in Jesus, “the image of the invisible God”. On this ground the Second Council of Nicaea in 787 allowed images to be honoured, and kept worship for God. Many Protestants removed them again."
+				},
+				{
+					"name": "Muslim",
+					"text": "Nothing is like God (Qur’an 42:11), and no sight can grasp him (Qur’an 6:103). There are no images in worship."
+				}
+			],
+			"history": [
+				"Archaeologists have found no agreed image of the LORD from Judah. Drawings with an inscription at Kuntillet Ajrud, of about 800 BCE, are still debated."
+			],
+			"assessment": {
+				"text": "The ban on images of God is early and firm. The idea that God has no form at all is clear in Deuteronomy 4, while older stories speak of seeing him. The three traditions agree that no picture can hold him, and part over the incarnation.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"smith-monotheism",
+				"middleton",
+				"maimonides-principles",
+				"hess"
+			],
+			"related": [
+				"theology-proper/gods-beside-god",
+				"theology-proper/what-worship-means",
+				"theology-proper/unity-compared"
+			],
+			"quotes": [
+				[
+					"Exodus 20:3-6",
+					"a carved image, or any likeness"
+				],
+				[
+					"Exodus 20:3-6",
+					"You shall not bow down to them or serve them"
+				],
+				[
+					"Deuteronomy 4:15-16",
+					"you saw no form on the day that the LORD spoke to you at Horeb"
+				],
+				[
+					"Isaiah 40:18",
+					"To whom then will you liken God"
+				],
+				[
+					"Exodus 24:10",
+					"saw the God of Israel"
+				],
+				[
+					"Ezekiel 1:26",
+					"a likeness with a human appearance"
+				],
+				[
+					"Exodus 33:20",
+					"man shall not see me and live"
+				],
+				[
+					"Exodus 25:18",
+					"two cherubim of gold"
+				],
+				[
+					"2 Kings 18:4",
+					"broke in pieces the bronze serpent"
+				],
+				[
+					"Colossians 1:15",
+					"the image of the invisible God"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "jesus-and-the-shema",
+			"title": "Jesus and the one God",
+			"question": "How do Jesus and Paul speak of the one God?",
+			"summary": "Jesus calls the Father “the only true God”, and Paul sets one Lord beside one God. Whether this keeps the Shema or changes it.",
+			"passages": [
+				"John 17:3",
+				"1 Corinthians 8:4-6",
+				"Mark 10:17-18"
+			],
+			"see": [
+				"Mark 12:29",
+				"John 5:19",
+				"John 5:23",
+				"John 10:30",
+				"John 14:28",
+				"John 20:17",
+				"John 20:28",
+				"1 Timothy 2:5",
+				"Ephesians 4:4-6",
+				"Philippians 2:9-11",
+				"Isaiah 45:23"
+			],
+			"context": [
+				"Jesus prays to the Father as “the only true God”, and names himself as the one “whom you have sent”. A man who calls him good is told: “No one is good except God alone”. After the resurrection he speaks of “my God and your God”.",
+				"The same Gospel of John has him say “I and the Father are one” and “the Father is greater than I”. It ends its story with Thomas, who calls out “My Lord and my God!”",
+				"Paul takes up the words of the Shema: “there is one God, the Father”, and then “one Lord, Jesus Christ, through whom are all things”. In Philippians every knee bows to Jesus, in words that Isaiah has God say of himself, “to the glory of God the Father”."
+			],
+			"words": [
+				"G3441",
+				"G1520",
+				"G2316",
+				"G2962"
+			],
+			"language": [
+				"The Greek Bible has <a href=\"/lexicon/g2962/\"><em>kyrios</em></a>, Lord, where the Hebrew has the name of God. In 1 Corinthians 8:6 Paul uses the two words of the Shema, God and Lord, and gives one to the Father and one to Jesus. In John 17:3 <a href=\"/lexicon/g3441/\"><em>monos</em></a> means only."
+			],
+			"readings": [
+				{
+					"name": "Included in the one God",
+					"text": "Paul divides the Shema between Father and Son and so places Jesus within the identity of God. Bauckham argues this, and Hurtado finds the same in early worship."
+				},
+				{
+					"name": "The agent of the one God",
+					"text": "God is the Father alone. Jesus is the Lord he appointed, as a king or an envoy acts for the one who sent him. James McGrath and others read Paul and John so."
+				},
+				{
+					"name": "Muslim",
+					"text": "Jesus called people to worship God, “my Lord and your Lord” (Qur’an 5:72, 5:117). The words of John 17:3 and John 20:17 are seen as the trace of that message."
+				}
+			],
+			"history": [
+				"The Council of Nicaea confessed “one God, the Father almighty” and one Lord who is “of one substance with the Father”. It answered in new terms a question these texts leave open."
+			],
+			"assessment": {
+				"text": "Jesus and Paul both confess one God and usually mean the Father by the word. Paul already gives Jesus a place no other person has beside him. Whether that place is inside the one God was settled by later councils, not by these verses.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"bauckham",
+				"hurtado",
+				"mcgrath",
+				"dunn-christology",
+				"ehrman-god",
+				"nicaea"
+			],
+			"related": [
+				"theology-proper/the-shema",
+				"theology-proper/what-worship-means",
+				"theology-proper/to-whom-jesus-prayed"
+			],
+			"elsewhere": [
+				"did-jesus-claim",
+				"trinity-development"
+			],
+			"quotes": [
+				[
+					"John 17:3",
+					"the only true God"
+				],
+				[
+					"John 17:3",
+					"whom you have sent"
+				],
+				[
+					"Mark 10:17-18",
+					"No one is good except God alone"
+				],
+				[
+					"John 20:17",
+					"my God and your God"
+				],
+				[
+					"John 10:30",
+					"I and the Father are one"
+				],
+				[
+					"John 14:28",
+					"the Father is greater than I"
+				],
+				[
+					"John 20:28",
+					"My Lord and my God!"
+				],
+				[
+					"1 Corinthians 8:4-6",
+					"there is one God, the Father"
+				],
+				[
+					"1 Corinthians 8:4-6",
+					"one Lord, Jesus Christ, through whom are all things"
+				],
+				[
+					"Philippians 2:9-11",
+					"to the glory of God the Father"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "what-worship-means",
+			"title": "What worship means",
+			"question": "Was Jesus worshipped in the Gospels?",
+			"summary": "One Greek verb covers bowing to a king and worship of God. Who receives it in the Bible, who refuses it, and what it shows about Jesus.",
+			"passages": [
+				"Matthew 4:10",
+				"Matthew 14:33",
+				"Matthew 28:17",
+				"Revelation 22:8-9"
+			],
+			"see": [
+				"Matthew 2:11",
+				"Matthew 18:26",
+				"John 9:38",
+				"Luke 24:52",
+				"1 Chronicles 29:20",
+				"1 Samuel 24:8",
+				"Genesis 23:7",
+				"Daniel 2:46",
+				"Acts 10:25-26",
+				"Revelation 3:9",
+				"Revelation 5:12-13",
+				"Hebrews 1:6"
+			],
+			"context": [
+				"People in the Bible bow to people. Abraham “bowed to the Hittites”. David “bowed with his face to the earth and paid homage” to Saul. In 1 Chronicles the assembly “paid homage to the LORD and to the king” in one act.",
+				"Jesus quotes the law to Satan: “You shall worship the Lord your God and him only shall you serve”. Peter lifts Cornelius from the ground: “Stand up; I too am a man”. An angel says to John: “You must not do that!”",
+				"Jesus is worshipped several times in Matthew, and is not said to refuse. The disciples in the boat say “Truly you are the Son of God”. In Revelation every creature gives blessing “To him who sits on the throne and to the Lamb”."
+			],
+			"words": [
+				"H7812",
+				"G4352",
+				"G3000"
+			],
+			"language": [
+				"<a href=\"/lexicon/g4352/\"><em>proskyneō</em></a> is to bow down before someone. The Septuagint uses it for bowing to kings and to God. The ESV writes “worship” in one place and another word elsewhere: the servant in Matthew 18:26 does the same to his master, and there it says that he “fell on his knees”. <a href=\"/lexicon/g3000/\"><em>latreuō</em></a>, to serve God in worship, is not used of Jesus in the New Testament, unless Revelation 22:3 is an exception."
+			],
+			"readings": [
+				{
+					"name": "Divine worship",
+					"text": "The setting decides. After a miracle on the sea or the resurrection the bow is more than respect. Hurtado finds hymns, prayers and a meal in honour of Jesus within twenty years of his death."
+				},
+				{
+					"name": "Honour to a king",
+					"text": "The verb shows the respect due to the Messiah. The New Testament keeps <em>latreuō</em> for God, and James Dunn thinks that the first Christians did not simply worship Jesus as they worshipped God."
+				},
+				{
+					"name": "Muslim",
+					"text": "Worship belongs to God alone. Bowing in respect, as the family of Joseph did (Qur’an 12:100), belonged to earlier times."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The word alone proves nothing about who Jesus is, because kings and masters receive it too. That the risen Jesus was given honours which Jews kept for God is clear from Revelation, and probable for the churches of Paul.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"hurtado",
+				"dunn-worship",
+				"bauckham",
+				"gruber"
+			],
+			"related": [
+				"theology-proper/to-whom-jesus-prayed",
+				"theology-proper/jesus-and-the-shema",
+				"worship/prostration"
+			],
+			"elsewhere": [
+				"did-jesus-claim"
+			],
+			"quotes": [
+				[
+					"Genesis 23:7",
+					"bowed to the Hittites"
+				],
+				[
+					"1 Samuel 24:8",
+					"bowed with his face to the earth and paid homage"
+				],
+				[
+					"1 Chronicles 29:20",
+					"paid homage to the LORD and to the king"
+				],
+				[
+					"Matthew 4:10",
+					"You shall worship the Lord your God and him only shall you serve"
+				],
+				[
+					"Acts 10:25-26",
+					"Stand up; I too am a man"
+				],
+				[
+					"Revelation 22:8-9",
+					"You must not do that!"
+				],
+				[
+					"Matthew 14:33",
+					"Truly you are the Son of God"
+				],
+				[
+					"Revelation 5:12-13",
+					"To him who sits on the throne and to the Lamb"
+				],
+				[
+					"Matthew 18:26",
+					"fell on his knees"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "to-whom-jesus-prayed",
+			"title": "To whom Jesus prayed",
+			"question": "Whom did Jesus and his followers pray to?",
+			"summary": "Jesus prays to the Father in every Gospel. His followers pray to God through him, and a few times to him. All the evidence in one place.",
+			"passages": [
+				"Mark 1:35",
+				"Matthew 6:9",
+				"John 14:13-14",
+				"Acts 7:59"
+			],
+			"see": [
+				"Luke 6:12",
+				"Matthew 11:25",
+				"Matthew 26:39",
+				"Mark 15:34",
+				"John 17:1",
+				"John 16:23",
+				"Hebrews 5:7",
+				"Romans 8:34",
+				"Acts 4:24",
+				"Ephesians 3:14",
+				"1 Corinthians 1:2",
+				"1 Corinthians 16:22"
+			],
+			"context": [
+				"Jesus prays often. He rises early and goes to “a desolate place, and there he prayed”. Another time “all night he continued in prayer to God”. He prays to the Father, and on the cross he says “My God, my God”. Hebrews says that he prayed “with loud cries and tears, to him who was able to save him from death”.",
+				"He teaches his disciples to begin “Our Father in heaven”. In John he adds that they should ask in his name: “whatever you ask of the Father in my name, he will give it to you”.",
+				"The first churches mostly do this. They lift their voices “together to God”, and Paul says “I bow my knees before the Father”. A few times someone speaks to Jesus himself: Stephen as he dies, “Lord Jesus, receive my spirit”, and an old prayer that Paul keeps, “Our Lord, come!”"
+			],
+			"words": [
+				"G4336",
+				"G1941"
+			],
+			"language": [
+				"“Our Lord, come!” is <em>marana tha</em>, Aramaic words that Paul leaves in his Greek letter. They must come from believers who spoke Aramaic. In John 14:14 the best manuscripts have “ask me”, and some leave out “me”."
+			],
+			"readings": [
+				{
+					"name": "Trinitarian",
+					"text": "As a man Jesus prayed to his Father. As the Son he can be prayed to. The usual pattern is prayer to the Father, through the Son, in the Spirit."
+				},
+				{
+					"name": "To the Father only",
+					"text": "Origen, in his work On Prayer, argues that prayer in the full sense should be made to the Father alone, and not to Christ."
+				},
+				{
+					"name": "Muslim",
+					"text": "One who prays to God is a servant of God. Jesus was not too proud to be one (Qur’an 4:172)."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "Jesus prays to God and teaches others to do so. Prayer to Jesus is rare in the New Testament but early. The texts show both without explaining how they fit together.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"hurtado",
+				"dunn-worship",
+				"origen-prayer"
+			],
+			"related": [
+				"theology-proper/what-worship-means",
+				"theology-proper/jesus-and-the-shema",
+				"worship/hours-of-prayer"
+			],
+			"quotes": [
+				[
+					"Mark 1:35",
+					"a desolate place, and there he prayed"
+				],
+				[
+					"Luke 6:12",
+					"all night he continued in prayer to God"
+				],
+				[
+					"Mark 15:34",
+					"My God, my God"
+				],
+				[
+					"Hebrews 5:7",
+					"with loud cries and tears, to him who was able to save him from death"
+				],
+				[
+					"Matthew 6:9",
+					"Our Father in heaven"
+				],
+				[
+					"John 16:23",
+					"whatever you ask of the Father in my name, he will give it to you"
+				],
+				[
+					"Acts 4:24",
+					"together to God"
+				],
+				[
+					"Ephesians 3:14",
+					"I bow my knees before the Father"
+				],
+				[
+					"Acts 7:59",
+					"Lord Jesus, receive my spirit"
+				],
+				[
+					"1 Corinthians 16:22",
+					"Our Lord, come!"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "the-same-god",
+			"title": "Do they worship the same God?",
+			"question": "Do Jews, Christians and Muslims worship the same God?",
+			"summary": "Paul before the altar in Athens, Jesus with the Samaritan woman, and Abraham with Melchizedek: what the texts offer, and three honest answers.",
+			"passages": [
+				"Acts 17:22-23",
+				"John 4:22",
+				"Genesis 14:18-20"
+			],
+			"see": [
+				"Genesis 14:22",
+				"John 8:41-42",
+				"John 8:54",
+				"Malachi 2:10",
+				"Romans 3:29-30",
+				"Acts 14:15",
+				"1 Kings 18:39",
+				"Joshua 24:2"
+			],
+			"context": [
+				"Abraham takes a blessing from a priest of “God Most High” and then swears by “the LORD, God Most High”. He treats the God of Melchizedek as his own.",
+				"In Athens Paul points to an altar “To the unknown god”, and says: “What therefore you worship as unknown, this I proclaim to you”. To the Samaritan woman Jesus says “You worship what you do not know”. He does not say that she worships another.",
+				"There are harder words as well. In John 8 Jesus says of his opponents that God is the one they call “our God”, and that they do not know him. Elijah on Carmel makes the people choose."
+			],
+			"words": [
+				"H0410",
+				"H5945",
+				"G2316"
+			],
+			"language": [
+				"Arabic <em>Allah</em> is the word for God used by Christians and Jews who speak Arabic, and it stands in their Bibles. It is related to the Hebrew <a href=\"/lexicon/h0430/\"><em>elohim</em></a> and the Aramaic <em>elah</em> of Daniel and Ezra."
+			],
+			"readings": [
+				{
+					"name": "The same God, differently known",
+					"text": "All three worship the one creator, the God of Abraham. They disagree about what he is like and what he has done. Miroslav Volf argues this from the Christian side. The Second Vatican Council says that Muslims adore the one God."
+				},
+				{
+					"name": "Not the same",
+					"text": "For many Christians God is the Trinity, so that worship which denies the Son is aimed elsewhere. Maimonides counted Christians among idolaters in his law code. Later Jewish authorities mostly judged them less strictly."
+				},
+				{
+					"name": "Muslim",
+					"text": "“Our God and your God is one” (Qur’an 29:46). The Qur’an says this to Jews and Christians, and also calls it unbelief to say that God is the third of three (Qur’an 5:73)."
+				}
+			],
+			"history": [
+				"Jon Levenson warns against making Abraham the father of three equal religions: each tradition has an Abraham of its own."
+			],
+			"assessment": {
+				"text": "If the question is whom they mean, all three mean the one God who made the world and spoke to Abraham. If it is what they say of him, they contradict each other on the Trinity and the incarnation. Much of the quarrel comes from mixing the two questions.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"volf",
+				"levenson-abraham",
+				"nostra-aetate",
+				"maimonides-christians"
+			],
+			"related": [
+				"theology-proper/unity-compared",
+				"theology-proper/the-shema",
+				"worship/prostration"
+			],
+			"elsewhere": [
+				"same-god"
+			],
+			"quotes": [
+				[
+					"Genesis 14:18-20",
+					"God Most High"
+				],
+				[
+					"Genesis 14:22",
+					"the LORD, God Most High"
+				],
+				[
+					"Acts 17:22-23",
+					"To the unknown god"
+				],
+				[
+					"Acts 17:22-23",
+					"What therefore you worship as unknown, this I proclaim to you"
+				],
+				[
+					"John 4:22",
+					"You worship what you do not know"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "unity-compared",
+			"title": "The unity of God compared",
+			"question": "What do the three traditions mean by one God?",
+			"summary": "Yichud, Trinity and tawhid: three teachings about one God set side by side, with the verses each one rests on and where they part.",
+			"passages": [
+				"Isaiah 45:5-7",
+				"Matthew 28:19",
+				"1 Timothy 2:5"
+			],
+			"see": [
+				"Deuteronomy 6:4",
+				"Exodus 34:6-7",
+				"Numbers 23:19",
+				"2 Corinthians 13:14",
+				"John 1:1",
+				"1 John 5:7-8",
+				"Isaiah 46:9"
+			],
+			"context": [
+				"All three begin from the same ground: “I am the LORD, and there is no other, besides me there is no God”. One God made everything, knows everything and will judge.",
+				"Christians add verses that name three together: “in the name of the Father and of the Son and of the Holy Spirit”, and the blessing of 2 Corinthians 13. Another verse has “one God, and there is one mediator between God and men, the man Christ Jesus”. No verse of the Bible says that God is three persons in one being.",
+				"Jews and Muslims point to “God is not man, that he should lie, or a son of man”. In its place the verse is about God keeping his word."
+			],
+			"words": [
+				"H0259",
+				"G2316"
+			],
+			"language": [
+				"The words that mark the three teachings are not in the scriptures as nouns. Trinity, in Latin <em>trinitas</em>, is first found in Tertullian. <em>Yichud</em> and <em>tawhid</em>, making or declaring God one, come from the words for one in Hebrew and Arabic. The Qur’an has the number itself (Qur’an 112:1)."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "God is one, without parts, body or partner. The prayers say so morning and evening."
+				},
+				{
+					"name": "Christian",
+					"text": "God is one being in three persons, Father, Son and Holy Spirit. The Son became man. The creed of 381 is shared by almost all churches. Unitarians and some others do not accept it."
+				},
+				{
+					"name": "Muslim",
+					"text": "God is one in his lordship, in his right to be worshipped, and in his names and attributes. To give any other a share in these is the one sin that is not forgiven to a person who dies in it (Qur’an 4:48)."
+				}
+			],
+			"history": [
+				"The three have argued about this from the start, and borrowed each other’s tools. Maimonides wrote in Arabic, against ideas he had met in Christian and Muslim theology."
+			],
+			"assessment": {
+				"text": "Jewish and Muslim teachings of unity are close to one another, and closest to the plain wording of Isaiah. The doctrine of the Trinity is a Christian reading of the New Testament, put in its final form in the fourth century. It is meant to guard the belief in one God, and Jews and Muslims do not think that it does.",
+				"confidence": "established",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"maimonides-principles",
+				"constantinople",
+				"tertullian-praxeas",
+				"bauckham",
+				"mcgrath"
+			],
+			"related": [
+				"theology-proper/the-shema",
+				"theology-proper/the-same-god",
+				"theology-proper/jesus-and-the-shema"
+			],
+			"elsewhere": [
+				"tawhid",
+				"trinity-development"
+			],
+			"quotes": [
+				[
+					"Isaiah 45:5-7",
+					"I am the LORD, and there is no other, besides me there is no God"
+				],
+				[
+					"Matthew 28:19",
+					"in the name of the Father and of the Son and of the Holy Spirit"
+				],
+				[
+					"1 Timothy 2:5",
+					"one God, and there is one mediator between God and men, the man Christ Jesus"
+				],
+				[
+					"Numbers 23:19",
+					"God is not man, that he should lie, or a son of man"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
 }
