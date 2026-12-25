@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.79
+
+Home page width, 25 December 2026. Nothing removed, nothing renamed.
+
+### Fixed
+- Every section of the home page is as wide as the header and the commentary cards. The tiles, the popular passages, the readings and the note on our approach stood in a narrow column between them.
+- A gap between a section heading of the home page and the tiles or passages under it.
+
 ## 0.10.78
 
 Knowledge graph and research API, 25 December 2026. Nothing removed, nothing renamed.
