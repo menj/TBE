@@ -31,5 +31,6 @@
 .tbe-history__entry > p { margin: 0.5rem 0; }
 
 @media print {
+	.tbe-history__creeds { min-width: 0; }
 	.tbe-history__entry, .tbe-history__quote { break-inside: avoid; }
 }
