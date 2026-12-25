@@ -190,6 +190,8 @@ function tbe_seo_route_description( array $request ): string {
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'concordance'        => __( 'Every place a Hebrew or Greek word of the Bible is used: search by meaning, Strong\'s number or grammar, and see the word, its form and the verse.', 'tbe-child' ),
 		'word-frequency'     => __( 'How often each Hebrew and Greek word is used in a testament, a book or a chapter of the Bible, and which words stand out there.', 'tbe-child' ),
+		'graph'              => __( 'Choose a person, a place, a passage or a subject, and see the names, studies, councils and events that meet in the same verses.', 'tbe-child' ),
+		'api'                => __( 'A free, read-only API for Bible names, places, families, dates and links as JSON: addresses, examples, licences and limits.', 'tbe-child' ),
 		'atlas'              => __( 'Maps of the places the Bible names, with their modern names, how sure each site is, and seven journeys from Abraham to Paul.', 'tbe-child' ),
 		'genealogy'          => __( 'The families of the Bible: search a person, see how two people are related, and compare the two family lines of Jesus name by name.', 'tbe-child' ),
 		'chronology'         => __( 'The ages of Genesis in the Hebrew, Samaritan and Greek texts, the reigns of the kings, and the events that other records can date.', 'tbe-child' ),
@@ -250,7 +252,7 @@ function tbe_seo_meta( bool $fresh = false ): array {
 		$meta['route'] = true;
 		$title         = tbe_seo_route_title();
 		$meta['title'] = '' === $title ? $site : $title . ' | ' . $site;
-		if ( in_array( $request['view'], array( 'search', 'missing', 'encyclopedia-name' ), true ) || is_404() || ( 'encyclopedia-entry' === $request['view'] && ! TBE_Encyclopedia::listed( TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) ) || ( 'genealogy-person' === $request['view'] && ! TBE_Genealogy::listed( (string) $request['person']['id'] ) ) ) {
+		if ( in_array( $request['view'], array( 'search', 'missing', 'encyclopedia-name', 'graph-node' ), true ) || is_404() || ( 'encyclopedia-entry' === $request['view'] && ! TBE_Encyclopedia::listed( TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) ) || ( 'genealogy-person' === $request['view'] && ! TBE_Genealogy::listed( (string) $request['person']['id'] ) ) ) {
 			$meta['noindex'] = true;
 		} else {
 			$meta['description'] = tbe_seo_route_description( $request );

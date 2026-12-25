@@ -296,6 +296,10 @@ add_action(
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_style( 'tbe-history', 'assets/css/history.css', array( 'tbe-evidence' ) );
 		}
+		// The knowledge graph and the handbook of the research API (0.10.78).
+		if ( $request && in_array( $request['view'], array( 'graph', 'graph-node', 'api' ), true ) ) {
+			tbe_enqueue_theme_style( 'tbe-graph', 'assets/css/graph.css', array( 'tbe-components' ) );
+		}
 		// The atlas, the genealogies and the chronology (0.10.77), and the small map of a place in the encyclopedia.
 		if ( $request && in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'chronology', 'encyclopedia-entry' ), true ) ) {
 			tbe_enqueue_theme_style( 'tbe-atlas', 'assets/css/atlas.css', array( 'tbe-components' ) );
@@ -338,7 +342,7 @@ add_action(
 		}
 
 		// The concordance, word frequency, the encyclopedia and the search's choices (0.10.68).
-		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) || in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person' ), true ) ) ) {
+		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) || in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'graph', 'graph-node', 'api' ), true ) ) ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
 			tbe_enqueue_theme_style( 'tbe-study-tools', 'assets/css/study-tools.css', array( 'tbe-filters' ) );

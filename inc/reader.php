@@ -71,6 +71,12 @@ function tbe_render_view( array $request ): string {
 			return tbe_view_concordance( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
 		case 'word-frequency':
 			return tbe_view_word_frequency( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'graph':
+			return tbe_view_graph( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'graph-node':
+			return tbe_view_graph_node( (array) $request['node'] );
+		case 'api':
+			return tbe_view_api();
 		case 'atlas':
 			return tbe_view_atlas( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
 		case 'atlas-journey':

@@ -87,7 +87,7 @@ function wp_kses_post( $s ) {
 	return (string) $s; }
 function tbe_glossary_terms() {
 	return array(); }
-foreach ( array( 'bible', 'canon', 'interlinear', 'lexicon', 'filters', 'hubs', 'theology', 'translations', 'passages', 'rate-limit', 'grammar', 'concordance', 'word-frequency', 'encyclopedia', 'atlas', 'genealogy', 'search' ) as $tbe_file ) {
+foreach ( array( 'bible', 'canon', 'interlinear', 'lexicon', 'filters', 'hubs', 'theology', 'translations', 'passages', 'rate-limit', 'grammar', 'concordance', 'word-frequency', 'encyclopedia', 'atlas', 'genealogy', 'graph', 'search' ) as $tbe_file ) {
 	require_once TBE_DIR . '/inc/' . $tbe_file . '.php';
 }
 

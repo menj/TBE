@@ -62,6 +62,10 @@ add_action(
 		// The concordance, word frequency and the encyclopedia: its letters, its entries and the names several share (0.10.68).
 		add_rewrite_rule( '^concordance/?$', 'index.php?tbe_view=concordance', 'top' );
 		add_rewrite_rule( '^word-frequency/?$', 'index.php?tbe_view=word-frequency', 'top' );
+		// The knowledge graph and the handbook of the research API (0.10.78).
+		add_rewrite_rule( '^graph/?$', 'index.php?tbe_view=graph', 'top' );
+		add_rewrite_rule( '^graph/([a-z-]+)/([a-z0-9-]+)/?$', 'index.php?tbe_view=graph-node&tbe_lang=$matches[1]&tbe_ms=$matches[2]', 'top' );
+		add_rewrite_rule( '^research-api/?$', 'index.php?tbe_view=api', 'top' );
 		// The atlas and its journeys, the genealogies and the chronology (0.10.77).
 		add_rewrite_rule( '^atlas/?$', 'index.php?tbe_view=atlas', 'top' );
 		add_rewrite_rule( '^atlas/([a-z0-9-]+)/?$', 'index.php?tbe_view=atlas-journey&tbe_ms=$matches[1]', 'top' );
@@ -103,8 +107,18 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'councils' === $view || 'creeds' === $view || 'movements' === $view || 'doctrine' === $view || 'fathers' === $view || 'authors' === $view || 'canon' === $view || 'second-temple' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view || 'atlas' === $view || 'genealogy' === $view || 'chronology' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'councils' === $view || 'creeds' === $view || 'movements' === $view || 'doctrine' === $view || 'fathers' === $view || 'authors' === $view || 'canon' === $view || 'second-temple' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view || 'atlas' === $view || 'genealogy' === $view || 'chronology' === $view || 'graph' === $view || ( 'api' === $view && tbe_api_on() ) ) {
 		return $request = array( 'view' => $view );
+	}
+	if ( 'api' === $view ) {
+		return $request = array( 'view' => 'missing' ); // The API is switched off.
+	}
+	if ( 'graph-node' === $view ) {
+		$node           = tbe_graph_node( sanitize_key( (string) get_query_var( 'tbe_lang' ) ), sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $node ? array(
+			'view' => 'graph-node',
+			'node' => $node,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'atlas-journey' === $view || 'genealogy-person' === $view ) {
 		$id             = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
@@ -585,6 +599,16 @@ add_filter(
 				break;
 			case 'word-frequency':
 				$parts['title'] = __( 'Word frequency', 'tbe-child' );
+				break;
+			case 'graph':
+				$parts['title'] = __( 'Knowledge Graph: how the Bible is joined up', 'tbe-child' );
+				break;
+			case 'graph-node':
+				/* translators: %s: name, passage or page */
+				$parts['title'] = sprintf( __( '%s in the knowledge graph', 'tbe-child' ), (string) $request['node']['title'] );
+				break;
+			case 'api':
+				$parts['title'] = __( 'Research API: Bible names, places and links as JSON', 'tbe-child' );
 				break;
 			case 'atlas':
 				$parts['title'] = __( 'Biblical Atlas: where the places of the Bible were', 'tbe-child' );

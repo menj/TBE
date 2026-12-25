@@ -1,0 +1,29 @@
+/* The knowledge graph and the pages of the research API (0.10.78): /graph/ and /research-api/. */
+
+.tbe-graph__map { display: none; width: 100%; height: auto; margin: 1.5rem 0; font-family: var(--tbe-ui); }
+.tbe-graph__line { fill: none; stroke: var(--tbe-line); stroke-width: 1.5px; }
+.tbe-graph__centre { fill: var(--tbe-accent); }
+.tbe-graph__name { font-size: 16px; font-weight: 600; fill: var(--tbe-surface); dominant-baseline: central; }
+.tbe-graph__group { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; fill: var(--tbe-muted); dominant-baseline: central; }
+.tbe-graph__label { font-size: 15.5px; fill: var(--tbe-ink); dominant-baseline: central; }
+.tbe-graph__dot { stroke: var(--tbe-surface); stroke-width: 1px; }
+.tbe-graph__dot--name { fill: var(--tbe-accent); }
+.tbe-graph__dot--passage { fill: var(--tbe-ink); }
+.tbe-graph__dot--page { fill: var(--tbe-gold); }
+.tbe-graph__map a:hover .tbe-graph__label { fill: var(--tbe-accent); text-decoration: underline; }
+.tbe-graph__more { font-family: var(--tbe-ui); font-size: 0.9rem; }
+
+/* The labels are too small to read on a phone; the lists say the same. */
+@media (min-width: 48rem) {
+	.tbe-graph__map { display: block; }
+}
+
+.tbe-api code { font-size: 0.88em; overflow-wrap: anywhere; }
+.tbe-api pre { padding: 1rem 1.25rem; overflow-x: auto; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); font-size: 0.82rem; line-height: 1.6; }
+.tbe-api pre code { font-size: inherit; overflow-wrap: normal; }
+.tbe-api__path { margin: 2rem 0 0.35rem; font-family: var(--tbe-ui); font-size: 1rem; }
+.tbe-api__params { margin: 0.5rem 0; padding-inline-start: 1.2rem; }
+
+@media print {
+	.tbe-graph__map { display: none; }
+}
