@@ -14,7 +14,7 @@
 .tbe-live__toolbar {
 	position: absolute; z-index: 99980; display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; max-width: calc(100vw - 1rem); box-sizing: border-box;
 	padding: .35rem .45rem .35rem .8rem; border: 1px solid var(--tbe-line); border-radius: 999px;
-	background: var(--tbe-surface); box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+	background: var(--tbe-surface); box-shadow: 0 6px 18px rgb(0, 0, 0, .18);
 }
 .tbe-live__toolbar[hidden] { display: none; }
 .tbe-live__range { color: var(--tbe-muted); font: 600 .75rem var(--tbe-ui); white-space: nowrap; }
@@ -75,13 +75,13 @@
 .tbe-live__open {
 	position: fixed; right: 1rem; bottom: 1rem; z-index: 99990; padding: .6rem 1.1rem;
 	border-color: var(--tbe-gold); background: var(--tbe-accent); color: #fff; font-size: .85rem;
-	box-shadow: 0 4px 14px rgba(0, 0, 0, .25);
+	box-shadow: 0 4px 14px rgb(0, 0, 0, .25);
 }
 .tbe-live__dialog {
 	position: fixed; z-index: 99999; right: 1rem; bottom: 1rem; display: grid; gap: .7rem;
 	width: min(34rem, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); overflow: auto; box-sizing: border-box;
 	padding: 1rem 1.1rem; border: 1px solid var(--tbe-line); border-radius: 14px;
-	background: var(--tbe-surface); color: var(--tbe-ink); box-shadow: 0 16px 40px rgba(0, 0, 0, .25);
+	background: var(--tbe-surface); color: var(--tbe-ink); box-shadow: 0 16px 40px rgb(0, 0, 0, .25);
 }
 .tbe-live__dialog[hidden] { display: none; }
 .tbe-article__bar { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.82
+
+Development tools only; nothing on the site changes. Nothing removed, nothing renamed.
+
+### Changed
+- stylelint 18.2.0 and stylelint-config-standard 41.1.0 (together, since each needs the other's major version), replacing the two Dependabot pull requests that could not be merged one at a time. `.stylelintrc.json` drops `declaration-block-single-line-max-declarations`, which stylelint no longer has.
+- Seven stylesheets write `rgb(0, 0, 0, 0.15)` for `rgba(0, 0, 0, 0.15)`, the same colour, as the new `color-function-alias-notation` rule asks; `print.css` loses two `page-break-*` lines that repeated the `break-*` lines beside them.
+
 ## 0.10.81
 
 Owner request, 20 December 2026: "must show Samaritan text by default, side-by-side as an option". Nothing removed, nothing renamed.

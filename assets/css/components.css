@@ -21,7 +21,7 @@
 	background: var(--tbe-ink);
 	color: var(--tbe-paper);
 	border-radius: 3px;
-	box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+	box-shadow: 0 6px 24px rgb(0, 0, 0, 0.25);
 	font-family: var(--tbe-ui);
 	font-size: 0.85rem;
 	line-height: 1.5;
