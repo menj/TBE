@@ -221,10 +221,9 @@ body:has(.tbe-hero) .tbe-hero .tbe-search input[type="search"]:focus { border-co
 	transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 .tbe-passages a:hover, .tbe-passages a:focus-visible { border-color: var(--tbe-gold); background: color-mix(in srgb, var(--tbe-gold) 16%, var(--tbe-surface)); }
-.tbe-tiles.tbe-tiles--pair { max-width: 36rem; margin-inline: auto; }
 @media (min-width: 48rem) { .tbe-tiles.tbe-tiles--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .tbe-passages a { transition: none; } }
-.tbe-approach { max-width: 40rem; margin: calc(-1 * clamp(1rem, 3vw, 2rem)) auto clamp(2.5rem, 6vw, 4rem); padding-inline-start: 1rem; border-inline-start: 3px solid var(--tbe-gold); color: var(--tbe-muted); font-size: 0.95rem; }
+.tbe-approach { margin: calc(-1 * clamp(1rem, 3vw, 2rem)) auto clamp(2.5rem, 6vw, 4rem); padding-inline-start: 1rem; border-inline-start: 3px solid var(--tbe-gold); color: var(--tbe-muted); font-size: 0.95rem; }
 .tbe-approach p { margin: 0; }
 .tbe-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; padding: 0; margin: 0 0 clamp(2.5rem, 6vw, 4rem); list-style: none; }
 .tbe-tiles > li { margin: 0; }
@@ -286,6 +285,15 @@ body:has(.tbe-hero) .tbe-hero .tbe-search input[type="search"]:focus { border-co
 .tbe-next { margin-block: 0.5rem clamp(2.5rem, 6vw, 4rem); }
 .tbe-main > .tbe-ornament { text-align: center; }
 .tbe-cards + .tbe-ornament { margin-top: clamp(2.5rem, 6vw, 4rem); }
+
+/* Every section of the home page is as wide as the header, the commentary cards and the footer (0.10.79). By class, so a
+   home page edited in the Site Editor has it too. */
+.home .tbe-main > :is(.tbe-quick, .tbe-ornament, .tbe-tiles, .tbe-passages, .tbe-section-lede, .tbe-approach, .tbe-cards, .tbe-next) {
+	width: 100%;
+	max-width: var(--wp--style--global--wide-size, 72rem);
+	box-sizing: border-box;
+}
+.home .tbe-main > .tbe-ornament:has(+ :is(.tbe-tiles, .tbe-passages)) { margin-bottom: 1.25rem; }
 
 /* Section chips ---------------------------------------------------------- */
 .tbe-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0; }

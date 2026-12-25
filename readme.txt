@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.78
+Stable tag: 0.10.79
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -194,6 +194,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.79 =
+* The sections of the home page are all as wide as the header and the commentary cards.
 
 = 0.10.78 =
 * A Knowledge Graph, at /graph/: choose a name, a passage or a subject and see the names, studies, councils, writers and events that meet in the same verses.
@@ -494,6 +497,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.79 =
+A wider home page. Nothing to do by hand.
 
 = 0.10.78 =
 New pages at /graph/ and /research-api/. The API is on; switch it off on the General tab. Open an admin screen once after the update.
