@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.10.77
+
+Atlas, genealogies and chronology, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Biblical Atlas** at `/atlas/` (`inc/atlas.php`, `data/atlas/`, `assets/js/atlas.js`): 1,210 places on three maps, drawn on the server as SVG, each with its modern name and how far modern works agree on the site. The list filters by name, book and agreement. The script adds zoom, drag and a card for a place.
+- Seven journeys at `/atlas/{journey}/`: Abraham, the ark, Elijah, and Paul's three journeys and his voyage to Rome, stop by stop with the verses.
+- **Genealogy Explorer** at `/genealogy/` (`inc/genealogy.php`, `data/family.json`): 2,029 people. One name shows a family; two names show how they are related, step by step. `/genealogy/{person}/` has the line back and the descendants. The two family lines of Jesus stand side by side (`data/genealogies.json`).
+- **Bible Chronology** at `/chronology/` (`inc/chronology.php`, `data/chronology.json`): the ages of Genesis 5 and 11 in the Hebrew, Samaritan and Greek texts with their sums, the reigns of the 39 kings beside Thiele's dates, and 39 dated events with how each is known.
+- A small map on the encyclopedia page of a place, and a link to the family on that of a person.
+- Three pictures, thirteen sources, `tools/build_atlas.py`, `tools/build_family.py` and `tools/test_research.php`.
+
+### Changed
+- `tbe_filter_search()` takes the name of its field as a fourth value, `q` when it is left out.
+- The Sources page credits OpenBible.info, OpenStreetMap and Natural Earth.
+
+## 0.10.76
+
+Featured pictures, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- A picture over the title of each section, study and book page, with its caption and its credit (`inc/featured.php`, `data/featured.json`, `assets/img/featured/`, `assets/css/featured.css`): 48 manuscripts, prints, photographs, paintings and objects, all CC0, from The Metropolitan Museum of Art and The Cleveland Museum of Art. Chapters, interlinears and entries keep their plain reading page.
+- The same pictures on the tiles of the home page.
+- The `tbe/featured` block in the commentary, commentary list and index templates. An entry with its own featured image shows that one.
+- The page's picture as `og:image`, `twitter:image` and `primaryImageOfPage`, in place of the brand card.
+- The setting `featured_pictures` on the Appearance tab, and the filter `tbe_featured_picture`.
+- `tools/build_featured.py` cuts the pictures; `tools/test_featured.php` checks them.
+
+### Changed
+- The commentary list is headed "Commentary", not "Archives: Commentary", and its entries are second-level headings.
+- The Sources page credits both museums.
+- The "Jewish" label on the book pages is darker, so that it reads clearly on its ground.
+
 ## 0.10.75
 
 How the Bible came to be, 25 December 2026. Nothing removed, nothing renamed.

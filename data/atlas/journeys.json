@@ -1,0 +1,424 @@
+{
+ "journeys": [
+  {
+   "id": "abraham",
+   "title": "Abraham from Ur to Hebron",
+   "summary": "Genesis takes Abraham from Ur to Haran, through Canaan to Egypt and back, and to the oaks of Mamre at Hebron, where the family has its grave.",
+   "stops": [
+    [
+     "ur-1",
+     "Genesis 11:31",
+     "The family leaves Ur"
+    ],
+    [
+     "haran",
+     "Genesis 11:31",
+     "They settle in Haran, and Terah dies there"
+    ],
+    [
+     "shechem",
+     "Genesis 12:6",
+     "God promises the land"
+    ],
+    [
+     "bethel-1",
+     "Genesis 12:8",
+     "He builds an altar"
+    ],
+    [
+     "egypt",
+     "Genesis 12:10",
+     "A famine drives him south"
+    ],
+    [
+     "hebron",
+     "Genesis 13:18",
+     "He settles by the oaks of Mamre"
+    ],
+    [
+     "gerar",
+     "Genesis 20:1",
+     "He stays with Abimelech"
+    ],
+    [
+     "beersheba-1",
+     "Genesis 21:31",
+     "They swear an oath at the well"
+    ]
+   ],
+   "note": "The stops are those the book names. The road between them is not known."
+  },
+  {
+   "id": "ark",
+   "title": "The ark among the Philistines",
+   "summary": "The ark is lost at Ebenezer, sent from city to city by the Philistines, returned on a cart, and brought by David to Jerusalem.",
+   "stops": [
+    [
+     "shiloh",
+     "1 Samuel 4:4",
+     "The ark is fetched from the shrine"
+    ],
+    [
+     "ebenezer-1",
+     "1 Samuel 5:1",
+     "The Philistines capture it"
+    ],
+    [
+     "ashdod",
+     "1 Samuel 5:1",
+     "Dagon falls before it"
+    ],
+    [
+     "gath-1",
+     "1 Samuel 5:8",
+     "The people fall sick"
+    ],
+    [
+     "ekron",
+     "1 Samuel 5:10",
+     "The city begs for it to go"
+    ],
+    [
+     "beth-shemesh-1",
+     "1 Samuel 6:12",
+     "The cows bring it home"
+    ],
+    [
+     "kiriath-jearim",
+     "1 Samuel 7:1",
+     "It stays for twenty years"
+    ],
+    [
+     "jerusalem",
+     "2 Samuel 6:12",
+     "David brings it to his city"
+    ]
+   ]
+  },
+  {
+   "id": "elijah",
+   "title": "The travels of Elijah",
+   "summary": "From the brook Cherith to a widow in Sidon, from Carmel to the mountain of God, and to the far side of the Jordan.",
+   "stops": [
+    [
+     "cherith",
+     "1 Kings 17:3",
+     "Ravens feed him"
+    ],
+    [
+     "zarephath",
+     "1 Kings 17:9",
+     "A widow takes him in"
+    ],
+    [
+     "mount-carmel",
+     "1 Kings 18:19",
+     "He meets the prophets of Baal"
+    ],
+    [
+     "jezreel-2",
+     "1 Kings 18:46",
+     "He runs before the king"
+    ],
+    [
+     "beersheba-1",
+     "1 Kings 19:3",
+     "He flees for his life"
+    ],
+    [
+     "mount-sinai",
+     "1 Kings 19:8",
+     "He hears a low whisper"
+    ],
+    [
+     "damascus",
+     "1 Kings 19:15",
+     "He is sent to anoint a king"
+    ],
+    [
+     "bethel-1",
+     "2 Kings 2:2",
+     "Elisha will not leave him"
+    ],
+    [
+     "jericho-1",
+     "2 Kings 2:4",
+     "They go down together"
+    ],
+    [
+     "jordan",
+     "2 Kings 2:6",
+     "They cross on dry ground"
+    ]
+   ]
+  },
+  {
+   "id": "paul-1",
+   "title": "Paul’s first journey",
+   "summary": "Barnabas and Paul sail from Antioch to Cyprus and go up into the cities of the south of Asia Minor, by the account of Acts 13 and 14.",
+   "stops": [
+    [
+     "antioch-1",
+     "Acts 13:1",
+     "The church sends them"
+    ],
+    [
+     "seleucia",
+     "Acts 13:4",
+     "They take ship"
+    ],
+    [
+     "salamis",
+     "Acts 13:5",
+     "They speak in the synagogues"
+    ],
+    [
+     "paphos",
+     "Acts 13:6",
+     "They meet the proconsul"
+    ],
+    [
+     "perga",
+     "Acts 13:13",
+     "John leaves them"
+    ],
+    [
+     "antioch-2",
+     "Acts 13:14",
+     "Paul preaches on the Sabbath"
+    ],
+    [
+     "iconium",
+     "Acts 13:51",
+     "The city is divided"
+    ],
+    [
+     "lystra",
+     "Acts 14:8",
+     "The crowd takes them for gods, then stones Paul"
+    ],
+    [
+     "derbe",
+     "Acts 14:20",
+     "They turn back here"
+    ],
+    [
+     "attalia",
+     "Acts 14:25",
+     "They go down to the sea"
+    ],
+    [
+     "antioch-1",
+     "Acts 14:26",
+     "They return"
+    ]
+   ]
+  },
+  {
+   "id": "paul-2",
+   "title": "Paul’s second journey",
+   "summary": "Paul crosses into Macedonia and Greece, by the account of Acts 15 to 18, and stays a year and a half in Corinth.",
+   "stops": [
+    [
+     "antioch-1",
+     "Acts 15:35",
+     "Paul and Barnabas part"
+    ],
+    [
+     "derbe",
+     "Acts 16:1",
+     "He goes overland"
+    ],
+    [
+     "lystra",
+     "Acts 16:1",
+     "Timothy joins him"
+    ],
+    [
+     "troas",
+     "Acts 16:8",
+     "He sees a man of Macedonia in a vision"
+    ],
+    [
+     "neapolis",
+     "Acts 16:11",
+     "They land in Europe"
+    ],
+    [
+     "philippi",
+     "Acts 16:12",
+     "Lydia is baptised, and Paul is jailed"
+    ],
+    [
+     "thessalonica",
+     "Acts 17:1",
+     "A mob drives them out"
+    ],
+    [
+     "berea",
+     "Acts 17:10",
+     "The Jews there examine the scriptures"
+    ],
+    [
+     "athens",
+     "Acts 17:15",
+     "He speaks at the Areopagus"
+    ],
+    [
+     "corinth",
+     "Acts 18:1",
+     "He is brought before Gallio"
+    ],
+    [
+     "ephesus",
+     "Acts 18:19",
+     "A short stay"
+    ],
+    [
+     "caesarea",
+     "Acts 18:22",
+     "He lands"
+    ],
+    [
+     "antioch-1",
+     "Acts 18:22",
+     "He returns"
+    ]
+   ]
+  },
+  {
+   "id": "paul-3",
+   "title": "Paul’s third journey",
+   "summary": "Paul spends about three years in Ephesus, goes round Greece again, and comes to Jerusalem, by the account of Acts 18 to 21.",
+   "stops": [
+    [
+     "antioch-1",
+     "Acts 18:22",
+     "He sets out"
+    ],
+    [
+     "ephesus",
+     "Acts 19:1",
+     "He teaches daily, and the silversmiths riot"
+    ],
+    [
+     "troas",
+     "Acts 20:6",
+     "Eutychus falls from a window"
+    ],
+    [
+     "assos",
+     "Acts 20:13",
+     "He comes by land"
+    ],
+    [
+     "mitylene",
+     "Acts 20:14",
+     "By sea along the coast"
+    ],
+    [
+     "miletus",
+     "Acts 20:15",
+     "He takes leave of the elders"
+    ],
+    [
+     "cos",
+     "Acts 21:1",
+     "By sea"
+    ],
+    [
+     "rhodes-1",
+     "Acts 21:1",
+     "By sea"
+    ],
+    [
+     "patara",
+     "Acts 21:1",
+     "They change ship"
+    ],
+    [
+     "tyre",
+     "Acts 21:3",
+     "A week with the disciples"
+    ],
+    [
+     "ptolemais",
+     "Acts 21:7",
+     "One day"
+    ],
+    [
+     "caesarea",
+     "Acts 21:8",
+     "Agabus foretells his arrest"
+    ],
+    [
+     "jerusalem",
+     "Acts 21:15",
+     "He is arrested in the temple"
+    ]
+   ]
+  },
+  {
+   "id": "paul-rome",
+   "title": "Paul’s voyage to Rome",
+   "summary": "A prisoner is sent to Caesar, wrecked on Malta, and brought to Rome, by the account of Acts 27 and 28, much of it told as “we”.",
+   "stops": [
+    [
+     "caesarea",
+     "Acts 25:4",
+     "He is held here, and appeals to Caesar"
+    ],
+    [
+     "sidon",
+     "Acts 27:3",
+     "He may visit his friends"
+    ],
+    [
+     "myra",
+     "Acts 27:5",
+     "They change to a ship of Alexandria"
+    ],
+    [
+     "fair-havens",
+     "Acts 27:8",
+     "Paul warns against sailing on"
+    ],
+    [
+     "cauda",
+     "Acts 27:16",
+     "The storm takes them"
+    ],
+    [
+     "malta",
+     "Acts 28:1",
+     "The ship is wrecked"
+    ],
+    [
+     "syracuse",
+     "Acts 28:12",
+     "Three days"
+    ],
+    [
+     "rhegium",
+     "Acts 28:13",
+     "One day"
+    ],
+    [
+     "puteoli",
+     "Acts 28:13",
+     "They find brothers"
+    ],
+    [
+     "three-taverns",
+     "Acts 28:15",
+     "Believers come to meet him"
+    ],
+    [
+     "rome",
+     "Acts 28:16",
+     "He lives in his own lodging under guard"
+    ]
+   ]
+  }
+ ]
+}

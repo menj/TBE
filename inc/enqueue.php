@@ -281,7 +281,7 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
 		// The evidence database and the questions index (0.10.65) share the filter form with the Words of Jesus.
-		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty', 'prophecies', 'prophecy', 'lost-books', 'councils', 'council', 'creeds', 'movements', 'movement', 'doctrine', 'fathers', 'father', 'authors', 'author', 'canon', 'second-temple' ), true );
+		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty', 'prophecies', 'prophecy', 'lost-books', 'councils', 'council', 'creeds', 'movements', 'movement', 'doctrine', 'fathers', 'father', 'authors', 'author', 'canon', 'second-temple', 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'chronology' ), true );
 		if ( $words || $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
@@ -292,9 +292,24 @@ add_action(
 		if ( $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-evidence', 'assets/css/evidence.css', array( 'tbe-filters' ) );
 		}
-		if ( $request && in_array( $request['view'], array( 'councils', 'council', 'creeds', 'movements', 'movement', 'doctrine', 'fathers', 'father', 'authors', 'author', 'canon', 'second-temple' ), true ) ) {
+		if ( $request && in_array( $request['view'], array( 'councils', 'council', 'creeds', 'movements', 'movement', 'doctrine', 'fathers', 'father', 'authors', 'author', 'canon', 'second-temple', 'chronology' ), true ) ) {
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_style( 'tbe-history', 'assets/css/history.css', array( 'tbe-evidence' ) );
+		}
+		// The atlas, the genealogies and the chronology (0.10.77), and the small map of a place in the encyclopedia.
+		if ( $request && in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'chronology', 'encyclopedia-entry' ), true ) ) {
+			tbe_enqueue_theme_style( 'tbe-atlas', 'assets/css/atlas.css', array( 'tbe-components' ) );
+		}
+		if ( $request && in_array( $request['view'], array( 'atlas', 'atlas-journey' ), true ) ) {
+			tbe_enqueue_theme_script(
+				'tbe-atlas',
+				'assets/js/atlas.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
 		}
 		if ( $request && 'lost-books' === $request['view'] ) {
 			tbe_toc_enqueue();
@@ -323,7 +338,7 @@ add_action(
 		}
 
 		// The concordance, word frequency, the encyclopedia and the search's choices (0.10.68).
-		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) ) ) {
+		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) || in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person' ), true ) ) ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
 			tbe_enqueue_theme_style( 'tbe-study-tools', 'assets/css/study-tools.css', array( 'tbe-filters' ) );

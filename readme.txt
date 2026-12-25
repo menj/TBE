@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.75
+Stable tag: 0.10.77
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -20,6 +20,7 @@ What a visitor gets:
 * The 66 books of the ESV, one verse per line, at /bible/.
 * A word-by-word Hebrew or Greek page for every chapter, with gloss, transliteration, Strong's number and grammar.
 * Commentary boxes under the verses they discuss, with footnotes that pop up on hover.
+* A picture over the title of every section, study and book, from museum collections that give their photographs freely, or your own featured image on a commentary entry.
 * A glossary, an index of the commentary and a passage search.
 * Recorded readings of Genesis 1 (Hebrew) and Matthew 1 (Greek), with each word lit as it is read.
 * Christian, Jewish and Samaritan texts for Genesis to Deuteronomy (ESV, JPS 1917 and the Samaritan Hebrew, with what differs explained), and Dead Sea Scroll readings for the whole of Isaiah.
@@ -37,6 +38,9 @@ What a visitor gets:
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
 * A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
+* A Biblical Atlas at /atlas/: 1,210 places on three maps, how sure each site is, and seven journeys.
+* A Genealogy Explorer at /genealogy/: 2,029 people, how any two are related, and the two family lines of Jesus.
+* A Bible Chronology at /chronology/: the ages of Genesis in three texts, the reigns of the kings, and dated events.
 * A Biblical Encyclopedia at /encyclopedia/: 4,188 people, places, peoples and feasts, with every verse that names them.
 * An evidence database at /evidence/: 25 propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, and an index of every question the studies answer at /questions/.
 * A database of biblical difficulties at /difficulties/: 49 places where two passages do not seem to agree, with both sides of each question.
@@ -183,9 +187,23 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
 * Link previews: the preview script by the Wikimedia Foundation and contributors, MIT.
+* The pictures over the titles: photographs of works in The Metropolitan Museum of Art and The Cleveland Museum of Art, CC0.
+* The atlas: Bible Geocoding data by OpenBible.info, CC BY 4.0, with some positions from OpenStreetMap, © OpenStreetMap contributors, ODbL; coasts and rivers from Natural Earth, public domain.
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.77 =
+* A Biblical Atlas, at /atlas/: 1,210 places on three maps, with their modern names and how sure each site is, and seven journeys from Abraham to Paul.
+* A Genealogy Explorer, at /genealogy/: search a person, see how two people are related, and compare the two family lines of Jesus.
+* A Bible Chronology, at /chronology/: the ages of Genesis in the Hebrew, Samaritan and Greek texts, the reigns of the kings, and 39 events with a date.
+* A small map on the encyclopedia page of a place, and a link to the family on that of a person.
+
+= 0.10.76 =
+* A picture over the title of each section, study and book, and on the tiles of the home page: 48 works from the Metropolitan Museum of Art and the Cleveland Museum of Art, each with a caption and its credit.
+* A commentary entry with its own featured image shows that image.
+* A shared link carries the picture of its page.
+* A switch for the pictures on the Appearance tab.
 
 = 0.10.75 =
 * Who wrote the Bible, at /who-wrote-the-bible/: what each book says of its author, what tradition says, the evidence, and what scholars hold.
@@ -469,6 +487,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.77 =
+New pages at /atlas/, /genealogy/ and /chronology/. Open an admin screen once after the update.
+
+= 0.10.76 =
+Pictures over the titles and on the home page tiles. Upload the new folder assets/img/featured/ with the rest.
 
 = 0.10.75 =
 New pages at /who-wrote-the-bible/, /canon-of-scripture/ and /second-temple-judaism/. Open an admin screen once after the upload.

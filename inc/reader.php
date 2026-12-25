@@ -11,9 +11,15 @@ defined( 'ABSPATH' ) || exit;
 /** Render whichever view the current URL asks for. */
 function tbe_render_reader(): string {
 	$request = tbe_request();
-	if ( ! $request ) {
-		return '';
-	}
+	return $request ? tbe_featured_banner() . tbe_featured_tiles( tbe_render_view( $request ) ) : '';
+}
+
+/**
+ * The view a request asks for.
+ *
+ * @param array<string,mixed> $request What tbe_request() answers.
+ */
+function tbe_render_view( array $request ): string {
 	switch ( $request['view'] ) {
 		case 'books':
 			return tbe_view_books();
@@ -65,6 +71,16 @@ function tbe_render_reader(): string {
 			return tbe_view_concordance( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
 		case 'word-frequency':
 			return tbe_view_word_frequency( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'atlas':
+			return tbe_view_atlas( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'atlas-journey':
+			return tbe_view_atlas_journey( (array) $request['journey'] );
+		case 'genealogy':
+			return tbe_view_genealogy( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
+		case 'genealogy-person':
+			return tbe_view_genealogy_person( (array) $request['person'] );
+		case 'chronology':
+			return tbe_view_chronology( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
 		case 'encyclopedia':
 			return tbe_view_encyclopedia( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
 		case 'encyclopedia-letter':
@@ -201,6 +217,9 @@ function tbe_view_credits(): string {
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Greek manuscripts', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to CNTR, 2: link to the licence */ __( 'The manuscript pages are built from the electronic transcriptions of the early Greek manuscripts by Alan Bunning and the %1$s, licensed %2$s. The tables and texts built from them are shared under the same licence. The English wording beside them comes from the public-domain King James Version (Pure Cambridge Edition), World English Bible and Berean Standard Bible, as set out on the Center’s translation pages. The photographs of manuscript pages come from Wikimedia Commons and from public-domain photographic facsimiles on the Internet Archive: Codex Bezae Cantabrigiensis (Cambridge University Press, 1899) and Henry A. Sanders’ Facsimile of the Washington Manuscript of the Four Gospels (University of Michigan, 1912). Each is credited under the picture, with its licence and a link to its page.', 'tbe-child' ), '<a href="https://greekcntr.org/" rel="noopener">Center for New Testament Restoration</a>', '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>' ) ) . '</p>';
 
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Biblical Atlas', 'tbe-child' ) . '</h2>' . tbe_atlas_credit()
+		. '<p>' . esc_html__( 'Where a site has no better source, the data takes its position from OpenStreetMap, © OpenStreetMap contributors, under the Open Database License.', 'tbe-child' ) . '</p>';
+
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link to the Gospel parallels on this site */ __( 'The text of the %s is the ESV, or another translation of this site where you choose one, and the count of Greek words two Gospels share is made on this site from the STEPBible interlinear.', 'tbe-child' ), '<a href="' . esc_url( TBE_Gospels::url() ) . '">' . esc_html__( 'Gospel parallels', 'tbe-child' ) . '</a>' ) ) . '</p>';
 
@@ -232,6 +251,9 @@ function tbe_view_credits(): string {
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Typefaces', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Bible text is set in the SBL BibLit, SBL Hebrew and SBL Greek fonts, by the Society of Biblical Literature. Ge’ez text is set in Abyssinica SIL, by SIL Global (SIL Open Font License). Labels, buttons and menus are set in Montserrat, by Julieta Ulanovsky and the Montserrat Project Authors (SIL Open Font License).', 'tbe-child' ) . '</p><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The site name is set in Angel, a freeware font by JuliaL of %s.', 'tbe-child' ), '<a href="http://nocturne.simplenet.com/angel/" rel="noopener">Tangled in Destiny</a>' ) ) . '</p>';
 	$out .= '<p>' . wp_kses_post( sprintf( /* translators: 1: link to Font Awesome, 2: link to the licence */ __( 'The profile icons are from the Minimalist Social and Platform Icons Pack, GPL. The LinkedIn and Scribd icons are by %1$s, %2$s. The print styles follow the Hartija CSS Print Framework by Vladimir Carrer, MIT licence. Pictures open in Lightbox2 by Lokesh Dhakar, MIT licence. Previews of Wikipedia articles use a script by the Wikimedia Foundation and contributors, MIT licence, and show Wikipedia\'s text under its own licence. The hand-set post order follows the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.', 'tbe-child' ), '<a href="https://fontawesome.com" rel="noopener">Font Awesome</a>', '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>' ) ) . '</p>';
+
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Pictures', 'tbe-child' ) . '</h2><p>'
+		. wp_kses_post( sprintf( /* translators: 1: link to the Metropolitan Museum, 2: link to the Cleveland Museum of Art, 3: link to the licence */ __( 'The pictures over the titles are photographs of works in %1$s and %2$s, which both museums give freely under %3$s. Each is credited under the picture, with a link to its page at the museum.', 'tbe-child' ), '<a href="https://www.metmuseum.org/art/collection" rel="noopener">The Metropolitan Museum of Art</a>', '<a href="https://www.clevelandart.org/art/collection/search" rel="noopener">The Cleveland Museum of Art</a>', '<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>' ) ) . '</p>';
 
 	$packs = tbe_packs();
 	if ( $packs ) {

@@ -20,6 +20,14 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.77
+
+Open an admin screen once, so the new addresses work. A WordPress page with the address `/atlas/`, `/genealogy/` or `/chronology/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, the new links do not show there until you add them or reset the template.
+
+### To 0.10.76
+
+Upload `assets/img/featured/` with the rest: 144 files, about 9 MB. If the commentary, commentary list or index template has been edited in the Site Editor, add the `tbe/featured` block there, or clear the customisation. The pictures can be switched off on the Appearance tab.
+
 ### To 0.10.75
 
 Open an admin screen once, so the new addresses work. A WordPress page with the address `/who-wrote-the-bible/`, `/canon-of-scripture/` or `/second-temple-judaism/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, the new links do not show there until you add them or reset the template.

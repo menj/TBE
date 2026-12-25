@@ -57,6 +57,16 @@ add_action(
 		if ( ! apply_filters( 'tbe_social_meta', ! defined( 'WPSEO_VERSION' ) && ! defined( 'RANK_MATH_VERSION' ) ) ) {
 			return;
 		}
+		$share = tbe_featured_share();
+		if ( $share ) {
+			// The page's own picture (0.10.76).
+			echo '<meta property="og:image" content="' . esc_url( $share['url'] ) . '">' . "\n" . '<meta property="og:image:width" content="' . (int) $share['width'] . '">' . "\n" . '<meta property="og:image:height" content="' . (int) $share['height'] . '">' . "\n";
+			if ( '' !== $share['alt'] ) {
+				echo '<meta property="og:image:alt" content="' . esc_attr( $share['alt'] ) . '">' . "\n";
+			}
+			echo '<meta name="twitter:card" content="summary_large_image">' . "\n" . '<meta name="twitter:image" content="' . esc_url( $share['url'] ) . '">' . "\n";
+			return;
+		}
 		if ( '' === tbe_brand_url( 'social-preview.png' ) ) {
 			return;
 		}

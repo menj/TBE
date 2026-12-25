@@ -54,6 +54,9 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - The chapter pages of Genesis to Deuteronomy offer three texts: Christian (ESV), Jewish (JPS 1917) and Samaritan (Hebrew, 0.10.66). The site has no English translation of the Samaritan text and says so.
 - English translations beside the ESV (0.10.67): KJV (1769), ASV (1901) and WEB Updated (2020), all in the public domain, in `data/en/`, from eBible.org, with their words unchanged. The JPS 1917 covers Genesis to Deuteronomy only.
 - Concordance and word frequency (0.10.68): `data/concordance/`, counted from `data/interlinear/`: 305,634 Hebrew and Aramaic words and 141,720 Greek words.
+- Atlas (0.10.77): 1,210 places in `data/atlas/places.json`, from the Bible Geocoding data of OpenBible.info (CC BY 4.0; some positions from OpenStreetMap, ODbL), the best supported site of each; outlines from Natural Earth (public domain) in `maps.json`; seven journeys in `journeys.json`, written for the site.
+- Genealogies (0.10.77): 2,029 people in `data/family.json`, built from `data/encyclopedia/`; the lists of Matthew 1 (41 names) and Luke 3 (77) in `data/genealogies.json`.
+- Chronology (0.10.77): the ages of Genesis 5 and 11 in three texts, 39 reigns and 39 events in `data/chronology.json`, checked by `tools/test_research.php`. Marked `review: pending`.
 - Encyclopedia (0.10.68): `data/encyclopedia/`, 4,188 names, from STEPBible's TIPNR (CC BY 4.0), tagged facts only, reformatted; corrections, each with its reason, in `corrections.json`; 224 descriptions written for the site in `descriptions.json`. The articles in TIPNR are never used.
 - Samaritan Pentateuch comparison: Genesis to Deuteronomy against the Masoretic text, `data/sp/`, from the CACCHT dataset of Stefan Schorch's edition (CC BY-NC 4.0). That data and the pages built from it stay under CC BY-NC 4.0.
 - Dead Sea Scrolls comparison: all of Isaiah (66 chapters) against 1QIsa-a. Hebrew written and read: 1,528 places in `data/manuscripts/hebrew.json`, at `/manuscripts/hebrew/`. The CACCHT source data (CC BY-NC 4.0) is never stored in the theme, only the comparison in `data/dss/`.
@@ -105,7 +108,9 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Messianic prophecies (0.10.71): `/prophecies/`, with the filters `q`, `use`, `book`, `evidence` and `reception`, and `/prophecies/{id}/`.
 - Gospel tools and manuscripts (0.10.70): `/parallels/crucifixion/`, `/parallels/resurrection/`, the choices `t`, `g` and `export` on `/parallels/{passage}/`, `/manuscripts/witnesses/` and `/manuscripts/witnesses/{id}/`.
 - Verse pages and the comparison (0.10.67): `/bible/{book}/{chapter}/{verse}/`, `/bible/{book}/{chapter}/{verse}-{verse}/`, `/bible/{book}/{chapter}/{verse}-{chapter}.{verse}/` and `/compare/`, with `p` and `t`. A verse page's canonical address is its chapter.
+- Atlas, genealogies and chronology (0.10.77): `/atlas/` (`map`, `q`, `book`, `sure`, `pg`), `/atlas/{journey}/`, `/genealogy/` (`a`, `b`), `/genealogy/{person}/` and `/chronology/` (`q`, `era`, `evidence`).
 - Concordance, word frequency and encyclopedia (0.10.68): `/concordance/` (`q`, `b`, the grammar fields and `pg`), `/word-frequency/` (`b`, `c`, `k`, `show`, `pg`), `/encyclopedia/` (`q`, `k`, `pg`), `/encyclopedia/{letter}/` and `/encyclopedia/{name}/`. The Bible search at `/bible/search/` also takes `t`, `b` and `d`. The canonical address of each has no choices in it.
+- Featured pictures (0.10.76): 51 works in `data/featured.json`, all CC0, from The Metropolitan Museum of Art and The Cleveland Museum of Art; the files are in `assets/img/featured/`, three sizes each. The setting is `featured_pictures`, on by default.
 - Pictures on pages (0.10.67) come from Wikimedia Commons, with the licence and the link under each; the files are in `assets/img/pages/`.
 - Verse cards are never made from the ESV (0.10.67): only from translations in the public domain.
 - The Words of Jesus (0.10.64): `/words-of-jesus/`, with the filters `q`, `book`, `to`, `beside`, `notes` and `pg`, and `/words-of-jesus/{page}/` for `matthew`, `mark`, `luke`, `john`, `acts-and-letters` and `revelation`. A passage is at `#{book}-{chapter}-{verse}`, a chapter at `#{book}-{chapter}`.
@@ -156,6 +161,8 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - The Minimalist Social and Platform Icons Pack (GPL) for the profile icons, and Font Awesome (CC BY 4.0) for the LinkedIn and Scribd icons, on the Sources page. The CC BY licence requires it.
 - Vladimir Carrer's Hartija CSS Print Framework (MIT) for the print styles, on the Sources page and in `assets/css/LICENSE-HARTIJA.txt`.
 - Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).
+- The Metropolitan Museum of Art and The Cleveland Museum of Art under each featured picture, with a link to its page there, and on the Sources page (0.10.76). CC0 asks for no credit; the site gives it.
+- OpenBible.info (CC BY 4.0) under every page of the atlas and on the Sources page, with OpenStreetMap's contributors on the Sources page; both licences require it. Natural Earth asks for no credit; the site gives it (0.10.77).
 - Aurovrata V. and the contributors of the ReOrder Posts within Categories plugin (GPL), whose features and storage the post order follows, on the Sources page and in readme.txt (0.10.48).
 - The source of the critical-commentary pack, on the Sources page and nowhere else.
 - Michael E. Stone (Armenian Canon Lists, Harvard Theological Review), Vrej Nersessian, Richard D. Weis, Robert Philip and the National Library of Scotland catalogue, named on the Sources page through the `canon-lists-and-editions` pack's `source`.
