@@ -532,7 +532,7 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'councils', 'creeds', 'movements', 'doctrine' ), true ) ) {
+	} elseif ( $request && in_array( $request['view'], array( 'councils', 'creeds', 'movements', 'doctrine', 'fathers' ), true ) ) {
 		$list    = 'doctrine' === $request['view'] ? 'timeline' : $request['view'];
 		$trail[] = array( TBE_History::names()[ $list ], TBE_History::url( $list ) );
 		$parts   = array();
@@ -550,7 +550,7 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy', 'council', 'movement' ), true ) ) {
+	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy', 'council', 'movement', 'father' ), true ) ) {
 		// One article on several passages, on one verse in several texts, or on one narrative in several writers.
 		$each = $request[ $request['view'] ];
 		if ( 'comparison' === $request['view'] ) {
@@ -563,8 +563,8 @@ function tbe_ld_graph(): array {
 			$above   = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );
 			$name    = (string) $each['title'];
 			$refs    = TBE_Gospel_Tools::refs( $each );
-		} elseif ( 'council' === $request['view'] || 'movement' === $request['view'] ) {
-			$list    = $request['view'] . 's';
+		} elseif ( isset( TBE_History::PAGES[ $request['view'] ] ) ) {
+			$list    = TBE_History::PAGES[ $request['view'] ];
 			$address = TBE_History::url( $list, (string) $each['id'] );
 			$above   = array( TBE_History::names()[ $list ], TBE_History::url( $list ) );
 			$name    = (string) $each['title'];

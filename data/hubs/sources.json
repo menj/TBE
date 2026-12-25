@@ -2457,5 +2457,359 @@
 		"title": "A History of Unitarianism: Socinianism and Its Antecedents",
 		"publisher": "Harvard University Press",
 		"year": "1945"
+	},
+	"ambrose-faith": {
+		"kind": "primary",
+		"author": "Ambrose",
+		"title": "On the Christian Faith, book 1",
+		"year": "378",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/34041.htm"
+	},
+	"augustine-82": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Letter 82, to Jerome",
+		"year": "405",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/1102082.htm"
+	},
+	"augustine-trinity-5": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "On the Holy Trinity, book 5",
+		"year": "about 410",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/130105.htm"
+	},
+	"barnabas": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "Epistle of Barnabas",
+		"year": "about 130",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0124.htm"
+	},
+	"chrysostom-john-75": {
+		"kind": "primary",
+		"author": "John Chrysostom",
+		"title": "Homily 75 on the Gospel of John",
+		"year": "about 390",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/240175.htm"
+	},
+	"clement-stromata-7": {
+		"kind": "primary",
+		"author": "Clement of Alexandria",
+		"title": "The Stromata, book 7",
+		"year": "about 200",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/02107.htm"
+	},
+	"cyril-catechetical-4": {
+		"kind": "primary",
+		"author": "Cyril of Jerusalem",
+		"title": "Catechetical Lecture 4",
+		"year": "about 350",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/310104.htm"
+	},
+	"ephrem-pearl": {
+		"kind": "primary",
+		"author": "Ephrem the Syrian",
+		"title": "On the Faith (The Pearl)",
+		"year": "about 360",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3705.htm"
+	},
+	"hermas": {
+		"kind": "primary",
+		"author": "Hermas",
+		"title": "The Shepherd, book 2",
+		"year": "about 100 to 150",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/02012.htm"
+	},
+	"hilary-trinity-9": {
+		"kind": "primary",
+		"author": "Hilary of Poitiers",
+		"title": "On the Trinity, book 9",
+		"year": "about 358",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/330209.htm"
+	},
+	"hippolytus-noetus": {
+		"kind": "primary",
+		"author": "Hippolytus of Rome",
+		"title": "Against the Heresy of Noetus",
+		"year": "about 210",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0521.htm"
+	},
+	"ignatius-magnesians": {
+		"kind": "primary",
+		"author": "Ignatius of Antioch",
+		"title": "Letter to the Magnesians",
+		"year": "about 110",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0105.htm"
+	},
+	"irenaeus-2-28": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies 2.28",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103228.htm"
+	},
+	"jerome-illustrious": {
+		"kind": "primary",
+		"author": "Jerome",
+		"title": "Illustrious Men",
+		"year": "393",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2708.htm"
+	},
+	"jerome-prefaces": {
+		"kind": "primary",
+		"author": "Jerome",
+		"title": "Preface to the Four Gospels",
+		"year": "383",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3002.htm"
+	},
+	"john-damascus-1": {
+		"kind": "primary",
+		"author": "John of Damascus",
+		"title": "Exposition of the Faith, book 1",
+		"year": "about 740",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/33041.htm"
+	},
+	"justin-trypho-56": {
+		"kind": "primary",
+		"author": "Justin Martyr",
+		"title": "Dialogue with Trypho 56",
+		"year": "about 160",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/01285.htm"
+	},
+	"lactantius-4": {
+		"kind": "primary",
+		"author": "Lactantius",
+		"title": "The Divine Institutes, book 4",
+		"year": "about 310",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/07014.htm"
+	},
+	"leo-tome": {
+		"kind": "primary",
+		"author": "Leo the Great",
+		"title": "Letter 28, to Flavian",
+		"year": "449",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3604028.htm"
+	},
+	"novatian": {
+		"kind": "primary",
+		"author": "Novatian",
+		"title": "Treatise Concerning the Trinity",
+		"year": "about 250",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0511.htm"
+	},
+	"origen-john-2": {
+		"kind": "primary",
+		"author": "Origen",
+		"title": "Commentary on the Gospel of John, book 2",
+		"year": "about 230",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/101502.htm"
+	},
+	"papias": {
+		"kind": "primary",
+		"author": "Papias of Hierapolis",
+		"title": "Fragments",
+		"year": "about 110 to 130",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0125.htm"
+	},
+	"polycarp-philippians": {
+		"kind": "primary",
+		"author": "Polycarp of Smyrna",
+		"title": "Letter to the Philippians",
+		"year": "about 110 to 135",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0136.htm"
+	},
+	"tatian": {
+		"kind": "primary",
+		"author": "Tatian",
+		"title": "Address to the Greeks",
+		"year": "about 170",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0202.htm"
+	},
+	"theodoret-dialogue-1": {
+		"kind": "primary",
+		"author": "Theodoret of Cyrus",
+		"title": "Dialogues, book 1",
+		"year": "447",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/27031.htm"
+	},
+	"barnes": {
+		"kind": "study",
+		"author": "Timothy D. Barnes",
+		"title": "Constantine and Eusebius",
+		"publisher": "Harvard University Press",
+		"year": "1981"
+	},
+	"barnes-athanasius": {
+		"kind": "study",
+		"author": "Timothy D. Barnes",
+		"title": "Athanasius and Constantius",
+		"publisher": "Harvard University Press",
+		"year": "1993"
+	},
+	"bauckham-eyewitnesses": {
+		"kind": "study",
+		"author": "Richard Bauckham",
+		"title": "Jesus and the Eyewitnesses",
+		"publisher": "Eerdmans",
+		"year": "2006"
+	},
+	"brent": {
+		"kind": "study",
+		"author": "Allen Brent",
+		"title": "Hippolytus and the Roman Church in the Third Century",
+		"publisher": "Brill",
+		"year": "1995"
+	},
+	"brock": {
+		"kind": "study",
+		"author": "Sebastian Brock",
+		"title": "The Luminous Eye: The Spiritual World Vision of Saint Ephrem",
+		"publisher": "Cistercian Publications",
+		"year": "1992"
+	},
+	"brown-augustine": {
+		"kind": "study",
+		"author": "Peter Brown",
+		"title": "Augustine of Hippo: A Biography",
+		"publisher": "Faber and Faber",
+		"year": "1967"
+	},
+	"chadwick-early": {
+		"kind": "study",
+		"author": "Henry Chadwick",
+		"title": "The Early Church",
+		"publisher": "Penguin",
+		"year": "1967"
+	},
+	"digeser": {
+		"kind": "study",
+		"author": "Elizabeth DePalma Digeser",
+		"title": "The Making of a Christian Empire: Lactantius and Rome",
+		"publisher": "Cornell University Press",
+		"year": "2000"
+	},
+	"holmes": {
+		"kind": "study",
+		"author": "Michael W. Holmes",
+		"title": "The Apostolic Fathers: Greek Texts and English Translations",
+		"publisher": "Baker Academic",
+		"year": "2007"
+	},
+	"kelly-chrysostom": {
+		"kind": "study",
+		"author": "J. N. D. Kelly",
+		"title": "Golden Mouth: The Story of John Chrysostom",
+		"publisher": "Duckworth",
+		"year": "1995"
+	},
+	"kelly-jerome": {
+		"kind": "study",
+		"author": "J. N. D. Kelly",
+		"title": "Jerome: His Life, Writings and Controversies",
+		"publisher": "Duckworth",
+		"year": "1975"
+	},
+	"louth": {
+		"kind": "study",
+		"author": "Andrew Louth",
+		"title": "St John Damascene: Tradition and Originality in Byzantine Theology",
+		"publisher": "Oxford University Press",
+		"year": "2002"
+	},
+	"mcguckin-gregory": {
+		"kind": "study",
+		"author": "John A. McGuckin",
+		"title": "St. Gregory of Nazianzus: An Intellectual Biography",
+		"publisher": "St Vladimir’s Seminary Press",
+		"year": "2001"
+	},
+	"mclynn": {
+		"kind": "study",
+		"author": "Neil B. McLynn",
+		"title": "Ambrose of Milan: Church and Court in a Christian Capital",
+		"publisher": "University of California Press",
+		"year": "1994"
+	},
+	"osborn-irenaeus": {
+		"kind": "study",
+		"author": "Eric Osborn",
+		"title": "Irenaeus of Lyons",
+		"publisher": "Cambridge University Press",
+		"year": "2001"
+	},
+	"osborn-tertullian": {
+		"kind": "study",
+		"author": "Eric Osborn",
+		"title": "Tertullian, First Theologian of the West",
+		"publisher": "Cambridge University Press",
+		"year": "1997"
+	},
+	"petersen": {
+		"kind": "study",
+		"author": "William L. Petersen",
+		"title": "Tatian’s Diatessaron",
+		"publisher": "Brill",
+		"year": "1994"
+	},
+	"quasten": {
+		"kind": "study",
+		"author": "Johannes Quasten",
+		"title": "Patrology",
+		"publisher": "Spectrum",
+		"year": "1950"
+	},
+	"rousseau": {
+		"kind": "study",
+		"author": "Philip Rousseau",
+		"title": "Basil of Caesarea",
+		"publisher": "University of California Press",
+		"year": "1994"
+	},
+	"sage": {
+		"kind": "study",
+		"author": "Michael M. Sage",
+		"title": "Cyprian",
+		"publisher": "Philadelphia Patristic Foundation",
+		"year": "1975"
+	},
+	"trigg": {
+		"kind": "study",
+		"author": "Joseph W. Trigg",
+		"title": "Origen",
+		"publisher": "Routledge",
+		"year": "1998"
+	},
+	"wilken": {
+		"kind": "study",
+		"author": "Robert L. Wilken",
+		"title": "John Chrysostom and the Jews",
+		"publisher": "University of California Press",
+		"year": "1983"
 	}
 }

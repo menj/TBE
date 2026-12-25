@@ -232,6 +232,7 @@ foreach ( array(
 	'history/creeds.json'        => 'creeds',
 	'history/movements.json'     => 'movements',
 	'history/timeline.json'      => 'entries',
+	'history/fathers.json'       => 'writers',
 ) as $file => $list ) {
 	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
 	$used = array_merge( $used, ...array_column( $data[ $list ], 'sources' ) );

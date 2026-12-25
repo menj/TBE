@@ -1,9 +1,10 @@
 <?php
 /**
  * Historical Christianity (0.10.73): the councils at /councils/, the creeds at /creeds/, the early Christian movements
- * at /early-christian-movements/ and a timeline of doctrine at /history-of-doctrine/.
+ * at /early-christian-movements/ and a timeline of doctrine at /history-of-doctrine/. Since 0.10.74 also the early
+ * Christian writers of the Patristic Library, at /patristic-library/.
  *
- * Data: data/history/{councils,creeds,movements,timeline}.json; the sources are those of data/hubs/sources.json.
+ * Data: data/history/{councils,creeds,movements,timeline,fathers}.json; the sources are those of data/hubs/sources.json.
  * tools/test_history.php checks the lists, the links, the quotations of scripture and the prose rules. The filters
  * are GET fields (inc/filters.php); a filtered list has the canonical address of the page.
  *
@@ -20,6 +21,14 @@ final class TBE_History {
 		'creeds'    => array( 'creeds', '/creeds/' ),
 		'movements' => array( 'movements', '/early-christian-movements/' ),
 		'timeline'  => array( 'entries', '/history-of-doctrine/' ),
+		'fathers'   => array( 'writers', '/patristic-library/' ),
+	);
+
+	/** The view of one entry => its list, for the lists whose entries have pages of their own. */
+	public const PAGES = array(
+		'council'  => 'councils',
+		'movement' => 'movements',
+		'father'   => 'fathers',
 	);
 
 	/** @return array<string,array> Every entry of a list by id, in the order of the file. */
@@ -40,7 +49,7 @@ final class TBE_History {
 
 	/** The address of a list, or of an entry: a page for a council or movement, a place on the page for the others. */
 	public static function url( string $name, string $id = '' ): string {
-		$own = in_array( $name, array( 'councils', 'movements' ), true );
+		$own = in_array( $name, self::PAGES, true );
 		return home_url( self::LISTS[ $name ][1] . ( '' === $id ? '' : ( $own ? $id . '/' : '#' . $id ) ) );
 	}
 
@@ -51,6 +60,7 @@ final class TBE_History {
 			'councils'  => __( 'Councils of the Church', 'tbe-child' ),
 			'creeds'    => __( 'The creeds compared', 'tbe-child' ),
 			'movements' => __( 'Early Christian movements', 'tbe-child' ),
+			'fathers'   => __( 'Patristic Library', 'tbe-child' ),
 		);
 	}
 
@@ -76,6 +86,26 @@ final class TBE_History {
 		);
 	}
 
+	/** @return array<string,string> The periods of the writers. */
+	public static function periods(): array {
+		return array(
+			'apostolic' => __( 'After the apostles, to about 150', 'tbe-child' ),
+			'second'    => __( 'The second century', 'tbe-child' ),
+			'third'     => __( 'The third century', 'tbe-child' ),
+			'fourth'    => __( 'The age of Nicaea', 'tbe-child' ),
+			'later'     => __( 'From Augustine to John of Damascus', 'tbe-child' ),
+		);
+	}
+
+	/** @return array<string,string> The languages the writers wrote in. */
+	public static function languages(): array {
+		return array(
+			'greek'  => __( 'Greek', 'tbe-child' ),
+			'latin'  => __( 'Latin', 'tbe-child' ),
+			'syriac' => __( 'Syriac', 'tbe-child' ),
+		);
+	}
+
 	/** @return array<string,string> The subjects of the timeline. */
 	public static function strands(): array {
 		return array(
@@ -93,7 +123,7 @@ final class TBE_History {
 		array_walk_recursive(
 			$entry,
 			static function ( $value, $key ) use ( &$words ): void {
-				if ( is_string( $value ) && ! in_array( $key, array( 'id', 'sources', 'related', 'review', 'updated', 'link' ), true ) ) {
+				if ( is_string( $value ) && ! in_array( $key, array( 'id', 'sources', 'related', 'review', 'updated', 'link', 'url' ), true ) ) {
 					$words[] = $value;
 				}
 			}
@@ -239,7 +269,7 @@ function tbe_view_councils( array $get ): string {
 /** A page of one council or movement: the parts both have, round the sections of its own. */
 function tbe_history_page( string $name, array $entry, string $sub, string $facts, string $body ): string {
 	if ( $entry['passages'] ) {
-		$body .= '<h2 class="tbe-ornament" id="passages">' . esc_html__( 'Passages in the debate', 'tbe-child' ) . '</h2><ul class="tbe-history__passages">' . implode( '', array_map( static fn( $ref ) => '<li>' . tbe_hub_passage( (string) $ref ) . '</li>', $entry['passages'] ) ) . '</ul>';
+		$body .= '<h2 class="tbe-ornament" id="passages">' . ( 'fathers' === $name ? esc_html__( 'Passages to read beside this', 'tbe-child' ) : esc_html__( 'Passages in the debate', 'tbe-child' ) ) . '</h2><ul class="tbe-history__passages">' . implode( '', array_map( static fn( $ref ) => '<li>' . tbe_hub_passage( (string) $ref ) . '</li>', $entry['passages'] ) ) . '</ul>';
 	}
 	$body .= tbe_history_assessment( $entry['assessment'] ) . '<h2 class="tbe-ornament" id="related">' . esc_html__( 'Related pages', 'tbe-child' ) . '</h2><ul class="tbe-hub__list">';
 	foreach ( $entry['related'] as $id ) {
@@ -318,6 +348,67 @@ function tbe_view_movement( array $m ): string {
 		'<h2 class="tbe-ornament" id="taught">' . esc_html__( 'What they taught', 'tbe-child' ) . '</h2>' . tbe_history_points( $m['taught'] ) . tbe_history_quote( $m )
 			. '<h2 class="tbe-ornament" id="known">' . esc_html__( 'How we know', 'tbe-child' ) . '</h2>' . tbe_hub_paras( $m['known'] )
 			. '<h2 class="tbe-ornament" id="after">' . esc_html__( 'What became of them', 'tbe-child' ) . '</h2>' . tbe_hub_paras( $m['later'] )
+	);
+}
+
+/** /patristic-library/: the filters, and the writers in their periods. */
+function tbe_view_fathers( array $get ): string {
+	$words    = tbe_filter_value( $get, 'q' );
+	$period   = tbe_filter_choice( $get, 'period', array_keys( TBE_History::periods() ) );
+	$language = tbe_filter_choice( $get, 'language', array_keys( TBE_History::languages() ) );
+	$url      = TBE_History::url( 'fathers' );
+	$any      = array( '' => __( 'Any', 'tbe-child' ) );
+	$found    = TBE_History::filter(
+		'fathers',
+		$words,
+		array(
+			'period'   => $period,
+			'language' => $language,
+		)
+	);
+	$body     = '';
+	foreach ( TBE_History::periods() as $id => $name ) {
+		$part  = array_filter( $found, static fn( $w ) => $id === $w['period'] );
+		$body .= $part ? '<h2 class="tbe-ornament" id="period-' . esc_attr( $id ) . '">' . esc_html( $name ) . '</h2>' . tbe_history_cards( 'fathers', $part ) : '';
+	}
+	return tbe_history_head(
+		'fathers',
+		__( 'The early Christian writers, what they believed, and where to read them', 'tbe-child' ),
+		array(
+			__( 'The writers of the first centuries are often called the Fathers of the Church. They are the best witnesses to what Christians believed after the apostles, and to the text and the books of the Bible in their time.', 'tbe-child' ),
+			__( 'They did not agree about everything, and some of what the earliest of them wrote would later have been called heresy. Each page quotes the writer and links to free English texts of the main works. The translations are old ones, and scholars now use newer editions.', 'tbe-child' ),
+		)
+	) . tbe_filter_form(
+		__( 'Writers', 'tbe-child' ),
+		$url,
+		tbe_filter_search( 'tbe-fa-q', __( 'Words', 'tbe-child' ), $words )
+			. tbe_filter_select( 'tbe-fa-period', 'period', __( 'Period', 'tbe-child' ), $any + TBE_History::periods(), $period )
+			. tbe_filter_select( 'tbe-fa-language', 'language', __( 'Language', 'tbe-child' ), $any + TBE_History::languages(), $language ),
+		__( 'Show writers', 'tbe-child' )
+	) . '<div id="results">' . ( '' !== $words . $period . $language ? tbe_history_status( count( $found ), $url ) : '' ) . $body . '</div>' . tbe_history_related( 'fathers' ) . '</div>';
+}
+
+/** /patristic-library/{id}/ */
+function tbe_view_father( array $w ): string {
+	$works = '';
+	foreach ( $w['works'] as $work ) {
+		$title  = esc_html( (string) $work['title'] );
+		$works .= '<li>' . ( isset( $work['url'] ) ? '<a href="' . esc_url( (string) $work['url'] ) . '" rel="external noopener">' . $title . '</a>' : '<strong>' . $title . '</strong>' ) . '<br>' . esc_html( (string) $work['about'] ) . '</li>';
+	}
+	return tbe_history_page(
+		'fathers',
+		$w,
+		(string) $w['date'],
+		tbe_history_facts(
+			array(
+				__( 'Place', 'tbe-child' )    => esc_html( (string) $w['place'] ),
+				__( 'Language', 'tbe-child' ) => esc_html( TBE_History::languages()[ $w['language'] ] ),
+			)
+		),
+		'<h2 class="tbe-ornament" id="life">' . esc_html__( 'Life', 'tbe-child' ) . '</h2>' . tbe_hub_paras( $w['life'] )
+			. '<h2 class="tbe-ornament" id="belief">' . esc_html__( 'On God and Christ', 'tbe-child' ) . '</h2>' . tbe_hub_paras( $w['belief'] ) . tbe_history_quote( $w )
+			. '<h2 class="tbe-ornament" id="scripture">' . esc_html__( 'On scripture', 'tbe-child' ) . '</h2>' . tbe_hub_paras( $w['scripture'] )
+			. '<h2 class="tbe-ornament" id="works">' . esc_html__( 'Works to read', 'tbe-child' ) . '</h2><p>' . esc_html__( 'The links lead to older English translations at New Advent, a Catholic site.', 'tbe-child' ) . '</p><ul class="tbe-hub__list">' . $works . '</ul>'
 	);
 }
 
