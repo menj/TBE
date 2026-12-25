@@ -114,7 +114,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.80. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.81. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -315,7 +315,7 @@ On the Hebrew interlinear, words where a Dead Sea Scroll reads differently from 
 
 
 ## Samaritan Pentateuch (0.10.26)
-**The view (0.10.66).** `inc/samaritan.php` adds the Samaritan Hebrew to every chapter page of Genesis to Deuteronomy (`data-tbe-view="sp"`, a fourth button of `tbe_parallel_toolbar()`). The Hebrew is not stored: `data/sp/` holds every difference from the Masoretic words of `data/interlinear/`, spelling included, so `tbe_sp_verse()` rebuilds the verse from the two. All 5,842 verses were compared with the dataset and match; final letters are added for display.
+**The view (0.10.66).** `inc/samaritan.php` adds the Samaritan Hebrew to every chapter page of Genesis to Deuteronomy (`data-tbe-view="sp"`, beside the ESV, a button of `tbe_parallel_toolbar()`). **The default (0.10.81).** The chapter opens in `data-tbe-view="spo"`, the Samaritan Hebrew alone (`tbe_view_chapter()`); the reader's choice is stored under `tbe-view-torah`. `tools/test_samaritan_default.php` checks the wiring. The Hebrew is not stored: `data/sp/` holds every difference from the Masoretic words of `data/interlinear/`, spelling included, so `tbe_sp_verse()` rebuilds the verse from the two. All 5,842 verses were compared with the dataset and match; final letters are added for display.
 
 **Verse numbers (0.10.66).** The dataset numbers as Hebrew Bibles do. `align()` in the builder moves each verse to its English number with `data/jps-versification.json`, except in the Ten Commandments, which the dataset divides as the ESV does, and puts Numbers 25:19 at the start of 26:1. `"at"` in a chapter names verses that stand elsewhere in the Samaritan text.
 

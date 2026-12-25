@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.81
+
+Owner request, 20 December 2026: "must show Samaritan text by default, side-by-side as an option". Nothing removed, nothing renamed.
+
+### Changed
+- Every chapter of Genesis to Deuteronomy opens in the Samaritan Hebrew alone (new view `spo`, first button "Samaritan · Hebrew"), with the differences from the Masoretic text marked and explained as before. The Samaritan text beside the ESV is the button "Samaritan beside ESV" (the view `sp` of 0.10.66); Christian, Jewish and the two side by side are unchanged. The reader's choice is kept under its own key (`tbe-view-torah`), so an earlier ESV choice does not hide the new default. Other books open in the ESV as before.
+- The line above the Samaritan column says the ESV can be shown beside it.
+- Test: `tools/test_samaritan_default.php`.
+
 ## 0.10.80
 
 The Diatessaron. Nothing removed, nothing renamed.

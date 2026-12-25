@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.80
+Stable tag: 0.10.81
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -194,6 +194,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.81 =
+* The Torah (Genesis to Deuteronomy) opens in the Samaritan Hebrew. A button puts the Samaritan text beside the ESV, and the ESV and the Jewish text are one click away. Your choice is remembered.
 
 = 0.10.80 =
 * The Diatessaron, Tatian's single Gospel made from the four, can be read in full (Hope W. Hogg's translation from the Arabic), with a background page on how the Syriac-speaking churches used it and why it was suppressed.
@@ -500,6 +503,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.81 =
+Nothing to do by hand. Torah chapters now open in the Samaritan Hebrew.
 
 = 0.10.80 =
 Nothing to do by hand. A new book, the Diatessaron, is under Books once read as scripture.

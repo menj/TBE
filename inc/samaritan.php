@@ -153,7 +153,7 @@ function tbe_sp_elsewhere( string $slug, string $at ): string {
 function tbe_sp_intro( string $slug, int $chapter ): string {
 	[ $meaning, $spelling ] = tbe_dss_counts( (array) tbe_dss_chapter( $slug, $chapter ) );
 	return '<div class="tbe-sp-intro"><p>'
-		. esc_html__( 'The Samaritans’ Torah in Hebrew, beside the ESV, which translates the Masoretic Hebrew. This site has no English translation of the Samaritan text.', 'tbe-child' ) . ' '
+		. esc_html__( 'The Samaritans’ Torah in Hebrew. The ESV, which translates the Masoretic Hebrew, can be shown beside it. This site has no English translation of the Samaritan text.', 'tbe-child' ) . ' '
 		. esc_html( sprintf( /* translators: %d: number of differences */ _n( '%d difference of meaning in this chapter is marked and explained.', '%d differences of meaning in this chapter are marked and explained.', $meaning, 'tbe-child' ), $meaning ) ) . ' '
 		. wp_kses_post( sprintf( /* translators: 1: number of differences, 2: link to the interlinear */ __( 'The differences of spelling (%1$d) are on the %2$s.', 'tbe-child' ), $spelling, '<a href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html__( 'Hebrew interlinear', 'tbe-child' ) . '</a>' ) )
 		. '</p><p class="tbe-muted">' . wp_kses_post( sprintf( /* translators: %s: link to the Sources page */ __( 'Text: Stefan Schorch’s edition, from the CACCHT dataset, CC BY-NC 4.0. See %s.', 'tbe-child' ), '<a href="' . esc_url( home_url( '/sources/' ) ) . '">' . esc_html__( 'Sources', 'tbe-child' ) . '</a>' ) ) . '</p></div>';
