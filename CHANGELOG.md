@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.10.76
+
+Featured pictures, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- A picture over the title of each section, study and book page, with its caption and its credit (`inc/featured.php`, `data/featured.json`, `assets/img/featured/`, `assets/css/featured.css`): 48 manuscripts, prints, photographs, paintings and objects, all CC0, from The Metropolitan Museum of Art and The Cleveland Museum of Art. Chapters, interlinears and entries keep their plain reading page.
+- The same pictures on the tiles of the home page.
+- The `tbe/featured` block in the commentary, commentary list and index templates. An entry with its own featured image shows that one.
+- The page's picture as `og:image`, `twitter:image` and `primaryImageOfPage`, in place of the brand card.
+- The setting `featured_pictures` on the Appearance tab, and the filter `tbe_featured_picture`.
+- `tools/build_featured.py` cuts the pictures; `tools/test_featured.php` checks them.
+
+### Changed
+- The commentary list is headed "Commentary", not "Archives: Commentary", and its entries are second-level headings.
+- The Sources page credits both museums.
+- The "Jewish" label on the book pages is darker, so that it reads clearly on its ground.
+
 ## 0.10.75
 
 How the Bible came to be, 25 December 2026. Nothing removed, nothing renamed.

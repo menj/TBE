@@ -1,0 +1,20 @@
+/* The Bible Exposed: the featured picture over a page's title, and the pictures on the tiles (0.10.76). */
+
+.tbe-featured { width: 100%; max-width: 72rem; margin: 0.5rem auto 2rem; }
+.tbe-featured__img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 8px; background: var(--tbe-surface); }
+.tbe-featured--slim .tbe-featured__img { aspect-ratio: 3 / 1; }
+.tbe-featured figcaption { margin: 0.5rem 0 0; font-family: var(--tbe-ui); font-size: 0.78rem; line-height: 1.5; color: var(--tbe-muted); text-align: end; }
+
+@media (min-width: 48rem) {
+	.tbe-featured__img { aspect-ratio: 4 / 1; }
+	.tbe-featured--slim .tbe-featured__img { aspect-ratio: 6 / 1; }
+}
+
+/* On a tile the picture fills the top edge, and the letter sits over its corner. */
+.tbe-tile--picture { overflow: hidden; }
+.tbe-tile__img { display: block; width: calc(100% + 2rem); max-width: none; height: auto; aspect-ratio: 16 / 9; margin: -1rem -1rem 0; object-fit: cover; }
+.tbe-tile--picture .tbe-tile__glyph { width: 2.4rem; height: 2.4rem; margin: -1.6rem 0 0.1rem; background: var(--tbe-surface); font-size: 1.05rem; position: relative; }
+
+@media print {
+	.tbe-featured, .tbe-tile__img { display: none; }
+}

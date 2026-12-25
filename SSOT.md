@@ -106,6 +106,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Gospel tools and manuscripts (0.10.70): `/parallels/crucifixion/`, `/parallels/resurrection/`, the choices `t`, `g` and `export` on `/parallels/{passage}/`, `/manuscripts/witnesses/` and `/manuscripts/witnesses/{id}/`.
 - Verse pages and the comparison (0.10.67): `/bible/{book}/{chapter}/{verse}/`, `/bible/{book}/{chapter}/{verse}-{verse}/`, `/bible/{book}/{chapter}/{verse}-{chapter}.{verse}/` and `/compare/`, with `p` and `t`. A verse page's canonical address is its chapter.
 - Concordance, word frequency and encyclopedia (0.10.68): `/concordance/` (`q`, `b`, the grammar fields and `pg`), `/word-frequency/` (`b`, `c`, `k`, `show`, `pg`), `/encyclopedia/` (`q`, `k`, `pg`), `/encyclopedia/{letter}/` and `/encyclopedia/{name}/`. The Bible search at `/bible/search/` also takes `t`, `b` and `d`. The canonical address of each has no choices in it.
+- Featured pictures (0.10.76): 48 works in `data/featured.json`, all CC0, from The Metropolitan Museum of Art and The Cleveland Museum of Art; the files are in `assets/img/featured/`, three sizes each. The setting is `featured_pictures`, on by default.
 - Pictures on pages (0.10.67) come from Wikimedia Commons, with the licence and the link under each; the files are in `assets/img/pages/`.
 - Verse cards are never made from the ESV (0.10.67): only from translations in the public domain.
 - The Words of Jesus (0.10.64): `/words-of-jesus/`, with the filters `q`, `book`, `to`, `beside`, `notes` and `pg`, and `/words-of-jesus/{page}/` for `matthew`, `mark`, `luke`, `john`, `acts-and-letters` and `revelation`. A passage is at `#{book}-{chapter}-{verse}`, a chapter at `#{book}-{chapter}`.
@@ -156,6 +157,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - The Minimalist Social and Platform Icons Pack (GPL) for the profile icons, and Font Awesome (CC BY 4.0) for the LinkedIn and Scribd icons, on the Sources page. The CC BY licence requires it.
 - Vladimir Carrer's Hartija CSS Print Framework (MIT) for the print styles, on the Sources page and in `assets/css/LICENSE-HARTIJA.txt`.
 - Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).
+- The Metropolitan Museum of Art and The Cleveland Museum of Art under each featured picture, with a link to its page there, and on the Sources page (0.10.76). CC0 asks for no credit; the site gives it.
 - Aurovrata V. and the contributors of the ReOrder Posts within Categories plugin (GPL), whose features and storage the post order follows, on the Sources page and in readme.txt (0.10.48).
 - The source of the critical-commentary pack, on the Sources page and nowhere else.
 - Michael E. Stone (Armenian Canon Lists, Harvard Theological Review), Vrej Nersessian, Richard D. Weis, Robert Philip and the National Library of Scotland catalogue, named on the Sources page through the `canon-lists-and-editions` pack's `source`.

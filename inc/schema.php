@@ -882,6 +882,11 @@ function tbe_ld_graph(): array {
 		tbe_publishing_graph( $page, $extra, get_queried_object() );
 	}
 
+	$picture = tbe_featured_ld();
+	if ( $picture ) {
+		$page['primaryImageOfPage'] = $picture;
+	}
+
 	$nodes[] = $page;
 	$nodes[] = tbe_ld_breadcrumb( $url . '#webpage', $trail );
 	$nodes   = array_merge( $nodes, $chrome, $extra );

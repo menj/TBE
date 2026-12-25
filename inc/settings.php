@@ -99,6 +99,8 @@ function tbe_defaults(): array {
 		'ctx_out_max'       => 3,
 		'ctx_own_max'       => 4,
 		'ctx_extra'         => '',
+		// Pictures over the titles and on the tiles (0.10.76).
+		'featured_pictures' => 1,
 		// Reading bar.
 		'progress'          => 1,
 		'progress_types'    => array( 'post', 'page', 'tbe_commentary', 'bible' ),
@@ -277,6 +279,8 @@ function tbe_sanitize_settings( $input ): array {
 				}
 			}
 			$new['colors'] = $colors;
+
+			$new['featured_pictures'] = $flag( 'featured_pictures' );
 			break;
 
 		case 'reader':
@@ -440,6 +444,9 @@ function tbe_render_settings_page(): void {
 
 				case 'appearance':
 					tbe_render_appearance_tab( $s );
+					echo '<h2>' . esc_html__( 'Pictures', 'tbe-child' ) . '</h2>';
+					tbe_field_check( 'featured_pictures', __( 'Show a picture over the title of each section, study and book, and on the tiles of the home page', 'tbe-child' ), $s['featured_pictures'] );
+					echo '<p class="description">' . esc_html__( 'A commentary entry with its own featured image shows that image. The same picture is sent when a page is shared.', 'tbe-child' ) . '</p>';
 					break;
 
 				case 'reader':

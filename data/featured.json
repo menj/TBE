@@ -1,0 +1,684 @@
+{
+ "books": {
+  "caption": "A page of the Gutenberg Bible, printed at Mainz about 1450 to 1455.",
+  "alt": "A printed page with two columns of black Latin type and small red and blue letters.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1968.261",
+  "source": "https://openaccess-cdn.clevelandart.org/1968.261/1968.261_print.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   30
+  ],
+  "path": "/bible/"
+ },
+ "interlinear": {
+  "caption": "Two pages of a Coptic parchment codex, the language of the Christians of Egypt.",
+  "alt": "Two worn parchment pages of Coptic writing with large red and black initials.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/479379",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/sf21-148-1as5.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   30
+  ],
+  "path": "/bible/interlinear/"
+ },
+ "lexicon": {
+  "caption": "A Hebrew Bible written in the first half of the fourteenth century.",
+  "alt": "An open book with two pages framed by gold, blue and red bands of Hebrew writing.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/773026",
+  "source": "https://images.metmuseum.org/CRDImages/cl/original/DP-15507-001.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/lexicon/"
+ },
+ "manuscripts": {
+  "caption": "The Jaharis Lectionary, a Greek book of Gospel readings made about 1100.",
+  "alt": "A thick open manuscript with columns of Greek and a small painted figure at a desk.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/477499",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/DP160636.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/manuscripts/"
+ },
+ "difficulties": {
+  "caption": "Rembrandt, Saint Jerome in a Dark Chamber, 1642. The translator of the Latin Bible sits at the edge of the light.",
+  "alt": "A dark etching of a man bent over a desk beside a bright window.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/391693",
+  "source": "https://images.metmuseum.org/CRDImages/dp/original/DP814595.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   55
+  ],
+  "path": "/difficulties/"
+ },
+ "prophecies": {
+  "caption": "David Roberts, Bethlehem, drawn on his journey of 1839.",
+  "alt": "A pale landscape of hills with a walled town on the ridge and travellers resting in front.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.131",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.131/1927.131_print.jpg",
+  "inset": 3,
+  "focus": [
+   55,
+   55
+  ],
+  "path": "/prophecies/"
+ },
+ "lost-books": {
+  "caption": "A leaf of a Coptic manuscript from Egypt.",
+  "alt": "A brown parchment leaf with bold black Coptic letters and one large initial.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/453587",
+  "source": "https://images.metmuseum.org/CRDImages/is/original/sf19-196-4b.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   40
+  ],
+  "path": "/lost-books/"
+ },
+ "councils": {
+  "caption": "The Council of Trent in session, in a print of 1565.",
+  "alt": "An engraving of rows of bishops seated in a half circle inside a large church.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/403878",
+  "source": "https://images.metmuseum.org/CRDImages/dp/original/DP870778.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/councils/"
+ },
+ "creeds": {
+  "caption": "The Attarouthi Treasure, silver vessels of a church in Syria, made between 500 and 650.",
+  "alt": "Rows of gilded silver cups and small censers on a grey ground.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/474390",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/DT117.jpg",
+  "inset": 1,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/creeds/",
+  "at": 55
+ },
+ "movements": {
+  "caption": "A leaf of a Christian homily of the sixth or seventh century.",
+  "alt": "A torn, creased sheet of parchment covered in faded writing.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1954.590.a",
+  "source": "https://openaccess-cdn.clevelandart.org/1954.590.a/1954.590.a_print.jpg",
+  "inset": 1,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/early-christian-movements/"
+ },
+ "doctrine": {
+  "caption": "Three Church Fathers, carved on a small icon about 1500 or later.",
+  "alt": "A reddish carving of three bearded bishops standing side by side, each with a book.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/464011",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/sf17-190-130s1.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   25
+  ],
+  "path": "/history-of-doctrine/"
+ },
+ "fathers": {
+  "caption": "Francisco de Goya, Saint Ambrose, about 1796 to 1799. Ambrose was bishop of Milan in the fourth century.",
+  "alt": "A painting of a bearded bishop in a white mitre and gold cope, writing in a book.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1969.23",
+  "source": "https://openaccess-cdn.clevelandart.org/1969.23/1969.23_print.jpg",
+  "inset": 0,
+  "focus": [
+   50,
+   42
+  ],
+  "path": "/patristic-library/",
+  "at": 8
+ },
+ "authors": {
+  "caption": "The evangelist Luke at his desk, in a Greek lectionary of 1057 to 1063.",
+  "alt": "A painted page of a man writing at a desk under an arch on a gold ground.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1942.1511",
+  "source": "https://openaccess-cdn.clevelandart.org/1942.1511/1942.1511_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   48
+  ],
+  "path": "/who-wrote-the-bible/",
+  "at": 45
+ },
+ "canon": {
+  "caption": "Papyrus fragments of the canon tables, which list the passages that the Gospels share. Fourth to seventh century.",
+  "alt": "Small brown scraps of papyrus with columns of letters, laid out on white.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/474440",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/DP-16414-001.jpg",
+  "inset": 1,
+  "focus": [
+   45,
+   30
+  ],
+  "path": "/canon-of-scripture/"
+ },
+ "second-temple": {
+  "caption": "A jar and lid of the kind that held the Dead Sea Scrolls, second century BCE.",
+  "alt": "A tall clay jar with a lid, against a dark grey ground.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/325659",
+  "source": "https://images.metmuseum.org/CRDImages/an/original/DP-15732-019.jpg",
+  "inset": 0,
+  "focus": [
+   50,
+   50
+  ],
+  "fit": true,
+  "path": "/second-temple-judaism/"
+ },
+ "gospels": {
+  "caption": "Canon tables in a Gospel book of about 825 to 850. The columns show which passages the Gospels share.",
+  "alt": "An open manuscript with columns of numbers under rows of painted arches.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/693765",
+  "source": "https://images.metmuseum.org/CRDImages/cl/original/DP-948-007.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/parallels/"
+ },
+ "words": {
+  "caption": "David Roberts, the Sea of Galilee, 1839.",
+  "alt": "A pale blue lake between low hills, with a few travellers on the near slope.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.85",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.85/1927.85_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   55
+  ],
+  "path": "/words-of-jesus/"
+ },
+ "evidence": {
+  "caption": "A letter in Greek on papyrus, early third century.",
+  "alt": "A ragged brown sheet of papyrus covered in lines of Greek handwriting.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/251788",
+  "source": "https://images.metmuseum.org/CRDImages/gr/original/DP137338.jpg",
+  "inset": 6,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/evidence/"
+ },
+ "questions": {
+  "caption": "Albrecht Dürer, Saint Jerome in His Study, 1514.",
+  "alt": "An engraving of a scholar writing in a sunlit room, with a lion asleep on the floor.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/336229",
+  "source": "https://images.metmuseum.org/CRDImages/dp/original/DP820349.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   42
+  ],
+  "path": "/questions/",
+  "at": 78
+ },
+ "credits": {
+  "caption": "The binding of a Latin Bible written in the late thirteenth century.",
+  "alt": "A dark brown leather book cover stamped with fine patterns.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/2008.2",
+  "source": "https://openaccess-cdn.clevelandart.org/2008.2/2008.2_print.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   40
+  ],
+  "path": "/sources/"
+ },
+ "which-bible": {
+  "caption": "A Latin Bible of about 1250 to 1275.",
+  "alt": "An open manuscript with two columns on each page and painted initials down the margin.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/466297",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/sf1997-320s7.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/which-bible/"
+ },
+ "theology": {
+  "caption": "David Roberts, Jerusalem from the Mount of Olives, 1839.",
+  "alt": "A wide view over a rocky valley to the walls and domes of Jerusalem.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.118",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.118/1927.118_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/theological-studies/"
+ },
+ "concordance": {
+  "caption": "The first page of a Latin Bible of the late thirteenth century, with Jerome’s preface.",
+  "alt": "A manuscript page with two columns of small writing and a tall painted initial.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/2008.2.i.a",
+  "source": "https://openaccess-cdn.clevelandart.org/2008.2.i.a/2008.2.i.a_print.jpg",
+  "inset": 3,
+  "focus": [
+   45,
+   25
+  ],
+  "path": "/concordance/"
+ },
+ "word-frequency": {
+  "caption": "Fragments of a parchment leaf from Egypt, fourth to seventh century.",
+  "alt": "Two torn pieces of brown parchment with columns of old letters.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/475057",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/DP-32120-001.jpg",
+  "inset": 5,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/word-frequency/"
+ },
+ "encyclopedia": {
+  "caption": "David Roberts, Jerusalem, 1839.",
+  "alt": "A view across a green valley to the walls of Jerusalem and the Dome of the Rock.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.142",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.142/1927.142_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/encyclopedia/",
+  "at": 28
+ },
+ "septuagint": {
+  "caption": "A leaf of a Greek Psalter and New Testament written in 1084.",
+  "alt": "Brown lines of Greek minuscule writing on parchment below a painted border.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1950.154",
+  "source": "https://openaccess-cdn.clevelandart.org/1950.154/1950.154_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   80
+  ],
+  "path": "/septuagint/"
+ },
+ "compare": {
+  "caption": "A leaf of a Bible of about 1225 to 1250.",
+  "alt": "A page with two columns of small dark writing and a red and blue initial.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1999.122",
+  "source": "https://openaccess-cdn.clevelandart.org/1999.122/1999.122_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   40
+  ],
+  "path": "/compare/"
+ },
+ "bibliology": {
+  "caption": "Leaves of a Christian homily of the sixth or seventh century.",
+  "alt": "Several torn leaves of parchment covered in faded writing.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1954.590",
+  "source": "https://openaccess-cdn.clevelandart.org/1954.590/1954.590_print.jpg",
+  "inset": 1,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/bibliology/"
+ },
+ "christology": {
+  "caption": "The opening of the letter to the Hebrews, in a Greek manuscript of 1101.",
+  "alt": "A parchment page of Greek writing with a red and blue ornamental heading.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/466196",
+  "source": "https://images.metmuseum.org/CRDImages/cl/original/DT202813.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   30
+  ],
+  "path": "/christology/"
+ },
+ "theology-proper": {
+  "caption": "Francis Frith, a valley in Sinai, about 1857.",
+  "alt": "An old photograph of a wide desert valley with a range of bare mountains behind it.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/260957",
+  "source": "https://images.metmuseum.org/CRDImages/ph/original/DP116359.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/theology-proper/"
+ },
+ "pneumatology": {
+  "caption": "Frederic Edwin Church, The Aegean Sea, about 1877.",
+  "alt": "A painting of a rainbow over ruins and a bright sea.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/10480",
+  "source": "https://images.metmuseum.org/CRDImages/ad/original/ap02.23.jpg",
+  "inset": 1,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/pneumatology/",
+  "at": 75
+ },
+ "ecclesiology": {
+  "caption": "Pieter Neeffs the Elder, Interior of a Gothic Church by Day, about 1635 to 1640.",
+  "alt": "A painting of the high vaulted nave of a church with small groups of people.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/437187",
+  "source": "https://images.metmuseum.org/CRDImages/ep/original/ep30.58.20.bw.R.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/ecclesiology/"
+ },
+ "eschatology": {
+  "caption": "David Roberts, the Dead Sea looking towards Moab, 1839.",
+  "alt": "A steep gorge with buildings on its edge, and the Dead Sea in the distance.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.111",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.111/1927.111_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/eschatology/",
+  "at": 42
+ },
+ "biblical-law": {
+  "caption": "A curtain for the ark of the Torah, dated 1685 or 1686.",
+  "alt": "A red and gold woven curtain with a patterned border and Hebrew letters.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/849457",
+  "source": "https://images.metmuseum.org/CRDImages/es/original/DP-31364-001.jpg",
+  "inset": 8,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/biblical-law/"
+ },
+ "biblical-ethics": {
+  "caption": "Alexandre-Gabriel Decamps, The Good Samaritan, about 1842.",
+  "alt": "A painting of a traveller being helped at the roadside below old walls at sunset.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1980.253",
+  "source": "https://openaccess-cdn.clevelandart.org/1980.253/1980.253_print.jpg",
+  "inset": 1,
+  "focus": [
+   50,
+   65
+  ],
+  "path": "/biblical-ethics/",
+  "at": 62
+ },
+ "worship": {
+  "caption": "David Roberts, the Shrine of the Nativity at Bethlehem, 1839.",
+  "alt": "A dim shrine with hanging lamps, one person standing and another kneeling.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.108",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.108/1927.108_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   55
+  ],
+  "path": "/worship/",
+  "at": 65
+ },
+ "prophetology": {
+  "caption": "Francis Frith, Mount Hermon, about 1857.",
+  "alt": "An old photograph of jagged rocks with a long snowy mountain behind them.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/260958",
+  "source": "https://images.metmuseum.org/CRDImages/ph/original/DP116360.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/prophetology/"
+ },
+ "biblical-anthropology": {
+  "caption": "Jean-François Millet, Shepherd and His Flock, nineteenth century.",
+  "alt": "A shepherd in a cloak leaning on a staff, with a dog and sheep on a wide plain.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/459571",
+  "source": "https://images.metmuseum.org/CRDImages/rl/original/sf-rlc-1975-1-670.JPG",
+  "inset": 5,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/biblical-anthropology/",
+  "at": 70
+ },
+ "peccatism": {
+  "caption": "Pieter Claesz, Still Life with a Skull and a Writing Quill, 1628.",
+  "alt": "A painting of a skull on books with a quill, a glass and a burnt-out lamp.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/435904",
+  "source": "https://images.metmuseum.org/CRDImages/ep/original/DP145929.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/peccatism/"
+ },
+ "saviourism": {
+  "caption": "Francis Frith, Mount Moriah and Jerusalem, about 1857.",
+  "alt": "An old photograph of a stony valley rising to the walls of Jerusalem.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/260961",
+  "source": "https://images.metmuseum.org/CRDImages/ph/original/DP116364.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   40
+  ],
+  "path": "/saviourism/"
+ },
+ "law": {
+  "caption": "Francis Frith, the largest of the cedars of Lebanon, 1857.",
+  "alt": "An old photograph of a huge spreading cedar among other trees.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/271098",
+  "source": "https://images.metmuseum.org/CRDImages/ph/original/DP116343.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   45
+  ]
+ },
+ "history": {
+  "caption": "David Roberts, Nablus, the ancient Shechem, 1839.",
+  "alt": "A small town at the foot of a mountain, with a crowd of travellers in front.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.139",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.139/1927.139_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   55
+  ],
+  "at": 80
+ },
+ "poetry": {
+  "caption": "Francis Frith, a distant view of the cedars of Lebanon, about 1857.",
+  "alt": "An old photograph of a dark grove below snowy mountains and clouds.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/260089",
+  "source": "https://images.metmuseum.org/CRDImages/ph/original/DP116348.jpg",
+  "inset": 4,
+  "focus": [
+   50,
+   45
+  ]
+ },
+ "prophets": {
+  "caption": "Louis Haghe after David Roberts, Petra, 1842.",
+  "alt": "A lithograph of a wide valley ringed by cliffs, with a carved temple in the distance.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/2010.557",
+  "source": "https://openaccess-cdn.clevelandart.org/2010.557/2010.557_print.jpg",
+  "inset": 7,
+  "focus": [
+   50,
+   45
+  ],
+  "at": 60
+ },
+ "gospel-books": {
+  "caption": "David Roberts, Tiberias on the Sea of Galilee, 1839.",
+  "alt": "A walled town beside a pale lake, with a snowy mountain far beyond.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1927.80",
+  "source": "https://openaccess-cdn.clevelandart.org/1927.80/1927.80_print.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   50
+  ]
+ },
+ "letters": {
+  "caption": "Frederic Edwin Church, The Parthenon, 1871.",
+  "alt": "A painting of the Parthenon in warm evening light above broken stones.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/10482",
+  "source": "https://images.metmuseum.org/CRDImages/ad/original/DT1540.jpg",
+  "inset": 3,
+  "focus": [
+   45,
+   50
+  ],
+  "at": 38
+ },
+ "commentary": {
+  "caption": "Charles-Théodore Frère, Jerusalem from the Mount of Olives, before 1880.",
+  "alt": "A painting of travellers, camels and a tent on a plain, with Jerusalem on the hill behind.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/436418",
+  "source": "https://images.metmuseum.org/CRDImages/ep/original/DT2000.jpg",
+  "inset": 2,
+  "focus": [
+   45,
+   55
+  ],
+  "path": "/commentary/",
+  "at": 45
+ },
+ "glossary": {
+  "caption": "Part of a glass bowl with a menorah, a shofar and an ark for the Torah in gold, 300 to 350.",
+  "alt": "Broken dark green glass with gold pictures of a lampstand and an open ark of scrolls.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/465921",
+  "source": "https://images.metmuseum.org/CRDImages/md/original/h1_18.145.1ab.jpg",
+  "inset": 2,
+  "focus": [
+   50,
+   45
+  ],
+  "path": "/glossary/",
+  "at": 40
+ }
+}

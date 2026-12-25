@@ -286,7 +286,7 @@
 	text-transform: uppercase;
 	cursor: default;
 }
-.tbe-canon__chip--jewish { --chip: var(--tbe-gold); }
+.tbe-canon__chip--jewish { --chip: color-mix(in srgb, var(--tbe-gold) 78%, var(--tbe-ink)); }
 .tbe-canon__chip--protestant { --chip: var(--tbe-muted); }
 .tbe-canon__chip--catholic { --chip: var(--tbe-rubric); }
 .tbe-canon__chip--orthodox { --chip: var(--tbe-accent); }

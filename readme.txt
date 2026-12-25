@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.75
+Stable tag: 0.10.76
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -20,6 +20,7 @@ What a visitor gets:
 * The 66 books of the ESV, one verse per line, at /bible/.
 * A word-by-word Hebrew or Greek page for every chapter, with gloss, transliteration, Strong's number and grammar.
 * Commentary boxes under the verses they discuss, with footnotes that pop up on hover.
+* A picture over the title of every section, study and book, from museum collections that give their photographs freely, or your own featured image on a commentary entry.
 * A glossary, an index of the commentary and a passage search.
 * Recorded readings of Genesis 1 (Hebrew) and Matthew 1 (Greek), with each word lit as it is read.
 * Christian, Jewish and Samaritan texts for Genesis to Deuteronomy (ESV, JPS 1917 and the Samaritan Hebrew, with what differs explained), and Dead Sea Scroll readings for the whole of Isaiah.
@@ -183,9 +184,16 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
 * Link previews: the preview script by the Wikimedia Foundation and contributors, MIT.
+* The pictures over the titles: photographs of works in The Metropolitan Museum of Art and The Cleveland Museum of Art, CC0.
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.76 =
+* A picture over the title of each section, study and book, and on the tiles of the home page: 48 works from the Metropolitan Museum of Art and the Cleveland Museum of Art, each with a caption and its credit.
+* A commentary entry with its own featured image shows that image.
+* A shared link carries the picture of its page.
+* A switch for the pictures on the Appearance tab.
 
 = 0.10.75 =
 * Who wrote the Bible, at /who-wrote-the-bible/: what each book says of its author, what tradition says, the evidence, and what scholars hold.
@@ -469,6 +477,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.76 =
+Pictures over the titles and on the home page tiles. Upload the new folder assets/img/featured/ with the rest.
 
 = 0.10.75 =
 New pages at /who-wrote-the-bible/, /canon-of-scripture/ and /second-temple-judaism/. Open an admin screen once after the upload.
