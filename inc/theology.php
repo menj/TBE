@@ -1,7 +1,7 @@
 <?php
 /**
  * Theological Studies (0.10.63): the landing page of the twelve subjects at /theological-studies/, and the ten
- * subjects that are one page each, such as /christology/. The other two are the hubs of inc/hubs.php, whose
+ * subjects that are one page each, such as /christology/. The other two are hubs of inc/hubs.php, whose
  * text, passage, word and source helpers these pages share.
  *
  * Data: data/hubs/theological-studies.json (the order and groups of the twelve) and data/hubs/{subject}.json.

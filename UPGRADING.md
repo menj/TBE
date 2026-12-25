@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.72
+
+Open an admin screen once, so the new addresses work. A WordPress page with the address `/worship/` or `/lost-books/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, add the two links there by hand. The 23 new studies and the 33 lost books are marked `review: pending` in their data files; read them before you point readers to them.
+
 ### To 0.10.71
 
 Open an admin screen once, so the new addresses work. A WordPress page with the address `/prophecies/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, add the link there by hand. The 32 prophecies and the 19 studies of Prophetology are marked `review: pending` in their data files; read them before you point readers to them.

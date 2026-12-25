@@ -1656,5 +1656,408 @@
 		"author": "Targum Jonathan",
 		"title": "Isaiah",
 		"url": "https://www.sefaria.org/Targum_Jonathan_on_Isaiah.52.13"
+	},
+	"augustine-faustus-32": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Against Faustus, book 32",
+		"year": "about 400",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/140632.htm"
+	},
+	"justin-trypho-47": {
+		"kind": "primary",
+		"author": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapter 47",
+		"year": "about 160",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/01283.htm"
+	},
+	"nicaea-20": {
+		"kind": "primary",
+		"author": "Council of Nicaea",
+		"title": "Canon 20",
+		"year": "325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3801.htm"
+	},
+	"tertullian-prayer": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "On Prayer",
+		"year": "about 200",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0322.htm"
+	},
+	"tertullian-veiling": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "On the Veiling of Virgins",
+		"year": "early third century",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0403.htm"
+	},
+	"origen-prayer": {
+		"kind": "primary",
+		"author": "Origen",
+		"title": "On Prayer, chapter 15",
+		"year": "about 233",
+		"publisher": "translated by William A. Curtis, tertullian.org",
+		"url": "https://www.tertullian.org/fathers/origen_on_prayer_02_text.htm"
+	},
+	"origen-principles-3": {
+		"kind": "primary",
+		"author": "Origen",
+		"title": "On First Principles, book 3, chapter 2",
+		"year": "about 225",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/04123.htm"
+	},
+	"mishnah-berakhot": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Berakhot 4",
+		"year": "about 200",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Mishnah_Berakhot.4"
+	},
+	"mishnah-taanit": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Taanit 1",
+		"year": "about 200",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Mishnah_Taanit.1"
+	},
+	"mishnah-ketubot": {
+		"kind": "primary",
+		"author": "Mishnah",
+		"title": "Ketubot 7:6",
+		"year": "about 200",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Mishnah_Ketubot.7.6"
+	},
+	"talmud-berakhot-26": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Berakhot 26b",
+		"year": "about 500",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Berakhot.26b"
+	},
+	"talmud-berakhot-34": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Berakhot 34b",
+		"year": "about 500",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Berakhot.34b"
+	},
+	"maimonides-principles": {
+		"kind": "primary",
+		"author": "Maimonides",
+		"title": "Commentary on the Mishnah, Sanhedrin 10 (the thirteen principles)",
+		"year": "1168",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Rambam_on_Mishnah_Sanhedrin.10.1"
+	},
+	"maimonides-christians": {
+		"kind": "primary",
+		"author": "Maimonides",
+		"title": "Mishneh Torah, Forbidden Foods 11:7 (the uncensored text)",
+		"year": "about 1180",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Mishneh_Torah%2C_Forbidden_Foods.11.7"
+	},
+	"maimonides-guide-3-48": {
+		"kind": "primary",
+		"author": "Maimonides",
+		"title": "Guide for the Perplexed, part 3, chapter 48",
+		"year": "about 1190",
+		"publisher": "Sefaria",
+		"url": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_3.48"
+	},
+	"nostra-aetate": {
+		"kind": "primary",
+		"author": "Second Vatican Council",
+		"title": "Nostra Aetate, section 3",
+		"year": "1965",
+		"publisher": "Vatican",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+	},
+	"muratorian": {
+		"kind": "primary",
+		"author": "Muratorian Fragment",
+		"title": "List of the books of the New Testament",
+		"year": "date disputed, second to fourth century",
+		"publisher": "translated by Bruce M. Metzger, Early Christian Writings",
+		"url": "https://www.earlychristianwritings.com/text/muratorian-metzger.html"
+	},
+	"ibn-kathir": {
+		"kind": "primary",
+		"author": "Ibn Kathir",
+		"title": "Commentary on Qur’an 87:18-19",
+		"year": "fourteenth century",
+		"publisher": "abridged translation, Quran.com",
+		"url": "https://quran.com/87:18/tafsirs/en-tafisr-ibn-kathir"
+	},
+	"bukhari": {
+		"kind": "primary",
+		"author": "Al-Bukhari",
+		"title": "Sahih, hadith 40 (the change of direction) and 5889 (circumcision)",
+		"year": "ninth century",
+		"publisher": "Sunnah.com",
+		"url": "https://sunnah.com/bukhari:40"
+	},
+	"bernat": {
+		"kind": "study",
+		"author": "David A. Bernat",
+		"title": "Sign of the Covenant: Circumcision in the Priestly Tradition",
+		"publisher": "Society of Biblical Literature",
+		"year": "2009"
+	},
+	"lambert": {
+		"kind": "study",
+		"author": "David A. Lambert",
+		"title": "How Repentance Became Biblical",
+		"publisher": "Oxford University Press",
+		"year": "2016"
+	},
+	"reif": {
+		"kind": "study",
+		"author": "Stefan C. Reif",
+		"title": "Judaism and Hebrew Prayer",
+		"publisher": "Cambridge University Press",
+		"year": "1993"
+	},
+	"bradshaw": {
+		"kind": "study",
+		"author": "Paul F. Bradshaw",
+		"title": "Daily Prayer in the Early Church",
+		"publisher": "SPCK",
+		"year": "1981"
+	},
+	"gruber": {
+		"kind": "study",
+		"author": "Mayer I. Gruber",
+		"title": "Aspects of Nonverbal Communication in the Ancient Near East",
+		"publisher": "Biblical Institute Press",
+		"year": "1980"
+	},
+	"thiessen": {
+		"kind": "study",
+		"author": "Matthew Thiessen",
+		"title": "Paul and the Gentile Problem",
+		"publisher": "Oxford University Press",
+		"year": "2016"
+	},
+	"freidenreich": {
+		"kind": "study",
+		"author": "David M. Freidenreich",
+		"title": "Foreigners and Their Food",
+		"publisher": "University of California Press",
+		"year": "2011"
+	},
+	"douglas": {
+		"kind": "study",
+		"author": "Mary Douglas",
+		"title": "Purity and Danger",
+		"publisher": "Routledge and Kegan Paul",
+		"year": "1966"
+	},
+	"ullendorff": {
+		"kind": "study",
+		"author": "Edward Ullendorff",
+		"title": "Ethiopia and the Bible",
+		"publisher": "Oxford University Press",
+		"year": "1968"
+	},
+	"pummer": {
+		"kind": "study",
+		"author": "Reinhard Pummer",
+		"title": "The Samaritans: A Profile",
+		"publisher": "Eerdmans",
+		"year": "2016"
+	},
+	"milgrom-leviticus": {
+		"kind": "study",
+		"author": "Jacob Milgrom",
+		"title": "Leviticus 1-16",
+		"publisher": "Doubleday",
+		"year": "1991"
+	},
+	"macdonald": {
+		"kind": "study",
+		"author": "Nathan MacDonald",
+		"title": "Deuteronomy and the Meaning of “Monotheism”",
+		"publisher": "Mohr Siebeck",
+		"year": "2003"
+	},
+	"mcgrath": {
+		"kind": "study",
+		"author": "James F. McGrath",
+		"title": "The Only True God: Early Christian Monotheism in Its Jewish Context",
+		"publisher": "University of Illinois Press",
+		"year": "2009"
+	},
+	"dunn-worship": {
+		"kind": "study",
+		"author": "James D. G. Dunn",
+		"title": "Did the First Christians Worship Jesus?",
+		"publisher": "Westminster John Knox Press",
+		"year": "2010"
+	},
+	"volf": {
+		"kind": "study",
+		"author": "Miroslav Volf",
+		"title": "Allah: A Christian Response",
+		"publisher": "HarperOne",
+		"year": "2011"
+	},
+	"levenson-abraham": {
+		"kind": "study",
+		"author": "Jon D. Levenson",
+		"title": "Inheriting Abraham",
+		"publisher": "Princeton University Press",
+		"year": "2012"
+	},
+	"hess": {
+		"kind": "study",
+		"author": "Richard S. Hess",
+		"title": "Israelite Religions",
+		"publisher": "Baker Academic",
+		"year": "2007"
+	},
+	"toorn": {
+		"kind": "study",
+		"author": "Karel van der Toorn",
+		"title": "Scribal Culture and the Making of the Hebrew Bible",
+		"publisher": "Harvard University Press",
+		"year": "2007"
+	},
+	"allison-testament": {
+		"kind": "study",
+		"author": "Dale C. Allison",
+		"title": "Testament of Abraham",
+		"publisher": "de Gruyter",
+		"year": "2003"
+	},
+	"allison-james": {
+		"kind": "study",
+		"author": "Dale C. Allison",
+		"title": "A Critical and Exegetical Commentary on the Epistle of James",
+		"publisher": "Bloomsbury",
+		"year": "2013"
+	},
+	"stackert": {
+		"kind": "study",
+		"author": "Jeffrey Stackert",
+		"title": "A Prophet Like Moses: Prophecy, Law, and Israelite Religion",
+		"publisher": "Oxford University Press",
+		"year": "2014"
+	},
+	"bauckham-jude": {
+		"kind": "study",
+		"author": "Richard J. Bauckham",
+		"title": "Jude, 2 Peter",
+		"publisher": "Word Books",
+		"year": "1983"
+	},
+	"brown-epistles": {
+		"kind": "study",
+		"author": "Raymond E. Brown",
+		"title": "The Epistles of John",
+		"publisher": "Doubleday",
+		"year": "1982"
+	},
+	"furnish-corinthians": {
+		"kind": "study",
+		"author": "Victor Paul Furnish",
+		"title": "II Corinthians",
+		"publisher": "Doubleday",
+		"year": "1984"
+	},
+	"griffith": {
+		"kind": "study",
+		"author": "Sidney H. Griffith",
+		"title": "The Bible in Arabic",
+		"publisher": "Princeton University Press",
+		"year": "2013"
+	},
+	"levenson-esther": {
+		"kind": "study",
+		"author": "Jon D. Levenson",
+		"title": "Esther: A Commentary",
+		"publisher": "SCM Press",
+		"year": "1997"
+	},
+	"pietersma": {
+		"kind": "study",
+		"author": "Albert Pietersma",
+		"title": "The Apocryphon of Jannes and Jambres the Magicians",
+		"publisher": "Brill",
+		"year": "1994"
+	},
+	"vanderkam": {
+		"kind": "study",
+		"author": "James C. VanderKam",
+		"title": "Enoch: A Man for All Generations",
+		"publisher": "University of South Carolina Press",
+		"year": "1995"
+	},
+	"james-lost": {
+		"kind": "study",
+		"author": "Montague Rhodes James",
+		"title": "The Lost Apocrypha of the Old Testament",
+		"publisher": "SPCK",
+		"year": "1920"
+	},
+	"sasson": {
+		"kind": "study",
+		"author": "Jack M. Sasson",
+		"title": "Circumcision in the Ancient Near East",
+		"journal": "Journal of Biblical Literature",
+		"volume": "85",
+		"pages": "473",
+		"year": "1966"
+	},
+	"sapir-hen": {
+		"kind": "study",
+		"author": "Lidar Sapir-Hen, Yuval Gadot and Israel Finkelstein",
+		"title": "Animal Economy in a Temple City and Its Countryside: Iron Age Jerusalem as a Case Study",
+		"journal": "Bulletin of the American Schools of Oriental Research",
+		"volume": "375",
+		"pages": "103-118",
+		"year": "2016"
+	},
+	"steiner-wars": {
+		"kind": "study",
+		"author": "Richard C. Steiner",
+		"title": "Book of the Wars of the Lord (Num. 21:14-20)",
+		"journal": "Journal of the American Oriental Society",
+		"volume": "140",
+		"pages": "565",
+		"year": "2020",
+		"doi": "10.7817/jameroriesoci.140.3.0565"
+	},
+	"haran-chronicles": {
+		"kind": "study",
+		"author": "Menahem Haran",
+		"title": "The Books of the Chronicles “of the Kings of Judah” and “of the Kings of Israel”: What Sort of Books Were They?",
+		"journal": "Vetus Testamentum",
+		"volume": "49",
+		"pages": "156-164",
+		"year": "1999",
+		"doi": "10.1163/156853399774228948"
+	},
+	"sinai-najm": {
+		"kind": "study",
+		"author": "Nicolai Sinai",
+		"title": "An Interpretation of Sūrat al-Najm (Q. 53)",
+		"journal": "Journal of Qur’anic Studies",
+		"volume": "13",
+		"pages": "1-28",
+		"year": "2011",
+		"doi": "10.3366/jqs.2011.0018"
 	}
 }

@@ -98,7 +98,7 @@ function tbe_canon_sections(): string {
 			}
 			$items .= '<li data-canon="' . esc_attr( implode( ' ', (array) $book['traditions'] ) ) . '"><span class="tbe-booklist__item tbe-booklist__item--planned"><span class="tbe-booklist__name">' . esc_html( (string) $book['name'] ) . tbe_canon_geez( $book ) . '</span><span class="tbe-booklist__count">' . esc_html__( 'Not on the site yet', 'tbe-child' ) . '</span>' . ( ! empty( $book['note'] ) ? '<span class="tbe-booklist__note">' . esc_html( (string) $book['note'] ) . '</span>' : '' ) . '</span>' . tbe_canon_chips( (array) $book['traditions'] ) . tbe_canon_badge( (string) ( $book['badge'] ?? '' ) ) . '</li>';
 		}
-		$out .= '<section class="tbe-testament tbe-extra" id="' . esc_attr( (string) $section['id'] ) . '" data-canon="' . esc_attr( implode( ' ', (array) $section['traditions'] ) ) . '"><h2 class="tbe-ornament">' . esc_html( (string) $section['title'] ) . '</h2><p class="tbe-center tbe-muted tbe-extra__intro">' . esc_html( (string) $section['intro'] ) . '</p><ul class="tbe-booklist tbe-booklist--planned">' . $items . '</ul></section>';
+		$out .= '<section class="tbe-testament tbe-extra" id="' . esc_attr( (string) $section['id'] ) . '" data-canon="' . esc_attr( implode( ' ', (array) $section['traditions'] ) ) . '"><h2 class="tbe-ornament">' . esc_html( (string) $section['title'] ) . '</h2><p class="tbe-center tbe-muted tbe-extra__intro">' . esc_html( (string) $section['intro'] ) . ( isset( $section['link'] ) ? ' <a href="' . esc_url( home_url( (string) $section['link'][0] ) ) . '">' . esc_html( (string) $section['link'][1] ) . '</a>' : '' ) . '</p><ul class="tbe-booklist tbe-booklist--planned">' . $items . '</ul></section>';
 	}
 	return $out;
 }

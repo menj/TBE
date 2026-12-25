@@ -63,6 +63,7 @@ require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/prophecies.php';
+require TBE_DIR . '/inc/lost-books.php';
 require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/text-comparisons.php';
 require TBE_DIR . '/inc/witnesses.php';
@@ -113,7 +114,7 @@ $quoted  = 0;
 $asked   = 0;
 $read    = static fn( string $f ): string => (string) file_get_contents( TBE_DIR . '/' . $f );
 
-check( 12 === count( $all ) && 12 === count( array_unique( $listed ) ) && ! array_diff( array_merge( TBE_Theology::IDS, TBE_Hubs::IDS ), $listed ), 'the landing page lists the twelve subjects once each' );
+check( 12 === count( $all ) && 12 === count( array_unique( $listed ) ) && ! array_diff( array_merge( TBE_Theology::IDS, array_diff( TBE_Hubs::IDS, array( 'worship' ) ) ), $listed ) && str_contains( $landing['intro'][2], 'href="/worship/"' ), 'the landing page lists the twelve subjects once each, and Worship and Practice stands beside them' );
 check( null === TBE_Theology::section( 'sources' ) && null === TBE_Theology::section( 'peccatism' ) && null === TBE_Theology::section( '../canons' ), 'no other file is a subject' );
 check( mb_strlen( $landing['description'] ) <= 158, 'landing page description length' );
 $page = tbe_view_theology( $landing );

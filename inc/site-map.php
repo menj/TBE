@@ -103,6 +103,7 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Difficulties::all() ) as $id ) {
 				$urls[] = TBE_Difficulties::url( (string) $id );
 			}
+			$urls[] = TBE_Lost::url();
 			$urls[] = TBE_Prophecies::url();
 			foreach ( array_keys( TBE_Prophecies::all() ) as $id ) {
 				$urls[] = TBE_Prophecies::url( (string) $id );
@@ -157,7 +158,7 @@ function tbe_sitemap_urls( string $part ): array {
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
-	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'prophecies/prophecies.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json' ), $hubs ) as $file ) {
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'prophecies/prophecies.json', 'lost/books.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -440,6 +441,7 @@ function tbe_view_site_map(): string {
 		array( TBE_Gospels::url( 'resurrection' ), __( 'The resurrection narratives compared', 'tbe-child' ), __( 'Point by point', 'tbe-child' ) ),
 		array( TBE_Difficulties::url(), __( 'Biblical difficulties', 'tbe-child' ), __( 'Where two passages do not seem to agree', 'tbe-child' ) ),
 		array( TBE_Prophecies::url(), __( 'Messianic prophecies', 'tbe-child' ), __( 'In their own setting and as they were read later', 'tbe-child' ) ),
+		array( TBE_Lost::url(), __( 'Lost books', 'tbe-child' ), __( 'Writings that the Bible names, and what became of them', 'tbe-child' ) ),
 		array( TBE_Questions::url(), __( 'Questions index', 'tbe-child' ), __( 'Every question the studies answer', 'tbe-child' ) ),
 		array( TBE_Words::url(), __( 'The Words of Jesus', 'tbe-child' ), __( 'What he says, where, and to whom', 'tbe-child' ) ),
 		array( tbe_which_bible_url(), __( 'Which Bible?', 'tbe-child' ), __( 'The canons compared', 'tbe-child' ) ),
