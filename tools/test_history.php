@@ -1,9 +1,9 @@
 <?php
 /**
- * Self-test for Historical Christianity (0.10.73: inc/history.php, data/history/).
+ * Self-test for Historical Christianity (0.10.73, 0.10.74: inc/history.php, data/history/).
  * Run: php tools/test_history.php
  *
- * WordPress is stubbed; the texts are the bundled ones. The test checks the councils, creeds, movements and timeline:
+ * WordPress is stubbed; the texts are the bundled ones. The test checks the councils, creeds, movements, timeline and writers:
  * their fields, labels, dates, sources, passages and links, the prose rules and lengths, the filters, that every
  * page renders with ids of its own, and the wiring. It can not read the ancient sources, which are not bundled: their
  * quotations were compared with the editions named when the data was written. Exit code 0 on success.
@@ -95,7 +95,7 @@ foreach ( array_keys( TBE_History::names() ) as $list ) {
 			$p = TBE_Bible::parse_reference( $ref );
 			check( $p && $p['vstart'] && in_array( $p['vend'], array_column( TBE_Bible::chapter( $p['book'], $p['chapter'] ) ?: array(), 'n' ), true ), "$in: $ref" );
 		}
-		if ( 'councils' === $list || 'movements' === $list ) {
+		if ( in_array( $list, TBE_History::PAGES, true ) ) {
 			check( isset( $labels[ $e['assessment']['confidence'] ] ), "$in: evidence" );
 			foreach ( $e['related'] as $other ) {
 				check( $other !== $id && null !== TBE_History::get( $list, $other ), "$in: related $other" );
@@ -103,7 +103,7 @@ foreach ( array_keys( TBE_History::names() ) as $list ) {
 		}
 	}
 }
-check( $count['councils'] >= 19 && 6 === $count['creeds'] && 15 === $count['movements'] && $count['timeline'] >= 34, 'the lists are whole: ' . implode( ', ', $count ) );
+check( $count['councils'] >= 19 && 6 === $count['creeds'] && 15 === $count['movements'] && $count['timeline'] >= 34 && 34 === $count['fathers'], 'the lists are whole: ' . implode( ', ', $count ) );
 foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 	check( isset( TBE_History::kinds()[ $c['kind'] ] ) && ! array_diff( $c['accepted'], array_keys( TBE_History::churches() ) ), "$id: kind and churches" );
 	check( 'ecumenical' !== $c['kind'] || ! array_diff( array( 'catholic', 'orthodox' ), $c['accepted'] ), "$id: an ecumenical council is one that both count" );
@@ -111,6 +111,10 @@ foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 check( 7 === count( TBE_History::filter( 'councils', '', array( 'kind' => 'ecumenical' ) ) ), 'there are seven ecumenical councils' );
 foreach ( TBE_History::all( 'creeds' ) as $id => $c ) {
 	check( 7 === count( array_filter( $c['compare'], 'strlen' ) ) && $c['text'] && ( '' === $c['council'] || TBE_History::get( 'councils', $c['council'] ) ), "$id: text, comparison and council" );
+}
+foreach ( TBE_History::all( 'fathers' ) as $id => $w ) {
+	check( isset( TBE_History::periods()[ $w['period'] ], TBE_History::languages()[ $w['language'] ] ) && $w['life'] && $w['belief'] && $w['scripture'] && isset( $w['quote'] ), "$id: period, language and every section" );
+	check( $w['works'] && ! array_filter( $w['works'], static fn( $x ) => '' === $x['about'] || ( isset( $x['url'] ) && ! preg_match( '#^https://www\.newadvent\.org/fathers/[0-9]+\.htm$#', $x['url'] ) ) ), "$id: works" );
 }
 $last = 0;
 foreach ( TBE_History::all( 'timeline' ) as $id => $e ) {
@@ -127,6 +131,7 @@ $pages = array(
 	'creeds'    => tbe_view_creeds(),
 	'movements' => tbe_view_movements( array() ),
 	'timeline'  => tbe_view_doctrine( array() ),
+	'fathers'   => tbe_view_fathers( array() ),
 );
 foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 	$pages[ "council $id" ] = tbe_view_council( $c );
@@ -134,16 +139,20 @@ foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 foreach ( TBE_History::all( 'movements' ) as $id => $m ) {
 	$pages[ "movement $id" ] = tbe_view_movement( $m );
 }
+foreach ( TBE_History::all( 'fathers' ) as $id => $w ) {
+	$pages[ "father $id" ] = tbe_view_father( $w );
+}
 foreach ( $pages as $name => $page ) {
 	preg_match_all( '/ id="([^"]+)"/', $page, $m );
 	check( count( $m[1] ) === count( array_unique( $m[1] ) ) && 1 === substr_count( $page, '<h1' ), "$name: one heading, and ids of its own" );
 	check( substr_count( $page, '<div' ) === substr_count( $page, '</div>' ) && substr_count( $page, '<ul' ) === substr_count( $page, '</ul>' ), "$name: every element is closed" );
 }
-check( $count['councils'] === substr_count( $pages['councils'], 'class="tbe-hub__card"' ) && $count['timeline'] === substr_count( $pages['timeline'], 'class="tbe-history__entry"' ), 'each list shows every entry' );
+check( $count['councils'] === substr_count( $pages['councils'], 'class="tbe-hub__card"' ) && $count['timeline'] === substr_count( $pages['timeline'], 'class="tbe-history__entry"' ) && $count['fathers'] === substr_count( $pages['fathers'], 'class="tbe-hub__card"' ), 'each list shows every entry' );
 check( str_contains( $pages['council nicaea-325'], '/creeds/#nicaea' ) && str_contains( $pages['creeds'], '/councils/nicaea-325/' ), 'the council and its creed link to one another' );
 check( str_contains( tbe_view_councils( array( 'q' => 'zzzz' ) ), 'Nothing matches' ) && str_contains( tbe_view_councils( array( 'church' => 'east' ) ), 'nicaea-325' ), 'the filters of the councils' );
 check( $pages['councils'] === tbe_view_councils( array( 'kind' => 'nonsense' ) ), 'an unknown filter value is ignored' );
 check( str_contains( tbe_view_doctrine( array( 'strand' => 'spirit' ) ), 'gregory-spirit' ) && ! str_contains( tbe_view_doctrine( array( 'strand' => 'spirit' ) ), 'marcion-canon' ), 'the timeline filters by subject' );
+check( array( 'ephrem' ) === array_keys( TBE_History::filter( 'fathers', '', array( 'language' => 'syriac' ) ) ) && str_contains( tbe_view_fathers( array( 'period' => 'later' ) ), 'patristic-library/leo/' ), 'the writers filter by language and period' );
 check( str_contains( tbe_history_search_items( array( 'Marcion' ) ), '/early-christian-movements/marcionites/' ) && '' === tbe_history_search_items( array() ), 'the search finds a movement' );
 check( str_contains( tbe_hub_chapter_note( 'proverbs', 8 ), '/councils/nicaea-325/' ), 'Proverbs 8 lists the council of Nicaea' );
 
@@ -163,7 +172,7 @@ foreach ( array(
 ) as $file => $needle ) {
 	check( str_contains( $read( $file ), $needle ), "$file names the history pages" );
 }
-check( (bool) preg_match( "/'council' === .view \\|\\| 'movement' === .view.*?: array\\( 'view' => 'missing' \\);/s", substr( $read( 'inc/routes.php' ), 0, (int) strpos( $read( 'inc/routes.php' ), "'prophecy' === " ) ) ), 'an unknown council or movement is not found' );
+check( (bool) preg_match( "/isset\\( TBE_History::PAGES\\[ .view \\] \\).*?: array\\( 'view' => 'missing' \\);/s", substr( $read( 'inc/routes.php' ), 0, (int) strpos( $read( 'inc/routes.php' ), "'prophecy' === " ) ) ), 'an unknown council or movement is not found' );
 check( ! preg_match( '/#[0-9a-f]{3,8}\b/i', $read( 'assets/css/history.css' ) ), 'the stylesheet takes its colours from the scheme' );
 
 echo $failures ? "\n$failures failed\n" : 'ok  ' . implode( ', ', array_map( static fn( $k, $n ) => "$n $k", array_keys( $count ), $count ) ) . "\n";

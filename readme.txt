@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.73
+Stable tag: 0.10.74
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -32,6 +32,7 @@ What a visitor gets:
 * Worship and Practice at /worship/: 14 studies of prayer, prostration, fasting, food, circumcision, washing, alms and pilgrimage in the Bible, and what Jews, Christians and Muslims made of them.
 * Lost books at /lost-books/: 33 writings that the Bible and the Qur'an name and that are lost, found again or not identified.
 * Historical Christianity: a timeline of doctrine at /history-of-doctrine/, 19 councils at /councils/, six creeds at /creeds/ and 15 early movements at /early-christian-movements/.
+* Patristic Library, at /patristic-library/: 34 early Christian writers, what they believed and where to read them.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
 * A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
@@ -184,6 +185,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.74 =
+* Patristic Library, at /patristic-library/: 34 writers from Clement of Rome to John of Damascus. Each page has the life, what the writer says of God, Christ and scripture, a quotation, and links to free English texts.
 
 = 0.10.73 =
 * History of Christian doctrine, at /history-of-doctrine/: a timeline of 34 entries from Paul to 1870, with the words of the writers.
@@ -458,6 +462,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.74 =
+New pages at /patristic-library/. Open an admin screen once after the upload.
 
 = 0.10.73 =
 New pages at /history-of-doctrine/, /councils/, /creeds/ and /early-christian-movements/. Open an admin screen once after the upload.

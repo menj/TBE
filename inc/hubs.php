@@ -522,7 +522,7 @@ function tbe_hub_chapter_note( string $book, int $chapter ): string {
 	foreach ( TBE_Prophecies::for_chapter( $book, $chapter ) as $id => $prophecy ) {
 		$rows[] = array( TBE_Prophecies::url( (string) $id ), (string) $prophecy['title'], __( 'Prophecies', 'tbe-child' ) );
 	}
-	foreach ( array( 'councils', 'movements' ) as $list ) {
+	foreach ( TBE_History::PAGES as $list ) {
 		foreach ( TBE_History::all( $list ) as $id => $entry ) {
 			foreach ( $entry['passages'] as $ref ) {
 				$p = TBE_Bible::parse_reference( (string) $ref );

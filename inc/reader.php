@@ -91,6 +91,10 @@ function tbe_render_reader(): string {
 			return tbe_view_movements( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
 		case 'movement':
 			return tbe_view_movement( $request['movement'] );
+		case 'fathers':
+			return tbe_view_fathers( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
+		case 'father':
+			return tbe_view_father( $request['father'] );
 		case 'doctrine':
 			return tbe_view_doctrine( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
 		case 'lost-books':

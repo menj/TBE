@@ -136,6 +136,7 @@ function tbe_seo_route_description( array $request ): string {
 			return (string) $request['difficulty']['summary'];
 		case 'council':
 		case 'movement':
+		case 'father':
 			return (string) $request[ $request['view'] ]['summary'];
 		case 'prophecy':
 			return (string) $request['prophecy']['summary'];
@@ -174,6 +175,7 @@ function tbe_seo_route_description( array $request ): string {
 		'councils'           => __( 'Church councils from Jerusalem to the Second Vatican Council: what each decided, who called it, who was there and which churches accept it.', 'tbe-child' ),
 		'creeds'             => __( 'The Apostles’ Creed, the Creed of Nicaea, the Nicene Creed, the Athanasian Creed and two older ones: their texts, and a table that sets them side by side.', 'tbe-child' ),
 		'movements'          => __( 'Ebionites, Marcionites, Arians and twelve other early Christian groups: what each taught, what our evidence is, and what became of them.', 'tbe-child' ),
+		'fathers'            => __( 'The Church Fathers from Clement of Rome to John of Damascus: 34 writers, what each believed about God, Christ and scripture, and links to their works.', 'tbe-child' ),
 		'doctrine'           => __( 'A timeline of Christian doctrine from Paul to 1870: the Trinity, who Jesus is, the Bible and salvation, with the words of the writers.', 'tbe-child' ),
 		'lost-books'         => __( 'Books that the Bible and the Qur’an name and that are lost or not identified, from Jashar to the letter to Laodicea: what is known, and what is proposed.', 'tbe-child' ),
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),

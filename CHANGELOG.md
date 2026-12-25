@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.74
+
+The Patristic Library, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Patristic Library** at `/patristic-library/` and `/patristic-library/{writer}/` (`data/history/fathers.json`, drawn by `inc/history.php`): 34 early Christian writers from Clement of Rome to John of Damascus. Each page has the life, what the writer says of God, Christ and scripture, a quotation, the main works with links to free English texts, an assessment and the sources. It filters by words, period and language.
+- Chapters, verse pages, the Bible search, the site map, the XML sitemap, the footer and the home page link to the new pages.
+- Forty-seven sources, ancient and modern.
+
 ## 0.10.73
 
 Historical Christianity: the councils, the creeds, the early movements and a timeline of doctrine, 25 December 2026. Nothing removed, nothing renamed.

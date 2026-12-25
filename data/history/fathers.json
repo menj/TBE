@@ -1,0 +1,1941 @@
+{
+	"_note": "The early Christian writers of the Patristic Library (0.10.74). Read by inc/history.php; checked by tools/test_history.php.",
+	"writers": [
+		{
+			"id": "clement-of-rome",
+			"title": "Clement of Rome",
+			"date": "About 95",
+			"period": "apostolic",
+			"language": "greek",
+			"place": "Rome",
+			"summary": "The name on a letter from the church of Rome to the church of Corinth, probably the oldest Christian writing outside the New Testament.",
+			"life": [
+				"Later lists make him the third bishop of Rome after Peter. The letter itself has no author’s name and speaks as a church, not as one man."
+			],
+			"works": [
+				{
+					"title": "First Epistle",
+					"url": "https://www.newadvent.org/fathers/1010.htm",
+					"about": "To Corinth, where younger members had put elders out of office."
+				},
+				{
+					"title": "Second Epistle",
+					"url": "https://www.newadvent.org/fathers/1011.htm",
+					"about": "A sermon by another hand, about 140, long joined to the first."
+				}
+			],
+			"belief": [
+				"God sends Christ, and Christ sends the apostles. The letter prays to God through Jesus, whom it calls his servant and the high priest. It does not plainly call Jesus God."
+			],
+			"scripture": [
+				"He quotes the Greek Old Testament at length as scripture. He knows sayings of Jesus and Paul’s first letter to Corinth, and does not call them by that name."
+			],
+			"quote": {
+				"text": "Christ therefore was sent forth by God, and the apostles by Christ.",
+				"source": "clement-1"
+			},
+			"passages": [
+				"1 Corinthians 1:12"
+			],
+			"assessment": {
+				"text": "The date is usually given as the 90s and could be earlier or later. The letter was read in some churches as scripture and stands in one of the oldest complete Greek Bibles.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"clement-1",
+				"quasten",
+				"holmes"
+			],
+			"related": [
+				"ignatius",
+				"hermas"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ignatius",
+			"title": "Ignatius of Antioch",
+			"date": "About 110",
+			"period": "apostolic",
+			"language": "greek",
+			"place": "Antioch, in Syria",
+			"summary": "A bishop who wrote seven letters on the road to his death in Rome. He is the first to press the rule of one bishop, and calls Jesus God.",
+			"life": [
+				"Soldiers took him across Asia Minor to be killed by beasts. He wrote to the churches that had met him on the way, and asked the one in Rome not to save him."
+			],
+			"works": [
+				{
+					"title": "To the Ephesians",
+					"url": "https://www.newadvent.org/fathers/0104.htm",
+					"about": "On unity with the bishop, and Christ as God in flesh."
+				},
+				{
+					"title": "To the Magnesians",
+					"url": "https://www.newadvent.org/fathers/0105.htm",
+					"about": "Against keeping the customs of Judaism."
+				},
+				{
+					"title": "To the Romans",
+					"url": "https://www.newadvent.org/fathers/0107.htm",
+					"about": "On his wish to die."
+				},
+				{
+					"title": "To the Smyrnaeans",
+					"url": "https://www.newadvent.org/fathers/0109.htm",
+					"about": "Against those who said that Christ only seemed to suffer."
+				}
+			],
+			"belief": [
+				"There is one God, who made himself known through Jesus Christ his Son. Ignatius also writes of “our God, Jesus Christ”, and never explains how the two fit together."
+			],
+			"scripture": [
+				"He knows letters of Paul and stories close to those in Matthew. To people who trusted only what they found in the archives, he answered that his archives were Jesus Christ."
+			],
+			"quote": {
+				"text": "there is one God, who has manifested Himself by Jesus Christ His Son, who is His eternal Word",
+				"source": "ignatius-magnesians"
+			},
+			"passages": [
+				"John 1:1"
+			],
+			"assessment": {
+				"text": "The letters exist in a short, a middle and a long form. Most scholars accept the seven of the middle form, and a few date them decades later. The long form was reworked in the fourth century.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"ignatius-magnesians",
+				"ignatius-ephesians",
+				"ignatius-smyrna",
+				"holmes"
+			],
+			"related": [
+				"polycarp",
+				"clement-of-rome"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "polycarp",
+			"title": "Polycarp of Smyrna",
+			"date": "About 69 to 156",
+			"period": "apostolic",
+			"language": "greek",
+			"place": "Smyrna, in Asia Minor",
+			"summary": "A bishop whom Irenaeus heard as a boy and who, he says, had known the apostle John. No older account of a martyr exists outside the New Testament.",
+			"life": [
+				"He was burned at Smyrna when he was at least eighty-six. The year is debated: 155 or 156 is the usual one."
+			],
+			"works": [
+				{
+					"title": "Epistle to the Philippians",
+					"url": "https://www.newadvent.org/fathers/0136.htm",
+					"about": "A letter made largely of phrases from other Christian writings."
+				},
+				{
+					"title": "The Martyrdom of Polycarp",
+					"url": "https://www.newadvent.org/fathers/0102.htm",
+					"about": "Written by his church soon after his death, with some later additions."
+				}
+			],
+			"belief": [
+				"He writes of God as the Father of the Lord Jesus Christ. His sharpest words are for those who deny that Christ came in the flesh."
+			],
+			"scripture": [
+				"He uses the letters of Paul, first Peter and sayings of Jesus freely, and gives no list."
+			],
+			"quote": {
+				"text": "For whosoever does not confess that Jesus Christ has come in the flesh, is antichrist",
+				"source": "polycarp-philippians"
+			},
+			"passages": [
+				"1 John 4:2-3"
+			],
+			"assessment": {
+				"text": "The link from John to Polycarp to Irenaeus is the strongest claim to a living chain back to an apostle. It rests on the memory of Irenaeus, and which John was meant is not certain.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"polycarp-philippians",
+				"holmes",
+				"quasten"
+			],
+			"related": [
+				"ignatius",
+				"irenaeus",
+				"papias"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "papias",
+			"title": "Papias of Hierapolis",
+			"date": "About 110 to 130",
+			"period": "apostolic",
+			"language": "greek",
+			"place": "Hierapolis, in Phrygia",
+			"summary": "The first person known to say who wrote the Gospels of Mark and Matthew. His five books are lost, and only quotations are left.",
+			"life": [
+				"He asked travellers what the disciples had said, and preferred their answers to books. Eusebius thought little of his mind, because he expected a kingdom of Christ on earth."
+			],
+			"works": [
+				{
+					"title": "Fragments",
+					"url": "https://www.newadvent.org/fathers/0125.htm",
+					"about": "What later writers quote of his Expositions of the Sayings of the Lord."
+				}
+			],
+			"belief": [
+				"Too little is left to tell what he taught about God. He looked for a thousand years of plenty on earth after the resurrection."
+			],
+			"scripture": [
+				"Mark, he says, wrote down what he remembered of Peter’s teaching, accurately but not in order. Matthew put together the sayings in the Hebrew language, and each translated them as he was able."
+			],
+			"quote": {
+				"text": "Mark having become the interpreter of Peter, wrote down accurately whatsoever he remembered. It was not, however, in exact order",
+				"source": "papias"
+			},
+			"passages": [
+				"Colossians 4:13"
+			],
+			"assessment": {
+				"text": "Almost every later statement about who wrote the first two Gospels goes back to him. The Matthew we have was written in Greek and used Mark, so what he says of a Hebrew Matthew does not fit it well.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"papias",
+				"eusebius-3",
+				"holmes",
+				"bauckham-eyewitnesses"
+			],
+			"related": [
+				"polycarp",
+				"jerome"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "barnabas",
+			"title": "The Epistle of Barnabas",
+			"date": "About 130",
+			"period": "apostolic",
+			"language": "greek",
+			"place": "Perhaps Alexandria",
+			"summary": "A letter without an author’s name, later given to Barnabas. It says that Israel lost the covenant and misread the law from the start.",
+			"life": [
+				"Nothing is known of the writer. He mentions the ruin of the temple and a hope that it may be rebuilt."
+			],
+			"works": [
+				{
+					"title": "Epistle of Barnabas",
+					"url": "https://www.newadvent.org/fathers/0124.htm",
+					"about": "An attack on the plain sense of the law of Moses, with a short guide to conduct."
+				}
+			],
+			"belief": [
+				"The Son of God was with the Father when the world was made, and came in the flesh so that people could bear to see him."
+			],
+			"scripture": [
+				"The food laws were never about food, he argues: they stand for kinds of conduct. The number of the men whom Abraham circumcised is made to spell Jesus and the cross."
+			],
+			"quote": {
+				"text": "they thus finally lost it, after Moses had already received it.",
+				"source": "barnabas"
+			},
+			"passages": [
+				"Genesis 14:14",
+				"Leviticus 11:7"
+			],
+			"assessment": {
+				"text": "Clement of Alexandria quoted it as the work of an apostle, and it stands in Codex Sinaiticus after Revelation. It is an early example of a harsh way of speaking about Jews that did lasting harm.",
+				"confidence": "established"
+			},
+			"sources": [
+				"barnabas",
+				"holmes",
+				"quasten"
+			],
+			"related": [
+				"justin",
+				"clement-of-alexandria"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "hermas",
+			"title": "Hermas",
+			"date": "About 100 to 150",
+			"period": "apostolic",
+			"language": "greek",
+			"place": "Rome",
+			"summary": "A freed slave whose visions were among the most widely read Christian books of the first centuries, and nearly became part of the Bible.",
+			"life": [
+				"He tells his own story: sold as a slave, freed, married, and troubled by his children. An old list says that his brother was bishop of Rome."
+			],
+			"works": [
+				{
+					"title": "The Shepherd",
+					"url": "https://www.newadvent.org/fathers/0201.htm",
+					"about": "Five visions, twelve commandments and ten parables, on whether a Christian who sins can be forgiven again."
+				}
+			],
+			"belief": [
+				"The first commandment is to believe in one God, the maker of all. In one parable the Son of God is the Holy Spirit who dwelt in a servant, and the servant’s flesh is rewarded for serving well."
+			],
+			"scripture": [
+				"He never quotes a book of the Bible by name. Irenaeus called his own book scripture, and the Muratorian list says that it may be read but not in church among the prophets or apostles."
+			],
+			"quote": {
+				"text": "First of all, believe that there is one God who created and finished all things, and made all things out of nothing.",
+				"source": "hermas"
+			},
+			"passages": [
+				"James 2:19"
+			],
+			"assessment": {
+				"text": "What he says of the Son and the Spirit does not fit the later creeds, and no one in his time seems to have objected. That is good evidence of how open such questions were at Rome.",
+				"confidence": "established"
+			},
+			"sources": [
+				"hermas",
+				"holmes",
+				"kelly-doctrines"
+			],
+			"related": [
+				"clement-of-rome",
+				"novatian"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "justin",
+			"title": "Justin Martyr",
+			"date": "About 100 to 165",
+			"period": "second",
+			"language": "greek",
+			"place": "Born at Neapolis in Samaria; taught in Rome",
+			"summary": "A philosopher who became a Christian and wrote to the emperor in defence of his faith, and a long debate with a Jew named Trypho.",
+			"life": [
+				"He tried several schools of philosophy before an old man by the sea sent him to the prophets. He taught in Rome and was beheaded there."
+			],
+			"works": [
+				{
+					"title": "First Apology",
+					"url": "https://www.newadvent.org/fathers/0126.htm",
+					"about": "To the emperor, with the oldest full account of Sunday worship."
+				},
+				{
+					"title": "Second Apology",
+					"url": "https://www.newadvent.org/fathers/0127.htm",
+					"about": "A shorter appeal."
+				},
+				{
+					"title": "Dialogue with Trypho",
+					"url": "https://www.newadvent.org/fathers/0128.htm",
+					"about": "On the law, the prophets and whether Jesus is the Messiah."
+				}
+			],
+			"belief": [
+				"The Word is God’s own reason, put forth before creation as another who is also called God. He is other than the Father in number, not in will. The one who appeared to Abraham and Moses was he, and not the maker of all things."
+			],
+			"scripture": [
+				"He calls the Gospels the memoirs of the apostles and says that they were read on Sundays with the prophets. He charges the Jews with cutting passages out of scripture, and most of his examples are Christian additions."
+			],
+			"quote": {
+				"text": "there is, and that there is said to be, another God and Lord subject to the Maker of all things",
+				"source": "justin-trypho-56"
+			},
+			"passages": [
+				"Genesis 18:1-2",
+				"Proverbs 8:22"
+			],
+			"assessment": {
+				"text": "Justin is honest about those who differ: he knows Christians who believed that Jesus was a man born of men. His own teaching ranks the Son second, which Nicaea would later rule out.",
+				"confidence": "established"
+			},
+			"sources": [
+				"justin-trypho-56",
+				"justin-apology-1",
+				"justin-trypho-47",
+				"kelly-doctrines"
+			],
+			"related": [
+				"tatian",
+				"irenaeus",
+				"barnabas"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "tatian",
+			"title": "Tatian",
+			"date": "About 120 to 180",
+			"period": "second",
+			"language": "greek",
+			"place": "Assyria; Rome",
+			"summary": "A pupil of Justin who wove the four Gospels into one. His version was the Gospel of the Syriac churches for more than two hundred years.",
+			"life": [
+				"He went back to the East about 172. Western writers accused him of rejecting marriage, meat and wine."
+			],
+			"works": [
+				{
+					"title": "Address to the Greeks",
+					"url": "https://www.newadvent.org/fathers/0202.htm",
+					"about": "A bitter attack on Greek culture."
+				},
+				{
+					"title": "The Diatessaron",
+					"url": "https://www.newadvent.org/fathers/1002.htm",
+					"about": "The one Gospel made of four, here from an Arabic version."
+				}
+			],
+			"belief": [
+				"God was alone in the beginning, with the Word in him as a power. The Word came out by the Father’s will as the first work of the Father."
+			],
+			"scripture": [
+				"The Diatessaron left out the two family trees of Jesus. Theodoret found more than two hundred copies in his churches in the fifth century and replaced them."
+			],
+			"quote": {
+				"text": "Him (the Logos) we know to be the beginning of the world. But He came into being by participation, not by abscission",
+				"source": "tatian"
+			},
+			"passages": [
+				"John 1:1"
+			],
+			"assessment": {
+				"text": "That one man could rework the Gospels so freely, and be read in church for so long, shows that their wording was not yet beyond change. The original is lost, and its text has to be pieced together.",
+				"confidence": "established"
+			},
+			"sources": [
+				"tatian",
+				"petersen",
+				"quasten"
+			],
+			"related": [
+				"justin",
+				"theodoret",
+				"ephrem"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athenagoras",
+			"title": "Athenagoras of Athens",
+			"date": "About 177",
+			"period": "second",
+			"language": "greek",
+			"place": "Athens",
+			"summary": "The author of a calm defence of Christians to the emperor Marcus Aurelius, with one of the earliest clear statements of Father, Son and Spirit.",
+			"life": [
+				"Nothing is known of him beyond what he wrote. No ancient history of the Church mentions him."
+			],
+			"works": [
+				{
+					"title": "A Plea for the Christians",
+					"url": "https://www.newadvent.org/fathers/0205.htm",
+					"about": "Against the charges of having no God, eating human flesh and incest."
+				},
+				{
+					"title": "The Resurrection of the Dead",
+					"url": "https://www.newadvent.org/fathers/0206.htm",
+					"about": "An argument from reason; some doubt that it is his."
+				}
+			],
+			"belief": [
+				"God is one and without beginning. The Son is his mind and reason, and the Spirit flows from him and returns like a beam of the sun. They are one in power and differ in rank."
+			],
+			"scripture": [
+				"He quotes the prophets, who spoke, he says, as a flute sounds when a player breathes into it."
+			],
+			"quote": {
+				"text": "who declare both their power in union and their distinction in order",
+				"source": "athenagoras"
+			},
+			"passages": [],
+			"assessment": {
+				"text": "His statement comes close to later teaching in what it joins, and keeps an order of rank that later teaching gave up.",
+				"confidence": "established"
+			},
+			"sources": [
+				"athenagoras",
+				"kelly-doctrines",
+				"quasten"
+			],
+			"related": [
+				"theophilus",
+				"justin"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "theophilus",
+			"title": "Theophilus of Antioch",
+			"date": "About 180",
+			"period": "second",
+			"language": "greek",
+			"place": "Antioch, in Syria",
+			"summary": "A bishop who wrote three books to a pagan friend. He is the first known to use the word “trinity” of God, his Word and his Wisdom.",
+			"life": [
+				"He came to faith as a grown man through reading the prophets, as he says himself."
+			],
+			"works": [
+				{
+					"title": "To Autolycus",
+					"url": "https://www.newadvent.org/fathers/0204.htm",
+					"about": "On God, on the first chapters of Genesis, and on the great age of the scriptures."
+				}
+			],
+			"belief": [
+				"God had his Word within him, and brought him forth before all things as his helper in creation. The three he names are God, his Word and his Wisdom."
+			],
+			"scripture": [
+				"He is among the first to treat the Gospel of John as inspired and to name John as its author. In the whole work he does not name Jesus."
+			],
+			"quote": {
+				"text": "types of the Trinity, of God, and His Word, and His wisdom",
+				"source": "theophilus"
+			},
+			"passages": [
+				"Genesis 1:14",
+				"John 1:1"
+			],
+			"assessment": {
+				"text": "He is often quoted as the first witness to the Trinity. He is the first to use the word, and does not yet mean by it three equal persons.",
+				"confidence": "established"
+			},
+			"sources": [
+				"theophilus",
+				"kelly-doctrines",
+				"quasten"
+			],
+			"related": [
+				"athenagoras",
+				"irenaeus"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "irenaeus",
+			"title": "Irenaeus of Lyons",
+			"date": "About 130 to 202",
+			"period": "second",
+			"language": "greek",
+			"place": "Smyrna; Lyons, in Gaul",
+			"summary": "The bishop who wrote the first great work against rival Christian teachers and argued for four Gospels and one public faith.",
+			"life": [
+				"He grew up in Asia, where he heard Polycarp, and became bishop of Lyons after its bishop died in the persecution of 177."
+			],
+			"works": [
+				{
+					"title": "Against Heresies",
+					"url": "https://www.newadvent.org/fathers/0103.htm",
+					"about": "Five books, chiefly against the followers of Valentinus. The whole survives only in Latin."
+				},
+				{
+					"title": "Fragments",
+					"url": "https://www.newadvent.org/fathers/0134.htm",
+					"about": "Pieces quoted by others."
+				}
+			],
+			"belief": [
+				"The one God made all things by his two hands, the Son and the Spirit. How the Son came forth from the Father no one can say. Christ went over again the whole of human life to put right what Adam had done."
+			],
+			"scripture": [
+				"There must be four Gospels, as there are four winds. The true teaching is the one handed down in public by the bishops, not in secret."
+			],
+			"quote": {
+				"text": "the Lord, the very Son of God, allowed that the Father alone knows the very day and hour of judgment",
+				"source": "irenaeus-2-28"
+			},
+			"passages": [
+				"Mark 13:32",
+				"Revelation 4:7"
+			],
+			"assessment": {
+				"text": "He is the first in whom something like the later Church can be seen: bishops, a rule of faith and a New Testament. His opponents were for long known only from him, and the finds at Nag Hammadi show that he was biased but not careless.",
+				"confidence": "established"
+			},
+			"sources": [
+				"irenaeus-2-28",
+				"irenaeus-1",
+				"irenaeus-3-11",
+				"osborn-irenaeus"
+			],
+			"related": [
+				"polycarp",
+				"hippolytus",
+				"tertullian"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "clement-of-alexandria",
+			"title": "Clement of Alexandria",
+			"date": "About 150 to 215",
+			"period": "third",
+			"language": "greek",
+			"place": "Alexandria",
+			"summary": "A teacher who held that Greek philosophy had been given to prepare the Greeks for Christ, as the law prepared the Jews.",
+			"life": [
+				"He taught at Alexandria and left it during the persecution of 202. He quotes some three hundred writers whose books are otherwise lost."
+			],
+			"works": [
+				{
+					"title": "Exhortation to the Heathen",
+					"url": "https://www.newadvent.org/fathers/0208.htm",
+					"about": "To educated pagans."
+				},
+				{
+					"title": "The Instructor",
+					"url": "https://www.newadvent.org/fathers/0209.htm",
+					"about": "Rules for daily life, down to food and dress."
+				},
+				{
+					"title": "The Stromata",
+					"url": "https://www.newadvent.org/fathers/0210.htm",
+					"about": "Notes on faith and knowledge."
+				},
+				{
+					"title": "Who is the Rich Man That Shall Be Saved?",
+					"url": "https://www.newadvent.org/fathers/0207.htm",
+					"about": "On wealth and salvation."
+				}
+			],
+			"belief": [
+				"God is beyond all names. The Son is nearest to him, the most perfect of all things, and orders the world by the Father’s will."
+			],
+			"scripture": [
+				"His Bible has open edges. He quotes the letters of Clement and Barnabas and the Shepherd with respect, and knows other gospels, while holding that only four were handed down."
+			],
+			"quote": {
+				"text": "the nature of the Son, which is nearest to Him who is alone the Almighty One, is the most perfect, and most holy",
+				"source": "clement-stromata-7"
+			},
+			"passages": [
+				"Mark 10:21"
+			],
+			"assessment": {
+				"text": "He shows how much Christian thought owed to the schools of Alexandria. A letter in his name about a secret Gospel of Mark, first reported in 1960, is widely suspected of being a forgery.",
+				"confidence": "established"
+			},
+			"sources": [
+				"clement-stromata-7",
+				"clement-rich-man",
+				"quasten",
+				"chadwick-early"
+			],
+			"related": [
+				"origen",
+				"barnabas"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "tertullian",
+			"title": "Tertullian",
+			"date": "About 155 to 220",
+			"period": "third",
+			"language": "latin",
+			"place": "Carthage, in North Africa",
+			"summary": "The first great Christian writer in Latin, who gave the West the words for the Trinity. He later joined the New Prophecy.",
+			"life": [
+				"He was a man of law or letters who became a Christian in middle life. His thirty-one surviving works are fierce, clever and strict."
+			],
+			"works": [
+				{
+					"title": "The Apology",
+					"url": "https://www.newadvent.org/fathers/0301.htm",
+					"about": "A defence of Christians before Roman judges."
+				},
+				{
+					"title": "The Prescription Against Heretics",
+					"url": "https://www.newadvent.org/fathers/0311.htm",
+					"about": "Why heretics have no right to argue from scripture."
+				},
+				{
+					"title": "Against Marcion",
+					"url": "https://www.newadvent.org/fathers/0312.htm",
+					"about": "Five books on the God of the law."
+				},
+				{
+					"title": "Against Praxeas",
+					"url": "https://www.newadvent.org/fathers/0317.htm",
+					"about": "On Father, Son and Spirit as three persons of one substance."
+				},
+				{
+					"title": "On the Flesh of Christ",
+					"url": "https://www.newadvent.org/fathers/0315.htm",
+					"about": "Against those who denied his body."
+				}
+			],
+			"belief": [
+				"Father, Son and Spirit are three persons of one substance. The Father is the whole, and the Son a part drawn from it. There was a time when God had no Son, though his reason was always with him."
+			],
+			"scripture": [
+				"He uses nearly all of the present New Testament. He says that the elder who wrote the Acts of Paul confessed it and lost his office."
+			],
+			"quote": {
+				"text": "The simple, indeed, (I will not call them unwise and unlearned,) who always constitute the majority of believers, are startled at the dispensation",
+				"source": "tertullian-praxeas"
+			},
+			"passages": [
+				"John 10:30",
+				"John 14:28"
+			],
+			"assessment": {
+				"text": "His terms became the terms of the western creeds, and his own meaning did not. His admission that most believers were startled is one of the most telling remarks of the period.",
+				"confidence": "established"
+			},
+			"sources": [
+				"tertullian-praxeas",
+				"tertullian-hermogenes",
+				"tertullian-marcion",
+				"osborn-tertullian"
+			],
+			"related": [
+				"cyprian",
+				"hippolytus",
+				"novatian"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "hippolytus",
+			"title": "Hippolytus of Rome",
+			"date": "About 170 to 235",
+			"period": "third",
+			"language": "greek",
+			"place": "Rome",
+			"summary": "A learned priest who fell out with two bishops of Rome over the Trinity and over forgiveness, and wrote against every heresy he knew.",
+			"life": [
+				"He led a separate party in Rome, by most accounts, and died in exile on Sardinia with the bishop of the other side. Both are honoured as martyrs."
+			],
+			"works": [
+				{
+					"title": "The Refutation of All Heresies",
+					"url": "https://www.newadvent.org/fathers/0501.htm",
+					"about": "Ten books that trace each heresy to a Greek philosopher."
+				},
+				{
+					"title": "Against the Heresy of Noetus",
+					"url": "https://www.newadvent.org/fathers/0521.htm",
+					"about": "Against those who said that the Father himself was born and died."
+				},
+				{
+					"title": "The Antichrist",
+					"url": "https://www.newadvent.org/fathers/0516.htm",
+					"about": "On the last things."
+				}
+			],
+			"belief": [
+				"God was alone, and brought forth his Word when he wished to make the world. The Word became fully the Son when he was born as man. Bishop Callistus accused him of having two Gods."
+			],
+			"scripture": [
+				"He wrote the oldest Christian commentary on a book of the Bible that survives, on Daniel."
+			],
+			"quote": {
+				"text": "But when I say another, I do not mean that there are two Gods, but that it is only as light of light",
+				"source": "hippolytus-noetus"
+			},
+			"passages": [
+				"Daniel 7:13"
+			],
+			"assessment": {
+				"text": "So many works carry his name that some scholars divide them between two authors. His quarrel shows a bishop of Rome holding a view of the Trinity that was later condemned.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"hippolytus-noetus",
+				"hippolytus-9",
+				"brent"
+			],
+			"related": [
+				"tertullian",
+				"irenaeus"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "origen",
+			"title": "Origen",
+			"date": "About 185 to 254",
+			"period": "third",
+			"language": "greek",
+			"place": "Alexandria; Caesarea in Palestine",
+			"summary": "The greatest scholar of the early Church, who compared the texts of the Old Testament in six columns. He was condemned three centuries after his death.",
+			"life": [
+				"His father died as a martyr. He taught at Alexandria, was made a priest in Palestine against his bishop’s will, and died after torture in the persecution of Decius."
+			],
+			"works": [
+				{
+					"title": "De Principiis",
+					"url": "https://www.newadvent.org/fathers/0412.htm",
+					"about": "The first system of Christian teaching. Most of it survives only in a Latin version that its translator altered."
+				},
+				{
+					"title": "Against Celsus",
+					"url": "https://www.newadvent.org/fathers/0416.htm",
+					"about": "A reply to the best pagan critic."
+				},
+				{
+					"title": "Commentary on the Gospel of John",
+					"url": "https://www.newadvent.org/fathers/1015.htm",
+					"about": "Including his account of “God” with and without the article."
+				},
+				{
+					"title": "Commentary on the Gospel of Matthew",
+					"url": "https://www.newadvent.org/fathers/1016.htm",
+					"about": "Parts of it."
+				},
+				{
+					"title": "Letter to Africanus",
+					"url": "https://www.newadvent.org/fathers/0414.htm",
+					"about": "On the story of Susanna."
+				}
+			],
+			"belief": [
+				"The Son is begotten from the Father without beginning, and is less than he is. The Father alone is God in himself. Prayer in the full sense is to the Father alone."
+			],
+			"scripture": [
+				"He complained that the copies of the Gospels differed much, through careless or bold copyists. His Hexapla set the Hebrew beside the Greek versions."
+			],
+			"quote": {
+				"text": "all beyond the Very God is made God by participation in His divinity, and is not to be called simply God (with the article)",
+				"source": "origen-john-2"
+			},
+			"passages": [
+				"John 1:1",
+				"John 17:3"
+			],
+			"assessment": {
+				"text": "Both sides of the dispute over Nicaea could claim him. Many of his books were destroyed after 553, and what he taught about souls before birth has to be judged from hostile or altered texts.",
+				"confidence": "established"
+			},
+			"sources": [
+				"origen-john-2",
+				"origen-celsus",
+				"origen-principles",
+				"trigg"
+			],
+			"related": [
+				"clement-of-alexandria",
+				"eusebius",
+				"jerome"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "cyprian",
+			"title": "Cyprian of Carthage",
+			"date": "About 200 to 258",
+			"period": "third",
+			"language": "latin",
+			"place": "Carthage, in North Africa",
+			"summary": "A bishop who led his church through persecution and plague. His book on the unity of the Church is still quoted on both sides about the pope.",
+			"life": [
+				"He was a wealthy teacher of public speaking, baptised about 246 and made bishop two years later. He was beheaded in 258."
+			],
+			"works": [
+				{
+					"title": "Treatises",
+					"url": "https://www.newadvent.org/fathers/0507.htm",
+					"about": "Twelve short works, among them On the Unity of the Church and On the Lord’s Prayer."
+				},
+				{
+					"title": "Epistles",
+					"url": "https://www.newadvent.org/fathers/0506.htm",
+					"about": "Eighty-one letters, his own and others."
+				}
+			],
+			"belief": [
+				"He repeats the common faith and does not search into it. His question is where the Church is, and who may forgive."
+			],
+			"scripture": [
+				"He quotes the Latin Bible on almost every page. He writes that “it is written” of the Father, Son and Spirit, “and these three are one”, which has been brought into the debate over 1 John 5:7."
+			],
+			"quote": {
+				"text": "He can no longer have God for his Father, who has not the Church for his mother.",
+				"source": "cyprian-unity"
+			},
+			"passages": [
+				"Matthew 16:18",
+				"1 John 5:7"
+			],
+			"assessment": {
+				"text": "Two forms of his chapter on Peter exist, one stronger for Rome than the other. He probably wrote both, and revised it after his own quarrel with a bishop of Rome over baptism.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"cyprian-unity",
+				"sage",
+				"chadwick-early"
+			],
+			"related": [
+				"tertullian",
+				"novatian"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "novatian",
+			"title": "Novatian",
+			"date": "About 200 to 258",
+			"period": "third",
+			"language": "latin",
+			"place": "Rome",
+			"summary": "A priest of Rome who wrote its first theological work in Latin, and then led a strict church of his own that lasted for centuries.",
+			"life": [
+				"When Rome took back those who had denied their faith under persecution, he let himself be made bishop against Cornelius."
+			],
+			"works": [
+				{
+					"title": "Treatise Concerning the Trinity",
+					"url": "https://www.newadvent.org/fathers/0511.htm",
+					"about": "On the Father, on Christ as God and man, and briefly on the Spirit."
+				},
+				{
+					"title": "On the Jewish Meats",
+					"url": "https://www.newadvent.org/fathers/0512.htm",
+					"about": "On the food laws."
+				}
+			],
+			"belief": [
+				"The Father alone is without origin. The Son is God, born of him, and serves his will. Novatian argues at length that this does not make two Gods."
+			],
+			"scripture": [
+				"He takes the food laws of Moses as signs of conduct."
+			],
+			"quote": {
+				"text": "He is greater, moreover, than all discourse, nor can He be declared",
+				"source": "novatian"
+			},
+			"passages": [
+				"Philippians 2:6"
+			],
+			"assessment": {
+				"text": "His book was so orthodox for its time that it survived under other names. The council of Nicaea made a rule for receiving his followers, and found no fault in their faith.",
+				"confidence": "established"
+			},
+			"sources": [
+				"novatian",
+				"quasten",
+				"kelly-doctrines"
+			],
+			"related": [
+				"cyprian",
+				"tertullian",
+				"hermas"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "lactantius",
+			"title": "Lactantius",
+			"date": "About 250 to 325",
+			"period": "fourth",
+			"language": "latin",
+			"place": "North Africa; Nicomedia; Trier",
+			"summary": "A teacher of Latin style who lost his post in the great persecution and later taught the son of Constantine.",
+			"life": [
+				"The emperor Diocletian had called him to Nicomedia. He wrote his chief work while the persecution went on."
+			],
+			"works": [
+				{
+					"title": "The Divine Institutes",
+					"url": "https://www.newadvent.org/fathers/0701.htm",
+					"about": "The first attempt in Latin to set out the whole Christian faith for educated readers."
+				},
+				{
+					"title": "Of the Manner In Which the Persecutors Died",
+					"url": "https://www.newadvent.org/fathers/0705.htm",
+					"about": "A bitter history, with an account of Constantine’s dream."
+				},
+				{
+					"title": "On the Anger of God",
+					"url": "https://www.newadvent.org/fathers/0703.htm",
+					"about": "Why a good God can be angry."
+				}
+			],
+			"belief": [
+				"There is one God, whom reason and the prophets both teach. The Son came to make the one God known to the nations. Jerome complained that he denied the Holy Spirit a being of his own."
+			],
+			"scripture": [
+				"He quotes pagan oracles and poets more than the Bible, since his readers would accept them."
+			],
+			"quote": {
+				"text": "once to announce to the nations the one God, then again to reign",
+				"source": "lactantius-4"
+			},
+			"passages": [
+				"Daniel 7:13"
+			],
+			"assessment": {
+				"text": "He was read for his Latin more than for his teaching. He shows what an able Christian at the emperor’s court could still say about God a few years before Nicaea.",
+				"confidence": "established"
+			},
+			"sources": [
+				"lactantius-4",
+				"digeser",
+				"quasten"
+			],
+			"related": [
+				"eusebius",
+				"tertullian"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "eusebius",
+			"title": "Eusebius of Caesarea",
+			"date": "About 260 to 339",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Caesarea, in Palestine",
+			"summary": "The first historian of the Church. Much of what we know of its first three centuries is known because he copied it out.",
+			"life": [
+				"He worked in the library that Origen had left at Caesarea. A synod early in 325 suspended him for siding with Arius, and a few months later he signed the creed of Nicaea."
+			],
+			"works": [
+				{
+					"title": "Church History",
+					"url": "https://www.newadvent.org/fathers/2501.htm",
+					"about": "Ten books, from Jesus to Constantine."
+				},
+				{
+					"title": "Life of Constantine",
+					"url": "https://www.newadvent.org/fathers/2502.htm",
+					"about": "More praise than history."
+				},
+				{
+					"title": "Letter on the Council of Nicaea",
+					"url": "https://www.newadvent.org/fathers/2804.htm",
+					"about": "To his church, on why he had signed."
+				}
+			],
+			"belief": [
+				"The Son is God, and second to the Father. He understood the word “one in essence” to mean that the Son is like the Father and unlike all that was made."
+			],
+			"scripture": [
+				"He sorts the books read in the churches into accepted, disputed and rejected. James, Jude, second Peter and second and third John are among the disputed, and Revelation is placed in two classes at once."
+			],
+			"quote": {
+				"text": "we have learned that his extant second Epistle does not belong to the canon",
+				"source": "eusebius-3"
+			},
+			"passages": [
+				"2 Peter 1:1"
+			],
+			"assessment": {
+				"text": "He leaves out what does not suit him, and he copies his documents faithfully where they can be checked. His lists show that the edges of the New Testament were still open three hundred years after Jesus.",
+				"confidence": "established"
+			},
+			"sources": [
+				"eusebius-3",
+				"eusebius-letter",
+				"eusebius-5",
+				"barnes"
+			],
+			"related": [
+				"origen",
+				"athanasius",
+				"lactantius"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athanasius",
+			"title": "Athanasius of Alexandria",
+			"date": "About 296 to 373",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Alexandria",
+			"summary": "The chief defender of Nicaea, sent into exile five times by four emperors. He gave the first list of the twenty-seven books of the New Testament.",
+			"life": [
+				"He went to Nicaea as a deacon and was bishop for forty-five years, some seventeen of them in exile. His opponents accused him of violence as well as of false teaching."
+			],
+			"works": [
+				{
+					"title": "On the Incarnation of the Word",
+					"url": "https://www.newadvent.org/fathers/2802.htm",
+					"about": "Why God became man."
+				},
+				{
+					"title": "Four Discourses Against the Arians",
+					"url": "https://www.newadvent.org/fathers/2816.htm",
+					"about": "His main work on the Son; the fourth is not his."
+				},
+				{
+					"title": "De Synodis",
+					"url": "https://www.newadvent.org/fathers/2817.htm",
+					"about": "On the councils and creeds after Nicaea."
+				},
+				{
+					"title": "Life of St. Anthony",
+					"url": "https://www.newadvent.org/fathers/2811.htm",
+					"about": "The book that made the monks of Egypt known."
+				},
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/2806.htm",
+					"about": "Among them the thirty-ninth festal letter, with the list of books."
+				}
+			],
+			"belief": [
+				"The Son is of the same being as the Father. If he were a creature he could not join us to God."
+			],
+			"scripture": [
+				"His letter of 367 lists the Old Testament without Esther, which he puts with the books to be read by beginners."
+			],
+			"quote": {
+				"text": "For He was made man that we might be made God",
+				"source": "athanasius-incarnation"
+			},
+			"passages": [
+				"Proverbs 8:22",
+				"John 1:14"
+			],
+			"assessment": {
+				"text": "Without him Nicaea might well have been forgotten. Nearly all that we know of his opponents is what he chose to quote, and historians now read him with that in mind.",
+				"confidence": "established"
+			},
+			"sources": [
+				"athanasius-incarnation",
+				"athanasius-synods",
+				"athanasius-39",
+				"hanson",
+				"barnes-athanasius"
+			],
+			"related": [
+				"eusebius",
+				"basil",
+				"hilary"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ephrem",
+			"title": "Ephrem the Syrian",
+			"date": "About 306 to 373",
+			"period": "fourth",
+			"language": "syriac",
+			"place": "Nisibis and Edessa",
+			"summary": "The greatest poet of the Syriac churches, who taught in hymns that choirs of women sang. He is honoured in East and West.",
+			"life": [
+				"He left Nisibis when it was given to Persia in 363, and died at Edessa while caring for the sick in a famine."
+			],
+			"works": [
+				{
+					"title": "On the Faith (The Pearl)",
+					"url": "https://www.newadvent.org/fathers/3705.htm",
+					"about": "Seven hymns on a pearl as an image of Christ."
+				},
+				{
+					"title": "Nisibene Hymns",
+					"url": "https://www.newadvent.org/fathers/3702.htm",
+					"about": "On the sieges of his city, and on death."
+				},
+				{
+					"title": "On the Nativity of Christ in the Flesh",
+					"url": "https://www.newadvent.org/fathers/3703.htm",
+					"about": "Hymns for the feast."
+				}
+			],
+			"belief": [
+				"God cannot be searched into, and those who try are lost. The Son is light from light. He would rather give images than definitions."
+			],
+			"scripture": [
+				"He wrote a commentary on the Diatessaron, which is now one of the best witnesses to it."
+			],
+			"quote": {
+				"text": "I found out that the Son was incomprehensible, since He is wholly Light.",
+				"source": "ephrem-pearl"
+			},
+			"passages": [
+				"Matthew 13:45-46"
+			],
+			"assessment": {
+				"text": "He shows a Christianity that spoke a language close to that of Jesus and was not shaped by Greek terms. Many Greek works in his name are not his. His hymns against the Jews are harsh.",
+				"confidence": "established"
+			},
+			"sources": [
+				"ephrem-pearl",
+				"brock"
+			],
+			"related": [
+				"tatian",
+				"athanasius"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "cyril-of-jerusalem",
+			"title": "Cyril of Jerusalem",
+			"date": "About 313 to 386",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Jerusalem",
+			"summary": "A bishop whose lectures to people about to be baptised show what ordinary Christians were taught in the holy city about 350.",
+			"life": [
+				"He was driven from his post three times. He was at the council of 381."
+			],
+			"works": [
+				{
+					"title": "Catechetical Lectures",
+					"url": "https://www.newadvent.org/fathers/3101.htm",
+					"about": "Twenty-three talks on the creed and on the rites of Easter night. Some give the last five to his successor."
+				}
+			],
+			"belief": [
+				"The Son is God from God, begotten before all ages and like the Father in all things. He avoided the word “one in essence” and never says why."
+			],
+			"scripture": [
+				"Nothing about the faith is to be said without scripture. His list of books has no Revelation in it, and he forbids the others to be read even in private."
+			],
+			"quote": {
+				"text": "not even a casual statement must be delivered without the Holy Scriptures",
+				"source": "cyril-catechetical-4"
+			},
+			"passages": [
+				"1 Corinthians 15:3-4"
+			],
+			"assessment": {
+				"text": "Protestants quote him for the rule of scripture alone. In the same lectures he teaches prayer for the dead and the change of the bread and wine.",
+				"confidence": "established"
+			},
+			"sources": [
+				"cyril-catechetical-4",
+				"quasten",
+				"kelly-doctrines"
+			],
+			"related": [
+				"athanasius",
+				"basil"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "hilary",
+			"title": "Hilary of Poitiers",
+			"date": "About 310 to 367",
+			"period": "fourth",
+			"language": "latin",
+			"place": "Poitiers, in Gaul",
+			"summary": "The bishop who carried the Greek debate about the Trinity into Latin. He first heard the creed of Nicaea when he was about to be exiled for it.",
+			"life": [
+				"He was a pagan by birth and was baptised as a grown man. The emperor sent him to Asia Minor in 356, where he learned what the eastern bishops really held."
+			],
+			"works": [
+				{
+					"title": "On the Trinity",
+					"url": "https://www.newadvent.org/fathers/3302.htm",
+					"about": "Twelve books, written largely in exile."
+				},
+				{
+					"title": "On the Councils",
+					"url": "https://www.newadvent.org/fathers/3301.htm",
+					"about": "An attempt to make peace between the friends of Nicaea and those who feared its words."
+				}
+			],
+			"belief": [
+				"The Father is greater as the giver, and the Son is not less, because he receives the whole. In Christ God emptied himself of his form and not of his nature."
+			],
+			"scripture": [
+				"He faces the texts used against him one by one, among them that the Father is greater and that the Son does not know the hour."
+			],
+			"quote": {
+				"text": "When, then, is the Father greater than the Son? Surely, when He gives Him the Name above every name.",
+				"source": "hilary-trinity-9"
+			},
+			"passages": [
+				"John 14:28",
+				"Mark 13:32"
+			],
+			"assessment": {
+				"text": "He is fair to opponents, which was rare in that dispute. He was willing to say that the Son did not feel pain as we do, which few would say after him.",
+				"confidence": "established"
+			},
+			"sources": [
+				"hilary-trinity-9",
+				"hanson",
+				"quasten"
+			],
+			"related": [
+				"athanasius",
+				"ambrose"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "basil",
+			"title": "Basil of Caesarea",
+			"date": "About 330 to 379",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Caesarea, in Cappadocia",
+			"summary": "A bishop, founder of monasteries and hospitals, who argued that the Spirit is to be worshipped with the Father and the Son.",
+			"life": [
+				"He came from a family of saints. With his brother Gregory of Nyssa and his friend Gregory of Nazianzus he gave the East its language for the Trinity: one being, three persons."
+			],
+			"works": [
+				{
+					"title": "De Spiritu Sancto",
+					"url": "https://www.newadvent.org/fathers/3203.htm",
+					"about": "On the Holy Spirit."
+				},
+				{
+					"title": "Hexaemeron",
+					"url": "https://www.newadvent.org/fathers/3201.htm",
+					"about": "Nine sermons on the six days of creation."
+				},
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/3202.htm",
+					"about": "More than three hundred."
+				}
+			],
+			"belief": [
+				"God is one in being and three in person. He held back from saying openly that the Spirit is God, and was blamed for it."
+			],
+			"scripture": [
+				"Some teachings come from scripture and some from the unwritten tradition of the apostles, and both have the same force. His example is the form of words used in worship."
+			],
+			"quote": {
+				"text": "both of these in relation to true religion have the same force",
+				"source": "basil-spirit"
+			},
+			"passages": [
+				"Matthew 28:19"
+			],
+			"assessment": {
+				"text": "His appeal to unwritten tradition for the honour paid to the Spirit is a frank one. It shows that he did not think scripture alone would settle the matter with his opponents.",
+				"confidence": "established"
+			},
+			"sources": [
+				"basil-spirit",
+				"ayres",
+				"rousseau"
+			],
+			"related": [
+				"gregory-of-nazianzus",
+				"gregory-of-nyssa",
+				"athanasius"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "gregory-of-nazianzus",
+			"title": "Gregory of Nazianzus",
+			"date": "About 329 to 390",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Cappadocia; Constantinople",
+			"summary": "A poet and preacher whom the East calls the Theologian. He presided over the council of 381 for a few weeks and left in disgust.",
+			"life": [
+				"He did not want to be a priest or a bishop and fled more than once. His five sermons on God, given at Constantinople in 380, made his name."
+			],
+			"works": [
+				{
+					"title": "Orations",
+					"url": "https://www.newadvent.org/fathers/3102.htm",
+					"about": "A selection from his forty-five, with the five on God."
+				},
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/3103.htm",
+					"about": "Two of them, to Cledonius, on the human mind of Christ."
+				}
+			],
+			"belief": [
+				"The Spirit is God, and of one being with the Father. What Christ did not take on he did not heal, and so he had a human mind."
+			],
+			"scripture": [
+				"Scripture did not say openly that the Spirit is God. God made it known by degrees, he says, as people were able to bear it."
+			],
+			"quote": {
+				"text": "The Old Testament proclaimed the Father openly, and the Son more obscurely.",
+				"source": "gregory-31"
+			},
+			"passages": [
+				"John 16:12-13"
+			],
+			"assessment": {
+				"text": "His account of a truth made known by steps is an early theory of how doctrine develops. It concedes that the full doctrine is not stated in so many words in the Bible.",
+				"confidence": "established"
+			},
+			"sources": [
+				"gregory-31",
+				"mcguckin-gregory",
+				"ayres"
+			],
+			"related": [
+				"basil",
+				"gregory-of-nyssa"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "gregory-of-nyssa",
+			"title": "Gregory of Nyssa",
+			"date": "About 335 to 395",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Nyssa, in Cappadocia",
+			"summary": "The philosopher of the three Cappadocians. He tried to say why Father, Son and Spirit are not three Gods.",
+			"life": [
+				"Basil, his elder brother, made him bishop of a small town. He was probably married, as some bishops then were."
+			],
+			"works": [
+				{
+					"title": "On “Not Three Gods”",
+					"url": "https://www.newadvent.org/fathers/2905.htm",
+					"about": "To Ablabius, who had asked him the question."
+				},
+				{
+					"title": "The Great Catechism",
+					"url": "https://www.newadvent.org/fathers/2908.htm",
+					"about": "How to explain the faith to different kinds of people."
+				},
+				{
+					"title": "Against Eunomius",
+					"url": "https://www.newadvent.org/fathers/2901.htm",
+					"about": "On whether God’s being can be known."
+				},
+				{
+					"title": "On the Soul and the Resurrection",
+					"url": "https://www.newadvent.org/fathers/2915.htm",
+					"about": "A talk with his dying sister Macrina."
+				}
+			],
+			"belief": [
+				"The three share one nature and do every work together. He hoped that in the end God would restore all, and that even evil would come to nothing."
+			],
+			"scripture": [
+				"He read the life of Moses and the Song of Songs as pictures of the soul on its way to God."
+			],
+			"quote": {
+				"text": "The question is, as I said, very difficult to deal with",
+				"source": "gregory-ablabius"
+			},
+			"passages": [
+				"Deuteronomy 6:4",
+				"1 Corinthians 15:28"
+			],
+			"assessment": {
+				"text": "He says that if his reasoning should fail, the tradition is to be kept all the same. His hope that all will be saved was never condemned by name.",
+				"confidence": "established"
+			},
+			"sources": [
+				"gregory-ablabius",
+				"ayres",
+				"quasten"
+			],
+			"related": [
+				"basil",
+				"gregory-of-nazianzus"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ambrose",
+			"title": "Ambrose of Milan",
+			"date": "About 339 to 397",
+			"period": "fourth",
+			"language": "latin",
+			"place": "Milan",
+			"summary": "A governor made bishop by the crowd before he was baptised. He faced down emperors, and Augustine came to faith under his preaching.",
+			"life": [
+				"He made the emperor Theodosius do penance for a massacre. He also pressed him not to make a bishop pay for a synagogue that a mob had burned."
+			],
+			"works": [
+				{
+					"title": "On the Christian Faith",
+					"url": "https://www.newadvent.org/fathers/3404.htm",
+					"about": "Five books on the Son, for the emperor Gratian."
+				},
+				{
+					"title": "On the Holy Spirit",
+					"url": "https://www.newadvent.org/fathers/3402.htm",
+					"about": "Much of it from Greek writers."
+				},
+				{
+					"title": "On the Duties of the Clergy",
+					"url": "https://www.newadvent.org/fathers/3401.htm",
+					"about": "Based on a work of Cicero."
+				},
+				{
+					"title": "On the Mysteries",
+					"url": "https://www.newadvent.org/fathers/3405.htm",
+					"about": "On baptism and communion."
+				}
+			],
+			"belief": [
+				"God is one. The Son is not to be set apart from him, as the pagans do with their gods, nor denied, as the Jews deny him."
+			],
+			"scripture": [
+				"He took over from the Greeks the reading of the Old Testament as a figure of the New, which removed Augustine’s objections to it."
+			],
+			"quote": {
+				"text": "we say that God is One, neither dividing His Son from Him, as do the heathen",
+				"source": "ambrose-faith"
+			},
+			"passages": [
+				"John 14:28"
+			],
+			"assessment": {
+				"text": "He did much to make the faith of Nicaea the law of the West. His dealings with the synagogue at Callinicum are a dark mark on his name.",
+				"confidence": "established"
+			},
+			"sources": [
+				"ambrose-faith",
+				"mclynn"
+			],
+			"related": [
+				"hilary",
+				"augustine"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "john-chrysostom",
+			"title": "John Chrysostom",
+			"date": "About 349 to 407",
+			"period": "fourth",
+			"language": "greek",
+			"place": "Antioch; Constantinople",
+			"summary": "The best known preacher of the ancient Church. His sermons go through whole books of the Bible in their plain sense.",
+			"life": [
+				"He became bishop of the capital in 398, offended the empress and the bishop of Alexandria, and died on the way to a harder exile."
+			],
+			"works": [
+				{
+					"title": "Homilies on Matthew",
+					"url": "https://www.newadvent.org/fathers/2001.htm",
+					"about": "Ninety sermons."
+				},
+				{
+					"title": "Homilies on the Gospel of John",
+					"url": "https://www.newadvent.org/fathers/2401.htm",
+					"about": "Eighty-eight sermons."
+				},
+				{
+					"title": "Homilies on Romans",
+					"url": "https://www.newadvent.org/fathers/2102.htm",
+					"about": "Thirty-two sermons."
+				},
+				{
+					"title": "Homilies on Acts",
+					"url": "https://www.newadvent.org/fathers/2101.htm",
+					"about": "Fifty-five sermons."
+				},
+				{
+					"title": "On the Priesthood",
+					"url": "https://www.newadvent.org/fathers/1922.htm",
+					"about": "Why he had run away from it."
+				}
+			],
+			"belief": [
+				"He holds the faith of Nicaea. Where Jesus speaks as less than the Father, he explains it as said to suit hearers who could not yet take in more."
+			],
+			"scripture": [
+				"He looks for what the writer meant, in the manner of Antioch, and not for hidden senses."
+			],
+			"quote": {
+				"text": "They did not yet know concerning the Resurrection, nor had they right opinion concerning Him",
+				"source": "chrysostom-john-75"
+			},
+			"passages": [
+				"John 14:28"
+			],
+			"assessment": {
+				"text": "He is still among the most useful ancient guides to what a passage says. His eight sermons against Christians who went to the synagogue contain some of the worst words about Jews in Christian literature, and were used against them for centuries.",
+				"confidence": "established"
+			},
+			"sources": [
+				"chrysostom-john-75",
+				"kelly-chrysostom",
+				"wilken"
+			],
+			"related": [
+				"theodoret",
+				"cyril-of-alexandria"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "jerome",
+			"title": "Jerome",
+			"date": "About 347 to 420",
+			"period": "fourth",
+			"language": "latin",
+			"place": "Rome; Bethlehem",
+			"summary": "The translator of the Latin Bible that the West used for a thousand years. He went back to the Hebrew when almost everyone told him not to.",
+			"life": [
+				"He learned Hebrew from Jewish teachers. After a scandal in Rome he settled at Bethlehem with a circle of learned women. He quarrelled with most of his friends."
+			],
+			"works": [
+				{
+					"title": "Prefaces",
+					"url": "https://www.newadvent.org/fathers/3002.htm",
+					"about": "To the books of his translation, with his reasons."
+				},
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/3001.htm",
+					"about": "Including those exchanged with Augustine."
+				},
+				{
+					"title": "Illustrious Men",
+					"url": "https://www.newadvent.org/fathers/2708.htm",
+					"about": "Short notices of 135 Christian writers."
+				},
+				{
+					"title": "Against the Pelagians",
+					"url": "https://www.newadvent.org/fathers/3011.htm",
+					"about": "A dialogue on whether anyone can be without sin."
+				}
+			],
+			"belief": [
+				"He held to Nicaea, and complained when he was pressed over the word “hypostasis”."
+			],
+			"scripture": [
+				"The Hebrew books are the scripture of the Old Testament. The others may be read, but not used to settle a doctrine. He translated the Gospels afresh because the Latin copies disagreed."
+			],
+			"quote": {
+				"text": "for there are almost as many forms of texts as there are copies",
+				"source": "jerome-prefaces"
+			},
+			"passages": [
+				"Matthew 27:9"
+			],
+			"assessment": {
+				"text": "He is a first-rate witness to the state of the text in his time, and to a Gospel used by Jewish believers that is now lost. Trent made his Bible the standard one, with the books he had set apart.",
+				"confidence": "established"
+			},
+			"sources": [
+				"jerome-prefaces",
+				"jerome-illustrious",
+				"kelly-jerome"
+			],
+			"related": [
+				"augustine",
+				"origen",
+				"papias"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "augustine",
+			"title": "Augustine of Hippo",
+			"date": "354 to 430",
+			"period": "later",
+			"language": "latin",
+			"place": "Hippo, in North Africa",
+			"summary": "The writer who did most to shape western Christianity, Catholic and Protestant, on sin, grace, the Church and the Trinity.",
+			"life": [
+				"He followed the religion of Mani for nine years and was baptised at Milan in 387. He was bishop of Hippo from about 395 and died while the Vandals besieged it."
+			],
+			"works": [
+				{
+					"title": "Confessions",
+					"url": "https://www.newadvent.org/fathers/1101.htm",
+					"about": "The story of his life, told to God."
+				},
+				{
+					"title": "City of God",
+					"url": "https://www.newadvent.org/fathers/1201.htm",
+					"about": "Twenty-two books, begun after the sack of Rome."
+				},
+				{
+					"title": "On the Holy Trinity",
+					"url": "https://www.newadvent.org/fathers/1301.htm",
+					"about": "Fifteen books."
+				},
+				{
+					"title": "Christian Doctrine",
+					"url": "https://www.newadvent.org/fathers/1202.htm",
+					"about": "How to read the Bible."
+				},
+				{
+					"title": "Merits and Remission of Sin",
+					"url": "https://www.newadvent.org/fathers/1501.htm",
+					"about": "His first work against Pelagius."
+				},
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/1102.htm",
+					"about": "Including those to Jerome."
+				}
+			],
+			"belief": [
+				"God is one being, and Father, Son and Spirit are names for how each stands to the others. Looking for a word for the three, he admits that “persons” is used because something has to be said."
+			],
+			"scripture": [
+				"He held the canonical books to be free from error. Where one seemed to be wrong he supposed a bad copy, a bad translation or his own failure to understand."
+			],
+			"quote": {
+				"text": "The answer, however, is given, three persons, not that it might be [completely] spoken, but that it might not be left [wholly] unspoken.",
+				"source": "augustine-trinity-5"
+			},
+			"passages": [
+				"Romans 5:12",
+				"John 10:30"
+			],
+			"assessment": {
+				"text": "The doctrine of inherited guilt owes its western form to him, and in part to a Latin wording of Romans 5:12 that the Greek does not support. His readiness to use force against the Donatists had long results.",
+				"confidence": "established"
+			},
+			"sources": [
+				"augustine-trinity-5",
+				"augustine-82",
+				"augustine-merits",
+				"augustine-confessions",
+				"brown-augustine"
+			],
+			"related": [
+				"ambrose",
+				"jerome"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "cyril-of-alexandria",
+			"title": "Cyril of Alexandria",
+			"date": "About 376 to 444",
+			"period": "later",
+			"language": "greek",
+			"place": "Alexandria",
+			"summary": "The bishop whose teaching on Christ won at Ephesus. The Coptic, Orthodox and Catholic churches all claim him.",
+			"life": [
+				"He followed his uncle as bishop in 412. In his time the Jews were driven from the city, and a mob of Christians killed the philosopher Hypatia. How far he was to blame is debated."
+			],
+			"works": [
+				{
+					"title": "Letters to Nestorius",
+					"url": "https://www.newadvent.org/fathers/3810.htm",
+					"about": "Read out at Ephesus, with twelve condemnations."
+				}
+			],
+			"belief": [
+				"The Word himself was born, suffered and died in the flesh that he had made his own. To speak of two sons is to divide him."
+			],
+			"scripture": [
+				"He wrote commentaries on most of the Bible. Those on Isaiah, Luke and John survive."
+			],
+			"quote": {
+				"text": "the Word of God, as we have said already, was made hypostatically one in flesh",
+				"source": "ephesus-431"
+			},
+			"passages": [
+				"John 1:14"
+			],
+			"assessment": {
+				"text": "His formula of one nature of the Word made flesh came from a text that he took for the work of Athanasius. It was by Apollinaris, whom the Church had condemned. Both sides after Chalcedon appealed to him.",
+				"confidence": "established"
+			},
+			"sources": [
+				"ephesus-431",
+				"mcguckin",
+				"kelly-doctrines"
+			],
+			"related": [
+				"theodoret",
+				"leo",
+				"athanasius"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "theodoret",
+			"title": "Theodoret of Cyrus",
+			"date": "About 393 to 458",
+			"period": "later",
+			"language": "greek",
+			"place": "Cyrus, in Syria",
+			"summary": "A bishop, historian and careful reader of the Bible who defended Nestorius, was removed in 449 and was restored at Chalcedon.",
+			"life": [
+				"He looked after eight hundred parishes. A century after his death some of his works were condemned at Constantinople."
+			],
+			"works": [
+				{
+					"title": "Ecclesiastical History",
+					"url": "https://www.newadvent.org/fathers/2702.htm",
+					"about": "From Arius to 428."
+				},
+				{
+					"title": "Dialogues (Eranistes)",
+					"url": "https://www.newadvent.org/fathers/2703.htm",
+					"about": "Three talks on the two natures of Christ."
+				},
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/2707.htm",
+					"about": "A picture of a country bishop’s life."
+				}
+			],
+			"belief": [
+				"Christ has two natures, unmixed, and the divine nature cannot suffer. He thought that Cyril’s way of speaking made God himself die."
+			],
+			"scripture": [
+				"His commentaries on Paul and the Psalms are short, clear and close to the text. He replaced the Diatessaron with the four Gospels."
+			],
+			"quote": {
+				"text": "the hypostasis denotes any person, as the Father, the Son and the Holy Ghost",
+				"source": "theodoret-dialogue-1"
+			},
+			"passages": [
+				"John 1:14"
+			],
+			"assessment": {
+				"text": "He was made to condemn Nestorius at Chalcedon before he could sit there. His case shows that the line between the sides was drawn by politics as well as by belief.",
+				"confidence": "established"
+			},
+			"sources": [
+				"theodoret-dialogue-1",
+				"price-gaddis",
+				"quasten"
+			],
+			"related": [
+				"cyril-of-alexandria",
+				"tatian",
+				"john-chrysostom"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "leo",
+			"title": "Leo the Great",
+			"date": "About 400 to 461",
+			"period": "later",
+			"language": "latin",
+			"place": "Rome",
+			"summary": "The bishop of Rome whose letter on the two natures was read at Chalcedon. No bishop of Rome before him had claimed so much for Peter’s chair.",
+			"life": [
+				"He met Attila in 452, and the Huns turned back. He could not keep the Vandals out of Rome three years later."
+			],
+			"works": [
+				{
+					"title": "Letters",
+					"url": "https://www.newadvent.org/fathers/3604.htm",
+					"about": "Number 28, to Flavian, is the famous one."
+				},
+				{
+					"title": "Sermons",
+					"url": "https://www.newadvent.org/fathers/3603.htm",
+					"about": "Ninety-six short sermons for the feasts."
+				}
+			],
+			"belief": [
+				"Each nature in Christ does what belongs to it: the Word works wonders and the flesh suffers injuries. One and the same person is truly Son of God and truly son of man."
+			],
+			"scripture": [
+				"He builds the authority of Rome on the words of Jesus to Peter."
+			],
+			"quote": {
+				"text": "For each form does what is proper to it with the co-operation of the other",
+				"source": "leo-tome"
+			},
+			"passages": [
+				"Matthew 16:18-19",
+				"John 11:43"
+			],
+			"assessment": {
+				"text": "The bishops at Chalcedon accepted his letter after testing it against Cyril, and at the same time gave Constantinople a rank that he refused to allow. In Egypt his letter was read as making two Christs.",
+				"confidence": "established"
+			},
+			"sources": [
+				"leo-tome",
+				"price-gaddis",
+				"chadwick-early"
+			],
+			"related": [
+				"cyril-of-alexandria",
+				"theodoret"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "john-of-damascus",
+			"title": "John of Damascus",
+			"date": "About 675 to 749",
+			"period": "later",
+			"language": "greek",
+			"place": "Damascus; near Jerusalem",
+			"summary": "A monk who gathered up the teaching of the Greek fathers, and wrote one of the first Greek accounts of Islam.",
+			"life": [
+				"His family had run the taxes of Syria under Byzantine and then Muslim rule. By most accounts he served the caliph before he became a monk. Out of the emperor’s reach, he could defend images freely. The council of Hieria condemned him, and that of 787 honoured him."
+			],
+			"works": [
+				{
+					"title": "Exposition of the Faith",
+					"url": "https://www.newadvent.org/fathers/3304.htm",
+					"about": "A summary of Greek theology in a hundred chapters."
+				},
+				{
+					"title": "On Heresies",
+					"about": "A list of false teachings. Its last chapter deals with the religion of the Ishmaelites, as he calls Muslims."
+				}
+			],
+			"belief": [
+				"God is one being, known in three persons who dwell in one another. In Christ there are two natures and two wills."
+			],
+			"scripture": [
+				"His list of the Old Testament has the twenty-two books of the Hebrews, with Wisdom and Sirach as good and useful but not counted."
+			],
+			"quote": {
+				"text": "He is known, and has His being in three subsistences, in Father, I say, and Son and Holy Spirit",
+				"source": "john-damascus-1"
+			},
+			"passages": [
+				"Exodus 20:4",
+				"John 1:18"
+			],
+			"assessment": {
+				"text": "He treats Islam as a Christian heresy, knows some chapters of the Qur’an and gets other things wrong. It is one of the earliest pictures of Islam from outside, written by an opponent.",
+				"confidence": "established"
+			},
+			"sources": [
+				"john-damascus-1",
+				"louth",
+				"nicaea-787"
+			],
+			"related": [
+				"cyril-of-alexandria",
+				"leo"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}
