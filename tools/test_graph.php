@@ -79,8 +79,9 @@ function rest_url( $p = '' ) {
 	return 'https://thebible.exposed/wp-json/' . $p; }
 function untrailingslashit( $s ) {
 	return rtrim( $s, '/' ); }
+$author = false;
 function current_user_can() {
-	return false; }
+	return $GLOBALS['author']; }
 function wp_hash( $s ) {
 	return hash( 'sha256', 'salt' . $s ); }
 function get_transient( $k ) {
@@ -91,6 +92,12 @@ function is_wp_error( $x ) {
 	return $x instanceof WP_Error; }
 class WP_Error {
 	public function __construct( public string $code, public string $message, public array $data ) {}
+	public function get_error_code() {
+		return $this->code; }
+	public function get_error_message() {
+		return $this->message; }
+	public function get_error_data() {
+		return $this->data; }
 }
 class WP_REST_Response {
 	public function __construct( public mixed $data, public int $status = 200, public array $headers = array() ) {}
@@ -289,7 +296,7 @@ foreach ( array(
 	),
 ) as [ $id, $fields ] ) {
 	$answer = $ask( $id, $fields );
-	check( is_wp_error( $answer ) && 404 === $answer->data['status'], "$id says what is missing" );
+	check( 404 === $answer->status && 'tbe_not_found' === $answer->data['code'] && 'no-store' === $answer->headers['Cache-Control'], "$id says what is missing" );
 }
 
 // The limit: so many a minute, then 429, apart from the count of the searches.
@@ -307,7 +314,11 @@ check( array( array( 200, '2' ), array( 200, '1' ), array( 200, '0' ), array( 42
 check( (int) $answer->headers['Retry-After'] >= 1 && (int) $answer->headers['Retry-After'] <= 60 && 'no-store' === $answer->headers['Cache-Control'], 'and says when to come back' );
 check( tbe_rate_allows(), 'the searches have their own count' );
 check( ! str_contains( json_encode( $kept ), '192.0.2.7' ) && ! str_contains( implode( array_keys( $kept ) ), '192.0.2.7' ), 'no address is kept' );
+$author = true;
+check( 429 === $ask( 'name', array( 'id' => 'ruth' ) )->status, 'the API counts an author too' );
+$author                 = false;
 $_SERVER['REMOTE_ADDR'] = '192.0.2.8';
+check( '2' === $ask( 'name', array( 'id' => 'nobody' ) )->headers['X-RateLimit-Remaining'], 'a missing id counts and says what is left' );
 check( 200 === $ask( 'name', array( 'id' => 'ruth' ) )->status, 'another address is not held up' );
 
 // The handbook and the OpenAPI file say what the routes do.

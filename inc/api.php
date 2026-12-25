@@ -495,7 +495,15 @@ function tbe_api_answer( array $route, $request ) {
 	}
 	$data = call_user_func( $route['answer'], $request );
 	if ( is_wp_error( $data ) ) {
-		return $data;
+		return new WP_REST_Response(
+			array(
+				'code'    => $data->get_error_code(),
+				'message' => $data->get_error_message(),
+				'data'    => $data->get_error_data(),
+			),
+			(int) ( $data->get_error_data()['status'] ?? 500 ),
+			$heads + array( 'Cache-Control' => 'no-store' )
+		);
 	}
 	if ( ! isset( $data['openapi'] ) ) {
 		$data = array(
@@ -544,8 +552,8 @@ function tbe_view_api(): string {
 	$base = untrailingslashit( rest_url( 'tbe/v1' ) );
 	$out  = '<div class="tbe-reader tbe-study tbe-api"><h1 class="tbe-title">' . esc_html__( 'Research API', 'tbe-child' ) . '</h1><p class="tbe-center tbe-muted">' . esc_html__( 'The data behind the study tools, as JSON', 'tbe-child' ) . '</p>'
 		. '<p>' . esc_html__( 'Use it to look up names, places, families, dates and the links between passages and studies in a program of your own. It is free, it needs no key, and it only reads.', 'tbe-child' ) . '</p>'
-		. '<h2 class="tbe-ornament" id="start">' . esc_html__( 'How to ask', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Every address starts with this:', 'tbe-child' ) . '</p><pre tabindex="0"><code>' . esc_html( $base ) . '</code></pre>'
-		. '<p>' . esc_html__( 'For example, this asks how Ruth and David are related:', 'tbe-child' ) . '</p><pre tabindex="0"><code>curl "' . esc_html( $base . '/relations?a=ruth&b=david' ) . '"</code></pre>'
+		. '<h2 class="tbe-ornament" id="start">' . esc_html__( 'How to ask', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Every address starts with this:', 'tbe-child' ) . '</p><pre tabindex="0" role="region" aria-label="' . esc_attr__( 'The start of every address', 'tbe-child' ) . '"><code>' . esc_html( $base ) . '</code></pre>'
+		. '<p>' . esc_html__( 'For example, this asks how Ruth and David are related:', 'tbe-child' ) . '</p><pre tabindex="0" role="region" aria-label="' . esc_attr__( 'An example request', 'tbe-child' ) . '"><code>curl "' . esc_html( $base . '/relations?a=ruth&b=david' ) . '"</code></pre>'
 		. '<p>' . esc_html__( 'An answer has two parts: "data" holds what you asked for, and "licence" says how you may use it. The OpenAPI file has the answer by itself.', 'tbe-child' ) . '</p>'
 		. '<h2 class="tbe-ornament" id="routes">' . esc_html__( 'What you can ask', 'tbe-child' ) . '</h2>';
 	foreach ( tbe_api_routes() as $id => $route ) {

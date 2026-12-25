@@ -19,7 +19,7 @@
 }
 
 .tbe-api code { font-size: 0.88em; overflow-wrap: anywhere; }
-.tbe-api pre { padding: 1rem 1.25rem; overflow-x: auto; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 8px; font-size: 0.82rem; line-height: 1.6; }
+.tbe-api pre { padding: 1rem 1.25rem; overflow-x: auto; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); font-size: 0.82rem; line-height: 1.6; }
 .tbe-api pre code { font-size: inherit; overflow-wrap: normal; }
 .tbe-api__path { margin: 2rem 0 0.35rem; font-family: var(--tbe-ui); font-size: 1rem; }
 .tbe-api__params { margin: 0.5rem 0; padding-inline-start: 1.2rem; }

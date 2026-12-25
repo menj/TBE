@@ -442,7 +442,7 @@ An address is `/graph/{type}/{id}/`; the id of a question or study is `subject--
 - No ESV text. The field `t` takes only translations marked `free` in `inc/translations.php`, and the answer checks it again.
 - No descriptions or notes written for the site: titles, links and references only.
 - Each route names its licences from `tbe_api_licences()`.
-- `TBE_API_LIMIT` requests a minute from one address, filter `tbe_api_limit`; 0 lifts it. Behind a proxy, WordPress must see the visitor's own address in `REMOTE_ADDR`, or all visitors share one count.
+- `TBE_API_LIMIT` requests a minute from one address, signed in or not, filter `tbe_api_limit`; 0 lifts it. Behind a proxy, WordPress must see the visitor's own address in `REMOTE_ADDR`, or all visitors share one count.
 
 Run `php tools/test_graph.php` after a change to either.
 

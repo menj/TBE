@@ -13,6 +13,9 @@ const TBE_RATE_LIMIT = 60;
 
 /** Whether this visitor may run one more costly search in this minute. Counts the search. */
 function tbe_rate_allows(): bool {
+	if ( current_user_can( 'edit_posts' ) ) {
+		return true; // A signed-in author searches as often as the work needs.
+	}
 	/**
 	 * How many costly searches one address may run in a minute. 0 lifts the limit.
 	 *
@@ -23,11 +26,11 @@ function tbe_rate_allows(): bool {
 
 /**
  * Count one more request of a kind, and say how many are left in this minute: below 0 is over the limit. A limit of
- * 0 is none, and a signed-in author has none.
+ * 0 is none.
  */
 function tbe_rate_left( string $kind, int $limit ): int {
-	if ( $limit < 1 || current_user_can( 'edit_posts' ) ) {
-		return max( 0, $limit );
+	if ( $limit < 1 ) {
+		return 0;
 	}
 	$ip   = sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ?? '' ) );
 	$key  = 'tbe_' . $kind . '_' . substr( wp_hash( $ip . '|' . intdiv( time(), 60 ) ), 0, 20 );
