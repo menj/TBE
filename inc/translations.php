@@ -1,7 +1,7 @@
 <?php
 /**
- * The English translations a passage can be read in (0.10.67): the ESV, three translations in the public domain
- * (data/en/, built by tools/build_english.py) and, for the books it covers here, the Jewish translation of 1917.
+ * The English translations a passage can be read in (0.10.67): the ESV, translations in the public domain (data/en/,
+ * built by tools/build_english.py; nine since 0.10.83) and, for the books it covers here, the Jewish translation of 1917.
  * 'free' marks a text in the public domain, the only kind offered on verse cards (inc/passage-page.php).
  *
  * @package tbe-child
@@ -10,6 +10,9 @@
 defined( 'ABSPATH' ) || exit;
 
 final class TBE_Translations {
+
+	/** The translations a passage opens in when none is asked for; the others are one tick away (0.10.83). */
+	public const SHOWN = array( 'esv', 'kjv', 'asv', 'web', 'jps' );
 
 	/** @return array<string,array{short:string,name:string,year:string,free:bool}> */
 	public static function all(): array {
@@ -36,6 +39,42 @@ final class TBE_Translations {
 				'short' => 'WEB',
 				'name'  => 'World English Bible Updated',
 				'year'  => '2020',
+				'free'  => true,
+			),
+			'bsb' => array(
+				'short' => 'BSB',
+				'name'  => 'Berean Standard Bible',
+				'year'  => '2023',
+				'free'  => true,
+			),
+			'rv'  => array(
+				'short' => 'RV',
+				'name'  => 'Revised Version',
+				'year'  => '1885',
+				'free'  => true,
+			),
+			'ylt' => array(
+				'short' => 'YLT',
+				'name'  => 'Young’s Literal Translation',
+				'year'  => '1898',
+				'free'  => true,
+			),
+			'dby' => array(
+				'short' => 'Darby',
+				'name'  => 'Darby Translation',
+				'year'  => '1890',
+				'free'  => true,
+			),
+			'wbt' => array(
+				'short' => 'Webster',
+				'name'  => 'Webster Bible',
+				'year'  => '1833',
+				'free'  => true,
+			),
+			'bbe' => array(
+				'short' => 'BBE',
+				'name'  => 'Bible in Basic English',
+				'year'  => '1949',
 				'free'  => true,
 			),
 			'jps' => array(
@@ -76,6 +115,11 @@ final class TBE_Translations {
 	/** The translations that have a book here. @return string[] */
 	public static function having( string $slug ): array {
 		return array_values( array_filter( array_keys( self::all() ), static fn( $id ) => array() !== self::chapter( $id, $slug, 1 ) ) );
+	}
+
+	/** The translations to show when none is asked for: those of SHOWN that have a book here. @return string[] */
+	public static function shown( string $slug ): array {
+		return array_values( array_intersect( self::having( $slug ), self::SHOWN ) );
 	}
 
 	/**

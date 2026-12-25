@@ -61,7 +61,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/post-order.php`, `inc/post-order-admin.php` | The hand-set order of a term's posts, its Reorder screens and the Post order tab |
 | `inc/gospels.php`, `data/gospels/` | The Gospel parallels at `/parallels/`: the table, the columns, the shared Greek words, the notes on where the Gospels differ and the chapter note |
 | `inc/words.php`, `data/gospels/words.json` | The Words of Jesus at `/words-of-jesus/`: the filters, the six pages, the chapter note and the search line |
-| `inc/translations.php`, `data/en/` | The English translations: the ESV, KJV, ASV, WEB and, for Genesis to Deuteronomy, the JPS 1917 |
+| `inc/translations.php`, `data/en/` | The English translations: the ESV, KJV, ASV, WEB, BSB, RV, YLT, Darby, Webster, BBE and, for Genesis to Deuteronomy, the JPS 1917 |
 | `inc/passages.php`, `inc/passage-page.php`, `inc/passage-cite.php` | A passage and its address; the page of a verse or passage; its citations |
 | `inc/featured.php`, `data/featured.json`, `assets/img/featured/`, `assets/css/featured.css` (0.10.76) | The banner over a page's title and the pictures on the tiles; `tools/build_featured.py` cuts them |
 | `inc/pictures.php`, `data/pictures.json`, `assets/img/pages/` | The picture on a page, with its caption and credit; `tools/build_pictures.py` writes them |
@@ -114,7 +114,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.82. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.83. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -417,7 +417,7 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 
 - **Passages.** `TBE_Passage` (`inc/passages.php`) reads what a reader types (`parse()`) and what an address says (`from_address()`), holds a passage to the verses the ESV numbers and to 200 of them, and writes its one address. Any other spelling of an address answers 301 to it; a passage that does not exist answers 404. The further books have no verse pages.
 - **Translations.** `TBE_Translations` returns a chapter keyed by the ESV's verse numbers. `?t=kjv,web` chooses; the form's `t[]` answers 302 to that. A translation with `'free' => false` is never offered on a card.
-- **Data.** `data/en/{kjv,asv,web}/{book}.json`, built by `tools/build_english.py` from eBible.org's USFM files. The words are not changed, which the name World English Bible requires. A verse a translation leaves out has no entry. The World English Bible's Romans 14:24-26 is filed as 16:25-27.
+- **Data.** `data/en/{kjv,asv,web,bsb,rv,ylt,dby,wbt,bbe}/{book}.json`, built by `tools/build_english.py` from eBible.org's USFM files. A passage opens in `TBE_Translations::SHOWN` (ESV, KJV, ASV, WEB and the JPS where it exists); the others are offered as tick boxes (0.10.83). The Douay-Rheims and Geneva Bibles were tried and left out because their verse numbers differ from the ESV's. The words are not changed, which the name World English Bible requires. A verse a translation leaves out has no entry. The World English Bible's Romans 14:24-26 is filed as 16:25-27.
 - **The page.** `tbe_passage_links()` gathers what has a verse in common with the passage: commentary, the Septuagint, the Samaritan text, the manuscripts, the Gospel parallels, the studies and the evidence.
 - **Citations.** `tbe_cite_book()` has the abbreviations of the SBL, Chicago and MLA lists. The BibTeX and RIS files are `data:` links, so they need no script.
 - **Script.** `assets/js/passage.js` shows the copy buttons and draws the card on a canvas; nothing is sent anywhere. Without it the rest of the page is complete.
@@ -514,7 +514,7 @@ Eight lists, one class (`TBE_History` in `inc/history.php`), one stylesheet (`as
 
 ## Gospel tools and the manuscripts themselves (0.10.70)
 
-- **Choices in the address.** A page of the Gospel parallels takes `t` (`esv`, `kjv`, `asv`, `web`), `g` (two Gospels, such as `mark-luke`) and `export` (`csv` or `txt`). They work without script; a value that does not exist is ignored; the canonical address has none of them. `tbe_gospels_export()` sends the file on `template_redirect`, with `X-Robots-Tag: noindex` and the notice of the translation in it.
+- **Choices in the address.** A page of the Gospel parallels takes `t` (any key of `TBE_Translations::all()`, such as `esv`, `kjv`, `ylt`), `g` (two Gospels, such as `mark-luke`) and `export` (`csv` or `txt`). They work without script; a value that does not exist is ignored; the canonical address has none of them. `tbe_gospels_export()` sends the file on `template_redirect`, with `X-Robots-Tag: noindex` and the notice of the translation in it.
 - **The Greek in line.** `TBE_Gospel_Tools::align()` finds the longest run of the same dictionary forms in the same order, then the longest on either side of it, and so on. A run of one or two small words (articles, conjunctions, pronouns) is left out. Runs of `TBE_Gospel_Tools::RUN` (4) words or more are marked and the five longest listed. The Greek is read from `data/interlinear/` when the page is asked for; the slowest pair takes a few milliseconds.
 - **Comparisons of narratives.** `data/gospels/narratives.json`. A point has `id`, `title`, `kind` (`differ`, `three` for told alike, `one` for one writer only), `cells` (book => `ref`, `text`), a `note` and `see`, the id of a difficulty or empty. `section` is the section of the parallels whose passages the page lists.
 - **Manuscripts.** `data/manuscripts/witnesses.json`. `id` is the address, `ms` the number in the tables; `date` begins with the date `TBE_Manuscripts::witness()` gives; `compares` lists comparisons of the Old Testament's texts (`*mt` for all of them). What a manuscript has at each passage is read from `passages.json`, so a new passage appears by itself. A new manuscript in the tables needs an entry; the test says so.

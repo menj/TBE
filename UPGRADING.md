@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.83
+
+The upload is larger: `data/en/` adds 396 files, about 26 MB. Open an admin screen once so the cached lists refresh. Nothing else to do by hand; the search still reads the ESV, KJV, ASV and WEB.
+
 ### To 0.10.82
 
 Nothing to do by hand. Only the development tools changed; run `npm ci` if you lint locally.
