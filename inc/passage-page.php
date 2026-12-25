@@ -141,6 +141,11 @@ function tbe_passage_links( array $p ): array {
 			$study[] = array( TBE_Difficulties::url( (string) $id ), (string) $difficulty['title'], __( 'Difficulties', 'tbe-child' ) );
 		}
 	}
+	foreach ( TBE_Prophecies::all() as $id => $prophecy ) {
+		if ( TBE_Passage::touches( $p, TBE_Prophecies::refs( $prophecy ) ) ) {
+			$study[] = array( TBE_Prophecies::url( (string) $id ), (string) $prophecy['title'], __( 'Prophecies', 'tbe-child' ) );
+		}
+	}
 	foreach ( TBE_Gospel_Tools::narratives() as $id => $narrative ) {
 		if ( TBE_Passage::touches( $p, TBE_Gospel_Tools::refs( $narrative ) ) ) {
 			$study[] = array( TBE_Gospels::url( (string) $id ), (string) $narrative['title'], __( 'Gospel parallels', 'tbe-child' ) );

@@ -2,7 +2,7 @@
 	"id": "prophetology",
 	"name": "Prophetology",
 	"subtitle": "Prophets, Their Calling and Their Words",
-	"description": "Prophetology studies prophets in the Bible: what a prophet is, how to tell a true one, whether Jesus was one, and who the prophet like Moses is.",
+	"description": "Prophets in the Bible in 19 studies: how they are called and tested, the prophet like Moses, the Paraclete, and Ishmael and his descendants.",
 	"intro": [
 		"Prophetology is the study of prophets: how they are called, what they say and how they were tested. The Hebrew Bible knows court prophets, bands of prophets, women prophets such as Deborah and Huldah, and prophets whose words fill whole books."
 	],
@@ -227,10 +227,1769 @@
 	],
 	"links": [
 		[
+			"/prophecies/",
+			"Messianic prophecies, each in its own setting"
+		],
+		[
 			"/parallels/",
 			"The Gospels side by side"
 		]
 	],
 	"review": "pending",
-	"updated": "2026-12-24"
+	"updated": "2026-12-25",
+	"groups": [
+		{
+			"title": "The prophet like Moses",
+			"topics": [
+				"deuteronomy-18",
+				"from-your-brothers",
+				"waiting-for-the-prophet",
+				"moses-and-jesus",
+				"moses-and-muhammad"
+			]
+		},
+		{
+			"title": "The Paraclete",
+			"topics": [
+				"paraclete-sayings",
+				"paraclete-and-spirit",
+				"who-the-paraclete-is"
+			]
+		},
+		{
+			"title": "Ishmael and his descendants",
+			"topics": [
+				"hagar-and-ishmael",
+				"the-blessing-of-ishmael",
+				"the-sons-of-ishmael",
+				"paran",
+				"ishmael-in-later-tradition"
+			]
+		},
+		{
+			"title": "Prophets and their calling",
+			"topics": [
+				"calling-of-a-prophet",
+				"the-prophets-commission",
+				"prophets-and-the-spirit",
+				"women-prophets",
+				"prophets-beyond-israel",
+				"the-end-of-prophecy"
+			]
+		}
+	],
+	"topics": [
+		{
+			"id": "deuteronomy-18",
+			"title": "The promise in Deuteronomy 18",
+			"question": "What does Moses promise, and why at this point?",
+			"summary": "Deuteronomy 18 forbids diviners and promises a prophet. What the promise is for, how a prophet is to be tested, and one prophet or many.",
+			"passages": [
+				"Deuteronomy 18:15-19",
+				"Deuteronomy 18:20-22"
+			],
+			"see": [
+				"Deuteronomy 18:9-14",
+				"Deuteronomy 17:15",
+				"Deuteronomy 34:10-12",
+				"Exodus 20:18-19"
+			],
+			"context": [
+				"The promise stands in a set of laws about those who lead Israel: judges, the king, the priests and Levites, and last the prophet. The verses just before it forbid anyone who “practices divination or tells fortunes” or who “inquires of the dead”. Israel is not to do as its neighbours do when it wants to know the will of God.",
+				"The reason given is a memory. At Horeb the people were afraid to hear God directly and asked for someone in between. God agreed: “I will raise up for them a prophet like you from among their brothers. And I will put my words in his mouth”.",
+				"The passage then turns to a practical question: “How may we know the word that the LORD has not spoken?” A prophet who speaks in the name of other gods, or whose word does not come true, is false. Such a test is needed only if several people will claim to be prophets."
+			],
+			"words": [
+				"H5030",
+				"H6965",
+				"H1697"
+			],
+			"language": [
+				"The Hebrew <a href=\"/lexicon/h5030/\"><em>navi</em></a>, prophet, is singular, and so is every verb that follows. The chapter before speaks in the same way of “a king” in the singular, and means every king who will rule. The grammar allows a line of prophets as well as one man."
+			],
+			"readings": [
+				{
+					"name": "A line of prophets",
+					"text": "Whenever Israel needs one, God will send a prophet. Rashi explains it as going “from prophet to prophet”, and most modern commentators agree."
+				},
+				{
+					"name": "One prophet to come",
+					"text": "The singular, and the closing words of the book, “there has not arisen a prophet since in Israel like Moses”, point to one who had not yet come."
+				},
+				{
+					"name": "Both",
+					"text": "The office is promised first. Because no later prophet matched Moses, the words were then read of one who would."
+				}
+			],
+			"history": [
+				"The Samaritan Pentateuch has these verses in Exodus 20 as well, straight after the Ten Commandments, where the people ask for someone in between."
+			],
+			"assessment": {
+				"text": "In its place the passage sets up an office: the prophet, instead of the diviner. The reading of it as one figure of the end is later, but it is earlier than Christianity.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp",
+				"teeple",
+				"rashi",
+				"maimonides-yemen",
+				"tov"
+			],
+			"related": [
+				"prophetology/from-your-brothers",
+				"prophetology/waiting-for-the-prophet",
+				"prophetology/the-end-of-prophecy"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 18:9-14",
+					"practices divination or tells fortunes"
+				],
+				[
+					"Deuteronomy 18:9-14",
+					"inquires of the dead"
+				],
+				[
+					"Deuteronomy 18:15-19",
+					"I will raise up for them a prophet like you from among their brothers. And I will put my words in his mouth"
+				],
+				[
+					"Deuteronomy 18:20-22",
+					"How may we know the word that the LORD has not spoken?"
+				],
+				[
+					"Deuteronomy 34:10-12",
+					"there has not arisen a prophet since in Israel like Moses"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "from-your-brothers",
+			"title": "From among your brothers",
+			"question": "Who are the brothers in Deuteronomy 18?",
+			"summary": "The prophet comes “from your brothers”. Israelites, or a related people such as Ishmael’s: how Deuteronomy uses the word, and what each side makes of it.",
+			"passages": [
+				"Deuteronomy 18:15",
+				"Deuteronomy 18:18",
+				"Deuteronomy 17:15"
+			],
+			"see": [
+				"Deuteronomy 18:2",
+				"Deuteronomy 2:4",
+				"Deuteronomy 23:7",
+				"Numbers 20:14",
+				"Genesis 16:12",
+				"Genesis 25:18"
+			],
+			"context": [
+				"Two phrases stand together in verse 15: “from among you, from your brothers”. Verse 18 has only the second, “from among their brothers”.",
+				"In the laws of Deuteronomy a brother is nearly always a fellow Israelite. The closest case is one chapter earlier, where the king must be “One from among your brothers” and may not be “a foreigner over you, who is not your brother”.",
+				"The word can also reach further. Deuteronomy calls the people of Esau “your brothers”, and says of an Edomite “he is your brother”. Genesis uses the same Hebrew word of the peoples around Ishmael, where the ESV has “kinsmen”."
+			],
+			"words": [
+				"H251",
+				"H7130"
+			],
+			"language": [
+				"<a href=\"/lexicon/h251/\"><em>ach</em></a> is brother, relative or fellow countryman. <a href=\"/lexicon/h7130/\"><em>qerev</em></a> is the inside or the middle of something, and gives “from among you” in verse 15. The old Greek translation of verse 15 does not have that phrase, and neither does the quotation in Acts 3:22."
+			],
+			"readings": [
+				{
+					"name": "Fellow Israelites",
+					"text": "This is how the word is used in the laws, and “from among you” settles it. Maimonides explains the phrase in this way in his letter to Yemen. He grants that “brothers” alone could have been taken to include Esau and Ishmael."
+				},
+				{
+					"name": "The children of Ishmael",
+					"text": "Ibn Rabban al-Tabari, a Muslim writer of the ninth century, argues that Jesus and the prophets of Israel came from the Israelites themselves. A prophet from their brothers must then come from their father’s other children, and this is Muhammad."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The use of the word in the laws, and above all the parallel with the king, speak for an Israelite. The wider sense is possible in Hebrew, as Maimonides allowed. It has to explain “from among you” in verse 15, which the Hebrew has and the Greek has not.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp",
+				"maimonides-yemen",
+				"tabari-religion",
+				"adang"
+			],
+			"related": [
+				"prophetology/deuteronomy-18",
+				"prophetology/moses-and-muhammad",
+				"prophetology/the-sons-of-ishmael"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 18:15",
+					"from your brothers"
+				],
+				[
+					"Deuteronomy 18:15",
+					"from among you, from your brothers"
+				],
+				[
+					"Deuteronomy 18:18",
+					"from among their brothers"
+				],
+				[
+					"Deuteronomy 17:15",
+					"One from among your brothers"
+				],
+				[
+					"Deuteronomy 17:15",
+					"a foreigner over you, who is not your brother"
+				],
+				[
+					"Deuteronomy 18:15",
+					"your brothers"
+				],
+				[
+					"Deuteronomy 23:7",
+					"he is your brother"
+				],
+				[
+					"Deuteronomy 18:15",
+					"from among you"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "waiting-for-the-prophet",
+			"title": "Waiting for the prophet",
+			"question": "Who expected a prophet like Moses?",
+			"summary": "The scrolls from Qumran, First Maccabees, the Samaritans, popular leaders in Josephus and the crowds in John all show people waiting for a prophet.",
+			"passages": [
+				"John 1:19-25",
+				"John 6:14",
+				"John 7:40-41"
+			],
+			"see": [
+				"Malachi 4:5-6",
+				"John 4:25",
+				"Deuteronomy 18:18",
+				"Acts 21:38",
+				"Acts 5:36"
+			],
+			"context": [
+				"In John’s Gospel priests ask John the Baptist three questions: is he the Christ, is he Elijah, is he the Prophet? He says no to each. For those who ask, the Prophet is someone known, and someone other than the Christ.",
+				"After the feeding of the crowd people say “This is indeed the Prophet who is to come into the world!” In John 7 the crowd is divided again: some say “This really is the Prophet”, and others “This is the Christ.”"
+			],
+			"words": [
+				"H5030",
+				"G4396"
+			],
+			"language": [
+				"The Greek has the article: <a href=\"/lexicon/g4396/\"><em>ho prophetes</em></a>, the prophet. That marks a definite person who was expected, and not just a prophet."
+			],
+			"readings": [
+				{
+					"name": "A figure of his own",
+					"text": "The Rule of the Community from Qumran waits for a prophet and for two anointed ones, of Aaron and of Israel. The three are separate."
+				},
+				{
+					"name": "The same as the Messiah",
+					"text": "The people in John 6 want to make the Prophet king. For them the two roles had run together."
+				},
+				{
+					"name": "Elijah or another",
+					"text": "Malachi names Elijah. Some expected him, and some Moses or a prophet like him."
+				}
+			],
+			"history": [
+				"A sheet from Qumran known as the Testimonia copies out Deuteronomy 18, then Balaam’s star, then the blessing of Levi: a prophet, a king and a priest.",
+				"First Maccabees 4:46 puts away the stones of the defiled altar until a prophet comes who can say what to do with them.",
+				"Josephus tells of men who called themselves prophets and led crowds into the desert or to the Jordan, promising signs like those of Moses and Joshua. The Romans killed them or drove them off.",
+				"The Samaritans, who read no prophets after Moses, rest their hope on Deuteronomy 18. Their restorer, the Taheb, is often identified with this prophet."
+			],
+			"assessment": {
+				"text": "Several groups expected a prophet in the last days, and Deuteronomy 18 was one of the texts behind this. There was no single picture of him. John 1 shows that some kept him apart from the Messiah.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"teeple",
+				"collins-scepter",
+				"aune",
+				"allison-moses",
+				"brown-john"
+			],
+			"related": [
+				"prophetology/deuteronomy-18",
+				"prophetology/moses-and-jesus",
+				"prophetology/the-end-of-prophecy"
+			],
+			"quotes": [
+				[
+					"John 6:14",
+					"This is indeed the Prophet who is to come into the world!"
+				],
+				[
+					"John 7:40-41",
+					"This really is the Prophet"
+				],
+				[
+					"John 7:40-41",
+					"This is the Christ"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "moses-and-jesus",
+			"title": "Moses and Jesus",
+			"question": "Is Jesus the prophet like Moses?",
+			"summary": "Acts applies Deuteronomy 18 to Jesus, and Matthew tells his story with Moses in mind. The likenesses, the differences, and what the claim leaves open.",
+			"passages": [
+				"Acts 3:22-23",
+				"Acts 7:37",
+				"Matthew 2:20"
+			],
+			"see": [
+				"Exodus 4:19",
+				"Matthew 5:1-2",
+				"Matthew 17:3-5",
+				"John 1:17",
+				"Hebrews 3:5-6",
+				"Deuteronomy 34:10-12"
+			],
+			"context": [
+				"Peter quotes the promise in the temple: “The Lord God will raise up for you a prophet like me from your brothers.” He adds that whoever “does not listen to that prophet shall be destroyed from the people”. Stephen quotes the same line in Acts 7. These are the only two places in the New Testament that quote the promise.",
+				"Matthew never quotes it, but tells the childhood of Jesus with Moses in mind: a king kills the boys, the child escapes, and the family may return when “those who sought the child’s life are dead”. God says nearly the same to Moses in Exodus 4:19. Jesus then teaches from a mountain. At the transfiguration the voice says “listen to him”, as Deuteronomy says of the prophet."
+			],
+			"words": [
+				"G4396",
+				"G450"
+			],
+			"language": [
+				"In Acts 3:22 “raise up” is <a href=\"/lexicon/g450/\"><em>anistemi</em></a>, the verb that Acts also uses for the resurrection. The double sense may be meant."
+			],
+			"readings": [
+				{
+					"name": "Jesus is the one promised",
+					"text": "He speaks God’s words, works signs, gives a new teaching and brings in a covenant, as Moses did. No other prophet matches Moses in all of this."
+				},
+				{
+					"name": "A likeness among others",
+					"text": "Dale Allison shows how much of Matthew is shaped on Moses, and also that Jewish writers drew other heroes in the same way. The likeness honours Jesus and does not say all that Matthew thinks of him."
+				},
+				{
+					"name": "The likeness is thin",
+					"text": "Critics point out that Moses led a people out of slavery, gave a law and governed. They add that most Christians hold Jesus to be more than a prophet, so that “like me” no longer fits. Ibn Rabban al-Tabari already argues so."
+				}
+			],
+			"history": [
+				"Hebrews 3 compares the two and puts Jesus above Moses: “Now Moses was faithful in all God’s house as a servant”, but “Christ is faithful over God’s house as a son”."
+			],
+			"assessment": {
+				"text": "The first Christians did call Jesus the prophet like Moses, and seem to have done so early. It is a title within Israel’s own hope. Later doctrine, which says much more of him, rests on other texts.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"allison-moses",
+				"fitzmyer-acts",
+				"davies-allison",
+				"hays-echoes",
+				"tabari-religion"
+			],
+			"related": [
+				"prophetology/deuteronomy-18",
+				"prophetology/waiting-for-the-prophet",
+				"prophetology/moses-and-muhammad"
+			],
+			"quotes": [
+				[
+					"Acts 3:22-23",
+					"The Lord God will raise up for you a prophet like me from your brothers"
+				],
+				[
+					"Acts 3:22-23",
+					"does not listen to that prophet shall be destroyed from the people"
+				],
+				[
+					"Matthew 2:20",
+					"those who sought the child’s life are dead"
+				],
+				[
+					"Acts 3:22-23",
+					"listen to him"
+				],
+				[
+					"Hebrews 3:5-6",
+					"Now Moses was faithful in all God’s house as a servant"
+				],
+				[
+					"Hebrews 3:5-6",
+					"Christ is faithful over God’s house as a son"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "moses-and-muhammad",
+			"title": "Moses and Muhammad",
+			"question": "Why do Muslims read Deuteronomy 18 of Muhammad?",
+			"summary": "The Muslim reading of the prophet like Moses, from the ninth century to today: the argument, its evidence, and the answers of Jews and Christians.",
+			"passages": [
+				"Deuteronomy 18:18-19",
+				"Deuteronomy 34:10"
+			],
+			"see": [
+				"Deuteronomy 33:2",
+				"Genesis 17:20",
+				"Genesis 21:21",
+				"Deuteronomy 18:20"
+			],
+			"context": [
+				"Moses is the prophet whom the Qur’an names most often. It says that people of the Book find the prophet in the Torah and the Gospel (Qur’an 7:157) and compares the messenger sent to Mecca with the one sent to Pharaoh (Qur’an 73:15). Muslim writers therefore looked for the passage, and Deuteronomy 18 became the one most often quoted.",
+				"The argument has two parts. The first is about descent: the brothers of Israel are the children of Ishmael. The second is about likeness. Moses and Muhammad were each born to two parents, married, brought a law, led a people, fought, and died a natural death. The words “I will put my words in his mouth” are taken of the Qur’an, which Muslims hold to be God’s own speech that the prophet recited."
+			],
+			"words": [
+				"H5030",
+				"H3644"
+			],
+			"language": [
+				"The Hebrew word for “like” in “like you” is a plain comparison. It does not say in what respect the prophet will be like Moses. Each reading supplies that from elsewhere: the office, the law, the signs or the speaking face to face."
+			],
+			"readings": [
+				{
+					"name": "Muslim",
+					"text": "Ibn Rabban al-Tabari makes the case in the ninth century. No prophet arose from Israel’s brothers except Muhammad, and Jesus came from Israel itself. Many have repeated and widened the argument since."
+				},
+				{
+					"name": "Jewish",
+					"text": "Maimonides answers around 1172. The passage is about replacing diviners, so the prophet must be at hand and of Israel, “from among you”. A prophet is judged by what he teaches about the Torah, and not by his descent."
+				},
+				{
+					"name": "Christian",
+					"text": "The words were applied to Jesus in Acts 3, and he was an Israelite. Deuteronomy 34:10 speaks of a prophet “in Israel”."
+				},
+				{
+					"name": "Critical",
+					"text": "The passage concerns prophets within Israel. All readings of it as one later figure, Jewish, Christian or Muslim, are readings by a later community."
+				}
+			],
+			"history": [
+				"Deuteronomy 33:2 is often added: God “shone forth from Mount Paran”, and Genesis has Ishmael live in Paran. The study on Paran takes this up."
+			],
+			"assessment": {
+				"text": "The reading is an old and central one in Islam, and it rests on real points: the wide sense of “brothers”, and a likeness of career that is closer in some ways than any other. It is hard to join with the setting of the chapter and with the words “from among you”. The Christian reading meets the first difficulty too.",
+				"confidence": "disputed",
+				"reception": "tradition_specific"
+			},
+			"sources": [
+				"tabari-religion",
+				"adang",
+				"maimonides-yemen",
+				"teeple",
+				"blenkinsopp"
+			],
+			"related": [
+				"prophetology/from-your-brothers",
+				"prophetology/moses-and-jesus",
+				"prophetology/paran",
+				"prophetology/who-the-paraclete-is"
+			],
+			"quotes": [
+				[
+					"Deuteronomy 18:18-19",
+					"I will put my words in his mouth"
+				],
+				[
+					"Deuteronomy 18:15",
+					"from among you"
+				],
+				[
+					"Deuteronomy 33:2",
+					"shone forth from Mount Paran"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "paraclete-sayings",
+			"title": "The sayings about the Paraclete",
+			"question": "What does Jesus promise in John 14 to 16?",
+			"summary": "Five passages in John promise another Helper. What he will do, who sends him, and the Greek word that English Bibles translate in four ways.",
+			"passages": [
+				"John 14:16-17",
+				"John 14:26",
+				"John 15:26-27",
+				"John 16:7-11",
+				"John 16:13-15"
+			],
+			"see": [
+				"1 John 2:1",
+				"John 13:33",
+				"John 17:9"
+			],
+			"context": [
+				"Jesus speaks at the last supper. He is going away and the disciples are afraid. Five times he promises that someone will come: he will be with them “forever”, teach them, remind them of what Jesus said, bear witness to him, convict the world, and “guide you into all the truth”.",
+				"The promise depends on his leaving: “if I do not go away, the Helper will not come to you”.",
+				"He is called “another Helper”. So there was one before, and in 1 John 2:1 that is Jesus: “we have an advocate with the Father, Jesus Christ the righteous”."
+			],
+			"words": [
+				"G3875",
+				"G243",
+				"G4151"
+			],
+			"language": [
+				"The word is <a href=\"/lexicon/g3875/\"><em>parakletos</em></a>, literally someone called to one’s side. In Greek outside the Bible it is a person who speaks for another, often in court. In the New Testament only John’s writings have it. English Bibles say Helper, Comforter, Counselor or Advocate.",
+				"The word for spirit, <a href=\"/lexicon/g4151/\"><em>pneuma</em></a>, is neuter in Greek. In John 16:13-14 a masculine pronoun, “he”, stands near it. Some take this as a sign that a person is meant. It can also agree with the masculine noun Paraclete."
+			],
+			"readings": [
+				{
+					"name": "An advocate",
+					"text": "The word belongs to the court. He speaks for the disciples and proves the world wrong."
+				},
+				{
+					"name": "A teacher",
+					"text": "Most of what he does is to teach and to remind. The disciples learn what Jesus meant."
+				},
+				{
+					"name": "A comforter",
+					"text": "He takes the place of Jesus so that the disciples are not left “as orphans”."
+				}
+			],
+			"history": [
+				"Many scholars think that the sayings were once separate from the speech around them, since the speech reads on without them. Others hold that the whole was written together."
+			],
+			"assessment": {
+				"text": "No one translation covers all he does. The sayings give him the tasks of Jesus after Jesus has gone.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-paraclete",
+				"brown-john",
+				"burge",
+				"levison"
+			],
+			"related": [
+				"prophetology/paraclete-and-spirit",
+				"prophetology/who-the-paraclete-is",
+				"prophetology/calling-of-a-prophet"
+			],
+			"quotes": [
+				[
+					"John 16:13-15",
+					"guide you into all the truth"
+				],
+				[
+					"John 16:7-11",
+					"if I do not go away, the Helper will not come to you"
+				],
+				[
+					"John 14:16-17",
+					"another Helper"
+				],
+				[
+					"1 John 2:1",
+					"we have an advocate with the Father, Jesus Christ the righteous"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "paraclete-and-spirit",
+			"title": "The Paraclete and the Spirit",
+			"question": "Is the Paraclete the Holy Spirit?",
+			"summary": "John 14:26 calls the Helper the Holy Spirit. Whether the words were always there, how he is like Jesus, and when the promise was kept.",
+			"passages": [
+				"John 14:26",
+				"John 14:17",
+				"John 20:22"
+			],
+			"see": [
+				"John 7:39",
+				"John 16:7",
+				"1 John 4:1-3",
+				"Acts 2:33"
+			],
+			"context": [
+				"Three of the sayings call the Helper “the Spirit of truth”. One goes further: “the Helper, the Holy Spirit, whom the Father will send in my name”. As the Gospel stands, that settles who he is.",
+				"The promise is kept within the Gospel. On the evening of the resurrection Jesus breathed on the disciples and said “Receive the Holy Spirit”. John 7:39 had prepared for this: the Spirit was not yet given, “because Jesus was not yet glorified”.",
+				"First John speaks of spirits in the plural, and of people who bring them: “do not believe every spirit, but test the spirits to see whether they are from God, for many false prophets have gone out into the world”. There a spirit is what speaks through a prophet."
+			],
+			"words": [
+				"G3875",
+				"G4151",
+				"G40"
+			],
+			"language": [
+				"The phrase “the Holy Spirit” in 14:26 is <a href=\"/lexicon/g4151/\"><em>to pneuma</em></a> <a href=\"/lexicon/g40/\"><em>to hagion</em></a>. All the main Greek manuscripts have it. An old Syriac copy from Sinai reads “the Spirit, the Paraclete” without the word holy."
+			],
+			"readings": [
+				{
+					"name": "The Holy Spirit",
+					"text": "John says so, and the promise is kept in John 20 and, in Luke’s account, at Pentecost."
+				},
+				{
+					"name": "The Spirit as the presence of Jesus",
+					"text": "Raymond Brown lists what is said of the Paraclete and finds that nearly all of it is said of Jesus elsewhere in John. The Spirit is how Jesus is with his own once he has gone."
+				},
+				{
+					"name": "A figure who was later identified with the Spirit",
+					"text": "Some scholars, among them Hans Windisch and Rudolf Bultmann, thought that the Paraclete was once a figure of his own, a helper or a prophet, whom the evangelist identified with the Spirit."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "In the Gospel as we have it the Paraclete is the Holy Spirit, and the manuscripts support the words. What stood behind the title before John used it is an open question.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-paraclete",
+				"brown-john",
+				"burge",
+				"levison"
+			],
+			"related": [
+				"prophetology/paraclete-sayings",
+				"prophetology/who-the-paraclete-is",
+				"prophetology/prophets-and-the-spirit"
+			],
+			"quotes": [
+				[
+					"John 14:17",
+					"the Spirit of truth"
+				],
+				[
+					"John 14:26",
+					"the Helper, the Holy Spirit, whom the Father will send in my name"
+				],
+				[
+					"John 20:22",
+					"Receive the Holy Spirit"
+				],
+				[
+					"John 7:39",
+					"because Jesus was not yet glorified"
+				],
+				[
+					"1 John 4:1-3",
+					"do not believe every spirit, but test the spirits to see whether they are from God, for many false prophets have gone out into the world"
+				],
+				[
+					"John 14:26",
+					"the Holy Spirit"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "who-the-paraclete-is",
+			"title": "Who has claimed the Paraclete?",
+			"question": "Has the promise been read of a later person?",
+			"summary": "Montanus, Mani and the Muslim reading of Muhammad: three times the promise of another Helper was applied to a prophet who came later.",
+			"passages": [
+				"John 14:16",
+				"John 16:12-13",
+				"John 15:26"
+			],
+			"see": [
+				"1 John 4:1-3",
+				"John 14:17",
+				"John 14:26",
+				"John 16:7"
+			],
+			"context": [
+				"The sayings leave room for more to come: “I still have many things to say to you, but you cannot bear them now”. The one who comes “will not speak on his own authority, but whatever he hears he will speak”. This is how the Bible describes a prophet, and it invited the question who he might be."
+			],
+			"words": [
+				"G3875",
+				"G4151"
+			],
+			"language": [
+				"Some modern writers have proposed that the word was first <em>periklytos</em>, praised or famous, which would be close in sense to the name Ahmad. The two words differ in three vowels. No Greek manuscript of John has it, and the copies go back to about 200, four centuries before Muhammad.",
+				"The Syriac used in Palestine did translate the Greek word with one from the root of comforting, <em>menahhemana</em>. This is the form that Ibn Ishaq knew."
+			],
+			"readings": [
+				{
+					"name": "Christian",
+					"text": "The Spirit of truth was promised to the disciples who were there: “he dwells with you and will be in you”. He came to them, and the world “neither sees him nor knows him”. No later man fits this."
+				},
+				{
+					"name": "Muslim",
+					"text": "In Qur’an 61:6 Jesus announces a messenger after him whose name is Ahmad. Ibn Ishaq, in the eighth century, quotes John 15:23 to 16:1 and says that the comforter in Syriac is Muhammad and in Greek the Paraclete. Ibn Rabban argues that no disciple taught anything that Jesus had not taught, and so that the one who teaches “all things” came later."
+				},
+				{
+					"name": "Critical",
+					"text": "The Paraclete of John is a spirit who lives in the community. That others could claim the title shows how much the sayings sound like the promise of a prophet."
+				}
+			],
+			"history": [
+				"Around 170 followers of Montanus in Phrygia said that the Paraclete spoke through him. Eusebius reports it, and so do others.",
+				"Mani, who founded a religion in Persia in the third century, was held to be the Paraclete by his followers. Eusebius says that he proclaimed it himself.",
+				"Sean Anthony traces the passage in Ibn Ishaq to a Christian Palestinian translation of John. It has some changes: for example, it has the Lord where John has the Father."
+			],
+			"assessment": {
+				"text": "In John the promise is about the Spirit in the community of the disciples. The words about hearing and speaking are those used of prophets, and that is what the later readings have in common. The proposal about the word <em>periklytos</em> has no manuscript behind it, and the Muslim case does not need it: the oldest writers do not use it.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-paraclete",
+				"eusebius-5",
+				"eusebius-7",
+				"ibn-ishaq",
+				"anthony-paraclete",
+				"tabari-religion"
+			],
+			"related": [
+				"prophetology/paraclete-sayings",
+				"prophetology/paraclete-and-spirit",
+				"prophetology/moses-and-muhammad",
+				"prophetology/the-end-of-prophecy"
+			],
+			"quotes": [
+				[
+					"John 16:12-13",
+					"I still have many things to say to you, but you cannot bear them now"
+				],
+				[
+					"John 16:12-13",
+					"will not speak on his own authority, but whatever he hears he will speak"
+				],
+				[
+					"John 14:17",
+					"he dwells with you and will be in you"
+				],
+				[
+					"John 14:17",
+					"neither sees him nor knows him"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "hagar-and-ishmael",
+			"title": "Hagar and Ishmael",
+			"question": "What does Genesis tell of Hagar and her son?",
+			"summary": "Two stories in Genesis send Hagar into the desert, and twice God hears. The name Ishmael, the promise to a slave woman, and the question of his age.",
+			"passages": [
+				"Genesis 16:7-13",
+				"Genesis 21:9-13",
+				"Genesis 21:14-21"
+			],
+			"see": [
+				"Genesis 16:1-6",
+				"Genesis 17:18-21",
+				"Genesis 17:25",
+				"Genesis 25:9"
+			],
+			"context": [
+				"Sarai has no child and gives her Egyptian slave Hagar to Abram “as a wife”. When Hagar is pregnant Sarai treats her harshly, and she runs away. An angel finds her at a spring, tells her to go back, and promises her offspring “so that they cannot be numbered for multitude”. She gives God a name: “You are a God of seeing”.",
+				"In the second story Sarah, now with a son of her own, wants Hagar and her son gone. “And the thing was very displeasing to Abraham on account of his son.” God tells him to agree, and adds “I will make a nation of the son of the slave woman also, because he is your offspring”. In the desert the water runs out. God hears the boy and shows Hagar a well.",
+				"Genesis does not leave them there: “And God was with the boy, and he grew up.” Isaac and Ishmael bury their father together."
+			],
+			"words": [
+				"H3458",
+				"H8085",
+				"H7200"
+			],
+			"language": [
+				"The name <a href=\"/lexicon/h3458/\"><em>Yishmael</em></a> means God hears, from <a href=\"/lexicon/h8085/\"><em>shama</em></a>. Both stories play on it. In 16:12 he will be “a wild donkey of a man”. The wild donkey is a picture of freedom in the desert in Job 39, so the words need not be an insult.",
+				"In 21:9 the ESV has Ishmael “laughing”. The Hebrew verb is the one in Isaac’s name. The Greek adds that he was playing with her son Isaac. Paul makes it persecution in Galatians 4:29."
+			],
+			"readings": [
+				{
+					"name": "Two events",
+					"text": "Hagar left twice: once pregnant, by her own choice, and once with a half-grown son, when she was sent away."
+				},
+				{
+					"name": "Two versions of one story",
+					"text": "The same story was told in two ways, and Genesis kept both. In the second the boy is put under a bush like a small child, although by 17:25 and 21:5 he is about sixteen."
+				},
+				{
+					"name": "A story of the oppressed",
+					"text": "Phyllis Trible reads it as a text of terror: a slave is used, sent away, and named by her masters only as a slave. She is also the first person in Genesis whom an angel visits and the only one who names God."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "Genesis sides with Isaac on the line of the promise and still tells the story with sympathy for Hagar. God speaks to her directly, twice. The age of the boy does not fit well between the chapters.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wenham-genesis",
+				"trible",
+				"hagar-sarah"
+			],
+			"related": [
+				"prophetology/the-blessing-of-ishmael",
+				"prophetology/the-sons-of-ishmael",
+				"prophetology/women-prophets"
+			],
+			"quotes": [
+				[
+					"Genesis 16:7-13",
+					"so that they cannot be numbered for multitude"
+				],
+				[
+					"Genesis 16:7-13",
+					"You are a God of seeing"
+				],
+				[
+					"Genesis 21:9-13",
+					"And the thing was very displeasing to Abraham on account of his son"
+				],
+				[
+					"Genesis 21:9-13",
+					"I will make a nation of the son of the slave woman also, because he is your offspring"
+				],
+				[
+					"Genesis 21:14-21",
+					"And God was with the boy, and he grew up"
+				],
+				[
+					"Genesis 16:7-13",
+					"a wild donkey of a man"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "the-blessing-of-ishmael",
+			"title": "The blessing of Ishmael",
+			"question": "What does God promise Ishmael in Genesis 17?",
+			"summary": "Genesis 17 gives Ishmael a blessing, twelve princes and a great nation, and gives the covenant to Isaac. What each promise holds, and what it leaves out.",
+			"passages": [
+				"Genesis 17:18-21",
+				"Genesis 17:23-26",
+				"Genesis 21:13"
+			],
+			"see": [
+				"Genesis 17:7-14",
+				"Genesis 25:5-6",
+				"Deuteronomy 21:15-17",
+				"Genesis 22:2"
+			],
+			"context": [
+				"Abraham asks God to accept the son he has: “Oh that Ishmael might live before you!” The answer has two parts. For Ishmael: “I have blessed him and will make him fruitful and multiply him greatly. He shall father twelve princes, and I will make him into a great nation.” For Isaac: “But I will establish my covenant with Isaac”.",
+				"On the same day Ishmael is circumcised, at thirteen, before Isaac is born. Circumcision is “a sign of the covenant” in the same chapter. So he bears the sign, and the covenant goes by the line of his brother."
+			],
+			"words": [
+				"H1285",
+				"H1288",
+				"H3458"
+			],
+			"language": [
+				"Two words carry the chapter: <a href=\"/lexicon/h1285/\"><em>berit</em></a>, covenant, and <a href=\"/lexicon/h1288/\"><em>barak</em></a>, to bless. The covenant has to do with the land and with the promise to be the God of this people. The blessing has to do with children, princes and a nation. The words “I have heard you” play on Ishmael’s name."
+			],
+			"readings": [
+				{
+					"name": "Isaac alone",
+					"text": "The covenant passes to Isaac and then to Jacob. Maimonides reads the chapter so: Ishmael received a blessing and not the Law. Most Christians agree."
+				},
+				{
+					"name": "Two sons, two promises",
+					"text": "Ishmael is not rejected. He gets what is promised to a great people, in nearly the words that were spoken to Abraham in Genesis 12."
+				},
+				{
+					"name": "Muslim",
+					"text": "Ishmael was the firstborn, he was a prophet (Qur’an 19:54), and with Abraham he raised the House in Mecca (Qur’an 2:127). The blessing came true in Muhammad and his people. Many hold that the text has been changed in favour of Isaac, and point to Genesis 22:2, “your only son”, since only Ishmael was ever an only son."
+				},
+				{
+					"name": "Critical",
+					"text": "The chapter comes from a priestly writer who thought about how Israel stands among its neighbours. Its circle is wider than Israel, and its covenant is not."
+				}
+			],
+			"history": [],
+			"assessment": {
+				"text": "The text separates blessing and covenant on purpose, and says both plainly. What the blessing meant for later history is where the traditions divide. The phrase “your only son” in Genesis 22 is a real difficulty, which Jewish readers also felt: Genesis Rabbah has Abraham answer that each is the only son of his mother.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wenham-genesis",
+				"maimonides-yemen",
+				"firestone",
+				"genesis-rabbah",
+				"levenson"
+			],
+			"related": [
+				"prophetology/hagar-and-ishmael",
+				"prophetology/the-sons-of-ishmael",
+				"prophetology/ishmael-in-later-tradition"
+			],
+			"quotes": [
+				[
+					"Genesis 17:18-21",
+					"Oh that Ishmael might live before you!"
+				],
+				[
+					"Genesis 17:18-21",
+					"I have blessed him and will make him fruitful and multiply him greatly. He shall father twelve princes, and I will make him into a great nation"
+				],
+				[
+					"Genesis 17:18-21",
+					"But I will establish my covenant with Isaac"
+				],
+				[
+					"Genesis 17:7-14",
+					"a sign of the covenant"
+				],
+				[
+					"Genesis 17:18-21",
+					"I have heard you"
+				],
+				[
+					"Genesis 22:2",
+					"your only son"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "the-sons-of-ishmael",
+			"title": "The sons of Ishmael",
+			"question": "Who were the twelve tribes of Ishmael?",
+			"summary": "Nebaioth, Kedar and ten more: the list in Genesis 25, the tribes in Assyrian records, and how Ishmael came to be the father of the Arabs.",
+			"passages": [
+				"Genesis 25:12-18",
+				"Isaiah 60:7",
+				"Isaiah 21:16-17"
+			],
+			"see": [
+				"Genesis 37:25-28",
+				"Judges 8:24",
+				"Psalm 83:6",
+				"Psalm 120:5",
+				"Isaiah 42:11",
+				"1 Chronicles 27:30",
+				"Jeremiah 49:28-29"
+			],
+			"context": [
+				"Genesis lists twelve sons, “twelve princes according to their tribes”. So the promise of chapter 17 is shown to be kept. They live “from Havilah to Shur, which is opposite Egypt”, in the deserts of Sinai and northern Arabia.",
+				"The prophets know Kedar best: people with black tents, flocks and archers. Isaiah 60 has “the flocks of Kedar” and “the rams of Nebaioth” brought to the altar in Jerusalem. Isaiah 21 announces their fall.",
+				"In stories about older times Ishmaelites are traders with camels. Genesis 37 calls the same caravan both Ishmaelite and Midianite, and Judges 8:24 calls Midianites Ishmaelites. The name could stand for desert traders in general."
+			],
+			"words": [
+				"H3458",
+				"H6938",
+				"H5032"
+			],
+			"language": [
+				"<a href=\"/lexicon/h6938/\"><em>Qedar</em></a> may come from a root for dark. <a href=\"/lexicon/h5032/\"><em>Nebayot</em></a> has often been linked with the later Nabataeans, but the names are spelled with different letters in the Semitic languages, and most scholars now keep them apart."
+			],
+			"readings": [
+				{
+					"name": "A family tree",
+					"text": "The twelve are the sons of one man, and tribes descended from them."
+				},
+				{
+					"name": "A map of tribes",
+					"text": "The list puts a league of north Arabian tribes into the form of a family, as Genesis does for other peoples. Israel saw them as close relatives."
+				}
+			],
+			"history": [
+				"Assyrian kings of the eighth and seventh centuries BCE name Kedar, Tema, Massa and Adbeel among those who paid tribute or were fought.",
+				"A silver bowl of the fifth century, found in Egypt, bears the name of a king of Kedar, the son of one Geshem. He may be the Geshem the Arab of Nehemiah 2:19.",
+				"Jubilees, in the second century BCE, says of the children of Ishmael and Keturah that they were called Arabs and Ishmaelites. Josephus says that they hold the land from the Euphrates to the Red Sea, are an Arab nation, and circumcise at thirteen as Ishmael was. So Arabs were linked with Ishmael long before Islam."
+			],
+			"assessment": {
+				"text": "The names are those of real tribes of north Arabia. That Arabs descend from Ishmael is a belief attested among Jews from the second century BCE. It cannot be tested as genealogy, and it does not by itself show the descent of any later person.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"ephal",
+				"knauf",
+				"josephus-1",
+				"jubilees",
+				"wenham-genesis"
+			],
+			"related": [
+				"prophetology/the-blessing-of-ishmael",
+				"prophetology/paran",
+				"prophetology/ishmael-in-later-tradition"
+			],
+			"quotes": [
+				[
+					"Genesis 25:12-18",
+					"twelve princes according to their tribes"
+				],
+				[
+					"Genesis 25:12-18",
+					"from Havilah to Shur, which is opposite Egypt"
+				],
+				[
+					"Isaiah 60:7",
+					"the flocks of Kedar"
+				],
+				[
+					"Isaiah 60:7",
+					"the rams of Nebaioth"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "paran",
+			"title": "Paran and the desert of Ishmael",
+			"question": "Where is the Paran in which Ishmael lived?",
+			"summary": "Genesis has Ishmael live in Paran. The desert between Egypt and Canaan, the mountains of Mecca in Muslim writers, and the shining from Mount Paran.",
+			"passages": [
+				"Genesis 21:21",
+				"Numbers 13:26",
+				"Deuteronomy 33:2"
+			],
+			"see": [
+				"Numbers 10:12",
+				"1 Samuel 25:1",
+				"1 Kings 11:18",
+				"Habakkuk 3:3",
+				"Genesis 25:18",
+				"Deuteronomy 1:1"
+			],
+			"context": [
+				"Ishmael “lived in the wilderness of Paran”, and his mother found him a wife from Egypt. Before that, the two had wandered near Beersheba.",
+				"Israel crosses the same desert. The cloud moves from Sinai and settles “in the wilderness of Paran”, and the spies come back there, “at Kadesh”. In First Kings a prince on his way from Midian to Egypt passes through Paran.",
+				"Two poems speak of God who comes from there: “The LORD came from Sinai and dawned from Seir upon us; he shone forth from Mount Paran”, and in Habakkuk “the Holy One from Mount Paran”."
+			],
+			"words": [
+				"H6290",
+				"H3313"
+			],
+			"language": [
+				"In Deuteronomy 33:2 the three verbs, came, dawned and shone forth, are in the past. The last is <a href=\"/lexicon/h3313/\"><em>yapha</em></a>. Three places stand in one line, and they lie close together south of Canaan."
+			],
+			"readings": [
+				{
+					"name": "The desert south of Canaan",
+					"text": "The passages place Paran between Sinai, Kadesh, Midian and Egypt. The name is kept in the Wadi Feiran in Sinai, though the biblical desert seems to be larger and further north."
+				},
+				{
+					"name": "The mountains of Mecca",
+					"text": "Muslim writers from Ibn Rabban onward say that Paran is where Ishmael lived, that Ishmael lived in Mecca, and so that the light from Paran is Islam, after Sinai for Moses and Seir for Jesus."
+				},
+				{
+					"name": "A picture of God on the march",
+					"text": "In the poems the three names are not three revelations but one: God sets out from the south to help Israel, as in Judges 5:4-5."
+				}
+			],
+			"history": [
+				"Maimonides answers the Muslim reading of Deuteronomy 33:2 in his letter to Yemen. The verbs are in the past, he says, and the verse tells of Sinai."
+			],
+			"assessment": {
+				"text": "In the Bible Paran is the desert south of Canaan. The Bible does not place Ishmael in Mecca. The Muslim identification comes from the tradition that Ishmael settled there, and has to be judged as part of that tradition.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"tabari-religion",
+				"maimonides-yemen",
+				"wenham-genesis",
+				"firestone",
+				"adang"
+			],
+			"related": [
+				"prophetology/the-sons-of-ishmael",
+				"prophetology/moses-and-muhammad",
+				"prophetology/hagar-and-ishmael"
+			],
+			"quotes": [
+				[
+					"Genesis 21:21",
+					"lived in the wilderness of Paran"
+				],
+				[
+					"Genesis 21:21",
+					"in the wilderness of Paran"
+				],
+				[
+					"Deuteronomy 33:2",
+					"The LORD came from Sinai and dawned from Seir upon us; he shone forth from Mount Paran"
+				],
+				[
+					"Habakkuk 3:3",
+					"the Holy One from Mount Paran"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ishmael-in-later-tradition",
+			"title": "Ishmael in three traditions",
+			"question": "How did later readers see Ishmael?",
+			"summary": "Jubilees, Paul, the rabbis and the Qur’an each tell Ishmael’s story again. From the brother who is left out to the prophet who builds the House.",
+			"passages": [
+				"Galatians 4:22-26",
+				"Galatians 4:28-31"
+			],
+			"see": [
+				"Genesis 21:9-10",
+				"Genesis 25:9",
+				"Genesis 25:17",
+				"Genesis 28:9"
+			],
+			"context": [
+				"Genesis leaves much unsaid: what Ishmael did to make Sarah angry, how he took being sent away, and whether father and son met again. Later readers filled the gaps, and what they put there shows what Ishmael had come to stand for.",
+				"Paul makes the two mothers stand for two covenants, and says that this is to be “interpreted allegorically”. Hagar is “Mount Sinai in Arabia” and “corresponds to the present Jerusalem”, that is, to those who live under the Law. It is a reversal, since Jews saw themselves as children of Sarah."
+			],
+			"words": [
+				"H3458",
+				"G28",
+				"G251"
+			],
+			"language": [
+				"Paul’s verb for Ishmael in Galatians 4:29, “persecuted”, is stronger than anything in Genesis. It fits what he says next: “so also it is now”."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The rabbis differ. In Genesis Rabbah 53 Rabbi Akiva’s explanation of the laughing is a dark one, and Rabbi Shimon ben Yohai prefers a kinder one. Other passages say that Ishmael repented before his father died. Carol Bakhos shows that he grows darker in works written after the rise of Islam."
+				},
+				{
+					"name": "Christian",
+					"text": "Following Paul, Ishmael stands for life under law or by human effort. Some Christian writers later used the name Ishmaelites or Hagarenes for Muslims."
+				},
+				{
+					"name": "Muslim",
+					"text": "Ishmael is a messenger and a prophet who was true to his promise (Qur’an 19:54). Abraham settled some of his children by God’s House (Qur’an 14:37), and the two raised its foundations (Qur’an 2:127). Most Muslims hold that he was the son who was to be sacrificed. The Qur’an does not name the son, and early Muslim scholars held both views."
+				}
+			],
+			"history": [
+				"Jubilees 15 says that God did not choose Ishmael and his sons, although they were Abraham’s children. It is the first text to put the matter so sharply."
+			],
+			"assessment": {
+				"text": "Every tradition used Ishmael to say who it was itself. Genesis is gentler to him than most of its readers were. The figure in the Qur’an is not taken from the Bible as we have it, and shares some features with Jewish tradition outside it.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"bakhos",
+				"firestone",
+				"genesis-rabbah",
+				"jubilees",
+				"fung"
+			],
+			"related": [
+				"prophetology/hagar-and-ishmael",
+				"prophetology/the-blessing-of-ishmael",
+				"prophetology/the-sons-of-ishmael"
+			],
+			"quotes": [
+				[
+					"Galatians 4:22-26",
+					"interpreted allegorically"
+				],
+				[
+					"Galatians 4:22-26",
+					"Mount Sinai in Arabia"
+				],
+				[
+					"Galatians 4:22-26",
+					"corresponds to the present Jerusalem"
+				],
+				[
+					"Galatians 4:28-31",
+					"so also it is now"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "calling-of-a-prophet",
+			"title": "How a prophet is called",
+			"question": "What happens when God calls a prophet?",
+			"summary": "Moses, Gideon, Isaiah, Jeremiah and Ezekiel are called in much the same way: a meeting, a task, an objection, a promise and a sign.",
+			"passages": [
+				"Exodus 3:10-12",
+				"Isaiah 6:5-8",
+				"Jeremiah 1:4-10"
+			],
+			"see": [
+				"Exodus 4:10-16",
+				"Judges 6:14-17",
+				"Ezekiel 2:3-8",
+				"Amos 7:14-15",
+				"1 Kings 19:19-21",
+				"Galatians 1:15-16"
+			],
+			"context": [
+				"Moses is keeping sheep, Gideon is threshing wheat, Amos is “a herdsman and a dresser of sycamore figs”. None of them has asked for it.",
+				"The accounts share a pattern. God appears, and gives a task: “Come, I will send you to Pharaoh”. The person objects: “Who am I that I should go”, or “I do not know how to speak, for I am only a youth”. God answers with a promise, “But I will be with you”, and often with a sign.",
+				"Isaiah is the exception. He sees God’s throne, says “Woe is me! For I am lost”, and then offers himself: “Here I am! Send me.”"
+			],
+			"words": [
+				"H7971",
+				"H7121",
+				"H5030"
+			],
+			"language": [
+				"The verb that marks a true prophet is <a href=\"/lexicon/h7971/\"><em>shalach</em></a>, to send. Jeremiah’s charge against the false ones is that God did not send them, “yet they ran”."
+			],
+			"readings": [
+				{
+					"name": "A report of what happened",
+					"text": "The prophets tell of an experience that they could not escape, and that made them speak against their own wishes."
+				},
+				{
+					"name": "A form with a purpose",
+					"text": "The pattern is a set form. It gives the prophet’s letter of authority, and answers those who ask by what right he speaks."
+				},
+				{
+					"name": "Both",
+					"text": "People tell what happened to them in the forms their culture gives them. The form does not decide whether the experience was real."
+				}
+			],
+			"history": [
+				"Paul describes his own call in the words of Jeremiah: God had “set me apart before I was born”."
+			],
+			"assessment": {
+				"text": "The objection is the heart of these stories. It says that the message is not the prophet’s own idea, and that God’s choice does not rest on talent or rank.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp",
+				"heschel",
+				"aune"
+			],
+			"related": [
+				"prophetology/the-prophets-commission",
+				"prophetology/deuteronomy-18",
+				"prophetology/paraclete-sayings"
+			],
+			"quotes": [
+				[
+					"Amos 7:14-15",
+					"a herdsman and a dresser of sycamore figs"
+				],
+				[
+					"Exodus 3:10-12",
+					"Come, I will send you to Pharaoh"
+				],
+				[
+					"Exodus 3:10-12",
+					"Who am I that I should go"
+				],
+				[
+					"Jeremiah 1:4-10",
+					"I do not know how to speak, for I am only a youth"
+				],
+				[
+					"Exodus 3:10-12",
+					"But I will be with you"
+				],
+				[
+					"Isaiah 6:5-8",
+					"Woe is me! For I am lost"
+				],
+				[
+					"Isaiah 6:5-8",
+					"Here I am! Send me"
+				],
+				[
+					"Galatians 1:15-16",
+					"set me apart before I was born"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "the-prophets-commission",
+			"title": "What a prophet is sent to do",
+			"question": "What is a prophet’s task, and what does it cost?",
+			"summary": "A watchman, a messenger, a critic of kings. What prophets are sent to do in the Bible, how they are treated, and whether they can refuse.",
+			"passages": [
+				"Ezekiel 3:17-19",
+				"Jeremiah 20:7-9",
+				"2 Samuel 12:7"
+			],
+			"see": [
+				"Isaiah 20:2-4",
+				"Hosea 1:2",
+				"Jonah 1:1-3",
+				"Amos 3:7-8",
+				"Matthew 23:29-31",
+				"Matthew 5:12",
+				"Jeremiah 26:20-23"
+			],
+			"context": [
+				"The prophet speaks as a messenger: “Thus says the LORD”. The words are not addressed to the future in the first place but to people who can still change.",
+				"Ezekiel is made “a watchman for the house of Israel”. If he does not warn the wicked, “his blood I will require at your hand”. If he warns them, he has done his part, whether they listen or not.",
+				"Prophets speak to power. Nathan tells David a story and then says “You are the man!” They also act out their message: Isaiah goes “naked and barefoot for three years”, and Hosea’s marriage becomes a sign.",
+				"The cost is high. Jeremiah complains “I have become a laughingstock all the day; everyone mocks me”. When he tries to be silent there is “a burning fire shut up in my bones”. Jonah runs away and is brought back."
+			],
+			"words": [
+				"H4397",
+				"H6822",
+				"H1697"
+			],
+			"language": [
+				"Ezekiel’s watchman is <a href=\"/lexicon/h6822/\"><em>tsopheh</em></a>, the one who stands on the wall and calls out what he sees. A prophet can also be called <a href=\"/lexicon/h4397/\"><em>malakh</em></a>, messenger, the word that is used for angels, as in Haggai 1:13."
+			],
+			"readings": [
+				{
+					"name": "A messenger",
+					"text": "He brings a word that is not his and may not change it."
+				},
+				{
+					"name": "A partner",
+					"text": "Abraham Heschel stresses that the prophet shares in what God feels, argues with God and prays for the people, and is more than a mouthpiece."
+				},
+				{
+					"name": "A reformer",
+					"text": "For many scholars since the nineteenth century the prophets were above all critics of injustice."
+				}
+			],
+			"history": [
+				"That prophets are rejected and killed became a fixed theme. Jeremiah 26 tells of Uriah, whom the king had put to death. Jesus speaks of those who “murdered the prophets”, and tells his followers that “so they persecuted the prophets who were before you”."
+			],
+			"assessment": {
+				"text": "A prophet in the Bible is known by a message and not by a power. The task is to warn, and success is not promised.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"heschel",
+				"blenkinsopp",
+				"aune"
+			],
+			"related": [
+				"prophetology/calling-of-a-prophet",
+				"prophetology/prophets-and-the-spirit",
+				"biblical-ethics/justice-and-the-poor"
+			],
+			"quotes": [
+				[
+					"2 Samuel 12:7",
+					"Thus says the LORD"
+				],
+				[
+					"Ezekiel 3:17-19",
+					"a watchman for the house of Israel"
+				],
+				[
+					"Ezekiel 3:17-19",
+					"his blood I will require at your hand"
+				],
+				[
+					"2 Samuel 12:7",
+					"You are the man!"
+				],
+				[
+					"Isaiah 20:2-4",
+					"naked and barefoot for three years"
+				],
+				[
+					"Jeremiah 20:7-9",
+					"I have become a laughingstock all the day; everyone mocks me"
+				],
+				[
+					"Jeremiah 20:7-9",
+					"a burning fire shut up in my bones"
+				],
+				[
+					"Matthew 23:29-31",
+					"murdered the prophets"
+				],
+				[
+					"Matthew 5:12",
+					"so they persecuted the prophets who were before you"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "prophets-and-the-spirit",
+			"title": "How the word comes to a prophet",
+			"question": "How do prophets receive what they say?",
+			"summary": "Dreams, visions, music, a hand, a scroll that is eaten, or simply the word: the ways in which the Bible says that prophets receive their message.",
+			"passages": [
+				"Numbers 12:6-8",
+				"1 Samuel 10:5-11",
+				"Numbers 11:24-29"
+			],
+			"see": [
+				"2 Kings 3:15",
+				"Ezekiel 3:1-3",
+				"1 Kings 22:19-23",
+				"Jeremiah 23:16-22",
+				"Zechariah 7:12",
+				"1 Corinthians 14:29-32"
+			],
+			"context": [
+				"God tells Aaron and Miriam how he speaks to prophets: “I the LORD make myself known to him in a vision; I speak with him in a dream”. Moses is different: “With him I speak mouth to mouth, clearly, and not in riddles”.",
+				"In the older stories the Spirit takes hold of people. Saul meets a band of prophets with harp and tambourine, “the Spirit of God rushed upon him, and he prophesied among them”. Elisha calls for a musician, and then “the hand of the LORD came upon him”.",
+				"The books of the prophets speak more often of the word. Jeremiah asks who “has stood in the council of the LORD to see and to hear his word”, and blames others for “visions of their own minds”. Ezekiel eats a scroll.",
+				"Paul wants order. Two or three may speak, and the others are to “weigh what is said”, for “the spirits of prophets are subject to prophets”."
+			],
+			"words": [
+				"H7307",
+				"H2377",
+				"H5012"
+			],
+			"language": [
+				"The verb <a href=\"/lexicon/h5012/\"><em>naba</em></a> covers both speaking as a prophet and behaving like one in ecstasy. <a href=\"/lexicon/h2377/\"><em>chazon</em></a> is a vision, and stands as the title of whole books that contain mostly words."
+			],
+			"readings": [
+				{
+					"name": "Every word is given",
+					"text": "God puts the words into the mouth, as Jeremiah 1:9 says."
+				},
+				{
+					"name": "The message is given",
+					"text": "The prophet receives the sense and says it in a style of their own. This explains why Isaiah and Amos sound so different."
+				},
+				{
+					"name": "A change over time",
+					"text": "Ecstasy belongs to the early groups, and the great prophets are speakers and poets. Others find both in every period."
+				}
+			],
+			"history": [
+				"First Kings 22 raises a hard question: God sends “a lying spirit” into the mouths of the court prophets."
+			],
+			"assessment": {
+				"text": "The Bible does not have one account of how prophets receive the word. It ranks Moses above the rest, and it always asks for the message to be tested.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp",
+				"levison",
+				"heschel",
+				"aune"
+			],
+			"related": [
+				"prophetology/calling-of-a-prophet",
+				"prophetology/paraclete-and-spirit",
+				"prophetology/prophets-beyond-israel"
+			],
+			"quotes": [
+				[
+					"Numbers 12:6-8",
+					"I the LORD make myself known to him in a vision; I speak with him in a dream"
+				],
+				[
+					"Numbers 12:6-8",
+					"With him I speak mouth to mouth, clearly, and not in riddles"
+				],
+				[
+					"1 Samuel 10:5-11",
+					"the Spirit of God rushed upon him, and he prophesied among them"
+				],
+				[
+					"2 Kings 3:15",
+					"the hand of the LORD came upon him"
+				],
+				[
+					"Jeremiah 23:16-22",
+					"has stood in the council of the LORD to see and to hear his word"
+				],
+				[
+					"Jeremiah 23:16-22",
+					"visions of their own minds"
+				],
+				[
+					"1 Corinthians 14:29-32",
+					"weigh what is said"
+				],
+				[
+					"1 Corinthians 14:29-32",
+					"the spirits of prophets are subject to prophets"
+				],
+				[
+					"1 Kings 22:19-23",
+					"a lying spirit"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "women-prophets",
+			"title": "Women who prophesied",
+			"question": "Which women are called prophets in the Bible?",
+			"summary": "Miriam, Deborah, Huldah, Noadiah, Anna and the daughters of Philip: the women whom the Bible calls prophets, and what they did.",
+			"passages": [
+				"Exodus 15:20",
+				"Judges 4:4",
+				"2 Kings 22:14-16"
+			],
+			"see": [
+				"Nehemiah 6:14",
+				"Isaiah 8:3",
+				"Joel 2:28",
+				"Luke 2:36",
+				"Acts 21:9",
+				"1 Corinthians 11:5",
+				"Micah 6:4",
+				"1 Corinthians 14:34"
+			],
+			"context": [
+				"The Hebrew Bible gives the title to five women. Miriam is “the prophetess, the sister of Aaron”. Deborah is a prophet who “was judging Israel at that time”. Noadiah opposes Nehemiah. Isaiah calls the mother of his son “the prophetess”.",
+				"Huldah has the greatest effect. When the book of the law is found in the temple, King Josiah’s officials go to her. Jeremiah was already active. She answers as any prophet does: “Thus says the LORD, the God of Israel”. She is the first person in these books who is asked to judge whether a written text is God’s word.",
+				"The New Testament has Anna in the temple and Philip’s “four unmarried daughters, who prophesied”. Paul speaks of women who pray and prophesy in the assembly as something normal."
+			],
+			"words": [
+				"H5031",
+				"G4398"
+			],
+			"language": [
+				"The Hebrew <a href=\"/lexicon/h5031/\"><em>neviah</em></a> and the Greek <a href=\"/lexicon/g4398/\"><em>prophetis</em></a> are simply the feminine forms of the word for prophet. It is not another office."
+			],
+			"readings": [
+				{
+					"name": "Prophets in full",
+					"text": "They speak in God’s name and are asked by leaders, just like men. Wilda Gafney argues that there were more, hidden behind plural forms that English takes to be men."
+				},
+				{
+					"name": "Exceptions",
+					"text": "They stand out because it was rare. None of the prophetic books bears a woman’s name."
+				}
+			],
+			"history": [
+				"The Talmud, in Megillah 14a, counts seven women prophets: Sarah, Miriam, Deborah, Hannah, Abigail, Huldah and Esther.",
+				"Women prophets are well attested around Israel, at Mari and in Assyria."
+			],
+			"assessment": {
+				"text": "That women prophesied in Israel and in the first churches is not in doubt. It stands beside texts that ask women to be silent, such as 1 Corinthians 14:34, and has to be weighed with them.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"gafney",
+				"nissinen",
+				"talmud-megillah",
+				"blenkinsopp"
+			],
+			"related": [
+				"prophetology/prophets-and-the-spirit",
+				"prophetology/hagar-and-ishmael",
+				"prophetology/prophets-beyond-israel"
+			],
+			"quotes": [
+				[
+					"Exodus 15:20",
+					"the prophetess, the sister of Aaron"
+				],
+				[
+					"Judges 4:4",
+					"was judging Israel at that time"
+				],
+				[
+					"Exodus 15:20",
+					"the prophetess"
+				],
+				[
+					"2 Kings 22:14-16",
+					"Thus says the LORD, the God of Israel"
+				],
+				[
+					"Acts 21:9",
+					"four unmarried daughters, who prophesied"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "prophets-beyond-israel",
+			"title": "Prophets outside Israel",
+			"question": "Does God speak through prophets of other nations?",
+			"summary": "Abraham as a prophet, Balaam from the Euphrates, letters from Mari and an inscription from Jordan: prophecy before Israel and around it.",
+			"passages": [
+				"Genesis 20:7",
+				"Numbers 22:18",
+				"Numbers 24:2-4"
+			],
+			"see": [
+				"Psalm 105:12-15",
+				"Joshua 13:22",
+				"Deuteronomy 23:4-5",
+				"Jeremiah 27:9",
+				"Jeremiah 28:8",
+				"Amos 9:7",
+				"1 Kings 18:22"
+			],
+			"context": [
+				"Abraham is the first person in the Bible to be called a prophet, long before there is a people of Israel. God says it to a foreign king in a dream: “he is a prophet, so that he will pray for you”. Psalm 105 calls the patriarchs “my prophets”.",
+				"Balaam comes from the Euphrates. He calls the LORD “my God” and says that he “could not go beyond the command of the LORD my God”. In Numbers 24 “the Spirit of God came upon him”. Other passages see him as a diviner who was paid to curse.",
+				"Jeremiah tells the kings of Edom, Moab, Ammon, Tyre and Sidon not to listen to their prophets. So they had them. First Kings has 450 prophets of Baal."
+			],
+			"words": [
+				"H5030",
+				"H7080"
+			],
+			"language": [
+				"The Bible calls Balaam <a href=\"/lexicon/h7080/\"><em>qosem</em></a>, a diviner, in Joshua 13:22, and never <a href=\"/lexicon/h5030/\"><em>navi</em></a>, although it says that God spoke with him."
+			],
+			"readings": [
+				{
+					"name": "Only in Israel",
+					"text": "God’s word was given to Israel, and the prophets of the nations deceive. Balaam was an exception that served Israel."
+				},
+				{
+					"name": "To every nation",
+					"text": "God is free to speak through whom he will, as with Abraham and Balaam. The Qur’an says that there was a messenger for every nation (Qur’an 10:47)."
+				},
+				{
+					"name": "A shared custom",
+					"text": "Prophecy was known all over the ancient Near East. What is special in Israel is the collection of the words into books, and how sharply they judge their own kings."
+				}
+			],
+			"history": [
+				"Letters from Mari on the Euphrates, of the eighteenth century BCE, report messages that gods gave to the king through men and women.",
+				"A text painted on plaster at Deir Alla in Jordan, from about 800 BCE, tells of Balaam son of Beor, a seer of the gods. The Bible’s Balaam was known outside the Bible."
+			],
+			"assessment": {
+				"text": "The Bible knows prophets outside Israel and is not of one mind about them. Texts from Mari and Deir Alla show that prophecy in Israel belongs to a wider world.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"nissinen",
+				"levine-numbers",
+				"blenkinsopp"
+			],
+			"related": [
+				"prophetology/calling-of-a-prophet",
+				"prophetology/the-end-of-prophecy",
+				"prophetology/deuteronomy-18"
+			],
+			"quotes": [
+				[
+					"Genesis 20:7",
+					"he is a prophet, so that he will pray for you"
+				],
+				[
+					"Numbers 22:18",
+					"could not go beyond the command of the LORD my God"
+				],
+				[
+					"Numbers 24:2-4",
+					"the Spirit of God came upon him"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "the-end-of-prophecy",
+			"title": "Has prophecy ended?",
+			"question": "When, if ever, did prophecy come to an end?",
+			"summary": "After Malachi, with John the Baptist, with the apostles, with Muhammad, or never: how Jews, Christians and Muslims have answered the question.",
+			"passages": [
+				"Psalm 74:9",
+				"Luke 16:16",
+				"1 Corinthians 13:8-10"
+			],
+			"see": [
+				"Zechariah 13:2-4",
+				"Joel 2:28",
+				"Malachi 4:5",
+				"Acts 11:27-28",
+				"Ephesians 4:11",
+				"Matthew 7:15",
+				"Hebrews 1:1-2",
+				"Revelation 22:18"
+			],
+			"context": [
+				"Some passages speak of prophecy as gone: “there is no longer any prophet”. Zechariah looks for a day when “every prophet will be ashamed of his vision when he prophesies”. Joel hopes for the opposite: “your sons and your daughters shall prophesy”.",
+				"In Luke 16:16 a period ends: “The Law and the Prophets were until John”. Yet Acts is full of prophets, such as Agabus, and Ephesians lists them after the apostles. Matthew warns “Beware of false prophets”, which would not be needed if there were none at all."
+			],
+			"words": [
+				"H5030",
+				"G4394"
+			],
+			"language": [
+				"Paul writes that prophecies “will pass away”. The question is when: his next words tie it to the time “when the perfect comes”."
+			],
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Talmud says that after Haggai, Zechariah and Malachi died the Holy Spirit departed from Israel (Sanhedrin 11a). Prophecy will return."
+				},
+				{
+					"name": "Christian",
+					"text": "Some hold that it ended with the apostles or with the closing of the canon, and others that it is a gift that goes on. Most agree that no new revelation adds to Scripture."
+				},
+				{
+					"name": "Muslim",
+					"text": "Muhammad is the seal of the prophets (Qur’an 33:40). Revelation is complete with him, and none comes after."
+				},
+				{
+					"name": "Critical",
+					"text": "Prophecy did not stop at one moment. Josephus tells of many who prophesied in the first century. What changed was the authority given to old writings over new voices."
+				}
+			],
+			"history": [
+				"The Montanists of the second century said that prophecy went on in their own prophets, men and women. The dispute helped to make the churches careful of new prophecy."
+			],
+			"assessment": {
+				"text": "Each tradition closes the line of prophets at the point where its own scripture is complete. The Bible itself has voices on both sides and gives no date.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"aune",
+				"talmud-sanhedrin-11",
+				"eusebius-5",
+				"blenkinsopp"
+			],
+			"related": [
+				"prophetology/waiting-for-the-prophet",
+				"prophetology/who-the-paraclete-is",
+				"prophetology/prophets-beyond-israel"
+			],
+			"quotes": [
+				[
+					"Psalm 74:9",
+					"there is no longer any prophet"
+				],
+				[
+					"Zechariah 13:2-4",
+					"every prophet will be ashamed of his vision when he prophesies"
+				],
+				[
+					"Joel 2:28",
+					"your sons and your daughters shall prophesy"
+				],
+				[
+					"Luke 16:16",
+					"The Law and the Prophets were until John"
+				],
+				[
+					"Matthew 7:15",
+					"Beware of false prophets"
+				],
+				[
+					"1 Corinthians 13:8-10",
+					"will pass away"
+				],
+				[
+					"1 Corinthians 13:8-10",
+					"when the perfect comes"
+				]
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
 }

@@ -79,6 +79,10 @@ function tbe_render_reader(): string {
 			return tbe_view_difficulties( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_difficulties_query().
 		case 'difficulty':
 			return tbe_view_difficulty( $request['difficulty'] );
+		case 'prophecies':
+			return tbe_view_prophecies( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_prophecies_query().
+		case 'prophecy':
+			return tbe_view_prophecy( $request['prophecy'] );
 		case 'witnesses':
 			return tbe_view_witnesses();
 		case 'witness':

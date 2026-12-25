@@ -1277,5 +1277,384 @@
 		"publisher": "New Testament Virtual Manuscript Room",
 		"year": "online",
 		"url": "https://ntvmr.uni-muenster.de/liste"
+	},
+	"adang": {
+		"kind": "study",
+		"author": "Camilla Adang",
+		"title": "Muslim Writers on Judaism and the Hebrew Bible",
+		"publisher": "Brill",
+		"year": "1996"
+	},
+	"allison-moses": {
+		"kind": "study",
+		"author": "Dale C. Allison",
+		"title": "The New Moses: A Matthean Typology",
+		"publisher": "Fortress Press",
+		"year": "1993"
+	},
+	"andersen-hosea": {
+		"kind": "study",
+		"author": "Francis I. Andersen and David Noel Freedman",
+		"title": "Hosea",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "1980"
+	},
+	"andersen-micah": {
+		"kind": "study",
+		"author": "Francis I. Andersen and David Noel Freedman",
+		"title": "Micah",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2000"
+	},
+	"anthony-paraclete": {
+		"kind": "study",
+		"author": "Sean W. Anthony",
+		"title": "Muḥammad, Menaḥem, and the Paraclete: New Light on Ibn Isḥāq’s Arabic Version of John 15:23–16:1",
+		"journal": "Bulletin of the School of Oriental and African Studies",
+		"volume": "79",
+		"pages": "255–278",
+		"year": "2016"
+	},
+	"bakhos": {
+		"kind": "study",
+		"author": "Carol Bakhos",
+		"title": "Ishmael on the Border: Rabbinic Portrayals of the First Arab",
+		"publisher": "State University of New York Press",
+		"year": "2006"
+	},
+	"blenkinsopp-isaiah-1": {
+		"kind": "study",
+		"author": "Joseph Blenkinsopp",
+		"title": "Isaiah 1–39",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2000"
+	},
+	"blenkinsopp-isaiah-2": {
+		"kind": "study",
+		"author": "Joseph Blenkinsopp",
+		"title": "Isaiah 40–55",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2002"
+	},
+	"blenkinsopp-isaiah-3": {
+		"kind": "study",
+		"author": "Joseph Blenkinsopp",
+		"title": "Isaiah 56–66",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2003"
+	},
+	"burge": {
+		"kind": "study",
+		"author": "Gary M. Burge",
+		"title": "The Anointed Community: The Holy Spirit in the Johannine Tradition",
+		"publisher": "Eerdmans",
+		"year": "1987"
+	},
+	"childs-isaiah": {
+		"kind": "study",
+		"author": "Brevard S. Childs",
+		"title": "Isaiah",
+		"publisher": "Westminster John Knox Press",
+		"year": "2001"
+	},
+	"collins-daniel": {
+		"kind": "study",
+		"author": "John J. Collins",
+		"title": "Daniel: A Commentary on the Book of Daniel",
+		"publisher": "Hermeneia, Fortress Press",
+		"year": "1993"
+	},
+	"collins-scepter": {
+		"kind": "study",
+		"author": "John J. Collins",
+		"title": "The Scepter and the Star",
+		"publisher": "Doubleday",
+		"year": "1995"
+	},
+	"craigie": {
+		"kind": "study",
+		"author": "Peter C. Craigie",
+		"title": "Psalms 1–50",
+		"publisher": "Word Biblical Commentary, Word Books",
+		"year": "1983"
+	},
+	"deedat-jonah": {
+		"kind": "study",
+		"author": "Ahmed Deedat",
+		"title": "What Was the Sign of Jonah?",
+		"publisher": "Islamic Propagation Centre",
+		"year": "1976"
+	},
+	"ephal": {
+		"kind": "study",
+		"author": "Israel Ephʿal",
+		"title": "The Ancient Arabs: Nomads on the Borders of the Fertile Crescent",
+		"publisher": "Magnes Press and Brill",
+		"year": "1982"
+	},
+	"firestone": {
+		"kind": "study",
+		"author": "Reuven Firestone",
+		"title": "Journeys in Holy Lands: The Evolution of the Abraham-Ishmael Legends in Islamic Exegesis",
+		"publisher": "State University of New York Press",
+		"year": "1990"
+	},
+	"fitzmyer-one": {
+		"kind": "study",
+		"author": "Joseph A. Fitzmyer",
+		"title": "The One Who Is to Come",
+		"publisher": "Eerdmans",
+		"year": "2007"
+	},
+	"gafney": {
+		"kind": "study",
+		"author": "Wilda C. Gafney",
+		"title": "Daughters of Miriam: Women Prophets in Ancient Israel",
+		"publisher": "Fortress Press",
+		"year": "2008"
+	},
+	"gundry": {
+		"kind": "study",
+		"author": "Robert H. Gundry",
+		"title": "The Use of the Old Testament in St. Matthew’s Gospel",
+		"publisher": "Brill",
+		"year": "1967"
+	},
+	"hagar-sarah": {
+		"kind": "study",
+		"author": "Phyllis Trible and Letty M. Russell (editors)",
+		"title": "Hagar, Sarah, and Their Children",
+		"publisher": "Westminster John Knox Press",
+		"year": "2006"
+	},
+	"hay-glory": {
+		"kind": "study",
+		"author": "David M. Hay",
+		"title": "Glory at the Right Hand: Psalm 110 in Early Christianity",
+		"publisher": "Abingdon Press",
+		"year": "1973"
+	},
+	"hays-echoes": {
+		"kind": "study",
+		"author": "Richard B. Hays",
+		"title": "Echoes of Scripture in the Gospels",
+		"publisher": "Baylor University Press",
+		"year": "2016"
+	},
+	"hengstenberg": {
+		"kind": "study",
+		"author": "E. W. Hengstenberg",
+		"title": "Christology of the Old Testament",
+		"publisher": "T. & T. Clark",
+		"year": "1854–1858"
+	},
+	"heschel": {
+		"kind": "study",
+		"author": "Abraham J. Heschel",
+		"title": "The Prophets",
+		"publisher": "Harper & Row",
+		"year": "1962"
+	},
+	"janowski": {
+		"kind": "study",
+		"author": "Bernd Janowski and Peter Stuhlmacher (editors)",
+		"title": "The Suffering Servant: Isaiah 53 in Jewish and Christian Sources",
+		"publisher": "Eerdmans",
+		"year": "2004"
+	},
+	"juel": {
+		"kind": "study",
+		"author": "Donald Juel",
+		"title": "Messianic Exegesis",
+		"publisher": "Fortress Press",
+		"year": "1988"
+	},
+	"kaiser-messiah": {
+		"kind": "study",
+		"author": "Walter C. Kaiser",
+		"title": "The Messiah in the Old Testament",
+		"publisher": "Zondervan",
+		"year": "1995"
+	},
+	"knauf": {
+		"kind": "study",
+		"author": "Ernst Axel Knauf",
+		"title": "Ismael",
+		"publisher": "Harrassowitz",
+		"year": "1985"
+	},
+	"levine-numbers": {
+		"kind": "study",
+		"author": "Baruch A. Levine",
+		"title": "Numbers 21–36",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2000"
+	},
+	"lundbom": {
+		"kind": "study",
+		"author": "Jack R. Lundbom",
+		"title": "Jeremiah 21–36",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "2004"
+	},
+	"meyers": {
+		"kind": "study",
+		"author": "Carol L. Meyers and Eric M. Meyers",
+		"title": "Zechariah 9–14",
+		"publisher": "Anchor Bible, Doubleday",
+		"year": "1993"
+	},
+	"motyer": {
+		"kind": "study",
+		"author": "J. Alec Motyer",
+		"title": "The Prophecy of Isaiah",
+		"publisher": "InterVarsity Press",
+		"year": "1993"
+	},
+	"nissinen": {
+		"kind": "study",
+		"author": "Martti Nissinen",
+		"title": "Prophets and Prophecy in the Ancient Near East",
+		"publisher": "Society of Biblical Literature",
+		"year": "2003"
+	},
+	"teeple": {
+		"kind": "study",
+		"author": "Howard M. Teeple",
+		"title": "The Mosaic Eschatological Prophet",
+		"publisher": "Society of Biblical Literature",
+		"year": "1957"
+	},
+	"trible": {
+		"kind": "study",
+		"author": "Phyllis Trible",
+		"title": "Texts of Terror",
+		"publisher": "Fortress Press",
+		"year": "1984"
+	},
+	"neubauer": {
+		"kind": "primary",
+		"author": "S. R. Driver and Adolf Neubauer (editors)",
+		"title": "The Fifty-Third Chapter of Isaiah according to the Jewish Interpreters",
+		"publisher": "James Parker",
+		"year": "1876"
+	},
+	"eusebius-7": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Church History, book 7, chapter 31 (on Mani)",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"year": "early fourth century",
+		"url": "https://www.newadvent.org/fathers/250107.htm"
+	},
+	"genesis-rabbah": {
+		"kind": "primary",
+		"author": "Genesis Rabbah",
+		"title": "Sections 53 and 55",
+		"year": "about 400",
+		"url": "https://www.sefaria.org/Bereishit_Rabbah.53.11"
+	},
+	"ibn-ezra-isaiah": {
+		"kind": "primary",
+		"author": "Abraham ibn Ezra",
+		"title": "Commentary on Isaiah 7:14",
+		"year": "twelfth century",
+		"url": "https://www.sefaria.org/Ibn_Ezra_on_Isaiah.7.14"
+	},
+	"ibn-ishaq": {
+		"kind": "primary",
+		"author": "Ibn Ishaq",
+		"title": "The Life of Muhammad, pages 103 to 104",
+		"publisher": "translated by A. Guillaume, Oxford University Press, 1955",
+		"year": "eighth century"
+	},
+	"josephus-1": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Jewish Antiquities, book 1, chapter 12",
+		"publisher": "translated by William Whiston, Project Gutenberg",
+		"year": "about 94",
+		"url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm"
+	},
+	"jubilees": {
+		"kind": "primary",
+		"author": "The Book of Jubilees",
+		"title": "Chapters 15 and 20",
+		"publisher": "translated by R. H. Charles, Black, 1902",
+		"year": "second century BCE"
+	},
+	"justin-trypho": {
+		"kind": "primary",
+		"author": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapter 67",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"year": "about 160",
+		"url": "https://www.newadvent.org/fathers/01285.htm"
+	},
+	"maimonides-yemen": {
+		"kind": "primary",
+		"author": "Moses Maimonides",
+		"title": "Epistle to Yemen",
+		"publisher": "translated by Boaz Cohen, 1952",
+		"year": "about 1172",
+		"url": "https://en.wikisource.org/wiki/Epistle_to_Yemen"
+	},
+	"onkelos": {
+		"kind": "primary",
+		"author": "Targum Onkelos",
+		"title": "Genesis 49:10",
+		"url": "https://www.sefaria.org/Onkelos_Genesis.49.10"
+	},
+	"origen-celsus": {
+		"kind": "primary",
+		"author": "Origen",
+		"title": "Against Celsus, book 1, chapter 55",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"year": "about 248",
+		"url": "https://www.newadvent.org/fathers/04161.htm"
+	},
+	"rashi": {
+		"kind": "primary",
+		"author": "Rashi",
+		"title": "Commentary on the Bible",
+		"year": "eleventh century",
+		"url": "https://www.sefaria.org/Rashi_on_Isaiah.53.3"
+	},
+	"tabari-religion": {
+		"kind": "primary",
+		"author": "ʿAli ibn Rabban al-Tabari",
+		"title": "The Book of Religion and Empire",
+		"publisher": "translated by A. Mingana, Manchester University Press, 1922",
+		"year": "ninth century"
+	},
+	"talmud-megillah": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Megillah 14a",
+		"url": "https://www.sefaria.org/Megillah.14a"
+	},
+	"talmud-sanhedrin": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Sanhedrin 98a to 98b",
+		"url": "https://www.sefaria.org/Sanhedrin.98b"
+	},
+	"talmud-sanhedrin-11": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Sanhedrin 11a",
+		"url": "https://www.sefaria.org/Sanhedrin.11a"
+	},
+	"talmud-sukkah": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Sukkah 52a",
+		"url": "https://www.sefaria.org/Sukkah.52a"
+	},
+	"targum-isaiah": {
+		"kind": "primary",
+		"author": "Targum Jonathan",
+		"title": "Isaiah",
+		"url": "https://www.sefaria.org/Targum_Jonathan_on_Isaiah.52.13"
 	}
 }

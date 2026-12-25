@@ -71,6 +71,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/difficulties.php`, `data/difficulties/difficulties.json` | The biblical difficulties at `/difficulties/`: the entries, their filters and pages |
+| `inc/prophecies.php`, `data/prophecies/prophecies.json` | The Messianic prophecies at `/prophecies/`: the entries, their filters and pages |
 | `inc/gospel-tools.php`, `data/gospels/narratives.json` | The tools of the Gospel parallels: translations, the Greek in line, files to download, and the comparisons at `/parallels/crucifixion/` and `/parallels/resurrection/` |
 | `inc/witnesses.php`, `data/manuscripts/witnesses.json` | The manuscripts themselves at `/manuscripts/witnesses/` |
 | `inc/text-comparisons.php`, `data/manuscripts/old-testament.json` | Verses of the Old Testament in four ancient texts, at `/manuscripts/hebrew/{id}/` |
@@ -104,7 +105,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.70. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.71. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -381,7 +382,7 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 
 - **Data.** `data/hubs/theological-studies.json` holds the intro and the `groups` that order the twelve. `data/hubs/{subject}.json` holds `name`, `subtitle`, `description` (158 characters at most), `intro`, `questions`, `words`, `timeline`, `sources` (ids in `sources.json`), `related` (a subject, or `hub/study`), `links` (path and text), `review` and `updated`. A question has `id` (its anchor), `question`, `passages`, `see`, `text`, `readings`, `assessment` and `quotes`.
 - **A new question.** Add it to `questions` with an `id` of its own. The page, the contents box, search, the chapter notes and the landing page read the data.
-- **Studies under a subject (0.10.64).** `biblical-ethics.json` also has `groups` and `topics`, in the shape of the hubs' studies below. Its id is in `TBE_Hubs::SUBJECTS` and in the `hub-topic` rewrite rule; `TBE_Hubs::parents()` gives the hubs and such subjects together. Add the id of a new study to `$ethics` in `tools/test_hubs.php`.
+- **Studies under a subject (0.10.64).** `biblical-ethics.json` and, since 0.10.71, `prophetology.json` also have `groups` and `topics`, in the shape of the hubs' studies below. The id of each is in `TBE_Hubs::SUBJECTS` and in the `hub-topic` rewrite rule; `TBE_Hubs::parents()` gives the hubs and such subjects together. Add the id of a new study to `$ethics` in `tools/test_hubs.php`.
 - **A new subject.** Add its id to `TBE_Theology::IDS`, to the rewrite rule in `inc/routes.php` and to a group; `tools/test_theology.php` checks that they agree.
 
 ## Subject hubs (0.10.62)
@@ -423,6 +424,14 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Addresses.** `/encyclopedia/mary/` lists everyone called Mary; each of them has an address with the first verse. `TBE_Encyclopedia::listed()` decides which entries search engines get.
 - **Search.** `tbe_search_bible( $query, $translation, $book )` reads one translation, `tbe_search_all()` all four, with the translations that have the words in `in`. Both keep their answer for six hours and stop at `TBE_SEARCH_MAX_HITS`.
 - **Rate limit.** `tbe_rate_allows()` counts only searches that have to read the texts. The visitor's address is kept as a hash, for two minutes.
+
+## Messianic prophecies (0.10.71)
+
+`/prophecies/` lists the entries under what the New Testament does with them; `/prophecies/{id}/` is one entry. Views `prophecies` and `prophecy`, drawn by `inc/prophecies.php` with the helpers of the difficulties, the evidence and the hubs, and styled by `evidence.css` and `difficulties.css`.
+
+- **Data.** An entry in `data/prophecies/prophecies.json` has `id`, `title`, `question`, `summary` (60 to 158 characters), `use` (`fulfilled`, `applied`, `later`), `passages` (`ref`, `note`), `context` (paragraphs on the setting), `nt`, `readings` (`name`, `text`), `text` (on the Hebrew, the Greek and the translation, or empty), `variants` (`ref`, `passage`, `note`), `assessment`, `sources` (ids in `data/hubs/sources.json`), `related`, `studies` (`hub/study`) and `updated`.
+- **`use` is a claim.** `fulfilled` needs a passage of the New Testament in the entry that has the word. The test holds each entry to this.
+- `tools/test_prophecies.php` checks every quotation, link, label and page.
 
 ## Gospel tools and the manuscripts themselves (0.10.70)
 

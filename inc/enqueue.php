@@ -281,7 +281,7 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
 		// The evidence database and the questions index (0.10.65) share the filter form with the Words of Jesus.
-		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty' ), true );
+		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty', 'prophecies', 'prophecy' ), true );
 		if ( $words || $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
@@ -293,7 +293,7 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-evidence', 'assets/css/evidence.css', array( 'tbe-filters' ) );
 		}
 		// The difficulties database and the comparisons of the ancient texts (0.10.69).
-		$compared = $request && in_array( $request['view'], array( 'difficulties', 'difficulty', 'comparison', 'manuscripts', 'manuscripts-hebrew', 'manuscript', 'witnesses', 'witness' ), true );
+		$compared = $request && in_array( $request['view'], array( 'difficulties', 'difficulty', 'prophecies', 'prophecy', 'comparison', 'manuscripts', 'manuscripts-hebrew', 'manuscript', 'witnesses', 'witness' ), true );
 		if ( $compared ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-difficulties', 'assets/css/difficulties.css', array( $evidence ? 'tbe-evidence' : 'tbe-hubs' ) );
@@ -301,7 +301,7 @@ add_action(
 		if ( $compared && in_array( $request['view'], array( 'comparison', 'witness' ), true ) ) {
 			tbe_toc_enqueue();
 		}
-		if ( $evidence && in_array( $request['view'], array( 'evidence-page', 'difficulty' ), true ) ) {
+		if ( $evidence && in_array( $request['view'], array( 'evidence-page', 'difficulty', 'prophecy' ), true ) ) {
 			tbe_toc_enqueue();
 			tbe_enqueue_theme_script(
 				'tbe-evidence',
