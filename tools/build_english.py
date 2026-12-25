@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Build data/en/{kjv,asv,web}/{book}.json: three English translations in the public domain, from the USFM files of
-eBible.org (0.10.67). One file a book: {"chapters": [{"1": "text", "2": "..."}, ...]}, numbered as printed, which is
+Build data/en/{kjv,asv,web,bsb,rv,ylt,dby,wbt,bbe}/{book}.json: nine English translations in the public domain,
+from the USFM files of eBible.org (the first three 0.10.67, the others 0.10.83). One file a book: {"chapters": [{"1": "text", "2": "..."}, ...]}, numbered as printed, which is
 the ESV's numbering. The World English Bible prints Romans 16:25-27 as 14:24-26; it is filed here under the usual numbers.
 A verse the translation leaves out, such as Acts 8:37 in the ASV, has no entry.
 
@@ -11,6 +11,15 @@ A verse the translation leaves out, such as Acts 8:37 in the ASV, has no entry.
     https://ebible.org/Scriptures/eng-kjv2006_usfm.zip    King James Version, the standard text of 1769
     https://ebible.org/Scriptures/eng-asv_usfm.zip        American Standard Version, 1901
     https://ebible.org/Scriptures/engwebp_usfm.zip        World English Bible
+    https://ebible.org/Scriptures/engbsb_usfm.zip         Berean Standard Bible, 2023
+    https://ebible.org/Scriptures/eng-rv_usfm.zip         Revised Version, 1885
+    https://ebible.org/Scriptures/engylt_usfm.zip         Young's Literal Translation, 1898
+    https://ebible.org/Scriptures/engDBY_usfm.zip         Darby Translation, 1890
+    https://ebible.org/Scriptures/engwebster_usfm.zip     Webster Bible, 1833
+    https://ebible.org/Scriptures/engBBE_usfm.zip         Bible in Basic English, 1949
+
+The Douay-Rheims (engDRA) and Geneva (enggnv) Bibles were tried and left out: their Psalms, Esther, Job and Daniel are
+numbered differently from the ESV, which this script's check against the ESV's verses reports.
 
 The words are not changed: the World English Bible may be copied freely, but its name may not be used for a text that
 has been altered. Footnotes, headings, psalm titles and Strong's numbers are left out.
@@ -23,13 +32,17 @@ import re
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-SOURCES = {"kjv": "eng-kjv2006", "asv": "eng-asv", "web": "engwebp"}
+SOURCES = {
+    "kjv": "eng-kjv2006", "asv": "eng-asv", "web": "engwebp",
+    "bsb": "engbsb", "ylt": "engylt", "dby": "engDBY", "rv": "eng-rv", "wbt": "engwebster",
+    "bbe": "engBBE",
+}
 CODES = ("GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN "
          "HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI "
          "2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV").split()
 # Whole lines that are not the text of a verse.
-SKIP = {"id", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2", "mt3", "mt4", "ip", "is1", "ib", "s1", "ms1", "d", "sp", "cl", "qc", "ili", "b"}
-KNOWN = {"p", "m", "nb", "q1", "q2", "q3", "pi1", "mi", "li1", "v", "c"}
+SKIP = {"id", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2", "mt3", "mt4", "ip", "is1", "ib", "s1", "ms1", "d", "sp", "cl", "qc", "ili", "b", "r", "s2", "mr", "qa", "ms2"}
+KNOWN = {"p", "m", "nb", "q1", "q2", "q3", "pi1", "mi", "li1", "li2", "pmo", "pc", "qr", "v", "c"}
 INLINE = "w wj add nd qs k bk tl sc it bd wh".split()
 
 

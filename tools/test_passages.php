@@ -84,7 +84,7 @@ $count   = array();
 foreach ( TBE_Bible::books() as $slug => $book ) {
 	for ( $c = 1; $c <= $book['chapters']; $c++ ) {
 		$esv = TBE_Translations::chapter( 'esv', $slug, $c );
-		foreach ( array( 'kjv', 'asv', 'web' ) as $id ) {
+		foreach ( array( 'kjv', 'asv', 'web', 'bsb', 'rv', 'ylt', 'dby', 'wbt', 'bbe' ) as $id ) {
 			$own          = TBE_Translations::chapter( $id, $slug, $c );
 			$count[ $id ] = ( $count[ $id ] ?? 0 ) + count( $own );
 			foreach ( array_diff_key( $esv, $own ) as $v => $unused ) {
@@ -98,12 +98,15 @@ foreach ( TBE_Bible::books() as $slug => $book ) {
 		}
 	}
 }
-check( ! $missing, 'every verse of the ESV is in the three translations ' . implode( ', ', array_slice( $missing, 0, 5 ) ) );
+check( ! $missing, 'every verse of the ESV is in the nine translations ' . implode( ', ', array_slice( $missing, 0, 5 ) ) );
 check( ! $dirty, 'no verse is empty or has a marker left in it ' . implode( ', ', array_slice( $dirty, 0, 5 ) ) );
-check( array( 'kjv' => 31102, 'asv' => 31086, 'web' => 31098 ) === $count, 'the translations have ' . implode( ', ', $count ) . ' verses' ); // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing
+check( array( 'kjv' => 31102, 'asv' => 31086, 'web' => 31098, 'bsb' => 31086, 'rv' => 31086, 'ylt' => 31102, 'dby' => 31099, 'wbt' => 31102, 'bbe' => 31102 ) === $count, 'the translations have ' . implode( ', ', $count ) . ' verses' ); // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing
 check( 'In the beginning God created the heaven and the earth.' === TBE_Translations::chapter( 'kjv', 'genesis', 1 )[1] && 'Jehovah is my shepherd; I shall not want.' === TBE_Translations::chapter( 'asv', 'psalms', 23 )[1], 'known verses read as printed' );
 check( ! isset( TBE_Translations::chapter( 'web', 'romans', 14 )[24] ) && str_contains( TBE_Translations::chapter( 'web', 'romans', 16 )[27], 'only wise God' ), 'Romans 16:25-27 stands under its usual numbers in the World English Bible' );
-check( array( 'esv', 'kjv', 'asv', 'web', 'jps' ) === TBE_Translations::having( 'genesis' ) && array( 'esv', 'kjv', 'asv', 'web' ) === TBE_Translations::having( 'john' ), 'the Jewish translation is offered where the site has it' );
+$nine = array( 'esv', 'kjv', 'asv', 'web', 'bsb', 'rv', 'ylt', 'dby', 'wbt', 'bbe' );
+check( array_merge( $nine, array( 'jps' ) ) === TBE_Translations::having( 'genesis' ) && $nine === TBE_Translations::having( 'john' ), 'the Jewish translation is offered where the site has it, and all the others everywhere' );
+check( array( 'esv', 'kjv', 'asv', 'web', 'jps' ) === TBE_Translations::shown( 'genesis' ) && array( 'esv', 'kjv', 'asv', 'web' ) === TBE_Translations::shown( 'john' ), 'a passage opens in the same five translations as before; the new ones are a tick away' );
+check( 'The LORD is my shepherd; I shall not want.' === TBE_Translations::chapter( 'bsb', 'psalms', 23 )[1] && str_starts_with( TBE_Translations::chapter( 'ylt', 'john', 3 )[16], 'for God did so love the world' ) && str_starts_with( TBE_Translations::chapter( 'bbe', 'john', 3 )[16], 'For God had such love for the world' ) && str_starts_with( TBE_Translations::chapter( 'rv', 'john', 3 )[16], 'For God so loved the world' ), 'known verses read as printed in the new translations' );
 check( array( 'kjv', 'web' ) === TBE_Translations::asked( array( 't' => 'web,kjv,<x>' ), array( 'esv' ) ) && array( 'asv' ) === TBE_Translations::asked( array( 't' => array( 'asv', array( 'kjv' ) ) ), array() ) && array( 'esv' ) === TBE_Translations::asked( array( 't' => 'zzz' ), array( 'esv' ) ), 'the choice of translations is held to those there are' );
 
 // References and addresses.

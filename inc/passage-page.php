@@ -210,10 +210,11 @@ function tbe_passage_card( array $p ): string {
 function tbe_view_passage( array $p, array $get ): string {
 	$book    = TBE_Bible::book( $p['book'] );
 	$offered = TBE_Translations::having( $p['book'] );
-	$chosen  = array_values( array_intersect( TBE_Translations::asked( $get, $offered ), $offered ) );
-	$chosen  = $chosen ? $chosen : $offered;
+	$shown   = TBE_Translations::shown( $p['book'] );
+	$chosen  = array_values( array_intersect( TBE_Translations::asked( $get, $shown ), $offered ) );
+	$chosen  = $chosen ? $chosen : $shown;
 	$label   = TBE_Passage::label( $p );
-	$query   = $chosen === $offered ? '' : '?t=' . implode( ',', $chosen );
+	$query   = $chosen === $shown ? '' : '?t=' . implode( ',', $chosen );
 	$single  = 1 === TBE_Passage::size( $p );
 
 	$out  = '<div class="tbe-reader tbe-hub tbe-passage">' . tbe_breadcrumb( $book, $p['c1'] );

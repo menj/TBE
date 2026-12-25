@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.83
+
+Six more English translations to compare. Nothing removed, nothing renamed.
+
+### Added
+- The Berean Standard Bible (2023), the Revised Version (1885), Young's Literal Translation (1898), the Darby Translation (1890), the Webster Bible (1833) and the Bible in Basic English (1949), in `data/en/{bsb,rv,ylt,dby,wbt,bbe}/`, from eBible.org, words unchanged. They are offered on every verse and passage page, on `/compare/` and in the Gospel parallels, and in the verse cards and the API, which give only public-domain texts. All nine are in the public domain as eBible.org lists them.
+- `TBE_Translations::shown()` and `SHOWN`: a passage still opens in the ESV, KJV, ASV, WEB and JPS; the six new ones are tick boxes, so a page does not open with eleven columns.
+- Wider rows in `passage.css` for six to ten translations.
+
+### Changed
+- `tools/build_english.py` builds nine translations and knows the extra USFM markers (cross-references, section headings, acrostic headings).
+- The Sources page lists the nine, and says why the Douay-Rheims and the Geneva Bible are not offered: they number the Psalms and some chapters of Job, Daniel and Esther differently, so their verses could not stand beside the ESV's.
+- Test: `tools/test_passages.php` checks every verse of the ESV in all nine, their verse counts, known verses and the default selection.
+
 ## 0.10.82
 
 Development tools only; nothing on the site changes. Nothing removed, nothing renamed.

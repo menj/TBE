@@ -24,11 +24,14 @@
 		margin-inline: calc(50% - var(--tbe-wide) / 2);
 	}
 	.tbe-passage__rows:not(.tbe-passage__rows--1) .tbe-passage__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.tbe-passage__rows:is(.tbe-passage__rows--3, .tbe-passage__rows--5) .tbe-passage__row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.tbe-passage__rows:is(.tbe-passage__rows--3, .tbe-passage__rows--5, .tbe-passage__rows--6, .tbe-passage__rows--7, .tbe-passage__rows--8, .tbe-passage__rows--9, .tbe-passage__rows--10) .tbe-passage__row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 64rem) {
 	.tbe-passage__rows--4 .tbe-passage__row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 	.tbe-passage__rows.tbe-passage__rows--5 .tbe-passage__row { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+	.tbe-passage__rows:is(.tbe-passage__rows--6, .tbe-passage__rows--9) .tbe-passage__row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.tbe-passage__rows:is(.tbe-passage__rows--7, .tbe-passage__rows--8) .tbe-passage__row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+	.tbe-passage__rows.tbe-passage__rows--10 .tbe-passage__row { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 .tbe-passage__cols { display: grid; gap: 1.25rem; margin-block: 1.25rem 2rem; }

@@ -84,7 +84,7 @@ function tbe_view_compare( array $get ): string {
 	$input               = tbe_filter_value( $get, 'p' );
 	[ $passages, $lost ] = tbe_compare_passages( $input );
 	$single              = 1 === count( $passages );
-	$chosen              = TBE_Translations::asked( $get, $single ? TBE_Translations::having( $passages[0]['book'] ) : array( 'esv' ) );
+	$chosen              = TBE_Translations::asked( $get, $single ? TBE_Translations::shown( $passages[0]['book'] ) : array( 'esv' ) );
 
 	$out = '<div class="tbe-reader tbe-hub tbe-passage tbe-compare"><h1 class="tbe-title">' . esc_html__( 'Compare passages', 'tbe-child' ) . '</h1>'
 		. '<p class="tbe-title-sub">' . esc_html__( 'One passage in several translations, or several passages side by side', 'tbe-child' ) . '</p>';

@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.82
+Stable tag: 0.10.83
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -177,7 +177,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * The Hebrew and Greek word-by-word data is from STEPBible (www.STEPBible.org), CC BY 4.0, based on work at Tyndale House Cambridge.
 * The JPS 1917 translation is in the public domain and comes through Sefaria.
 * The Dead Sea Scroll comparison is built from the CACCHT project's data (ETCBC, after Martin Abegg), CC BY-NC 4.0.
-* The King James Version (1769), the American Standard Version (1901) and the World English Bible Updated (2020) are in the public domain and come from eBible.org. World English Bible is a trademark of eBible.org; the text is unchanged. In the United Kingdom the Crown holds the right to print the King James Version.
+* The King James Version (1769), the American Standard Version (1901), the World English Bible Updated (2020), the Berean Standard Bible (2023), the Revised Version (1885), Young's Literal Translation (1898), the Darby Translation (1890), the Webster Bible (1833) and the Bible in Basic English (1949) are in the public domain, as eBible.org lists them, and come from eBible.org. World English Bible is a trademark of eBible.org; the text is unchanged. In the United Kingdom the Crown holds the right to print the King James Version.
 * The Manuscripts pages are built from the transcriptions of the early Greek manuscripts by Alan Bunning and the Center for New Testament Restoration, CC BY-SA 4.0, and share that licence. Their English wording is from the public-domain KJV, World English Bible and Berean Standard Bible. The lexicon's definitions are from STEP Bible's brief lexicons (CC BY 4.0), and its Greek frequency list from Bruce M. Metzger's Lexical Aids for Students of New Testament Greek. The manuscript photographs come from Wikimedia Commons, each credited under the picture. The evidence of later manuscripts comes from the United Bible Societies Greek New Testament and from Reuben J. Swanson's New Testament Greek Manuscripts: Matthew, used by the owner's permission. 1 and 2 Clement, the Didache and Barnabas (J. B. Lightfoot), 3 Corinthians (M. R. James) and 3 and 4 Maccabees and Psalm 151 (Brenton, 1844) are public-domain translations.
 * The text of 1, 2 and 3 Meqabyan is the English translation from Ge'ez made by Wikisource contributors, CC BY-SA 4.0, and shares that licence. 1 Enoch (Richard Laurence, 1883), Jubilees (R. H. Charles, 1902), the Shepherd of Hermas (J. B. Lightfoot, 1891) and the Greek Apocalypse of Peter (Andrew Rutherfurd, 1896) are public-domain translations. The Ethiopic Apocalypse of Peter is J. K. Elliott's translation as printed in Bart D. Ehrman's Lost Scriptures (Oxford University Press, 2003), used by the owner's permission.
 * The Septuagint is Sir Lancelot Brenton's Greek text and English translation (1844), public domain, from eBible.org.
@@ -194,6 +194,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.83 =
+* Six more translations to compare: the Berean Standard Bible, the Revised Version, Young's Literal Translation, Darby, Webster and the Bible in Basic English.
 
 = 0.10.82 =
 * Development tools updated. Nothing changes on the site.
@@ -506,6 +509,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.83 =
+Adds six translations, about 26 MB. Open an admin screen once after the upload.
 
 = 0.10.82 =
 Nothing to do by hand.
