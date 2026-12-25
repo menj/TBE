@@ -74,6 +74,7 @@ require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/prophecies.php';
 require TBE_DIR . '/inc/lost-books.php';
+require TBE_DIR . '/inc/history.php';
 require TBE_DIR . '/inc/questions.php';
 require TBE_DIR . '/inc/note-types.php';
 
@@ -211,7 +212,7 @@ check( 5 < count( array_unique( $types ) ), 'the packs use several types' );
 
 // The wiring.
 foreach ( array(
-	'functions.php'              => "'evidence', 'difficulties', 'prophecies', 'lost-books', 'questions'",
+	'functions.php'              => "'evidence', 'difficulties', 'prophecies', 'lost-books', 'history', 'questions'",
 	'inc/routes.php'             => "'^evidence/([a-z0-9-]+)/?$'",
 	'inc/reader.php'             => 'tbe_view_questions(',
 	'inc/seo.php'                => "case 'evidence-page':",

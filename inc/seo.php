@@ -134,6 +134,9 @@ function tbe_seo_route_description( array $request ): string {
 			return tbe_seo_clip( '' !== $text ? $text : $request['entry']['n'] . ': ' . tbe_encyclopedia_sentence( $request['entry'], TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) . ' ' . __( 'Every verse, the Hebrew and Greek, and the family.', 'tbe-child' ) );
 		case 'difficulty':
 			return (string) $request['difficulty']['summary'];
+		case 'council':
+		case 'movement':
+			return (string) $request[ $request['view'] ]['summary'];
 		case 'prophecy':
 			return (string) $request['prophecy']['summary'];
 		case 'narrative':
@@ -168,6 +171,10 @@ function tbe_seo_route_description( array $request ): string {
 		'witnesses'          => __( 'The New Testament papyri, the great codices and the Hebrew manuscripts behind this site: their dates, where they were found, and where they are now.', 'tbe-child' ),
 		'difficulties'       => __( 'Places where two passages of the Bible do not seem to agree, with the proposed harmonies, the critical responses, the manuscripts and an assessment.', 'tbe-child' ),
 		'prophecies'         => __( 'Old Testament passages read of the Messiah: each in its own setting, in the New Testament, and as Jewish, Christian, Muslim and critical readers see it.', 'tbe-child' ),
+		'councils'           => __( 'Church councils from Jerusalem to the Second Vatican Council: what each decided, who called it, who was there and which churches accept it.', 'tbe-child' ),
+		'creeds'             => __( 'The Apostles’ Creed, the Creed of Nicaea, the Nicene Creed, the Athanasian Creed and two older ones: their texts, and a table that sets them side by side.', 'tbe-child' ),
+		'movements'          => __( 'Ebionites, Marcionites, Arians and twelve other early Christian groups: what each taught, what our evidence is, and what became of them.', 'tbe-child' ),
+		'doctrine'           => __( 'A timeline of Christian doctrine from Paul to 1870: the Trinity, who Jesus is, the Bible and salvation, with the words of the writers.', 'tbe-child' ),
 		'lost-books'         => __( 'Books that the Bible and the Qur’an name and that are lost or not identified, from Jashar to the letter to Laodicea: what is known, and what is proposed.', 'tbe-child' ),
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'concordance'        => __( 'Every place a Hebrew or Greek word of the Bible is used: search by meaning, Strong\'s number or grammar, and see the word, its form and the verse.', 'tbe-child' ),

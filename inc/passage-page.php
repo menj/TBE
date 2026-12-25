@@ -146,6 +146,13 @@ function tbe_passage_links( array $p ): array {
 			$study[] = array( TBE_Prophecies::url( (string) $id ), (string) $prophecy['title'], __( 'Prophecies', 'tbe-child' ) );
 		}
 	}
+	foreach ( array( 'councils', 'movements' ) as $list ) {
+		foreach ( TBE_History::all( $list ) as $id => $entry ) {
+			if ( TBE_Passage::touches( $p, $entry['passages'] ) ) {
+				$study[] = array( TBE_History::url( $list, (string) $id ), (string) $entry['title'], TBE_History::names()[ $list ] );
+			}
+		}
+	}
 	foreach ( TBE_Lost::all() as $id => $lost ) {
 		if ( TBE_Passage::touches( $p, $lost['refs'] ) ) {
 			$study[] = array( TBE_Lost::url( (string) $id ), (string) $lost['title'], __( 'Lost books', 'tbe-child' ) );

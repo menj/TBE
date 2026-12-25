@@ -72,6 +72,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/difficulties.php`, `data/difficulties/difficulties.json` | The biblical difficulties at `/difficulties/`: the entries, their filters and pages |
 | `inc/lost-books.php`, `data/lost/books.json`, `assets/css/lost-books.css` | The lost books at `/lost-books/`: the writings, their filters and the page |
+| `inc/history.php`, `data/history/`, `assets/css/history.css` | Historical Christianity: the councils, the creeds, the early movements and the timeline of doctrine |
 | `inc/prophecies.php`, `data/prophecies/prophecies.json` | The Messianic prophecies at `/prophecies/`: the entries, their filters and pages |
 | `inc/gospel-tools.php`, `data/gospels/narratives.json` | The tools of the Gospel parallels: translations, the Greek in line, files to download, and the comparisons at `/parallels/crucifixion/` and `/parallels/resurrection/` |
 | `inc/witnesses.php`, `data/manuscripts/witnesses.json` | The manuscripts themselves at `/manuscripts/witnesses/` |
@@ -106,7 +107,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.72. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.73. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -434,6 +435,22 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Data.** An entry in `data/lost/books.json` has `id`, `title`, `group` (`early`, `royal`, `prophets`, `letters`, `quoted`, `quran`), `state` (`lost`, `quoted`, `partly`, `preserved`, `replaced`, `uncertain`), `refs`, `quran` (for the last group only), `summary`, `text`, `identified` (what it may have been), `confidence`, `read` (a page on this site, or empty) and `sources`.
 - **The book list.** The section `suhuf` of `data/canons.json` has a `link` to the study of the Scrolls; any section may have one.
 - `tools/test_lost_books.php` checks every quotation, link, label and filter.
+
+## Historical Christianity (0.10.73)
+
+Four lists, one class (`TBE_History` in `inc/history.php`), one stylesheet (`assets/css/history.css`), no script of their own.
+
+| Address | View | Data |
+| --- | --- | --- |
+| `/history-of-doctrine/` | `doctrine` | `data/history/timeline.json`; each entry has an anchor |
+| `/councils/`, `/councils/{id}/` | `councils`, `council` | `data/history/councils.json` |
+| `/creeds/` | `creeds` | `data/history/creeds.json`; each creed has an anchor |
+| `/early-christian-movements/`, `/early-christian-movements/{id}/` | `movements`, `movement` | `data/history/movements.json` |
+
+- **Filters.** `q` on the councils, movements and timeline; `kind` and `church` on the councils; `strand` on the timeline.
+- **Councils.** `kind` is `first`, `ecumenical`, `western`, `regional` or `disputed`. `accepted` lists the churches that hold to it: `catholic`, `orthodox`, `oriental`, `east`, `protestant`. `ecumenical` is kept for the seven that the Catholic and Orthodox churches both count.
+- **Quotations.** `quote` has `text` and `source`, an id in `data/hubs/sources.json` that the entry also lists in `sources`. The editions are not bundled, so compare a new quotation with the edition before you add it. The texts of the creeds are the older English versions; words in square brackets are the translator's.
+- `tools/test_history.php` checks the fields, labels, passages, links, sources and pages.
 
 ## Messianic prophecies (0.10.71)
 

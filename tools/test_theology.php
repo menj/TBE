@@ -64,6 +64,7 @@ require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/prophecies.php';
 require TBE_DIR . '/inc/lost-books.php';
+require TBE_DIR . '/inc/history.php';
 require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/text-comparisons.php';
 require TBE_DIR . '/inc/witnesses.php';

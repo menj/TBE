@@ -81,6 +81,18 @@ function tbe_render_reader(): string {
 			return tbe_view_difficulty( $request['difficulty'] );
 		case 'prophecies':
 			return tbe_view_prophecies( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_prophecies_query().
+		case 'councils':
+			return tbe_view_councils( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
+		case 'council':
+			return tbe_view_council( $request['council'] );
+		case 'creeds':
+			return tbe_view_creeds();
+		case 'movements':
+			return tbe_view_movements( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
+		case 'movement':
+			return tbe_view_movement( $request['movement'] );
+		case 'doctrine':
+			return tbe_view_doctrine( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in the view.
 		case 'lost-books':
 			return tbe_view_lost_books( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only filters, each checked in tbe_lost_query().
 		case 'prophecy':

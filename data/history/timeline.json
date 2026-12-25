@@ -1,0 +1,685 @@
+{
+	"_note": "A timeline of Christian doctrine (0.10.73). Read by inc/history.php; checked by tools/test_history.php.",
+	"entries": [
+		{
+			"id": "paul-one-god",
+			"year": 50,
+			"date": "About 50 to 60",
+			"title": "One God, the Father, and one Lord",
+			"strand": "god",
+			"summary": "Paul writes the earliest Christian texts we have, and sets Jesus beside the one God in words taken from the confession of Israel.",
+			"text": "For Paul there is “one God, the Father” and “one Lord, Jesus Christ”. He prays to the Father through Jesus and speaks of the Spirit as well, and never says that the three are one God. How far his words include Jesus in the being of God is argued to this day.",
+			"confidence": "disputed",
+			"sources": [
+				"dunn-worship",
+				"hurtado"
+			],
+			"passages": [
+				"1 Corinthians 8:6"
+			],
+			"link": "theology-proper/unity-compared",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "clement-triad",
+			"year": 95,
+			"date": "About 95",
+			"title": "God, Christ and the Spirit named together",
+			"strand": "god",
+			"summary": "The letter of the church of Rome to Corinth names one God, one Christ and one Spirit, with no account of how they are related.",
+			"text": "The three names stand side by side in early writers as they do in some letters of the New Testament. This is a pattern of prayer and speech, and not yet a teaching about one being.",
+			"confidence": "established",
+			"sources": [
+				"clement-1"
+			],
+			"passages": [
+				"2 Corinthians 13:14"
+			],
+			"quote": {
+				"text": "Have we not [all] one God and one Christ? Is there not one Spirit of grace poured out upon us?",
+				"source": "clement-1"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "didache-baptism",
+			"year": 100,
+			"date": "About 100",
+			"title": "Baptism in the three names",
+			"strand": "church",
+			"summary": "A handbook of church order tells its readers to baptise in running water in the name of Father, Son and Holy Spirit.",
+			"text": "Acts speaks of baptism in the name of Jesus. The longer form is in Matthew and in this book, which also gives rules for fasting, prayer and travelling prophets.",
+			"confidence": "probable",
+			"sources": [
+				"didache"
+			],
+			"passages": [
+				"Matthew 28:19",
+				"Acts 2:38"
+			],
+			"quote": {
+				"text": "baptize into the name of the Father, and of the Son, and of the Holy Spirit",
+				"source": "didache"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ignatius-god",
+			"year": 110,
+			"date": "About 110",
+			"title": "Ignatius calls Jesus God",
+			"strand": "christ",
+			"summary": "On his way to die in Rome, the bishop of Antioch writes of Jesus as God come in flesh, and attacks those who say that he only seemed to suffer.",
+			"text": "Ignatius uses the word God of Jesus more freely than any book of the New Testament does. He also calls the Father the one God, and does not explain how the two go together. The date of his letters is debated.",
+			"confidence": "probable",
+			"sources": [
+				"ignatius-ephesians"
+			],
+			"passages": [
+				"John 20:28"
+			],
+			"quote": {
+				"text": "There is one Physician who is possessed both of flesh and spirit",
+				"source": "ignatius-ephesians"
+			},
+			"link": "early-christian-movements/docetists",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "marcion-canon",
+			"year": 144,
+			"date": "About 144",
+			"title": "Marcion’s short Bible",
+			"strand": "bible",
+			"summary": "A Christian teacher in Rome drops the Hebrew scriptures and makes the first fixed list of Christian books, with one gospel and ten letters.",
+			"text": "Other Christians had to say why they kept the scriptures of Israel, and which newer books they read.",
+			"confidence": "established",
+			"sources": [
+				"irenaeus-1-27",
+				"lieu"
+			],
+			"link": "early-christian-movements/marcionites",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "justin-second",
+			"year": 155,
+			"date": "About 155",
+			"title": "The Son in the second place",
+			"strand": "god",
+			"summary": "Justin defends the worship of Jesus by saying that he is the Word of God, put second after the Father, with the Spirit third.",
+			"text": "To Trypho the Jew Justin argues that scripture speaks of another who is called God beside the maker of all things, and who serves his will. He knows Christians who hold that Jesus was a man born of human parents, and disagrees with them without casting them out.",
+			"confidence": "established",
+			"sources": [
+				"justin-apology-1",
+				"justin-trypho-47"
+			],
+			"quote": {
+				"text": "holding Him in the second place, and the prophetic Spirit in the third",
+				"source": "justin-apology-1"
+			},
+			"link": "theology-proper/jesus-and-the-shema",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athenagoras",
+			"year": 177,
+			"date": "About 177",
+			"title": "Power in union, distinction in order",
+			"strand": "god",
+			"summary": "Accused of having no God, Athenagoras answers that Christians speak of God the Father, God the Son and the Holy Spirit.",
+			"text": "It is one of the clearest statements of the second century, and still ranks the three in order.",
+			"confidence": "established",
+			"sources": [
+				"athenagoras"
+			],
+			"quote": {
+				"text": "who declare both their power in union and their distinction in order",
+				"source": "athenagoras"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "theophilus-triad",
+			"year": 180,
+			"date": "About 180",
+			"title": "The word “Trinity” appears",
+			"strand": "god",
+			"summary": "Theophilus of Antioch is the first writer known to use the Greek word for three together of God. His three are God, his Word and his Wisdom.",
+			"text": "The word <em>trias</em> is Greek for a group of three. Theophilus uses it in passing, in a comment on the first days of creation, and it does not yet mean three persons in one being.",
+			"confidence": "established",
+			"sources": [
+				"theophilus"
+			],
+			"passages": [
+				"Genesis 1:14"
+			],
+			"quote": {
+				"text": "types of the Trinity, of God, and His Word, and His wisdom",
+				"source": "theophilus"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "irenaeus-four",
+			"year": 181,
+			"date": "About 180",
+			"title": "Four gospels and one rule of faith",
+			"strand": "bible",
+			"summary": "Irenaeus is the first to argue that there are four gospels, no more and no fewer, and sets the public teaching of the churches against secret ones.",
+			"text": "He gives the four winds and the four living creatures as his reason. Most of the later New Testament is in use in his work, though he gives no list.",
+			"confidence": "established",
+			"sources": [
+				"irenaeus-3-11"
+			],
+			"passages": [
+				"Revelation 4:7"
+			],
+			"link": "which-bible",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "tertullian-hermogenes",
+			"year": 200,
+			"date": "About 200",
+			"title": "“A time when”",
+			"strand": "christ",
+			"summary": "Arguing against a painter called Hermogenes, Tertullian writes that God was not always a Father, since the Son had not always been.",
+			"text": "A sentence much like this was condemned at Nicaea a century later. Tertullian also held that God’s reason was always within him, so that his view is not simply that of Arius.",
+			"confidence": "established",
+			"sources": [
+				"tertullian-hermogenes"
+			],
+			"passages": [
+				"Proverbs 8:22"
+			],
+			"quote": {
+				"text": "There was, however, a time when neither sin existed with Him, nor the Son",
+				"source": "tertullian-hermogenes"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "tertullian-praxeas",
+			"year": 213,
+			"date": "About 213",
+			"title": "Three persons, one substance",
+			"strand": "god",
+			"summary": "Tertullian gives the West its words for God as three, <em>trinitas</em>, <em>persona</em> and <em>substantia</em>, and makes the Son less than the Father.",
+			"text": "He writes against those who said that the Father himself had suffered. He admits that “the simple”, who “always constitute the majority of believers”, were startled by his teaching, because their rule of faith was one God.",
+			"confidence": "established",
+			"sources": [
+				"tertullian-praxeas"
+			],
+			"passages": [
+				"John 14:28"
+			],
+			"quote": {
+				"text": "For the Father is the entire substance, but the Son is a derivation and portion of the whole",
+				"source": "tertullian-praxeas"
+			},
+			"link": "early-christian-movements/monarchians",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "origen-eternal",
+			"year": 225,
+			"date": "About 225",
+			"title": "The Son is always being begotten",
+			"strand": "christ",
+			"summary": "Origen of Alexandria teaches that there was never a time when God was not Father, and that the Son is begotten without beginning.",
+			"text": "The part of this work that speaks most like Nicaea survives in a Latin version by Rufinus, who says that he altered what he took to be false. In Greek works Origen ranks the Son below the Father.",
+			"confidence": "established",
+			"sources": [
+				"origen-principles"
+			],
+			"passages": [
+				"Hebrews 1:3"
+			],
+			"quote": {
+				"text": "His generation is as eternal and everlasting as the brilliancy which is produced from the sun",
+				"source": "origen-principles"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "origen-second-god",
+			"year": 248,
+			"date": "About 248",
+			"title": "“A second God”",
+			"strand": "christ",
+			"summary": "Answering the philosopher Celsus, Origen allows that the Son may be called a second God, and explains what he means by it.",
+			"text": "His followers took him in two directions. Those who held the Son to be eternal could quote him, and so could those who held the Son to be less than the Father.",
+			"confidence": "established",
+			"sources": [
+				"origen-celsus"
+			],
+			"quote": {
+				"text": "although we may call Him a second God",
+				"source": "origen-celsus"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "antioch-homoousios",
+			"year": 268,
+			"date": "268",
+			"title": "Bishops refuse the word of Nicaea",
+			"strand": "christ",
+			"summary": "The bishops who removed Paul of Samosata are said to have refused to call the Son of one substance with the Father.",
+			"text": "Athanasius had to explain, ninety years on, how seventy bishops could have refused a word that he held to be the test of true faith.",
+			"confidence": "probable",
+			"sources": [
+				"athanasius-synods"
+			],
+			"link": "councils/antioch-268",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "peace",
+			"year": 313,
+			"date": "313",
+			"title": "Christianity becomes lawful",
+			"strand": "church",
+			"summary": "The emperors Constantine and Licinius allow Christians to worship openly and give back what had been taken from them.",
+			"text": "Within a few years the emperor was judging between bishops. From here on the history of doctrine is also a history of power.",
+			"confidence": "established",
+			"sources": [
+				"drake"
+			],
+			"link": "early-christian-movements/donatists",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "nicaea",
+			"year": 325,
+			"date": "325",
+			"title": "Of one substance",
+			"strand": "christ",
+			"summary": "The first council of the whole empire says that the Son is of one substance with the Father, and condemns Arius.",
+			"text": "The creed says who the Son is by the word <em>homoousios</em>. It says of the Spirit only that Christians believe in him.",
+			"confidence": "established",
+			"sources": [
+				"nicaea"
+			],
+			"passages": [
+				"John 10:30"
+			],
+			"quote": {
+				"text": "being of one substance",
+				"source": "nicaea"
+			},
+			"link": "councils/nicaea-325",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "sirmium",
+			"year": 357,
+			"date": "357",
+			"title": "The Father is greater",
+			"strand": "christ",
+			"summary": "A creed made with the support of the emperor forbids the language of Nicaea and says that no one can doubt the Father is greater than the Son.",
+			"text": "Between 325 and 381 more than a dozen creeds were written. Jerome wrote that the whole world groaned to find itself Arian.",
+			"confidence": "established",
+			"sources": [
+				"athanasius-synods"
+			],
+			"passages": [
+				"John 14:28"
+			],
+			"quote": {
+				"text": "there ought to be no mention of any of these at all",
+				"source": "athanasius-synods"
+			},
+			"link": "councils/sirmium-357",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athanasius-list",
+			"year": 367,
+			"date": "367",
+			"title": "The list of twenty-seven books",
+			"strand": "bible",
+			"summary": "Athanasius gives the first list known that has the same twenty-seven books as the New Testament of today.",
+			"text": "Other lists of his time leave some out. The churches of Syria read twenty-two for longer.",
+			"confidence": "established",
+			"sources": [
+				"athanasius-39"
+			],
+			"link": "which-bible",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "gregory-spirit",
+			"year": 380,
+			"date": "380",
+			"title": "Is the Spirit God?",
+			"strand": "spirit",
+			"summary": "Gregory of Nazianzus preaches that the Spirit is God, and admits that scripture does not say it openly. He explains that it was made known by steps.",
+			"text": "He told his hearers that among the learned some took the Spirit for an activity, some for a creature and some for God, and that others would not say.",
+			"confidence": "established",
+			"sources": [
+				"gregory-31"
+			],
+			"passages": [
+				"John 16:12-13"
+			],
+			"quote": {
+				"text": "The Old Testament proclaimed the Father openly, and the Son more obscurely.",
+				"source": "gregory-31"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "constantinople",
+			"year": 381,
+			"date": "381",
+			"title": "The Spirit is worshipped with Father and Son",
+			"strand": "spirit",
+			"summary": "The council of Constantinople ends the long dispute. The creed under its name speaks of the Spirit as Lord and giver of life.",
+			"text": "With it the doctrine of three equal persons in one being became the faith of the empire, by council and by law.",
+			"confidence": "established",
+			"sources": [
+				"constantinople"
+			],
+			"quote": {
+				"text": "who with the Father and the Son together is worshipped and glorified",
+				"source": "constantinople"
+			},
+			"link": "councils/constantinople-381",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "not-three-gods",
+			"year": 383,
+			"date": "About 383",
+			"title": "Why not three Gods?",
+			"strand": "god",
+			"summary": "Gregory of Nyssa takes up the question most often asked: if Peter, James and John are three men, why are Father, Son and Spirit not three Gods?",
+			"text": "He answers that the three do one work and not three, and that even of people we should speak of one human nature. He calls the question a hard one himself.",
+			"confidence": "established",
+			"sources": [
+				"gregory-ablabius"
+			],
+			"passages": [
+				"Deuteronomy 6:4"
+			],
+			"quote": {
+				"text": "either to say there are three Gods, which is unlawful",
+				"source": "gregory-ablabius"
+			},
+			"link": "theology-proper/unity-compared",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "augustine-grace",
+			"year": 411,
+			"date": "About 411 to 430",
+			"title": "Original sin and grace",
+			"strand": "church",
+			"summary": "Augustine teaches against Pelagius that all are born in Adam’s guilt and that no one can turn to God without grace given first.",
+			"text": "His reading shaped the Catholic and Protestant West. The Greek churches never took over inherited guilt in his form.",
+			"confidence": "established",
+			"sources": [
+				"augustine-merits"
+			],
+			"passages": [
+				"Romans 5:12"
+			],
+			"link": "peccatism/original-sin",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ephesus",
+			"year": 431,
+			"date": "431",
+			"title": "Mother of God",
+			"strand": "christ",
+			"summary": "The council of Ephesus says that Mary gave birth to God, and removes Nestorius for refusing the title.",
+			"text": "The argument was about Christ more than about Mary: whether what is true of the man may be said of God.",
+			"confidence": "established",
+			"sources": [
+				"ephesus-431"
+			],
+			"link": "councils/ephesus-431",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "chalcedon",
+			"year": 451,
+			"date": "451",
+			"title": "One person in two natures",
+			"strand": "christ",
+			"summary": "The definition of Chalcedon says that Christ is truly God and truly man, one person in two natures. Whole churches refuse it.",
+			"text": "The churches of Egypt, Syria, Armenia and Ethiopia have not accepted it to this day.",
+			"confidence": "established",
+			"sources": [
+				"chalcedon"
+			],
+			"quote": {
+				"text": "perfect in Godhead and perfect in manhood",
+				"source": "chalcedon"
+			},
+			"link": "councils/chalcedon-451",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athanasian",
+			"year": 500,
+			"date": "About 500",
+			"title": "Equal and coeternal",
+			"strand": "god",
+			"summary": "A Latin creed later put under the name of Athanasius says that none of the three is before or after another, and none greater or less.",
+			"text": "It is the plainest statement of the finished doctrine. Set beside Justin or Tertullian it shows how far the language had come in three centuries.",
+			"confidence": "established",
+			"sources": [
+				"creed-athanasian"
+			],
+			"quote": {
+				"text": "none is greater, or less than another",
+				"source": "creed-athanasian"
+			},
+			"link": "creeds",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "two-wills",
+			"year": 681,
+			"date": "681",
+			"title": "Two wills in Christ",
+			"strand": "christ",
+			"summary": "The sixth general council says that Christ had a human will as well as a divine one, and condemns a pope who had written otherwise.",
+			"text": "It rests on the prayer in Gethsemane.",
+			"confidence": "established",
+			"sources": [
+				"constantinople-681"
+			],
+			"passages": [
+				"Luke 22:42"
+			],
+			"quote": {
+				"text": "two natures so also he has two natural wills and operations",
+				"source": "constantinople-681"
+			},
+			"link": "councils/constantinople-681",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "images",
+			"year": 787,
+			"date": "787",
+			"title": "Images may be honoured",
+			"strand": "church",
+			"summary": "The second council of Nicaea allows images of Christ and the saints to be honoured, and keeps true worship for God alone.",
+			"text": "It overturned a council of 754 that had forbidden them.",
+			"confidence": "established",
+			"sources": [
+				"nicaea-787"
+			],
+			"passages": [
+				"Exodus 20:4"
+			],
+			"quote": {
+				"text": "For the honour which is paid to the image passes on to that which the image represents",
+				"source": "nicaea-787"
+			},
+			"link": "councils/nicaea-787",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "east-west",
+			"year": 1054,
+			"date": "1054",
+			"title": "East and West part",
+			"strand": "church",
+			"summary": "Envoys of the pope and the patriarch of Constantinople condemn one another. The words added to the creed are among the causes.",
+			"text": "The break was gradual, and few at the time saw it as final. The sack of Constantinople by crusaders in 1204 did more to fix it.",
+			"confidence": "established",
+			"sources": [
+				"siecienski",
+				"ware"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "anselm",
+			"year": 1098,
+			"date": "1098",
+			"title": "Why God became man",
+			"strand": "church",
+			"summary": "Anselm argues that the death of Christ paid a debt of honour that sinners could not pay. Older writers had spoken of a victory over the devil.",
+			"text": "No general council has ever defined how the death of Jesus saves.",
+			"confidence": "established",
+			"sources": [
+				"anselm"
+			],
+			"link": "saviourism",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "transubstantiation",
+			"year": 1215,
+			"date": "1215",
+			"title": "The bread and the wine",
+			"strand": "church",
+			"summary": "The Fourth Lateran Council says that the bread and wine are changed in substance into the body and blood of Christ.",
+			"text": "The belief that Christ is present is far older. The philosophical way of putting it belongs to the Middle Ages.",
+			"confidence": "established",
+			"sources": [
+				"lateran-1215"
+			],
+			"passages": [
+				"Mark 14:22"
+			],
+			"quote": {
+				"text": "the bread and wine having been changed in substance",
+				"source": "lateran-1215"
+			},
+			"link": "councils/lateran-1215",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "reformation",
+			"year": 1517,
+			"date": "1517 onward",
+			"title": "The Reformation",
+			"strand": "church",
+			"summary": "Luther and others teach that people are put right with God through faith alone, and that scripture alone is the rule.",
+			"text": "The reformers kept the creeds of the early councils. A few went further: Michael Servetus denied the Trinity and was burned in Geneva in 1553.",
+			"confidence": "established",
+			"sources": [
+				"macculloch"
+			],
+			"passages": [
+				"Romans 3:28"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "trent-canon",
+			"year": 1546,
+			"date": "1546",
+			"title": "The Catholic list of books",
+			"strand": "bible",
+			"summary": "The Council of Trent makes the longer list of Old Testament books binding, in answer to the reformers.",
+			"text": "It is the first general council of the Catholic Church to do so on pain of being cut off.",
+			"confidence": "established",
+			"sources": [
+				"trent-4"
+			],
+			"link": "councils/trent",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "unitarians",
+			"year": 1553,
+			"date": "From 1553",
+			"title": "Christians without the Trinity",
+			"strand": "god",
+			"summary": "Churches in Poland and Transylvania teach that God is one person and that Jesus is a man. The Unitarian Church of Transylvania still exists.",
+			"text": "Faustus Socinus gave the movement its theology. The Polish churches were driven out in 1658.",
+			"confidence": "established",
+			"sources": [
+				"macculloch",
+				"wilbur"
+			],
+			"passages": [
+				"John 17:3"
+			],
+			"link": "theology-proper/unity-compared",
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "infallible",
+			"year": 1870,
+			"date": "1870",
+			"title": "The pope without error",
+			"strand": "church",
+			"summary": "The First Vatican Council says that the pope is kept from error when he defines a doctrine for the whole Church.",
+			"text": "Orthodox and Protestant churches reject it.",
+			"confidence": "established",
+			"sources": [
+				"vatican-1"
+			],
+			"passages": [
+				"Matthew 16:18"
+			],
+			"link": "councils/vatican-1870",
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}

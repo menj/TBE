@@ -1,0 +1,241 @@
+{
+	"_note": "The historic creeds and their texts (0.10.73). Read by inc/history.php; checked by tools/test_history.php.",
+	"creeds": [
+		{
+			"id": "old-roman",
+			"title": "The Old Roman Creed",
+			"date": "About 200",
+			"where": "Rome",
+			"summary": "The short creed said at baptism in Rome. It is the ancestor of the Apostles’ Creed and says nothing about what the Son is in himself.",
+			"text": [
+				"I believe in God the Father Almighty",
+				"And in Jesus Christ, His only Son, our Lord",
+				"Who was born of (de) the Holy Ghost and of (ex) the Virgin Mary",
+				"Crucified under Pontius Pilate and buried",
+				"The third day He rose again from the dead",
+				"He ascended into Heaven",
+				"Sitteth at the right hand of the Father",
+				"Whence He shall come to judge the living and the dead",
+				"And in the Holy Ghost",
+				"The Holy Church",
+				"The forgiveness of sins",
+				"The resurrection of the body"
+			],
+			"text_source": "creed-apostles",
+			"notes": [
+				"It is known from two writers of the fourth century. Its Greek form is in a letter of Marcellus of Ancyra, about 340, and its Latin form in Rufinus, about 404. Most scholars place its wording about 200, and some have argued that it is later."
+			],
+			"used": "No church uses it now in this form.",
+			"compare": {
+				"father": "Almighty",
+				"son": "His only Son, our Lord",
+				"begotten": "Not said",
+				"spirit": "Named only",
+				"mary": "Born of the Spirit and the virgin",
+				"death": "Crucified under Pilate, buried",
+				"after": "Resurrection of the body"
+			},
+			"council": "",
+			"sources": [
+				"creed-apostles",
+				"kelly-creeds"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "caesarea",
+			"title": "The creed of Caesarea",
+			"date": "Before 325",
+			"where": "Palestine",
+			"summary": "The creed that Eusebius of Caesarea read to the council of Nicaea as the faith he had been taught. Set beside Nicaea it shows what was added.",
+			"text": [
+				"We believe in One God, the Father Almighty, the Maker of all things visible and invisible.",
+				"And in One Lord Jesus Christ, the Word of God, God from God, Light from Light, Life from Life, Son Only-begotten, first-born of every creature, before all the ages, begotten from the Father, by Whom also all things were made;",
+				"Who for our salvation was made flesh, and lived among men, and suffered, and rose again the third day, and ascended to the Father, and will come again in glory to judge the quick and dead.",
+				"And we believe also in One Holy Ghost"
+			],
+			"text_source": "eusebius-letter",
+			"notes": [
+				"Eusebius gives it in a letter to his church, written to explain why he had signed the creed of the council. He says that the emperor himself asked for the words “one in essence” to be put in.",
+				"The council’s creed was once thought to be this one with additions. Most scholars now think it was built on another of the same family."
+			],
+			"used": "No church uses it now.",
+			"compare": {
+				"father": "Maker of all things",
+				"son": "The Word of God, first-born of every creature",
+				"begotten": "Before all the ages",
+				"spirit": "Named only",
+				"mary": "Not named",
+				"death": "Suffered; the cross is not named",
+				"after": "Judgement"
+			},
+			"council": "nicaea-325",
+			"sources": [
+				"eusebius-letter",
+				"kelly-creeds"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "nicaea",
+			"title": "The Creed of Nicaea",
+			"date": "325",
+			"where": "Nicaea",
+			"summary": "The creed the council of 325 wrote against Arius, with its list of condemned sayings. It is shorter than the Nicene Creed said in churches today.",
+			"text": [
+				"We believe in one God, the Father Almighty, maker of all things visible and invisible;",
+				"and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God, begotten",
+				"not made, being of one substance",
+				"with the Father. By whom all things were made, both which be in heaven and in earth.",
+				"Who for us men and for our salvation came down [from heaven] and was incarnate and was made man. He suffered and the third day he rose again, and ascended into heaven. And he shall come again to judge both the quick and the dead.",
+				"And [we believe] in the Holy Ghost.",
+				"And whosoever shall say that there was a time when the Son of God was not",
+				"or that before he was begotten he was not, or that he was made of things that were not, or that he is of a different substance or essence [from the Father] or that he is a creature, or subject to change or conversion",
+				"all that so say, the Catholic and Apostolic Church anathematizes them."
+			],
+			"text_source": "nicaea",
+			"notes": [
+				"The words that rule out Arius are “of the substance of the Father”, “not made” and “of one substance”. The Holy Spirit has one line and no description.",
+				"Words in square brackets were added by the translator. The Greek terms he prints in the text are left out here."
+			],
+			"used": "The Armenian Church still says a creed close to it, with the condemnations. Elsewhere the longer creed took its place.",
+			"compare": {
+				"father": "Maker of all things",
+				"son": "True God from true God",
+				"begotten": "Of one substance with the Father",
+				"spirit": "Named only",
+				"mary": "Not named",
+				"death": "Suffered; the cross is not named",
+				"after": "Judgement"
+			},
+			"council": "nicaea-325",
+			"sources": [
+				"nicaea",
+				"kelly-creeds"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "constantinople",
+			"title": "The Nicene Creed as it is said now",
+			"date": "381",
+			"where": "Constantinople",
+			"summary": "The creed most churches call the Nicene Creed. It leaves out the condemnations of 325 and says much more about the Holy Spirit.",
+			"text": [
+				"We believe in one God, the Father Almighty, maker of heaven and earth and of all things visible and invisible.",
+				"And in one Lord Jesus Christ, the only begotten Son of God, begotten of his Father before all worlds, Light of Light, very God of very God, begotten not made, being of one substance with the Father, by whom all things were made.",
+				"Who for us men and for our salvation came down from heaven and was incarnate by the Holy Ghost and the Virgin Mary, and was made man, and was crucified also for us under Pontius Pilate. He suffered and was buried, and the third day he rose again according to the Scriptures, and ascended into heaven, and sits at the Right Hand of the Father. And he shall come again with glory to judge both the quick and the dead. Whose kingdom shall have no end.",
+				"And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceeds from the Father, who with the Father and the Son together is worshipped and glorified, who spoke by the prophets.",
+				"Catholic and Apostolic Church. We acknowledge one Baptism for the remission of sins, [and] we look for the resurrection of the dead and the life of the world to come. Amen."
+			],
+			"text_source": "constantinople",
+			"notes": [
+				"No writer mentions it before the Council of Chalcedon in 451, which read it out as the work of the bishops of 381.",
+				"The western churches later added “and the Son” after “from the Father”. The Orthodox and eastern churches never have. The Spirit is worshipped here, and is not called God in so many words."
+			],
+			"used": "Said by Catholic, Orthodox, Oriental Orthodox, Anglican, Lutheran and many other Protestant churches.",
+			"compare": {
+				"father": "Maker of heaven and earth",
+				"son": "True God from true God",
+				"begotten": "Of one substance, before all worlds",
+				"spirit": "Lord and giver of life, worshipped with the Father and the Son",
+				"mary": "Incarnate by the Spirit and the virgin",
+				"death": "Crucified under Pilate, buried",
+				"after": "Resurrection, and the life to come"
+			},
+			"council": "constantinople-381",
+			"sources": [
+				"constantinople",
+				"kelly-creeds"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "athanasian",
+			"title": "The Athanasian Creed",
+			"date": "About 500",
+			"where": "Southern Gaul",
+			"summary": "A Latin statement of the Trinity and of Christ, which opens and closes by saying that no one can be saved without it. Athanasius did not write it.",
+			"text": [
+				"Whosoever will be saved: before all things it is necessary that he hold the Catholic Faith",
+				"And the Catholic Faith is this: That we worship one God in Trinity, and Trinity in Unity;",
+				"Neither confounding the Persons: nor dividing the Substance",
+				"So the Father is God: the Son is God: and the Holy Ghost is God.",
+				"And yet they are not three Gods: but one God.",
+				"The Holy Ghost is of the Father and of the Son: neither made, nor created, nor begotten: but proceeding.",
+				"And in this Trinity none is afore, or after another: none is greater, or less than another",
+				"But the whole three Persons are coeternal, and coequal.",
+				"Perfect God: and perfect Man, of a reasonable soul and human flesh subsisting."
+			],
+			"text_source": "creed-athanasian",
+			"notes": [
+				"Nine of its clauses are given here. The whole has more than forty.",
+				"It was written in Latin, uses terms from Augustine and was unknown to Athanasius, who died in 373. It says outright that the three are equal and coeternal, which the creeds of 325 and 381 do not."
+			],
+			"used": "Catholics, Anglicans and Lutherans accept it, and seldom say it now. The Orthodox do not use it as a creed.",
+			"compare": {
+				"father": "God, eternal, almighty",
+				"son": "God, eternal, almighty",
+				"begotten": "Coequal and coeternal",
+				"spirit": "God, from the Father and the Son",
+				"mary": "Man from the substance of his mother",
+				"death": "Suffered for our salvation",
+				"after": "Judgement by works"
+			},
+			"council": "",
+			"sources": [
+				"creed-athanasian",
+				"kelly-athanasian"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "apostles",
+			"title": "The Apostles’ Creed",
+			"date": "About 700 in its present form",
+			"where": "Gaul",
+			"summary": "The creed most used at baptism in the West. The apostles did not write it: it grew out of the old creed of Rome over five hundred years.",
+			"text": [
+				"I believe in God the Father Almighty Creator of Heaven and earth",
+				"And in Jesus Christ, His only Son, our Lord",
+				"Who was conceived by the Holy Ghost, born of the Virgin Mary",
+				"Suffered under Pontius Pilate, was crucified, dead, and buried",
+				"He descended into hell; the third day He rose again from the dead",
+				"He ascended into Heaven, sitteth at the right hand of God the Father Almighty",
+				"From thence He shall come to judge the living and the dead",
+				"I believe in the Holy Ghost",
+				"The Holy Catholic Church, the communion of saints",
+				"The forgiveness of sins",
+				"The resurrection of the body, and",
+				"life everlasting"
+			],
+			"text_source": "creed-apostles",
+			"notes": [
+				"A story from the fourth century said that each of the twelve apostles gave one clause. Lorenzo Valla showed in the fifteenth century that this could not be right.",
+				"The descent into hell and the communion of saints are among the latest additions. The Orthodox churches do not use it."
+			],
+			"used": "Said by Catholic, Anglican, Lutheran, Reformed and Methodist churches.",
+			"compare": {
+				"father": "Creator of heaven and earth",
+				"son": "His only Son, our Lord",
+				"begotten": "Not said",
+				"spirit": "Named only",
+				"mary": "Conceived by the Spirit, born of the virgin",
+				"death": "Crucified under Pilate, buried, descended into hell",
+				"after": "Resurrection, and life everlasting"
+			},
+			"council": "",
+			"sources": [
+				"creed-apostles",
+				"kelly-creeds"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}

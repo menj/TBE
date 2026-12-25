@@ -281,7 +281,7 @@ add_action(
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 		}
 		// The evidence database and the questions index (0.10.65) share the filter form with the Words of Jesus.
-		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty', 'prophecies', 'prophecy', 'lost-books' ), true );
+		$evidence = $request && in_array( $request['view'], array( 'evidence', 'evidence-page', 'questions', 'difficulties', 'difficulty', 'prophecies', 'prophecy', 'lost-books', 'councils', 'council', 'creeds', 'movements', 'movement', 'doctrine' ), true );
 		if ( $words || $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
@@ -291,6 +291,10 @@ add_action(
 		}
 		if ( $evidence ) {
 			tbe_enqueue_theme_style( 'tbe-evidence', 'assets/css/evidence.css', array( 'tbe-filters' ) );
+		}
+		if ( $request && in_array( $request['view'], array( 'councils', 'council', 'creeds', 'movements', 'movement', 'doctrine' ), true ) ) {
+			tbe_toc_enqueue();
+			tbe_enqueue_theme_style( 'tbe-history', 'assets/css/history.css', array( 'tbe-evidence' ) );
 		}
 		if ( $request && 'lost-books' === $request['view'] ) {
 			tbe_toc_enqueue();

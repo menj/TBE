@@ -532,7 +532,25 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy' ), true ) ) {
+	} elseif ( $request && in_array( $request['view'], array( 'councils', 'creeds', 'movements', 'doctrine' ), true ) ) {
+		$list    = 'doctrine' === $request['view'] ? 'timeline' : $request['view'];
+		$trail[] = array( TBE_History::names()[ $list ], TBE_History::url( $list ) );
+		$parts   = array();
+		foreach ( array_values( TBE_History::all( $list ) ) as $i => $each ) {
+			$parts[] = array(
+				'@type'    => 'ListItem',
+				'position' => $i + 1,
+				'name'     => (string) $each['title'],
+				'url'      => TBE_History::url( $list, (string) $each['id'] ),
+			);
+		}
+		$page['@type']      = 'CollectionPage';
+		$page['mainEntity'] = array(
+			'@type'           => 'ItemList',
+			'numberOfItems'   => count( $parts ),
+			'itemListElement' => $parts,
+		);
+	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy', 'council', 'movement' ), true ) ) {
 		// One article on several passages, on one verse in several texts, or on one narrative in several writers.
 		$each = $request[ $request['view'] ];
 		if ( 'comparison' === $request['view'] ) {
@@ -545,6 +563,12 @@ function tbe_ld_graph(): array {
 			$above   = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );
 			$name    = (string) $each['title'];
 			$refs    = TBE_Gospel_Tools::refs( $each );
+		} elseif ( 'council' === $request['view'] || 'movement' === $request['view'] ) {
+			$list    = $request['view'] . 's';
+			$address = TBE_History::url( $list, (string) $each['id'] );
+			$above   = array( TBE_History::names()[ $list ], TBE_History::url( $list ) );
+			$name    = (string) $each['title'];
+			$refs    = $each['passages'];
 		} elseif ( 'prophecy' === $request['view'] ) {
 			$address = TBE_Prophecies::url( (string) $each['id'] );
 			$above   = array( __( 'Messianic prophecies', 'tbe-child' ), TBE_Prophecies::url() );

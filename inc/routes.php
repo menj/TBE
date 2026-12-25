@@ -27,6 +27,12 @@ add_action(
 		add_rewrite_rule( '^difficulties/([a-z0-9-]+)/?$', 'index.php?tbe_view=difficulty&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^prophecies/?$', 'index.php?tbe_view=prophecies', 'top' );
 		add_rewrite_rule( '^lost-books/?$', 'index.php?tbe_view=lost-books', 'top' );
+		add_rewrite_rule( '^councils/?$', 'index.php?tbe_view=councils', 'top' );
+		add_rewrite_rule( '^councils/([a-z0-9-]+)/?$', 'index.php?tbe_view=council&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^creeds/?$', 'index.php?tbe_view=creeds', 'top' );
+		add_rewrite_rule( '^early-christian-movements/?$', 'index.php?tbe_view=movements', 'top' );
+		add_rewrite_rule( '^early-christian-movements/([a-z0-9-]+)/?$', 'index.php?tbe_view=movement&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^history-of-doctrine/?$', 'index.php?tbe_view=doctrine', 'top' );
 		add_rewrite_rule( '^prophecies/([a-z0-9-]+)/?$', 'index.php?tbe_view=prophecy&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^manuscripts/([a-z0-9-]+)/?$', 'index.php?tbe_view=manuscript&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^parallels/?$', 'index.php?tbe_view=gospels', 'top' );
@@ -85,7 +91,7 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'councils' === $view || 'creeds' === $view || 'movements' === $view || 'doctrine' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
 		return $request = array( 'view' => $view );
 	}
 	if ( 'encyclopedia-entry' === $view ) {
@@ -175,6 +181,13 @@ function tbe_request(): ?array {
 		return $request = $difficulty ? array(
 			'view'       => 'difficulty',
 			'difficulty' => $difficulty,
+		) : array( 'view' => 'missing' );
+	}
+	if ( 'council' === $view || 'movement' === $view ) {
+		$entry          = TBE_History::get( $view . 's', sanitize_key( (string) get_query_var( 'tbe_ms' ) ) );
+		return $request = $entry ? array(
+			'view' => $view,
+			$view  => $entry,
 		) : array( 'view' => 'missing' );
 	}
 	if ( 'prophecy' === $view ) {
@@ -493,6 +506,22 @@ add_filter(
 				break;
 			case 'prophecies':
 				$parts['title'] = __( 'Messianic prophecies', 'tbe-child' );
+				break;
+			case 'councils':
+				$parts['title'] = __( 'Church councils and what they decided', 'tbe-child' );
+				break;
+			case 'creeds':
+				$parts['title'] = __( 'Historic Christian creeds compared', 'tbe-child' );
+				break;
+			case 'movements':
+				$parts['title'] = __( 'Early Christian movements', 'tbe-child' );
+				break;
+			case 'doctrine':
+				$parts['title'] = __( 'History of Christian doctrine: a timeline', 'tbe-child' );
+				break;
+			case 'council':
+			case 'movement':
+				$parts['title'] = (string) $request[ $request['view'] ]['title'];
 				break;
 			case 'lost-books':
 				$parts['title'] = __( 'Lost books of the Bible', 'tbe-child' );

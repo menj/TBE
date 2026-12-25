@@ -1,0 +1,612 @@
+{
+	"_note": "Early Christian movements (0.10.73). Read by inc/history.php; checked by tools/test_history.php.",
+	"movements": [
+		{
+			"id": "jerusalem-church",
+			"title": "The church of Jerusalem",
+			"date": "From about 30 to 70",
+			"place": "Jerusalem",
+			"people": [
+				"James the brother of Jesus",
+				"Peter",
+				"John"
+			],
+			"summary": "The first community of believers, led by James. They went to the temple and kept the law of Moses, and most of what they wrote is lost.",
+			"taught": [
+				"Jesus is the Messiah, whom God raised and who will come again.",
+				"Believers who are Jews go on keeping the law."
+			],
+			"known": [
+				"The letters of Paul, who met its leaders, and Acts are the main sources. Josephus tells how James was put to death in 62."
+			],
+			"later": [
+				"Eusebius says that its members left for Pella, across the Jordan, before Jerusalem fell in 70. Some historians doubt it."
+			],
+			"passages": [
+				"Acts 2:46",
+				"Acts 21:20",
+				"Galatians 2:9"
+			],
+			"assessment": {
+				"text": "That the first believers were Jews who kept the law is certain. How their view of Jesus compared with Paul’s is debated, because nearly everything we know of them comes through others.",
+				"confidence": "established"
+			},
+			"sources": [
+				"josephus-antiquities",
+				"eusebius-3",
+				"painter"
+			],
+			"related": [
+				"ebionites",
+				"nazarenes"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ebionites",
+			"title": "The Ebionites",
+			"date": "Second to fourth century",
+			"place": "East of the Jordan and Syria",
+			"people": [
+				"No founder is known; Ebion is an invention"
+			],
+			"summary": "Jewish believers who kept the law, held Jesus to be the Messiah and a man, and rejected Paul. Their name means “the poor”.",
+			"taught": [
+				"The world was made by God.",
+				"Jesus was a man chosen by God for his righteousness; some of them said that he was the son of Joseph.",
+				"The law of Moses is to be kept, and Paul abandoned it."
+			],
+			"known": [
+				"Only their opponents describe them. Irenaeus is the first, about 180. Epiphanius quotes parts of a gospel they used."
+			],
+			"later": [
+				"They fade from the record after the fifth century. Attempts to trace them further, into Arabia for example, rest on thin evidence."
+			],
+			"passages": [
+				"Matthew 5:17",
+				"Galatians 2:11-12"
+			],
+			"assessment": {
+				"text": "Whether they went back to the first church of Jerusalem or arose later is one of the great open questions about early Christianity. The likeness in practice is clear, and a direct line cannot be shown.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"irenaeus-1-26",
+				"eusebius-3",
+				"skarsaune"
+			],
+			"related": [
+				"jerusalem-church",
+				"nazarenes",
+				"elchasaites"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "nazarenes",
+			"title": "The Nazarenes",
+			"date": "Second to fifth century",
+			"place": "Syria",
+			"people": [
+				"None known by name"
+			],
+			"summary": "Jewish believers who kept the law and still accepted Paul and the virgin birth, as Jerome reports. They read a gospel in Hebrew letters.",
+			"taught": [
+				"Jesus is the Son of God, born of the virgin.",
+				"Jews who believe keep the law, and Gentiles need not."
+			],
+			"known": [
+				"Epiphanius and Jerome, late in the fourth century. Justin already knew Jewish believers who kept the law without asking it of others."
+			],
+			"later": [
+				"No later trace of them is certain."
+			],
+			"passages": [
+				"Acts 24:5"
+			],
+			"assessment": {
+				"text": "They are a warning against treating all Jewish believers as one group. Our two witnesses do not always agree and may not have met many of them.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"justin-trypho-47",
+				"pritz",
+				"skarsaune"
+			],
+			"related": [
+				"ebionites",
+				"jerusalem-church"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "cerinthus",
+			"title": "Cerinthus and his school",
+			"date": "About 100",
+			"place": "Asia Minor",
+			"people": [
+				"Cerinthus"
+			],
+			"summary": "A teacher who held Jesus to be an ordinary man on whom the Christ came down at his baptism and whom he left before the cross.",
+			"taught": [
+				"The world was made by a lower power, not by the highest God.",
+				"Christ came down on Jesus in the form of a dove, and left him before he suffered."
+			],
+			"known": [
+				"Irenaeus describes his teaching. Eusebius repeats a story that the apostle John ran out of a bath house when Cerinthus came in."
+			],
+			"later": [
+				"Some in the early Church even named him as the author of Revelation."
+			],
+			"passages": [
+				"Mark 1:10",
+				"1 John 4:2-3",
+				"1 John 5:6"
+			],
+			"assessment": {
+				"text": "He is the earliest named teacher of this view of the baptism and the cross. The reports of him differ so much that his other beliefs are uncertain.",
+				"confidence": "uncertain"
+			},
+			"sources": [
+				"irenaeus-1-26",
+				"eusebius-3"
+			],
+			"related": [
+				"ebionites",
+				"docetists"
+			],
+			"quote": {
+				"text": "Christ remained impassible, inasmuch as he was a spiritual being",
+				"source": "irenaeus-1-26"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "docetists",
+			"title": "The Docetists",
+			"date": "About 100 onward",
+			"place": "Syria and Asia Minor",
+			"people": [
+				"Named by Serapion of Antioch about 200"
+			],
+			"summary": "People who said that Jesus only seemed to have a body and to suffer. The name covers many groups who shared this one idea.",
+			"taught": [
+				"Christ was not truly flesh.",
+				"His suffering was an appearance."
+			],
+			"known": [
+				"Ignatius attacks them about 110, and the letters of John seem to have such teachers in view. Some of the writings found at Nag Hammadi hold views of this kind."
+			],
+			"later": [
+				"The idea lived on among gnostic groups and the followers of Mani."
+			],
+			"passages": [
+				"1 John 4:2-3",
+				"2 John 1:7",
+				"Romans 8:3"
+			],
+			"assessment": {
+				"text": "That some Christians denied a real crucifixion within a lifetime of the event is certain. It shows what they believed about Christ’s nature, and is not evidence of what happened on the day.",
+				"confidence": "established"
+			},
+			"sources": [
+				"ignatius-smyrna",
+				"ehrman-corruption"
+			],
+			"related": [
+				"cerinthus",
+				"valentinians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "marcionites",
+			"title": "The Marcionites",
+			"date": "From about 144 to the fifth century",
+			"place": "Rome, then the whole empire and Syria",
+			"people": [
+				"Marcion of Sinope"
+			],
+			"summary": "A church with its own bishops and its own Bible, which held that the God of the law is not the Father of Jesus.",
+			"taught": [
+				"The maker of the world is just, and the Father of Jesus is good and was unknown before.",
+				"Only Paul understood Jesus.",
+				"The Bible is one gospel, close to Luke, and ten letters of Paul."
+			],
+			"known": [
+				"His writings are lost. Tertullian wrote five books against him, from which much of his Bible has been put together again."
+			],
+			"later": [
+				"His churches lasted for centuries, longest in Syria. His short list of books pushed others to say which books they held to."
+			],
+			"passages": [
+				"Luke 16:16",
+				"Galatians 1:6-8"
+			],
+			"assessment": {
+				"text": "Marcion’s is the first fixed collection of Christian scripture we know of. Whether he cut down Luke, as his opponents said, or used an older form of it is debated.",
+				"confidence": "established"
+			},
+			"sources": [
+				"irenaeus-1-27",
+				"tertullian-marcion",
+				"lieu"
+			],
+			"related": [
+				"valentinians",
+				"jerusalem-church"
+			],
+			"quote": {
+				"text": "advanced the most daring blasphemy against Him who is proclaimed as God by the law and the prophets",
+				"source": "irenaeus-1-27"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "valentinians",
+			"title": "The Valentinians",
+			"date": "From about 140 to the fourth century",
+			"place": "Rome and Alexandria",
+			"people": [
+				"Valentinus",
+				"Ptolemy",
+				"Heracleon"
+			],
+			"summary": "The followers of a teacher who was nearly made bishop of Rome. They stayed within the churches and read the same books in a hidden sense.",
+			"taught": [
+				"From the highest God came a series of lower beings, and the world arose through the fall of the last.",
+				"Knowledge of this frees the spirit."
+			],
+			"known": [
+				"Irenaeus wrote chiefly against them. The books found at Nag Hammadi in 1945, such as the Gospel of Truth, may be from their school."
+			],
+			"later": [
+				"Heracleon wrote the earliest known commentary on the Gospel of John."
+			],
+			"passages": [
+				"John 1:1-3",
+				"1 Corinthians 2:6-7"
+			],
+			"assessment": {
+				"text": "The word “gnostic” has been used for so many groups that some scholars would drop it. The Valentinians themselves claimed to be Christians, and used the title.",
+				"confidence": "established"
+			},
+			"sources": [
+				"irenaeus-1",
+				"thomassen"
+			],
+			"related": [
+				"marcionites",
+				"sethians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "sethians",
+			"title": "The Sethians",
+			"date": "Second to fourth century",
+			"place": "Egypt and Syria",
+			"people": [
+				"None known by name"
+			],
+			"summary": "A name scholars give to a group of writings that honour Seth, the son of Adam, and treat the God of Genesis as ignorant.",
+			"taught": [
+				"The highest God is beyond all speech.",
+				"The maker of the world is a lower and ignorant power.",
+				"The children of Seth are saved by a revealer who comes down."
+			],
+			"known": [
+				"The Secret Book of John and other books found at Nag Hammadi. Irenaeus knew something like the first of them."
+			],
+			"later": [
+				"Plotinus the philosopher argued against books of this kind in Rome."
+			],
+			"passages": [
+				"Genesis 4:25",
+				"Isaiah 45:5"
+			],
+			"assessment": {
+				"text": "The writings clearly belong together. Whether there was ever a community that called itself by this name is not known.",
+				"confidence": "disputed"
+			},
+			"sources": [
+				"turner",
+				"irenaeus-1"
+			],
+			"related": [
+				"valentinians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "montanists",
+			"title": "The New Prophecy",
+			"date": "From about 170 to the sixth century",
+			"place": "Phrygia, then Rome and North Africa",
+			"people": [
+				"Montanus",
+				"Priscilla",
+				"Maximilla",
+				"Tertullian, later in life"
+			],
+			"summary": "Prophets who spoke in the name of the Holy Spirit, two of the three leaders being women. The churches were divided over them for years.",
+			"taught": [
+				"The Spirit speaks now through new prophets.",
+				"Fasts are to be stricter, and there is to be no second marriage."
+			],
+			"known": [
+				"Eusebius quotes writers against them, and Epiphanius preserves a few of their sayings. Tertullian defended them."
+			],
+			"later": [
+				"Their belief in God was like that of other Christians. The emperor Justinian had their last churches destroyed."
+			],
+			"passages": [
+				"John 14:26",
+				"Joel 2:28"
+			],
+			"assessment": {
+				"text": "They were cut off for the way they prophesied and for the authority they claimed, more than for false belief. After them the churches were slower to accept new prophets.",
+				"confidence": "established"
+			},
+			"sources": [
+				"eusebius-5",
+				"trevett"
+			],
+			"related": [
+				"monarchians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "monarchians",
+			"title": "The Monarchians",
+			"date": "About 190 to 270",
+			"place": "Asia Minor and Rome",
+			"people": [
+				"Theodotus the tanner",
+				"Artemon",
+				"Noetus",
+				"Praxeas",
+				"Sabellius"
+			],
+			"summary": "Christians who feared that talk of a second divine person made two Gods. Some said Jesus was a man; others that he was the Father himself.",
+			"taught": [
+				"God is one, and rules alone.",
+				"One side held that Jesus was a man filled with the power of God.",
+				"The other held that Father, Son and Spirit are one and the same."
+			],
+			"known": [
+				"Hippolytus, Tertullian and Eusebius write against them. Hippolytus says that two bishops of Rome favoured the second side."
+			],
+			"later": [
+				"The followers of Artemon claimed that theirs was the old teaching of Rome until about 200. Their opponent called this false and named older writers who spoke of Christ as God."
+			],
+			"passages": [
+				"Deuteronomy 6:4",
+				"John 10:30",
+				"Acts 2:22"
+			],
+			"assessment": {
+				"text": "They show that the oneness of God was felt as a real difficulty inside the Church long before Nicaea. Tertullian admits that most simple believers were troubled by his teaching of three.",
+				"confidence": "established"
+			},
+			"sources": [
+				"tertullian-praxeas",
+				"hippolytus-9",
+				"eusebius-5",
+				"hanson"
+			],
+			"related": [
+				"paulianists",
+				"arians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "elchasaites",
+			"title": "The Elchasaites",
+			"date": "From about 100",
+			"place": "Syria and Mesopotamia",
+			"people": [
+				"Elchasai"
+			],
+			"summary": "A baptising group with a book of revelation from an angel, who kept parts of the law. Mani grew up in a community of this kind.",
+			"taught": [
+				"Sins are forgiven by a new washing.",
+				"The law is to be followed in part."
+			],
+			"known": [
+				"Hippolytus met one of their teachers in Rome about 220. A Greek life of Mani, published in the 1970s, names Elchasai."
+			],
+			"later": [
+				"Mani left them about 240 and founded a religion that spread from North Africa to China."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "The Mani codex confirmed that the group was real and lasted. How Jewish or Christian they were at first is not clear.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"hippolytus-9",
+				"luttikhuizen"
+			],
+			"related": [
+				"ebionites",
+				"manichaeans"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "paulianists",
+			"title": "The followers of Paul of Samosata",
+			"date": "From about 260 to the fourth century",
+			"place": "Antioch",
+			"people": [
+				"Paul of Samosata"
+			],
+			"summary": "A bishop of Antioch and his people, who held that Jesus was a man in whom God’s Word dwelt. Nicaea ordered them to be baptised again.",
+			"taught": [
+				"The Word is God’s own reason and not a second person.",
+				"Jesus was a man, joined to God by his will and love."
+			],
+			"known": [
+				"Eusebius copies the letter of the bishops who removed him, which says more about his habits than about his beliefs."
+			],
+			"later": [
+				"A canon of Nicaea in 325 deals with them, so they had lasted for two generations."
+			],
+			"passages": [
+				"Luke 2:52"
+			],
+			"assessment": {
+				"text": "That he taught a view of this kind is well attested. The fragments that pass under his name are suspect.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"eusebius-7",
+				"nicaea",
+				"hanson"
+			],
+			"related": [
+				"monarchians",
+				"arians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "donatists",
+			"title": "The Donatists",
+			"date": "From 312 to the seventh century",
+			"place": "North Africa",
+			"people": [
+				"Donatus of Carthage",
+				"Parmenian"
+			],
+			"summary": "A church that would not accept clergy who had handed over scriptures in the persecution. For a century it was the larger one in Africa.",
+			"taught": [
+				"A sacrament given by an unworthy minister is not valid.",
+				"The true Church is the pure and suffering one."
+			],
+			"known": [
+				"Optatus and Augustine wrote against them, and the record of the debate of 411 survives."
+			],
+			"later": [
+				"Augustine came to defend the use of force against them, with lasting effects on Christian thought. They are last heard of near the Arab conquest."
+			],
+			"passages": [
+				"Luke 14:23",
+				"Matthew 13:30"
+			],
+			"assessment": {
+				"text": "The dispute was about the Church and not about God. Constantine’s attempt to settle it was the first time an emperor used his power in a quarrel among Christians.",
+				"confidence": "established"
+			},
+			"sources": [
+				"augustine-185",
+				"frend-donatist"
+			],
+			"related": [
+				"montanists"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "arians",
+			"title": "The Arians and their allies",
+			"date": "From about 318 to the seventh century",
+			"place": "Alexandria, then the empire and the Gothic kingdoms",
+			"people": [
+				"Arius",
+				"Eusebius of Nicomedia",
+				"Aetius",
+				"Eunomius",
+				"Ulfilas"
+			],
+			"summary": "Christians who held that the Son was made by the Father and is less than he is. For much of the fourth century emperors were on their side.",
+			"taught": [
+				"The Father alone has no beginning.",
+				"The Son was made before all ages, and through him all else was made.",
+				"Later groups differed on how far the Son is like the Father."
+			],
+			"known": [
+				"Letters of Arius survive, and parts of a poem. Most of the rest comes from Athanasius, who quotes in order to refute."
+			],
+			"later": [
+				"Ulfilas took this faith to the Goths and put the Bible into their language. It lasted in Spain until 589 and among the Lombards into the seventh century."
+			],
+			"passages": [
+				"Proverbs 8:22",
+				"John 14:28",
+				"Mark 13:32",
+				"Colossians 1:15"
+			],
+			"assessment": {
+				"text": "Few of those called Arians followed Arius, and many disowned him. The name was a weapon of their opponents. They had texts on their side as well, and argued from them.",
+				"confidence": "established"
+			},
+			"sources": [
+				"arius",
+				"athanasius-synods",
+				"hanson",
+				"ayres"
+			],
+			"related": [
+				"paulianists",
+				"monarchians"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "manichaeans",
+			"title": "The Manichaeans",
+			"date": "From about 240",
+			"place": "Mesopotamia, then from Rome to China",
+			"people": [
+				"Mani"
+			],
+			"summary": "A world religion begun by a man who called himself an apostle of Jesus Christ. Augustine belonged to it for nine years.",
+			"taught": [
+				"Light and darkness are two eternal powers, and the world is where they are mixed.",
+				"Mani completes the work of Zoroaster, the Buddha and Jesus.",
+				"The elect eat no meat and do not marry."
+			],
+			"known": [
+				"Their own books have been found in Egypt and Central Asia since about 1900. Before that they were known from Augustine and other opponents."
+			],
+			"later": [
+				"They were put down in the Roman empire by the sixth century, and lasted in China for many centuries more."
+			],
+			"passages": [
+				"John 14:16"
+			],
+			"assessment": {
+				"text": "It is counted here because it saw itself as Christian in the West and shaped Augustine’s life. Most historians treat it as a separate religion.",
+				"confidence": "established"
+			},
+			"sources": [
+				"augustine-confessions",
+				"gardner-lieu"
+			],
+			"related": [
+				"elchasaites",
+				"docetists"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}
