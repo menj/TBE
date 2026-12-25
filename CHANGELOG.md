@@ -11,7 +11,7 @@ Worship and practice, the unity of God, and the lost books, 25 December 2026. No
 - **The Scrolls of Abraham and Moses** at `/prophetology/scrolls-of-abraham-and-moses/`: what the Qur'an says of them, where the Bible says the same, and how well each proposed book fits.
 - **Read elsewhere**: a study can point to pages of other sites, with the kind of site named (`data/hubs/elsewhere.json`).
 - Chapters, verse pages, the Bible search, the site map, the XML sitemap, the questions index, the footer and the home page link to the new pages.
-- Fifty-three sources, ancient and modern, and `tools/test_lost_books.php`.
+- Fifty-four sources, ancient and modern, and `tools/test_lost_books.php`.
 
 ### Changed
 - The book list gives the case for and against each book proposed as the Scrolls of Abraham and Moses, and links to the study.

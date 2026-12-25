@@ -1801,13 +1801,21 @@
 		"publisher": "abridged translation, Quran.com",
 		"url": "https://quran.com/87:18/tafsirs/en-tafisr-ibn-kathir"
 	},
-	"bukhari": {
+	"bukhari-40": {
 		"kind": "primary",
 		"author": "Al-Bukhari",
-		"title": "Sahih, hadith 40 (the change of direction) and 5889 (circumcision)",
+		"title": "Sahih, hadith 40 (the change of direction)",
 		"year": "ninth century",
 		"publisher": "Sunnah.com",
 		"url": "https://sunnah.com/bukhari:40"
+	},
+	"bukhari-5889": {
+		"kind": "primary",
+		"author": "Al-Bukhari",
+		"title": "Sahih, hadith 5889 (circumcision)",
+		"year": "ninth century",
+		"publisher": "Sunnah.com",
+		"url": "https://sunnah.com/bukhari:5889"
 	},
 	"bernat": {
 		"kind": "study",

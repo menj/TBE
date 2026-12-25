@@ -9,7 +9,7 @@
 .tbe-lost__entry h4 { margin: 1rem 0 0.25rem; font-family: var(--tbe-ui); font-size: 0.85rem; font-weight: 600; color: var(--tbe-muted); }
 .tbe-lost__entry p { margin: 0.6rem 0; }
 .tbe-lost__entry .tbe-lost__state { margin: 0.25rem 0 0; font-family: var(--tbe-ui); font-size: 0.82rem; color: var(--tbe-muted); }
-.tbe-lost__entry .tbe-chips { justify-content: flex-start; margin: 0.5rem 0; }
+.tbe-lost__entry .tbe-chips { margin: 0.5rem 0; }
 .tbe-lost__summary { font-style: italic; }
 .tbe-lost__read, .tbe-lost__sources { font-family: var(--tbe-ui); font-size: 0.85rem; }
 .tbe-lost__sources summary { cursor: pointer; }
