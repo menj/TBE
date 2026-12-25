@@ -150,6 +150,8 @@ require TBE_DIR . '/inc/encyclopedia.php';
 require TBE_DIR . '/inc/atlas.php';
 require TBE_DIR . '/inc/genealogy.php';
 require TBE_DIR . '/inc/chronology.php';
+require TBE_DIR . '/inc/graph.php';
+require TBE_DIR . '/inc/api.php';
 require TBE_DIR . '/inc/site-map.php';
 
 $fail = 0;

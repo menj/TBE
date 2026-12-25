@@ -217,7 +217,7 @@ foreach ( array(
 	'inc/reader.php'             => 'tbe_view_questions(',
 	'inc/seo.php'                => "case 'evidence-page':",
 	'inc/schema.php'             => "'evidence-page'",
-	'inc/site-links.php'         => "'evidence', 'genealogy', 'questions'",
+	'inc/site-links.php'         => "'evidence', 'genealogy', 'graph', 'questions'",
 	'inc/enqueue.php'            => 'assets/js/evidence.js',
 	'inc/article.php'            => 'tbe_note_meta_items(',
 	'inc/starter-commentary.php' => 'tbe_pack_set_types(',

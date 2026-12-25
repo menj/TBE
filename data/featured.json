@@ -723,5 +723,19 @@
   ],
   "path": "/chronology/",
   "at": 12
+ },
+ "graph": {
+  "caption": "An astrolabe made by the astronomer Regiomontanus, 1462.",
+  "alt": "A round brass instrument with a pierced plate, engraved circles and numbers.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/923639",
+  "source": "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-001.jpg",
+  "inset": 0,
+  "focus": [
+   50,
+   55
+  ],
+  "path": "/graph/"
  }
 }

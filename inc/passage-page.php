@@ -255,6 +255,9 @@ function tbe_view_passage( array $p, array $get ): string {
 		$out .= '<h2 class="tbe-ornament" id="on-' . ( ++$i ) . '">' . esc_html( $heading ) . '</h2><ul class="tbe-hub__list">' . $items . '</ul>';
 	}
 
+	if ( $p['c1'] === $p['c2'] ) {
+		$out .= tbe_graph_link( 'passage', TBE_Graph::passage_id( $p['book'], $p['c1'], $p['v1'], $p['v2'] ), $label );
+	}
 	$out .= tbe_passage_card( $p );
 	$out .= '<h2 class="tbe-ornament" id="cite">' . esc_html__( 'Cite this passage', 'tbe-child' ) . '</h2>' . tbe_passage_cite( $p, $chosen );
 	return $out . tbe_copyright_html() . '</div>';

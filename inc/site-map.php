@@ -124,6 +124,10 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Evidence::all() ) as $id ) {
 				$urls[] = TBE_Evidence::url( (string) $id );
 			}
+			$urls[] = TBE_Graph::url();
+			if ( tbe_api_on() ) {
+				$urls[] = tbe_api_docs_url();
+			}
 			$urls[] = TBE_Atlas::url();
 			foreach ( array_keys( TBE_Atlas::journeys() ) as $id ) {
 				$urls[] = TBE_Atlas::url( (string) $id );
@@ -441,13 +445,14 @@ function tbe_view_site_map(): string {
 	}
 
 	// Study tools.
-	$tools   = array(
+	$tools = array(
 		array( home_url( '/bible/interlinear/' ), __( 'Interlinear', 'tbe-child' ), __( 'Hebrew and Greek, word by word', 'tbe-child' ) ),
 		array( TBE_Lexicon::url(), __( 'Lexicon', 'tbe-child' ), __( 'Every Strong\'s number', 'tbe-child' ) ),
 		array( home_url( '/lexicon/greek/frequency/' ), __( 'Greek words by frequency', 'tbe-child' ), '' ),
 		array( TBE_Concordance::url(), __( 'Concordance', 'tbe-child' ), __( 'Every place a Hebrew or Greek word is used', 'tbe-child' ) ),
 		array( tbe_frequency_url(), __( 'Word frequency', 'tbe-child' ), __( 'Which words a book uses most', 'tbe-child' ) ),
 		array( TBE_Encyclopedia::url(), __( 'Biblical Encyclopedia', 'tbe-child' ), __( 'People, places and subjects from A to Z', 'tbe-child' ) ),
+		array( TBE_Graph::url(), __( 'Knowledge Graph', 'tbe-child' ), __( 'How people, places, passages and studies are joined', 'tbe-child' ) ),
 		array( TBE_Atlas::url(), __( 'Biblical Atlas', 'tbe-child' ), __( 'Where the places were, and how sure we can be', 'tbe-child' ) ),
 		array( TBE_Genealogy::url(), __( 'Genealogy Explorer', 'tbe-child' ), __( 'The families of the Bible, and how two people are related', 'tbe-child' ) ),
 		array( TBE_Chronology::url(), __( 'Bible Chronology', 'tbe-child' ), __( 'Ages, reigns and dated events', 'tbe-child' ) ),
@@ -476,6 +481,9 @@ function tbe_view_site_map(): string {
 		array( home_url( '/bible/index/' ), __( 'Index of commentary', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
 		array( home_url( '/bible/search/' ), __( 'Search', 'tbe-child' ), '' ),
 	);
+	if ( tbe_api_on() ) {
+		$tools[] = array( tbe_api_docs_url(), __( 'Research API', 'tbe-child' ), __( 'The data behind the study tools, as JSON', 'tbe-child' ) );
+	}
 	$letters = '';
 	foreach ( array(
 		'greek'  => __( 'Greek lexicon by letter', 'tbe-child' ),

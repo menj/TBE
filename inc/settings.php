@@ -101,6 +101,8 @@ function tbe_defaults(): array {
 		'ctx_extra'         => '',
 		// Pictures over the titles and on the tiles (0.10.76).
 		'featured_pictures' => 1,
+		// The research API (0.10.78).
+		'public_api'        => 1,
 		// Reading bar.
 		'progress'          => 1,
 		'progress_types'    => array( 'post', 'page', 'tbe_commentary', 'bible' ),
@@ -265,6 +267,7 @@ function tbe_sanitize_settings( $input ): array {
 			$new['tagline']     = sanitize_text_field( $input['tagline'] ?? '' );
 			$new['schema']      = $flag( 'schema' );
 			$new['pack_sync']   = $flag( 'pack_sync' );
+			$new['public_api']  = $flag( 'public_api' );
 			$new['error_pages'] = $flag( 'error_pages' );
 			break;
 
@@ -439,6 +442,7 @@ function tbe_render_settings_page(): void {
 					tbe_field_text( 'tagline', __( 'Tagline', 'tbe-child' ), $s['tagline'], __( 'Shown on the home page hero.', 'tbe-child' ) );
 					tbe_field_check( 'schema', __( 'Output schema.org structured data (JSON-LD) for search engines', 'tbe-child' ), $s['schema'] );
 					tbe_field_check( 'error_pages', __( 'Install the themed maintenance, database-error and fatal-error pages into wp-content (see the Error pages tab)', 'tbe-child' ), $s['error_pages'] );
+					tbe_field_check( 'public_api', __( 'Offer the research API: names, places, families, dates and links as JSON, for anyone to read, without a key (see /research-api/)', 'tbe-child' ), $s['public_api'] );
 					tbe_field_check( 'pack_sync', __( 'Keep imported starter commentary in step with the theme: an entry you have not edited takes the new text, one the theme no longer includes goes to the Trash, and an entry you edited is never overwritten or trashed (it is listed for you to decide)', 'tbe-child' ), $s['pack_sync'] );
 					break;
 

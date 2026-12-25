@@ -70,8 +70,10 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/atlas.php`, `data/atlas/`, `assets/js/atlas.js`, `assets/css/atlas.css` (0.10.77) | The atlas at `/atlas/` and its journeys |
 | `inc/genealogy.php`, `data/family.json`, `data/genealogies.json` (0.10.77) | The families at `/genealogy/` |
 | `inc/chronology.php`, `data/chronology.json` (0.10.77) | The chronology at `/chronology/` |
+| `inc/graph.php`, `assets/css/graph.css` (0.10.78) | The knowledge graph at `/graph/` |
+| `inc/api.php` (0.10.78) | The research API under `/wp-json/tbe/v1/` and its handbook at `/research-api/` |
 | `inc/encyclopedia.php`, `data/encyclopedia/` | The Biblical Encyclopedia at `/encyclopedia/` |
-| `inc/rate-limit.php` | The limit on costly searches |
+| `inc/rate-limit.php` | The limits on costly searches and on the API |
 | `inc/compare.php` | The passage comparison at `/compare/` |
 | `inc/evidence.php`, `data/evidence/propositions.json` | The evidence database at `/evidence/`: the propositions, their filters and pages |
 | `inc/difficulties.php`, `data/difficulties/difficulties.json` | The biblical difficulties at `/difficulties/`: the entries, their filters and pages |
@@ -112,7 +114,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.77. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.78. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -422,6 +424,27 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Pictures.** `tbe_picture( $id )` prints a picture of `data/pictures.json`, or nothing. To add one: name its Commons file, write its caption and alt text after looking at it, download it with [commons-image-dl](https://github.com/menj/commons-image-dl), run `python3 tools/build_pictures.py FOLDER`, and print it on a page. The script refuses a licence other than public domain, CC0, CC BY and CC BY-SA.
 - **Featured pictures.** `tbe_featured_for( $request )` says which picture of `data/featured.json` a page takes: a full banner on the front page of a section, a slim one on a book or a page inside a section, and none on a page for reading (a chapter, an interlinear, an entry), where only a shared link carries it. The `tbe/featured` block prints the banner in the commentary and index templates; an entry's own featured image comes first. The filter `tbe_featured_picture` changes the choice: `array( $id, 'full' | 'slim' | 'share' )`. A tile whose link is an entry's `path` gets its picture. To add one: list the work with its museum's file and page, run `python3 tools/build_featured.py ID`, look at it, then write the caption and the alt text. Only works given under CC0 belong there (`tools/test_featured.php`).
 - **Search engines.** A verse page repeats its chapter's text, so its canonical address is the chapter and it is in no sitemap.
+
+## Knowledge graph and research API (0.10.78)
+
+`TBE_Graph` in `inc/graph.php` keeps no data of its own. `works()` lists every page that reads passages, from the data files of the studies, with its passages, related pages and sources; add a new kind of page there and in `types()`. `links( $type, $id )` gives the groups of one thing:
+
+- **Names** are joined by family (`data/family.json`) and by standing in the same verses. A name counts for more the fewer verses it stands in.
+- **Pages** are joined when they read the same verses, when one calls the other related, and when they share two sources or more. A verse read as part of a whole chapter counts for less than one read by itself.
+- **Councils, lists of the canon, steps in doctrine and dated events** are also joined to the one before and the one after.
+- **Passages** are joined to the names in them, the pages that read them, and the passages those pages read beside them.
+
+An address is `/graph/{type}/{id}/`; the id of a question or study is `subject--id`, that of a passage `john-1-1-18`. The start page is indexed, the pages under it are not.
+
+`tbe_api_routes()` in `inc/api.php` is the one list of the API's routes. The registration, the handbook and the OpenAPI file are made from it, so a route is added there and nowhere else. The rules of the API:
+
+- GET only, no key, and nothing about readers, writers or accounts. The private routes of the notes (`inc/live-notes.php`) share the namespace and still need a signed-in author.
+- No ESV text. The field `t` takes only translations marked `free` in `inc/translations.php`, and the answer checks it again.
+- No descriptions or notes written for the site: titles, links and references only.
+- Each route names its licences from `tbe_api_licences()`.
+- `TBE_API_LIMIT` requests a minute from one address, filter `tbe_api_limit`; 0 lifts it. Behind a proxy, WordPress must see the visitor's own address in `REMOTE_ADDR`, or all visitors share one count.
+
+Run `php tools/test_graph.php` after a change to either.
 
 ## Atlas, genealogies and chronology (0.10.77)
 

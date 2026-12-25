@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.78
+
+Knowledge graph and research API, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **Knowledge Graph** at `/graph/` (`inc/graph.php`, `assets/css/graph.css`): how names, passages, subjects, studies, councils, writers and dated events are joined. `/graph/{type}/{id}/` shows one of them with its links in groups, each with its reason, as a drawing and as lists. The links are worked out from the data of the other pages, so a new study is in it at once.
+- **Research API** under `/wp-json/tbe/v1/` with its handbook at `/research-api/` (`inc/api.php`): nine routes that only read, for the graph, passages, names, family links, places and the chronology, and an OpenAPI file. Each answer names its licence. The ESV and the texts written for the site are not in it.
+- The API answers 60 requests a minute from one address (`TBE_API_LIMIT`, filter `tbe_api_limit`), and sends `ETag`, `Cache-Control` and `X-RateLimit` headers.
+- The setting `public_api` on the General tab switches the API and its handbook off.
+- A link to the graph on the pages of the encyclopedia and of verses.
+- One picture and `tools/test_graph.php`.
+
+### Changed
+- `tbe_rate_allows()` counts through the new `tbe_rate_left()`, which keeps one count for searches and one for the API.
+
 ## 0.10.77
 
 Atlas, genealogies and chronology, 25 December 2026. Nothing removed, nothing renamed.

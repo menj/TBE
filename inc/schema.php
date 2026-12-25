@@ -654,6 +654,14 @@ function tbe_ld_graph(): array {
 		$trail[] = array( __( 'Concordance', 'tbe-child' ), TBE_Concordance::url() );
 	} elseif ( $request && 'word-frequency' === $request['view'] ) {
 		$trail[] = array( __( 'Word frequency', 'tbe-child' ), tbe_frequency_url() );
+	} elseif ( $request && in_array( $request['view'], array( 'graph', 'graph-node' ), true ) ) {
+		$trail[] = array( __( 'Knowledge Graph', 'tbe-child' ), TBE_Graph::url() );
+		if ( 'graph-node' === $request['view'] ) {
+			$trail[] = array( (string) $request['node']['title'], TBE_Graph::url( (string) $request['node']['type'], (string) $request['node']['id'] ) );
+		}
+		$page['@type'] = 'CollectionPage';
+	} elseif ( $request && 'api' === $request['view'] ) {
+		$trail[] = array( __( 'Research API', 'tbe-child' ), tbe_api_docs_url() );
 	} elseif ( $request && in_array( $request['view'], array( 'atlas', 'atlas-journey' ), true ) ) {
 		$trail[] = array( __( 'Biblical Atlas', 'tbe-child' ), TBE_Atlas::url() );
 		if ( 'atlas-journey' === $request['view'] ) {

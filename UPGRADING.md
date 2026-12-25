@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.78
+
+Open an admin screen once, so the new addresses work. A WordPress page with the address `/graph/` or `/research-api/` would be hidden: rename it first. The research API is on from the start: read `/research-api/#licence`, and if you do not want to offer the data, switch it off under Appearance, TBE, General. A page cache or a firewall must let `/wp-json/tbe/v1/` through. If the footer or the home page has been edited in the Site Editor, the new links do not show there until you add them or reset the template.
+
 ### To 0.10.77
 
 Open an admin screen once, so the new addresses work. A WordPress page with the address `/atlas/`, `/genealogy/` or `/chronology/` would be hidden: rename it first. If the footer or the home page has been edited in the Site Editor, the new links do not show there until you add them or reset the template.

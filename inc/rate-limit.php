@@ -18,18 +18,25 @@ function tbe_rate_allows(): bool {
 	 *
 	 * @param int $limit
 	 */
-	$limit = (int) apply_filters( 'tbe_rate_limit', TBE_RATE_LIMIT );
+	return tbe_rate_left( 'rate', (int) apply_filters( 'tbe_rate_limit', TBE_RATE_LIMIT ) ) >= 0;
+}
+
+/**
+ * Count one more request of a kind, and say how many are left in this minute: below 0 is over the limit. A limit of
+ * 0 is none, and a signed-in author has none.
+ */
+function tbe_rate_left( string $kind, int $limit ): int {
 	if ( $limit < 1 || current_user_can( 'edit_posts' ) ) {
-		return true;
+		return max( 0, $limit );
 	}
 	$ip   = sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ?? '' ) );
-	$key  = 'tbe_rate_' . substr( wp_hash( $ip . '|' . intdiv( time(), 60 ) ), 0, 20 );
+	$key  = 'tbe_' . $kind . '_' . substr( wp_hash( $ip . '|' . intdiv( time(), 60 ) ), 0, 20 );
 	$used = (int) get_transient( $key );
 	if ( $used >= $limit ) {
-		return false;
+		return -1;
 	}
 	set_transient( $key, $used + 1, 2 * MINUTE_IN_SECONDS );
-	return true;
+	return $limit - $used - 1;
 }
 
 /** The answer over the limit: status 429 and a plain sentence. */

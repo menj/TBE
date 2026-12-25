@@ -404,7 +404,7 @@ function tbe_view_encyclopedia_entry( array $entry ): string {
 		$out .= '</dl>';
 	}
 
-	$out .= tbe_atlas_small( array( 'slug' => $slug ) + $entry );
+	$out .= tbe_atlas_small( array( 'slug' => $slug ) + $entry ) . tbe_graph_link( 'name', $slug, $name );
 	if ( TBE_Genealogy::person( $slug ) ) {
 		/* translators: %s: name */
 		$out .= '<p><a href="' . esc_url( TBE_Genealogy::url( $slug ) ) . '">' . esc_html( sprintf( __( 'The family of %s: the line back, and the descendants', 'tbe-child' ), $name ) ) . '</a></p>';
