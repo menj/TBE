@@ -181,7 +181,7 @@ npm run lint
 |---|---|---|
 | 1 | Hero: the broken cross, the name, the tagline | The claim: textual criticism, critical commentary and reflection on the Bible (the tagline, Appearance → TBE). |
 | 2 | Passage search, in the hero | The reader's question: go straight to any passage or word. |
-| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" follows with Theological Studies, the two subject hubs, the Words of Jesus, the evidence database, the biblical difficulties and the questions index (0.10.62 to 0.10.65). |
+| 2a | "Start reading today" panel (`.tbe-quick`), then "Ways to study", eight cards (`.tbe-tiles`) | Where to go next: books, interlinear, commentary, lexicon, manuscripts, Gospel parallels, Septuagint, index (0.10.54, layout after a Bible portal's front page). "Studies by subject" follows with Theological Studies, the two subject hubs, the Words of Jesus, the evidence database, the biblical difficulties and the questions index (0.10.62 to 0.10.69). |
 | 2a+ | "Popular passages" chips (`.tbe-passages`) and "Listen" cards (`.tbe-tiles--pair`) | Quick entry points: ten well-read chapters, and the two recorded readings (0.10.57). |
 | 2b | Approach note (`.tbe-approach`) | How the site reads the text: critically, manuscripts first, with proposals labelled (0.10.55). |
 | 3 | "Latest commentary", the six latest notes | The evidence. Its line says each note is filed under the passage it reads, so it can be checked against the text. |

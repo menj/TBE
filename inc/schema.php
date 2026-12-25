@@ -498,9 +498,9 @@ function tbe_ld_graph(): array {
 				'@type'          => 'Manuscript',
 				'@id'            => TBE_Witnesses::url( (string) $witness['id'] ) . '#manuscript',
 				'name'           => (string) $witness['name'],
-				'dateCreated'    => (string) $witness['date'],
 				'material'       => (string) $witness['material'],
-				'description'    => (string) $witness['contents'],
+				// The date is an estimate in words, which dateCreated does not take.
+				'description'    => $witness['date'] . '. ' . $witness['contents'],
 				'holdingArchive' => array_map(
 					static fn( $place ) => array(
 						'@type' => 'ArchiveOrganization',

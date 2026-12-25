@@ -156,6 +156,10 @@ final class TBE_Manuscripts {
 			'P106' => array( __( 'Papyrus 106', 'tbe-child' ), __( '3rd century', 'tbe-child' ) ),
 			'P120' => array( __( 'Papyrus 120', 'tbe-child' ), __( '4th century', 'tbe-child' ) ),
 			'P141' => array( __( 'Papyrus 141', 'tbe-child' ), __( '3rd century', 'tbe-child' ) ),
+			'0171' => array( __( 'Manuscript 0171', 'tbe-child' ), __( 'about 300', 'tbe-child' ) ),
+			'059'  => array( __( 'Manuscript 059', 'tbe-child' ), __( '4th or 5th century', 'tbe-child' ) ),
+			'P4'   => array( __( 'Papyrus 4', 'tbe-child' ), __( 'about 200', 'tbe-child' ) ),
+			'P133' => array( __( 'Papyrus 133', 'tbe-child' ), __( '3rd century', 'tbe-child' ) ),
 			'0323' => array( __( 'Manuscript 0323', 'tbe-child' ), __( '4th or 5th century', 'tbe-child' ) ),
 		);
 		if ( isset( $known[ $sig ] ) ) {

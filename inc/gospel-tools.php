@@ -395,7 +395,7 @@ function tbe_view_narrative( array $n ): string {
 			$cells .= '<td data-label="' . esc_attr( TBE_Gospels::name( $book ) ) . '"' . ( $cell ? '' : ' class="is-empty"' ) . '>';
 			if ( $cell ) {
 				$at     = TBE_Bible::parse_reference( TBE_Gospels::name( $book ) . ' ' . $cell['ref'] );
-				$cells .= '<a class="tbe-gospels__at" href="' . esc_url( TBE_Bible::url( $book, $at['chapter'], $at['vstart'] ) ) . '">' . esc_html( str_replace( '-', '–', (string) $cell['ref'] ) ) . '</a> ' . esc_html( (string) $cell['text'] );
+				$cells .= '<a class="tbe-gospels__at" href="' . esc_url( TBE_Bible::url( $book, $at['chapter'], $at['vstart'] ) ) . '"><span class="screen-reader-text">' . esc_html( TBE_Gospels::name( $book ) ) . ' </span>' . esc_html( str_replace( '-', '–', (string) $cell['ref'] ) ) . '</a> ' . esc_html( (string) $cell['text'] );
 			} else {
 				$cells .= '<span aria-hidden="true">–</span><span class="screen-reader-text">' . esc_html__( 'Not mentioned', 'tbe-child' ) . '</span>';
 			}

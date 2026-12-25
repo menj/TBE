@@ -97,7 +97,7 @@ foreach ( $all as $w ) {
 	check( $w['sources'] && ! array_filter( $w['sources'], static fn( $s ) => null === TBE_Hubs::source( $s ) ), "$id: sources" );
 	if ( 'hebrew' !== $w['group'] ) {
 		[ $name, $date ] = TBE_Manuscripts::witness( (string) $w['ms'] );
-		check( isset( $used[ $w['ms'] ] ) && $name === $w['name'] && str_starts_with( $w['date'], $date ), "$id: the name and the date are those of the tables ($name, $date)" );
+		check( isset( $used[ $w['ms'] ] ) && $name === $w['name'] && '' !== $date && str_starts_with( $w['date'], $date ), "$id: the name and the date are those of the tables ($name, $date)" );
 	}
 	foreach ( array_diff( (array) ( $w['compares'] ?? array() ), array( '*mt' ) ) as $comparison ) {
 		check( null !== TBE_Comparisons::get( $comparison ), "$id: comparison $comparison" );
