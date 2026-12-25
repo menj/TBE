@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.10.73
+
+Historical Christianity: the councils, the creeds, the early movements and a timeline of doctrine, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **History of Christian doctrine** at `/history-of-doctrine/` (`inc/history.php`, `data/history/timeline.json`): 34 entries from Paul to 1870, on God and the Trinity, who Jesus is, the Holy Spirit, the books of the Bible, and church and salvation. Most quote the writer. It filters by words and subject.
+- **Councils of the Church** at `/councils/` and `/councils/{council}/` (`data/history/councils.json`): 19 councils, among them several that were later set aside. Each page has the question, the background, the decisions, what came of it, an assessment and the sources. A table shows which churches accept which.
+- **The creeds compared** at `/creeds/` (`data/history/creeds.json`): the texts of six creeds, and a table that sets them side by side.
+- **Early Christian movements** at `/early-christian-movements/` and `/early-christian-movements/{movement}/` (`data/history/movements.json`): 15 groups, what they taught, how we know and what became of them.
+- Chapters, verse pages, the Bible search, the site map, the XML sitemap, the footer and the home page link to the new pages.
+- Fifty-two sources, ancient and modern, and `tools/test_history.php`.
+
 ## 0.10.72
 
 Worship and practice, the unity of God, and the lost books, 25 December 2026. Nothing removed, nothing renamed.

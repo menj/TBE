@@ -64,6 +64,7 @@ require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/prophecies.php';
 require TBE_DIR . '/inc/lost-books.php';
+require TBE_DIR . '/inc/history.php';
 require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/text-comparisons.php';
 require TBE_DIR . '/inc/witnesses.php';
@@ -227,6 +228,10 @@ foreach ( array(
 	'manuscripts/witnesses.json' => 'witnesses',
 	'prophecies/prophecies.json' => 'prophecies',
 	'lost/books.json'            => 'books',
+	'history/councils.json'      => 'councils',
+	'history/creeds.json'        => 'creeds',
+	'history/movements.json'     => 'movements',
+	'history/timeline.json'      => 'entries',
 ) as $file => $list ) {
 	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
 	$used = array_merge( $used, ...array_column( $data[ $list ], 'sources' ) );

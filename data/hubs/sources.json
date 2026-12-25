@@ -2067,5 +2067,395 @@
 		"pages": "1-28",
 		"year": "2011",
 		"doi": "10.3366/jqs.2011.0018"
+	},
+	"athanasius-synods": {
+		"kind": "primary",
+		"author": "Athanasius",
+		"title": "On the Councils of Ariminum and Seleucia",
+		"year": "359",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2817.htm"
+	},
+	"athenagoras": {
+		"kind": "primary",
+		"author": "Athenagoras",
+		"title": "A Plea for the Christians",
+		"year": "about 177",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0205.htm"
+	},
+	"augustine-185": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Letter 185, On the Correction of the Donatists",
+		"year": "417",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/1102185.htm"
+	},
+	"augustine-confessions": {
+		"kind": "primary",
+		"author": "Augustine",
+		"title": "Confessions",
+		"year": "about 400",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/1101.htm"
+	},
+	"constantinople-553": {
+		"kind": "primary",
+		"author": "Second Council of Constantinople",
+		"title": "Sentence and anathemas",
+		"year": "553",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3812.htm"
+	},
+	"constantinople-681": {
+		"kind": "primary",
+		"author": "Third Council of Constantinople",
+		"title": "Definition of Faith",
+		"year": "681",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3813.htm"
+	},
+	"creed-apostles": {
+		"kind": "primary",
+		"author": "Church of Rome and later western churches",
+		"title": "The Old Roman Creed and the Apostles’ Creed",
+		"year": "about 200 and about 700",
+		"publisher": "Catholic Encyclopedia, New Advent",
+		"url": "https://www.newadvent.org/cathen/01629a.htm"
+	},
+	"creed-athanasian": {
+		"kind": "primary",
+		"author": "Anonymous",
+		"title": "The Athanasian Creed (Quicunque Vult)",
+		"year": "about 500",
+		"publisher": "Philip Schaff, Creeds of Christendom 2, Christian Classics Ethereal Library",
+		"url": "https://www.ccel.org/ccel/schaff/creeds2.iv.i.iv.html"
+	},
+	"ephesus-431": {
+		"kind": "primary",
+		"author": "Council of Ephesus",
+		"title": "Letters, canons and sentence",
+		"year": "431",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3810.htm"
+	},
+	"eusebius-3": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Church History, book 3",
+		"year": "about 325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/250103.htm"
+	},
+	"eusebius-letter": {
+		"kind": "primary",
+		"author": "Eusebius of Caesarea",
+		"title": "Letter on the Council of Nicaea",
+		"year": "325",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2804.htm"
+	},
+	"gregory-31": {
+		"kind": "primary",
+		"author": "Gregory of Nazianzus",
+		"title": "Oration 31, On the Holy Spirit",
+		"year": "380",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/310231.htm"
+	},
+	"gregory-ablabius": {
+		"kind": "primary",
+		"author": "Gregory of Nyssa",
+		"title": "To Ablabius, On Not Three Gods",
+		"year": "about 383",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/2905.htm"
+	},
+	"hieria": {
+		"kind": "primary",
+		"author": "Council of Hieria",
+		"title": "Definition against images",
+		"year": "754",
+		"publisher": "Internet Medieval Sourcebook, Fordham University",
+		"url": "https://sourcebooks.fordham.edu/source/icono-cncl754.asp"
+	},
+	"hippolytus-9": {
+		"kind": "primary",
+		"author": "Hippolytus of Rome",
+		"title": "Refutation of All Heresies, book 9",
+		"year": "about 225",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/050109.htm"
+	},
+	"ignatius-ephesians": {
+		"kind": "primary",
+		"author": "Ignatius of Antioch",
+		"title": "Letter to the Ephesians",
+		"year": "about 110",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0104.htm"
+	},
+	"irenaeus-1": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies, book 1",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103.htm"
+	},
+	"irenaeus-1-26": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies 1.26",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103126.htm"
+	},
+	"irenaeus-1-27": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies 1.27",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103127.htm"
+	},
+	"irenaeus-3-11": {
+		"kind": "primary",
+		"author": "Irenaeus",
+		"title": "Against Heresies 3.11",
+		"year": "about 180",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0103311.htm"
+	},
+	"josephus-antiquities": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Jewish Antiquities 20.200",
+		"year": "about 94",
+		"publisher": "William Whiston’s translation, Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/2848"
+	},
+	"lateran-1215": {
+		"kind": "primary",
+		"author": "Fourth Lateran Council",
+		"title": "Constitutions",
+		"year": "1215",
+		"publisher": "Papal Encyclicals Online",
+		"url": "https://www.papalencyclicals.net/councils/ecum12-2.htm"
+	},
+	"nicaea-787": {
+		"kind": "primary",
+		"author": "Second Council of Nicaea",
+		"title": "Decree on images",
+		"year": "787",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/3819.htm"
+	},
+	"socrates-1": {
+		"kind": "primary",
+		"author": "Socrates of Constantinople",
+		"title": "Church History, book 1",
+		"year": "about 440",
+		"publisher": "Nicene and Post-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/26011.htm"
+	},
+	"tertullian-hermogenes": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "Against Hermogenes",
+		"year": "about 200",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0313.htm"
+	},
+	"tertullian-marcion": {
+		"kind": "primary",
+		"author": "Tertullian",
+		"title": "Against Marcion",
+		"year": "about 208",
+		"publisher": "Ante-Nicene Fathers, New Advent",
+		"url": "https://www.newadvent.org/fathers/0312.htm"
+	},
+	"ayres": {
+		"kind": "study",
+		"author": "Lewis Ayres",
+		"title": "Nicaea and its Legacy",
+		"publisher": "Oxford University Press",
+		"year": "2004"
+	},
+	"drake": {
+		"kind": "study",
+		"author": "H. A. Drake",
+		"title": "Constantine and the Bishops",
+		"publisher": "Johns Hopkins University Press",
+		"year": "2000"
+	},
+	"dvornik": {
+		"kind": "study",
+		"author": "Francis Dvornik",
+		"title": "The Photian Schism",
+		"publisher": "Cambridge University Press",
+		"year": "1948"
+	},
+	"ehrman-corruption": {
+		"kind": "study",
+		"author": "Bart D. Ehrman",
+		"title": "The Orthodox Corruption of Scripture",
+		"publisher": "Oxford University Press",
+		"year": "1993"
+	},
+	"frend-donatist": {
+		"kind": "study",
+		"author": "W. H. C. Frend",
+		"title": "The Donatist Church",
+		"publisher": "Oxford University Press",
+		"year": "1952"
+	},
+	"gardner-lieu": {
+		"kind": "study",
+		"author": "Iain Gardner and Samuel N. C. Lieu (editors)",
+		"title": "Manichaean Texts from the Roman Empire",
+		"publisher": "Cambridge University Press",
+		"year": "2004"
+	},
+	"hanson": {
+		"kind": "study",
+		"author": "R. P. C. Hanson",
+		"title": "The Search for the Christian Doctrine of God",
+		"publisher": "T&T Clark",
+		"year": "1988"
+	},
+	"jedin": {
+		"kind": "study",
+		"author": "Hubert Jedin",
+		"title": "A History of the Council of Trent",
+		"publisher": "Thomas Nelson",
+		"year": "1957"
+	},
+	"kelly-athanasian": {
+		"kind": "study",
+		"author": "J. N. D. Kelly",
+		"title": "The Athanasian Creed",
+		"publisher": "A. & C. Black",
+		"year": "1964"
+	},
+	"kelly-creeds": {
+		"kind": "study",
+		"author": "J. N. D. Kelly",
+		"title": "Early Christian Creeds",
+		"publisher": "Longman",
+		"year": "1972"
+	},
+	"kelly-doctrines": {
+		"kind": "study",
+		"author": "J. N. D. Kelly",
+		"title": "Early Christian Doctrines",
+		"publisher": "A. & C. Black",
+		"year": "1977"
+	},
+	"lieu": {
+		"kind": "study",
+		"author": "Judith M. Lieu",
+		"title": "Marcion and the Making of a Heretic",
+		"publisher": "Cambridge University Press",
+		"year": "2015"
+	},
+	"luttikhuizen": {
+		"kind": "study",
+		"author": "Gerard P. Luttikhuizen",
+		"title": "The Revelation of Elchasai",
+		"publisher": "Mohr Siebeck",
+		"year": "1985"
+	},
+	"macculloch": {
+		"kind": "study",
+		"author": "Diarmaid MacCulloch",
+		"title": "Reformation: Europe’s House Divided",
+		"publisher": "Allen Lane",
+		"year": "2003"
+	},
+	"mcguckin": {
+		"kind": "study",
+		"author": "John A. McGuckin",
+		"title": "St. Cyril of Alexandria: The Christological Controversy",
+		"publisher": "Brill",
+		"year": "1994"
+	},
+	"painter": {
+		"kind": "study",
+		"author": "John Painter",
+		"title": "Just James: The Brother of Jesus in History and Tradition",
+		"publisher": "University of South Carolina Press",
+		"year": "1997"
+	},
+	"price-gaddis": {
+		"kind": "study",
+		"author": "Richard Price and Michael Gaddis",
+		"title": "The Acts of the Council of Chalcedon",
+		"publisher": "Liverpool University Press",
+		"year": "2005"
+	},
+	"pritz": {
+		"kind": "study",
+		"author": "Ray A. Pritz",
+		"title": "Nazarene Jewish Christianity",
+		"publisher": "Brill",
+		"year": "1988"
+	},
+	"siecienski": {
+		"kind": "study",
+		"author": "A. Edward Siecienski",
+		"title": "The Filioque: History of a Doctrinal Controversy",
+		"publisher": "Oxford University Press",
+		"year": "2010"
+	},
+	"skarsaune": {
+		"kind": "study",
+		"author": "Oskar Skarsaune and Reidar Hvalvik (editors)",
+		"title": "Jewish Believers in Jesus: The Early Centuries",
+		"publisher": "Hendrickson",
+		"year": "2007"
+	},
+	"tanner": {
+		"kind": "study",
+		"author": "Norman P. Tanner (editor)",
+		"title": "Decrees of the Ecumenical Councils",
+		"publisher": "Georgetown University Press",
+		"year": "1990"
+	},
+	"thomassen": {
+		"kind": "study",
+		"author": "Einar Thomassen",
+		"title": "The Spiritual Seed: The Church of the Valentinians",
+		"publisher": "Brill",
+		"year": "2006"
+	},
+	"trevett": {
+		"kind": "study",
+		"author": "Christine Trevett",
+		"title": "Montanism: Gender, Authority and the New Prophecy",
+		"publisher": "Cambridge University Press",
+		"year": "1996"
+	},
+	"turner": {
+		"kind": "study",
+		"author": "John D. Turner",
+		"title": "Sethian Gnosticism and the Platonic Tradition",
+		"publisher": "Presses de l’Université Laval",
+		"year": "2001"
+	},
+	"ware": {
+		"kind": "study",
+		"author": "Timothy Ware",
+		"title": "The Orthodox Church",
+		"publisher": "Penguin",
+		"year": "1963"
+	},
+	"wilbur": {
+		"kind": "study",
+		"author": "Earl Morse Wilbur",
+		"title": "A History of Unitarianism: Socinianism and Its Antecedents",
+		"publisher": "Harvard University Press",
+		"year": "1945"
 	}
 }

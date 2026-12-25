@@ -1,0 +1,847 @@
+{
+	"_note": "The councils of the Church (0.10.73). Read by inc/history.php; checked by tools/test_history.php.",
+	"councils": [
+		{
+			"id": "jerusalem",
+			"title": "The meeting in Jerusalem",
+			"year": 49,
+			"date": "About 49",
+			"place": "Jerusalem",
+			"called_by": "The apostles and elders",
+			"present": "Not known",
+			"kind": "first",
+			"accepted": [
+				"catholic",
+				"orthodox",
+				"oriental",
+				"east",
+				"protestant"
+			],
+			"summary": "The apostles meet over Gentile believers and the law of Moses. Acts 15 and Galatians 2 tell of it, and the two accounts are hard to fit together.",
+			"question": "Must Gentile believers be circumcised and keep the law of Moses?",
+			"context": [
+				"Teachers from Judea told the church at Antioch that no one could be saved without circumcision. Paul and Barnabas went up to Jerusalem about it. In Acts the speech that decides the matter is given by James."
+			],
+			"decided": [
+				"Gentiles need not be circumcised.",
+				"They are to keep from food offered to idols, from blood, from what has been strangled and from sexual immorality."
+			],
+			"after": [
+				"Paul says that the leaders “added nothing to me”, and does not mention the letter with its four rules. The dispute went on in his churches for years."
+			],
+			"passages": [
+				"Acts 15:19-20",
+				"Acts 15:28-29",
+				"Galatians 2:6"
+			],
+			"assessment": {
+				"text": "That a meeting took place and that it freed Gentiles from circumcision is well attested by two writers. Whether the four rules were made there is doubtful, since Paul does not know them or does not say so.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"fitzmyer-acts",
+				"sanders-law"
+			],
+			"related": [
+				"nicaea-325"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "antioch-268",
+			"title": "The council of Antioch against Paul of Samosata",
+			"year": 268,
+			"date": "264 to 268",
+			"place": "Antioch",
+			"called_by": "Bishops of Syria and Asia Minor",
+			"present": "About 70 by one count",
+			"kind": "regional",
+			"accepted": [],
+			"summary": "Bishops remove Paul of Samosata, who taught that Jesus was a man in whom God’s Word dwelt. They also refuse a word that Nicaea later made the rule.",
+			"question": "Is Jesus Christ God who came down, or a man raised up?",
+			"context": [
+				"Paul was bishop of Antioch, the third city of the empire. Eusebius says that he held “low and degraded views of Christ”. The bishops met more than once before they removed him."
+			],
+			"decided": [
+				"Paul was removed from office.",
+				"By the report of later writers the bishops said that the Son is not <em>homoousios</em>, of one substance, with the Father."
+			],
+			"after": [
+				"Paul kept the church building until the emperor Aurelian gave it to those in communion with the bishops of Italy and Rome. In the next century the opponents of Nicaea pointed out that seventy bishops had already refused its key word. Athanasius answered that they had meant something else by it."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "The removal of Paul is certain. That the council turned down the word <em>homoousios</em> is reported by both sides of the later dispute, and so is probable. What the word meant to the bishops is not known.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"eusebius-7",
+				"athanasius-synods",
+				"hanson"
+			],
+			"related": [
+				"nicaea-325"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "nicaea-325",
+			"title": "The First Council of Nicaea",
+			"year": 325,
+			"date": "325",
+			"place": "Nicaea, in Asia Minor",
+			"called_by": "The emperor Constantine",
+			"present": "318 by tradition; probably between 200 and 300",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox",
+				"oriental",
+				"east",
+				"protestant"
+			],
+			"summary": "The first council of the whole empire says that the Son is of one substance with the Father, against Arius. Its creed is not the one said in churches now.",
+			"question": "Was there a time when the Son did not exist?",
+			"context": [
+				"Arius, a priest of Alexandria, taught that the Son was made by the Father before all ages and out of nothing. His bishop, Alexander, taught that the Son had always been. The emperor wanted the quarrel ended, called the bishops together and took part himself.",
+				"Eusebius of Caesarea put forward the creed of his own church. The council’s creed adds stronger words to one of this kind."
+			],
+			"decided": [
+				"The Son is “of the substance of the Father” and “of one substance” with him.",
+				"Those who say that “there was a time when the Son of God was not” are cut off from the Church.",
+				"Twenty canons on church order, and one way to reckon the date of Easter."
+			],
+			"after": [
+				"The creed did not settle the matter. For fifty years councils and emperors went back and forth, and Athanasius, its chief defender, was sent into exile five times. The council did not discuss which books belong in the Bible, as is often said."
+			],
+			"passages": [
+				"John 1:1",
+				"John 10:30",
+				"John 14:28",
+				"Proverbs 8:22"
+			],
+			"assessment": {
+				"text": "Nicaea took a side in a real dispute, with a word that is not in the Bible, as its defenders admitted. That Constantine invented the divinity of Jesus is wrong, since many Christians had held it before. That all Christians had always believed what the creed says is wrong too.",
+				"confidence": "established"
+			},
+			"sources": [
+				"nicaea",
+				"eusebius-letter",
+				"socrates-1",
+				"hanson",
+				"ayres"
+			],
+			"related": [
+				"antioch-268",
+				"sirmium-357",
+				"constantinople-381"
+			],
+			"quote": {
+				"text": "And whosoever shall say that there was a time when the Son of God was not",
+				"source": "nicaea"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "sirmium-357",
+			"title": "The second creed of Sirmium",
+			"year": 357,
+			"date": "357",
+			"place": "Sirmium, in what is now Serbia",
+			"called_by": "The court of the emperor Constantius II",
+			"present": "A small meeting of western bishops",
+			"kind": "disputed",
+			"accepted": [],
+			"summary": "A small meeting with the emperor behind it forbids the word “substance” and says that the Father is greater than the Son. It shows how open the matter was.",
+			"question": "May the Church use the word “substance” for God at all?",
+			"context": [
+				"After the death of Constantine most emperors favoured those who disliked the creed of Nicaea. Several creeds were written to replace it."
+			],
+			"decided": [
+				"Of “Coessential” and like words “there ought to be no mention”, because nothing is written about them in scripture.",
+				"The Father is greater in honour, dignity and Godhead."
+			],
+			"after": [
+				"Its opponents called it blasphemy, and it drove many who disliked both sides toward Nicaea. In 359 two councils, at Rimini and Seleucia, were pressed to accept a milder form: the Son is like the Father. Together they had more bishops than Nicaea."
+			],
+			"passages": [
+				"John 14:28"
+			],
+			"assessment": {
+				"text": "The creed is known in full because Athanasius and Hilary copied it in order to attack it. It lost. For a generation, though, a view of this kind had the support of emperors and of many bishops.",
+				"confidence": "established"
+			},
+			"sources": [
+				"athanasius-synods",
+				"hanson"
+			],
+			"related": [
+				"nicaea-325",
+				"constantinople-381"
+			],
+			"quote": {
+				"text": "no one can doubt that the Father is greater in honour and dignity and Godhead",
+				"source": "athanasius-synods"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "constantinople-381",
+			"title": "The First Council of Constantinople",
+			"year": 381,
+			"date": "381",
+			"place": "Constantinople",
+			"called_by": "The emperor Theodosius I",
+			"present": "150",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox",
+				"oriental",
+				"east",
+				"protestant"
+			],
+			"summary": "The council that ended the long dispute over Nicaea and spoke of the Holy Spirit. The creed under its name is the one churches use today.",
+			"question": "Is the Holy Spirit to be worshipped with the Father and the Son?",
+			"context": [
+				"The year before, Theodosius had ordered his subjects to hold the faith of Rome and Alexandria. Only eastern bishops came. Some of them, called Macedonians, denied that the Spirit is God, and left."
+			],
+			"decided": [
+				"The faith of Nicaea was confirmed.",
+				"The Spirit “with the Father and the Son together is worshipped and glorified”.",
+				"The bishop of Constantinople was given the first place of honour after Rome."
+			],
+			"after": [
+				"The creed is first quoted as the work of this council at Chalcedon, seventy years later. The council’s own creed does not call the Spirit God in so many words. The West later added that the Spirit proceeds from the Father “and the Son”, which the East never accepted."
+			],
+			"passages": [
+				"Matthew 28:19",
+				"John 15:26"
+			],
+			"assessment": {
+				"text": "With this council and the law of the emperor behind it, the doctrine of the Trinity became the faith of the empire. That the bishops wrote the creed that has their name is likely but not certain, because no writer mentions it until 451.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"constantinople",
+				"hanson",
+				"ayres",
+				"kelly-creeds"
+			],
+			"related": [
+				"nicaea-325",
+				"toledo-589"
+			],
+			"quote": {
+				"text": "who with the Father and the Son together is worshipped and glorified",
+				"source": "constantinople"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ephesus-431",
+			"title": "The Council of Ephesus",
+			"year": 431,
+			"date": "431",
+			"place": "Ephesus",
+			"called_by": "The emperor Theodosius II",
+			"present": "More than 200",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox",
+				"oriental",
+				"protestant"
+			],
+			"summary": "Cyril of Alexandria has Nestorius condemned, and Mary is called Mother of God. The Church of the East did not accept it.",
+			"question": "May Mary be called the Mother of God?",
+			"context": [
+				"Nestorius, bishop of Constantinople, preferred to call Mary the mother of Christ. Cyril held that this divides Christ into two. He opened the council before the bishops of Syria had arrived, and they then held a council of their own and condemned him."
+			],
+			"decided": [
+				"Nestorius was removed.",
+				"Mary is rightly called <em>Theotokos</em>, the one who gave birth to God.",
+				"No one is to compose another creed beside that of Nicaea."
+			],
+			"after": [
+				"Cyril and the Syrians made peace in 433. The Church of the East, in Persia, went its own way and honours Nestorius. A work of his found in Syriac about 1900 shows that he denied teaching two Christs."
+			],
+			"passages": [
+				"Luke 1:43",
+				"John 1:14"
+			],
+			"assessment": {
+				"text": "The council is important, and its proceedings were not fair even by the standards of its day. Whether Nestorius held what he was condemned for is now widely doubted.",
+				"confidence": "established"
+			},
+			"sources": [
+				"ephesus-431",
+				"mcguckin"
+			],
+			"related": [
+				"chalcedon-451",
+				"ephesus-449"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "ephesus-449",
+			"title": "The second council of Ephesus",
+			"year": 449,
+			"date": "449",
+			"place": "Ephesus",
+			"called_by": "The emperor Theodosius II",
+			"present": "About 130",
+			"kind": "disputed",
+			"accepted": [],
+			"summary": "A council called as ecumenical that cleared Eutyches and was undone two years later. Pope Leo called it a den of robbers.",
+			"question": "After the union, does Christ have one nature or two?",
+			"context": [
+				"Eutyches, a monk of Constantinople, had been condemned for teaching one nature after the union. Dioscorus of Alexandria led the council."
+			],
+			"decided": [
+				"Eutyches was restored.",
+				"Flavian, the bishop of Constantinople who had condemned him, was removed, and died soon after."
+			],
+			"after": [
+				"The emperor died in 450, and the new rulers called a council at Chalcedon, which cancelled these acts. The Coptic and Syriac churches still honour Dioscorus."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "By its form it was as much a general council as the one in 431. It is not counted because it was overturned.",
+				"confidence": "established"
+			},
+			"sources": [
+				"chalcedon",
+				"price-gaddis"
+			],
+			"related": [
+				"ephesus-431",
+				"chalcedon-451"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "chalcedon-451",
+			"title": "The Council of Chalcedon",
+			"year": 451,
+			"date": "451",
+			"place": "Chalcedon, across the water from Constantinople",
+			"called_by": "The emperor Marcian and Pulcheria",
+			"present": "Several hundred; the old lists differ",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox",
+				"protestant"
+			],
+			"summary": "One person in two natures: the definition that most churches hold, and that split off the churches of Egypt, Syria, Armenia and Ethiopia.",
+			"question": "How can Jesus be both God and man?",
+			"context": [
+				"The bishops did not want to write a new definition, and did it because the emperor’s officers insisted. It draws on Cyril, on a letter of Pope Leo and on the Syrians."
+			],
+			"decided": [
+				"Christ is “perfect in Godhead and perfect in manhood”.",
+				"He is to be confessed “in two natures”, without confusion, change, division or separation.",
+				"Dioscorus was removed."
+			],
+			"after": [
+				"Many in Egypt and Syria took “two natures” to mean two Christs. The Coptic, Syriac, Armenian and Ethiopian churches never accepted it. Joint statements since the twentieth century say that both sides meant to confess the same Christ."
+			],
+			"passages": [
+				"John 1:14",
+				"Philippians 2:6-7",
+				"Hebrews 4:15",
+				"Mark 13:32"
+			],
+			"assessment": {
+				"text": "The definition says what may not be said more than it explains how the two natures are one. It uses terms of Greek philosophy to guard what it found in scripture. The lasting division shows that it did not persuade everyone who read the same texts.",
+				"confidence": "established"
+			},
+			"sources": [
+				"chalcedon",
+				"price-gaddis",
+				"kelly-doctrines"
+			],
+			"related": [
+				"ephesus-431",
+				"constantinople-553"
+			],
+			"quote": {
+				"text": "one and the same Son and only-begotten, God the Word",
+				"source": "chalcedon"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "constantinople-553",
+			"title": "The Second Council of Constantinople",
+			"year": 553,
+			"date": "553",
+			"place": "Constantinople",
+			"called_by": "The emperor Justinian",
+			"present": "165",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox"
+			],
+			"summary": "Justinian tries to win back the opponents of Chalcedon by condemning three writers long dead. The pope refused at first, and then gave way.",
+			"question": "Can those who reject Chalcedon be won back?",
+			"context": [
+				"The emperor wanted the works of Theodore of Mopsuestia, and some by Theodoret and Ibas, condemned. All three had died in peace with the Church."
+			],
+			"decided": [
+				"The Three Chapters, as these works were called, were condemned.",
+				"One of the Trinity suffered in the flesh."
+			],
+			"after": [
+				"The opponents of Chalcedon were not won back. Some churches of northern Italy broke with Rome over it for more than a century. The condemnation of Origen that is printed with its acts may belong to an earlier meeting."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "It clarified Chalcedon in the direction of Cyril. It failed in what the emperor called it for.",
+				"confidence": "established"
+			},
+			"sources": [
+				"constantinople-553",
+				"kelly-doctrines"
+			],
+			"related": [
+				"chalcedon-451",
+				"constantinople-681"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "toledo-589",
+			"title": "The Third Council of Toledo",
+			"year": 589,
+			"date": "589",
+			"place": "Toledo, in Spain",
+			"called_by": "King Reccared",
+			"present": "About 70",
+			"kind": "regional",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "The Goths of Spain leave the Arian faith, and the words “and the Son” begin their long way into the western creed.",
+			"question": "What must the Goths confess as they leave Arian belief?",
+			"context": [
+				"The Goths had received Christianity in the fourth century from a bishop who did not accept Nicaea, and kept that belief for two hundred years."
+			],
+			"decided": [
+				"The king and his people confess the faith of Nicaea.",
+				"The creed is to be said aloud at mass."
+			],
+			"after": [
+				"The confession says that the Spirit proceeds from the Father and the Son. The addition spread through Spain and Gaul, and Rome took it into the creed in the eleventh century. It is still a chief point between the Catholic and Orthodox churches."
+			],
+			"passages": [
+				"John 15:26"
+			],
+			"assessment": {
+				"text": "That the double procession was taught at Toledo is certain. Whether the creed read there already had the added word is less so, since the copies differ.",
+				"confidence": "probable"
+			},
+			"sources": [
+				"siecienski"
+			],
+			"related": [
+				"constantinople-381",
+				"florence-1439"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "constantinople-681",
+			"title": "The Third Council of Constantinople",
+			"year": 681,
+			"date": "680 to 681",
+			"place": "Constantinople",
+			"called_by": "The emperor Constantine IV",
+			"present": "174",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox"
+			],
+			"summary": "Christ has two wills, one divine and one human. A pope who had written otherwise was condemned by name.",
+			"question": "Did Christ have a human will of his own?",
+			"context": [
+				"Emperors had tried to unite their subjects with the formula of one will in Christ. The prayer in Gethsemane was at the centre of the debate."
+			],
+			"decided": [
+				"There are in Christ “two natural wills, and two natural operations”.",
+				"Those who taught one will were condemned, Pope Honorius among them."
+			],
+			"after": [
+				"By then Egypt and Syria, whose people the formula had been meant to win, were under Muslim rule. The case of Honorius was brought up again in 1870 against the infallibility of the pope."
+			],
+			"passages": [
+				"Matthew 26:39",
+				"John 6:38"
+			],
+			"assessment": {
+				"text": "The council reads Gethsemane as the submission of a real human will. That Honorius was condemned is certain. What he had meant is still debated.",
+				"confidence": "established"
+			},
+			"sources": [
+				"constantinople-681",
+				"kelly-doctrines"
+			],
+			"related": [
+				"constantinople-553",
+				"vatican-1870"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "hieria-754",
+			"title": "The council of Hieria",
+			"year": 754,
+			"date": "754",
+			"place": "Hieria, near Constantinople",
+			"called_by": "The emperor Constantine V",
+			"present": "338",
+			"kind": "disputed",
+			"accepted": [],
+			"summary": "A council called ecumenical by those who held it, which forbade all images of Christ and the saints. A later council cancelled it.",
+			"question": "May Christ be painted?",
+			"context": [
+				"The emperor had written against images himself. No pope or patriarch of the East took part."
+			],
+			"decided": [
+				"Pictures of Christ either divide his natures or mix them, and so are forbidden.",
+				"The making of images is an “unlawful art”."
+			],
+			"after": [
+				"Its acts were read out at Nicaea in 787 in order to be refuted, and that is why they survive."
+			],
+			"passages": [
+				"Exodus 20:4"
+			],
+			"assessment": {
+				"text": "It had more bishops than several councils that are counted. It is not counted because the churches did not receive it, and this shows that numbers did not decide the matter.",
+				"confidence": "established"
+			},
+			"sources": [
+				"hieria",
+				"nicaea-787"
+			],
+			"related": [
+				"nicaea-787"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "nicaea-787",
+			"title": "The Second Council of Nicaea",
+			"year": 787,
+			"date": "787",
+			"place": "Nicaea",
+			"called_by": "The empress Irene, for her son Constantine VI",
+			"present": "Between 300 and 367",
+			"kind": "ecumenical",
+			"accepted": [
+				"catholic",
+				"orthodox"
+			],
+			"summary": "Images may be honoured, and worship is for God alone. It is the last council that both the Catholic and the Orthodox churches count.",
+			"question": "May images be honoured without breaking the commandment?",
+			"context": [
+				"Images had been forbidden for a generation. Defenders such as John of Damascus, who lived under Muslim rule, argued that since God had become visible he could be painted."
+			],
+			"decided": [
+				"Images are to be given “due salutation and honourable reverence”.",
+				"True worship is for the divine nature alone."
+			],
+			"after": [
+				"Images were banned once more from 815 to 843. A poor Latin translation led the Franks to reject the council at first. Most Protestants do not accept it."
+			],
+			"passages": [
+				"Exodus 20:4",
+				"Exodus 25:18"
+			],
+			"assessment": {
+				"text": "The council rests its case on custom and on the incarnation more than on scripture. The difference between honour and worship is clear in its Greek, and was harder to see in practice, as its critics said.",
+				"confidence": "established"
+			},
+			"sources": [
+				"nicaea-787",
+				"hieria"
+			],
+			"related": [
+				"hieria-754"
+			],
+			"quote": {
+				"text": "not indeed that true worship of faith",
+				"source": "nicaea-787"
+			},
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "constantinople-869",
+			"title": "The councils of 869 and 879",
+			"year": 869,
+			"date": "869 to 870, and 879 to 880",
+			"place": "Constantinople",
+			"called_by": "The emperor Basil I, both times",
+			"present": "102 at the first",
+			"kind": "disputed",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "Two councils ten years apart, one against the patriarch Photius and one for him. Rome counts the first, and many Orthodox honour the second.",
+			"question": "Who was the lawful patriarch of Constantinople?",
+			"context": [
+				"Photius had replaced Ignatius as patriarch, and the pope had taken the side of Ignatius."
+			],
+			"decided": [
+				"The first council removed Photius.",
+				"The second restored him, with the pope’s legates present, and forbade additions to the creed."
+			],
+			"after": [
+				"From here on the two churches no longer have the same list of councils."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "The Catholic list has counted the council of 869 as the eighth since the Middle Ages. It is a good example of a list being settled long after the event.",
+				"confidence": "established"
+			},
+			"sources": [
+				"dvornik"
+			],
+			"related": [
+				"nicaea-787",
+				"florence-1439"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "lateran-1215",
+			"title": "The Fourth Lateran Council",
+			"year": 1215,
+			"date": "1215",
+			"place": "Rome",
+			"called_by": "Pope Innocent III",
+			"present": "More than 400 bishops",
+			"kind": "western",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "The largest council of the Middle Ages. It gave the change in the bread and wine its lasting name, and made rules for Jews and Muslims.",
+			"question": "How should the western Church be reformed and its teaching stated?",
+			"context": [
+				"It met at the height of the pope’s power, with crusades under way in the East and in southern France."
+			],
+			"decided": [
+				"The bread and wine are changed in substance into the body and blood of Christ.",
+				"Every adult is to confess and to receive communion once a year.",
+				"Jews and Muslims must wear clothes that set them apart."
+			],
+			"after": [
+				"The rule on dress was carried out unevenly and led to badges for Jews in several countries. The Second Vatican Council spoke of both peoples in a very different way."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "Its importance for western teaching and practice is not in doubt. Its laws on Jews and Muslims are part of its record as well.",
+				"confidence": "established"
+			},
+			"sources": [
+				"lateran-1215",
+				"tanner"
+			],
+			"related": [
+				"trent",
+				"vatican-1965"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "florence-1439",
+			"title": "The Council of Florence",
+			"year": 1439,
+			"date": "1438 to 1445",
+			"place": "Ferrara and Florence",
+			"called_by": "Pope Eugene IV",
+			"present": "Latin and Greek bishops, with the emperor John VIII",
+			"kind": "western",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "The Greek and Latin churches sign a union under the threat of the Ottomans. The Greek people would not have it.",
+			"question": "Can the churches of East and West be one again?",
+			"context": [
+				"The emperor needed help for Constantinople. The delegates argued for months about the Spirit and the added words in the creed."
+			],
+			"decided": [
+				"The Spirit proceeds from the Father and the Son, and the Greek and Latin ways of saying it mean the same.",
+				"The pope has the first place over the whole world.",
+				"A list of the books of the Bible, with the deuterocanonical ones."
+			],
+			"after": [
+				"Mark of Ephesus refused to sign, and is a saint of the Orthodox Church. Constantinople fell in 1453, and the union with it."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "On paper it ended the division. It failed because it was agreed under pressure and never received.",
+				"confidence": "established"
+			},
+			"sources": [
+				"florence",
+				"siecienski"
+			],
+			"related": [
+				"toledo-589",
+				"trent"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "trent",
+			"title": "The Council of Trent",
+			"year": 1545,
+			"date": "1545 to 1563, in three periods",
+			"place": "Trent, in the Alps",
+			"called_by": "Pope Paul III",
+			"present": "From about 30 at the start to more than 200",
+			"kind": "western",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "The Catholic answer to the Reformation, on scripture, justification and the sacraments, and the first Catholic council to settle the list of books.",
+			"question": "What does the Catholic Church teach against the reformers?",
+			"context": [
+				"Luther had broken with Rome a generation before. Protestants were invited, and few came."
+			],
+			"decided": [
+				"Scripture and tradition are received with equal devotion.",
+				"The list of books includes the deuterocanonical ones, on pain of being cut off.",
+				"A person is justified by grace, with faith, hope and love, and not by faith alone."
+			],
+			"after": [
+				"It shaped Catholic life for four centuries. The vote on the list of books was not unanimous: fewer than half of those present voted for the penalty that goes with it."
+			],
+			"passages": [
+				"James 2:24",
+				"Romans 3:28"
+			],
+			"assessment": {
+				"text": "Its teaching on justification is more careful than its critics often say. On the canon it made binding what Florence had listed.",
+				"confidence": "established"
+			},
+			"sources": [
+				"trent-4",
+				"trent-6",
+				"jedin"
+			],
+			"related": [
+				"florence-1439",
+				"vatican-1870"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "vatican-1870",
+			"title": "The First Vatican Council",
+			"year": 1870,
+			"date": "1869 to 1870",
+			"place": "Rome",
+			"called_by": "Pope Pius IX",
+			"present": "About 700 at its largest",
+			"kind": "western",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "The pope is declared infallible when he defines a doctrine for the whole Church. A number of bishops left before the vote.",
+			"question": "Can the pope teach without error on his own?",
+			"context": [
+				"The pope was about to lose Rome to the new kingdom of Italy. Many bishops thought the definition wrong or untimely, and historians pointed to the case of Honorius."
+			],
+			"decided": [
+				"The pope has full power over every church.",
+				"When he defines a teaching on faith or morals from his chair, he is kept from error."
+			],
+			"after": [
+				"War broke off the council. The Old Catholic churches separated over the definition. It has been used openly once since, in 1950, for the taking up of Mary into heaven."
+			],
+			"passages": [
+				"Matthew 16:18-19",
+				"Luke 22:32"
+			],
+			"assessment": {
+				"text": "The definition is narrower than most people suppose. That the whole Church had always held it was disputed at the council itself.",
+				"confidence": "established"
+			},
+			"sources": [
+				"vatican-1",
+				"tanner"
+			],
+			"related": [
+				"constantinople-681",
+				"vatican-1965"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		},
+		{
+			"id": "vatican-1965",
+			"title": "The Second Vatican Council",
+			"year": 1965,
+			"date": "1962 to 1965",
+			"place": "Rome",
+			"called_by": "Pope John XXIII, then Paul VI",
+			"present": "More than 2,000 bishops",
+			"kind": "western",
+			"accepted": [
+				"catholic"
+			],
+			"summary": "The Catholic Church turns to other churches and other faiths. It says that Muslims adore the one God, and rejects blaming the Jews for the death of Jesus.",
+			"question": "How should the Church speak to the modern world?",
+			"context": [
+				"Bishops came from every continent for the first time. Observers from other churches had seats."
+			],
+			"decided": [
+				"Mass may be said in the languages of the people.",
+				"Other churches have true gifts of grace, and religious freedom is a right.",
+				"Muslims “adore the one God”, and the death of Jesus cannot be charged against all Jews."
+			],
+			"after": [
+				"In 1965 the pope and the patriarch of Constantinople withdrew the condemnations of 1054. Some Catholics rejected the council, and how much it changed is still debated."
+			],
+			"passages": [],
+			"assessment": {
+				"text": "It changed the tone and practice of the Catholic Church more than any council since Trent. It defined no new dogma.",
+				"confidence": "established"
+			},
+			"sources": [
+				"nostra-aetate",
+				"tanner"
+			],
+			"related": [
+				"lateran-1215",
+				"vatican-1870"
+			],
+			"review": "pending",
+			"updated": "2026-12-25"
+		}
+	]
+}

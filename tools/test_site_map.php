@@ -139,6 +139,7 @@ require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
 require TBE_DIR . '/inc/prophecies.php';
 require TBE_DIR . '/inc/lost-books.php';
+require TBE_DIR . '/inc/history.php';
 require TBE_DIR . '/inc/questions.php';
 require TBE_DIR . '/inc/words.php';
 require TBE_DIR . '/inc/interlinear.php';
