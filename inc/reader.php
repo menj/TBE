@@ -443,9 +443,9 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	$jps   = TBE_Bible::jps( $slug, $chapter );
 	$sp    = $jps ? tbe_sp_column( $slug, $chapter ) : array();
 	// The Torah opens in the Samaritan Hebrew alone (owner decision, 20 December 2026); the reader's own choice is kept under its own key.
-	$view  = $sp ? 'spo' : 'esv';
-	$out  .= ( $jps ? tbe_parallel_toolbar( (bool) $sp, $view ) : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . ( $jps ? ' data-tbe-view="' . esc_attr( $view ) . '"' . ( $sp ? ' data-tbe-view-store="tbe-view-torah"' : '' ) : '' ) . '>' . ( $sp ? tbe_sp_intro( $slug, $chapter ) : '' ) . ( $jps ? tbe_parallel_head() : '' ) . tbe_render_verses( $verses, $starts, $covered, $slug, $chapter, $jps, $sp ) . '</div>';
-	$out  .= tbe_render_chapter_nav( $slug, $chapter );
+	$view = $sp ? 'spo' : 'esv';
+	$out .= ( $jps ? tbe_parallel_toolbar( (bool) $sp, $view ) : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . ( $jps ? ' data-tbe-view="' . esc_attr( $view ) . '"' . ( $sp ? ' data-tbe-view-store="tbe-view-torah"' : '' ) : '' ) . '>' . ( $sp ? tbe_sp_intro( $slug, $chapter ) : '' ) . ( $jps ? tbe_parallel_head() : '' ) . tbe_render_verses( $verses, $starts, $covered, $slug, $chapter, $jps, $sp ) . '</div>';
+	$out .= tbe_render_chapter_nav( $slug, $chapter );
 	return $out . '</div>';
 }
 

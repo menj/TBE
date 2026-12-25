@@ -21,7 +21,7 @@ function check( $ok, $label ) {
 }
 $reader = (string) file_get_contents( $root . '/inc/reader.php' );
 $css    = (string) file_get_contents( $root . '/assets/css/reader.css' );
-check( false !== strpos( $reader, "\$view  = \$sp ? 'spo' : 'esv';" ), 'a chapter with a Samaritan column opens in the Samaritan view alone; the others open in the ESV' );
+check( false !== strpos( $reader, "\$view = \$sp ? 'spo' : 'esv';" ), 'a chapter with a Samaritan column opens in the Samaritan view alone; the others open in the ESV' );
 check( false !== strpos( $reader, 'data-tbe-view-store="tbe-view-torah"' ), 'the reader\'s choice is kept under its own key, so an earlier ESV choice does not hide the default' );
 check( false !== strpos( $reader, "'spo'  => __( 'Samaritan · Hebrew'" ) && false !== strpos( $reader, "'sp'   => __( 'Samaritan beside ESV'" ), 'the toolbar offers Samaritan · Hebrew and Samaritan beside ESV' );
 check( false !== strpos( $reader, "unset( \$views['spo'], \$views['sp'] )" ), 'outside the Torah the Samaritan buttons are not offered' );
