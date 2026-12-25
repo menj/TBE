@@ -134,6 +134,8 @@ function tbe_seo_route_description( array $request ): string {
 			return tbe_seo_clip( '' !== $text ? $text : $request['entry']['n'] . ': ' . tbe_encyclopedia_sentence( $request['entry'], TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) . ' ' . __( 'Every verse, the Hebrew and Greek, and the family.', 'tbe-child' ) );
 		case 'difficulty':
 			return (string) $request['difficulty']['summary'];
+		case 'prophecy':
+			return (string) $request['prophecy']['summary'];
 		case 'narrative':
 			return (string) $request['narrative']['summary'];
 		case 'witness':
@@ -165,6 +167,7 @@ function tbe_seo_route_description( array $request ): string {
 		'evidence'           => __( 'Propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, the words, the variants and an assessment.', 'tbe-child' ),
 		'witnesses'          => __( 'The New Testament papyri, the great codices and the Hebrew manuscripts behind this site: their dates, where they were found, and where they are now.', 'tbe-child' ),
 		'difficulties'       => __( 'Places where two passages of the Bible do not seem to agree, with the proposed harmonies, the critical responses, the manuscripts and an assessment.', 'tbe-child' ),
+		'prophecies'         => __( 'Old Testament passages read of the Messiah: each in its own setting, in the New Testament, and as Jewish, Christian, Muslim and critical readers see it.', 'tbe-child' ),
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'concordance'        => __( 'Every place a Hebrew or Greek word of the Bible is used: search by meaning, Strong\'s number or grammar, and see the word, its form and the verse.', 'tbe-child' ),
 		'word-frequency'     => __( 'How often each Hebrew and Greek word is used in a testament, a book or a chapter of the Bible, and which words stand out there.', 'tbe-child' ),

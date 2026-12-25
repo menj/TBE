@@ -1,6 +1,6 @@
 /*
  * The Biblical Difficulties database and the pages that compare the ancient texts of the Old Testament (0.10.69):
- * /difficulties/, its pages, /manuscripts/hebrew/{id}/ and, since 0.10.70, /manuscripts/witnesses/. Cards, labels and the summary are those of evidence.css.
+ * /difficulties/ and /prophecies/ (0.10.71), their pages, /manuscripts/hebrew/{id}/ and, since 0.10.70, /manuscripts/witnesses/. Cards, labels and the summary are those of evidence.css.
  */
 
 .tbe-difficulty__refs { font-family: var(--tbe-ui); font-size: 0.82rem; color: var(--tbe-muted); }

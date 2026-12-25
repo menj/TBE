@@ -510,15 +510,16 @@ function tbe_ld_graph(): array {
 				),
 			);
 		}
-	} elseif ( $request && 'difficulties' === $request['view'] ) {
-		$trail[] = array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );
+	} elseif ( $request && in_array( $request['view'], array( 'difficulties', 'prophecies' ), true ) ) {
+		$class   = 'prophecies' === $request['view'] ? 'TBE_Prophecies' : 'TBE_Difficulties';
+		$trail[] = array( 'prophecies' === $request['view'] ? __( 'Messianic prophecies', 'tbe-child' ) : __( 'Biblical difficulties', 'tbe-child' ), $class::url() );
 		$parts   = array();
-		foreach ( array_values( TBE_Difficulties::all() ) as $i => $each ) {
+		foreach ( array_values( $class::all() ) as $i => $each ) {
 			$parts[] = array(
 				'@type'    => 'ListItem',
 				'position' => $i + 1,
 				'name'     => (string) $each['title'],
-				'url'      => TBE_Difficulties::url( (string) $each['id'] ),
+				'url'      => $class::url( (string) $each['id'] ),
 			);
 		}
 		$page['@type']      = 'CollectionPage';
@@ -527,7 +528,7 @@ function tbe_ld_graph(): array {
 			'numberOfItems'   => count( $parts ),
 			'itemListElement' => $parts,
 		);
-	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative' ), true ) ) {
+	} elseif ( $request && in_array( $request['view'], array( 'difficulty', 'comparison', 'narrative', 'prophecy' ), true ) ) {
 		// One article on several passages, on one verse in several texts, or on one narrative in several writers.
 		$each = $request[ $request['view'] ];
 		if ( 'comparison' === $request['view'] ) {
@@ -540,6 +541,11 @@ function tbe_ld_graph(): array {
 			$above   = array( __( 'Gospel parallels', 'tbe-child' ), TBE_Gospels::url() );
 			$name    = (string) $each['title'];
 			$refs    = TBE_Gospel_Tools::refs( $each );
+		} elseif ( 'prophecy' === $request['view'] ) {
+			$address = TBE_Prophecies::url( (string) $each['id'] );
+			$above   = array( __( 'Messianic prophecies', 'tbe-child' ), TBE_Prophecies::url() );
+			$name    = (string) $each['title'];
+			$refs    = TBE_Prophecies::refs( $each );
 		} else {
 			$address = TBE_Difficulties::url( (string) $each['id'] );
 			$above   = array( __( 'Biblical difficulties', 'tbe-child' ), TBE_Difficulties::url() );

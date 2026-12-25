@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.71
+
+The Messianic prophecies, and nineteen studies under Prophetology, 25 December 2026. Nothing removed, nothing renamed.
+
+### Added
+- **The Messianic prophecies** at `/prophecies/` (`inc/prophecies.php`, `data/prophecies/`): 32 passages that have been read of the Messiah. They are grouped by what the New Testament does with them: said to be fulfilled, applied to Jesus, or read so only later. Each page gives the passages from the ESV, the setting, the use in the New Testament, the Jewish, Christian, Muslim and critical readings where there are any, the text and its translation, an assessment, a summary to quote and the sources. It filters by use, book, words, evidence and reception.
+- **Nineteen studies under Prophetology** at `/prophetology/{study}/`, in four groups: the prophet like Moses (five), the Paraclete (three), Ishmael and his descendants (five), and prophets and their calling (six). They have the shape of the studies of Biblical Ethics.
+- Chapters, verse pages, the Bible search, the site map, the XML sitemap, the questions index, the footer and the home page link to the new pages.
+- Fifty-four sources, ancient and modern, and `tools/test_prophecies.php`.
+
+### Changed
+- On a phone, the names of the writers in the comparisons of the Gospel narratives, which only screen readers read out, no longer wrap letter by letter.
+
 ## 0.10.70
 
 The crucifixion and the resurrection point by point, the Greek of the Gospels in line, translations and files for the Gospel parallels, and pages on the manuscripts themselves, 24 December 2026. Nothing removed, nothing renamed.

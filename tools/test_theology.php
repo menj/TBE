@@ -62,6 +62,7 @@ require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
+require TBE_DIR . '/inc/prophecies.php';
 require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/text-comparisons.php';
 require TBE_DIR . '/inc/witnesses.php';
@@ -130,7 +131,7 @@ foreach ( TBE_Theology::sections() as $id => $s ) {
 		check( isset( $all[ $path ] ) || ( str_contains( $path, '/' ) && null !== TBE_Hubs::topic( ...explode( '/', $path ) ) ), "$id: related $path" );
 	}
 	foreach ( $s['links'] as $l ) {
-		check( in_array( explode( '/', $l[0] )[1], array( 'bible', 'manuscripts', 'parallels', 'septuagint', 'which-bible', 'words-of-jesus' ), true ), "$id: link $l[0]" );
+		check( in_array( explode( '/', $l[0] )[1], array( 'bible', 'manuscripts', 'parallels', 'prophecies', 'septuagint', 'which-bible', 'words-of-jesus' ), true ), "$id: link $l[0]" );
 	}
 	foreach ( $s['questions'] as $q ) {
 		$at = "$id#{$q['id']}";

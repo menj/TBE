@@ -1,0 +1,1964 @@
+{
+	"prophecies": [
+		{
+			"id": "offspring-of-the-woman",
+			"title": "The offspring of the woman",
+			"question": "Is Genesis 3:15 the first promise of a saviour?",
+			"summary": "God’s words to the serpent in Genesis 3:15: a curse in the story, an old Jewish reading, and the later Christian reading of it as the first gospel.",
+			"use": "later",
+			"passages": [
+				{
+					"ref": "Genesis 3:15",
+					"note": "Spoken to the serpent, between the curse on it and the words to the woman."
+				},
+				{
+					"ref": "Romans 16:20",
+					"note": "Paul seems to echo the verse, and speaks of “your feet”, the feet of believers."
+				}
+			],
+			"context": [
+				"The verse stands in a list of curses. It explains why people and snakes are enemies: each strikes the other where it can, head or heel.",
+				"The Hebrew word for offspring is singular in form and is used for many descendants as for one. The same verb is used for both blows."
+			],
+			"nt": "The New Testament never quotes the verse as a prophecy of Jesus. Romans 16:20 comes nearest, “The God of peace will soon crush Satan under your feet”, and there it is the church that treads him down.",
+			"readings": [
+				{
+					"name": "Christian",
+					"text": "From Justin and Irenaeus in the second century the verse was read of Christ, with Mary set beside Eve. It came to be called the first gospel."
+				},
+				{
+					"name": "Jewish",
+					"text": "The Aramaic Targums read the offspring as those who keep the Torah, and look to healing in the days of the Messiah."
+				},
+				{
+					"name": "Critical",
+					"text": "Most commentators take it as a story about how things came to be, not as a prediction."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "In its setting the verse speaks of a lasting struggle and does not name a victor. The reading of it as a promise of one saviour is old, but it is later than the New Testament.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wenham-genesis",
+				"irenaeus-5-19",
+				"collins-scepter"
+			],
+			"related": [
+				"offspring-of-abraham"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"peccatism/origin-of-sin"
+			]
+		},
+		{
+			"id": "offspring-of-abraham",
+			"title": "The offspring of Abraham",
+			"question": "Is the offspring of Abraham one person or a people?",
+			"summary": "Genesis promises Abraham descendants without number. Paul reads the word offspring as one person, Christ. Both readings and the grammar behind them.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Genesis 22:17-18",
+					"note": "The blessing after the binding of Isaac."
+				},
+				{
+					"ref": "Genesis 12:3",
+					"note": "The first form of the promise."
+				},
+				{
+					"ref": "Galatians 3:16",
+					"note": "Paul argues from the singular."
+				}
+			],
+			"context": [
+				"The promise is of descendants “as the stars of heaven and as the sand that is on the seashore”, and through them a blessing for “all the nations of the earth”."
+			],
+			"nt": "Paul writes: “It does not say, “And to offsprings,” referring to many, but referring to one, “And to your offspring,” who is Christ.” A few verses later, in Galatians 3:29, he calls all who belong to Christ the offspring of Abraham, so he knew the collective sense too.",
+			"readings": [
+				{
+					"name": "Paul’s argument",
+					"text": "The promise ran through one line to one heir, and others share in it by belonging to him. Arguing from a single word was a known way of reading Scripture."
+				},
+				{
+					"name": "Jewish",
+					"text": "The offspring is Israel, and the nations will bless themselves by its name."
+				},
+				{
+					"name": "Critical",
+					"text": "The Hebrew noun is regularly collective, and the stars and the sand leave no doubt of the sense in Genesis."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "In Genesis the offspring are many. Paul’s point is a theological reading of the form of the word, and not what the sentence says in its own place.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"wenham-genesis",
+				"fung",
+				"juel"
+			],
+			"related": [
+				"offspring-of-the-woman",
+				"star-out-of-jacob"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/the-blessing-of-ishmael"
+			]
+		},
+		{
+			"id": "scepter-of-judah",
+			"title": "The scepter of Judah",
+			"question": "Who is to come in Genesis 49:10?",
+			"summary": "Jacob’s blessing of Judah and its puzzling word shiloh: tribute, a place, or the Messiah, in the versions, the Talmud and the New Testament.",
+			"use": "later",
+			"passages": [
+				{
+					"ref": "Genesis 49:8-10",
+					"note": "From the blessing of Jacob on his twelve sons."
+				},
+				{
+					"ref": "Revelation 5:5",
+					"note": "The title “the Lion of the tribe of Judah” comes from this blessing."
+				}
+			],
+			"context": [
+				"Jacob speaks of what will become of the tribes. Judah is given rule over his brothers, which fits the kingdom of David and his house.",
+				"The word <em>shiloh</em> in verse 10 is obscure. The ESV reads it as two words, “until tribute comes to him”."
+			],
+			"nt": "The verse itself is never quoted in the New Testament. Revelation takes the lion from the same blessing and applies it to Jesus.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Targum Onkelos has the Messiah come, for the kingdom is his. In the Babylonian Talmud the school of Rabbi Sheila says that Shiloh is the name of the Messiah."
+				},
+				{
+					"name": "Christian",
+					"text": "The rule of Judah ended with Herod, a king of foreign descent, and so the one to come was Jesus. Justin already argues in this way."
+				},
+				{
+					"name": "Critical",
+					"text": "The poem praises the rule of David’s house, and probably comes from its time."
+				}
+			],
+			"text": "The other readings are “until Shiloh comes”, as in the KJV, “until he comes to Shiloh”, the town, and “until he comes to whom it belongs”, which the Greek and Syriac support.",
+			"variants": [],
+			"assessment": {
+				"text": "The verse was read of a coming king long before Christianity: a scroll from Qumran does so too. What the word means is still uncertain, and the historical argument from Herod does not fit well, since no king of Judah had ruled for most of the six centuries before him.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"talmud-sanhedrin",
+				"onkelos",
+				"collins-scepter",
+				"wenham-genesis",
+				"justin-apology-1"
+			],
+			"related": [
+				"star-out-of-jacob",
+				"house-of-david"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "star-out-of-jacob",
+			"title": "The star out of Jacob",
+			"question": "Who is the star that Balaam saw?",
+			"summary": "Balaam sees a star come out of Jacob. David, Bar Kokhba and Jesus have all been read into Numbers 24:17. The verse in its setting and its history.",
+			"use": "later",
+			"passages": [
+				{
+					"ref": "Numbers 24:17-19",
+					"note": "The last blessing of Balaam, the foreign seer whom the king of Moab hired to curse Israel."
+				},
+				{
+					"ref": "Matthew 2:2",
+					"note": "The wise men have seen “his star”. Matthew does not quote Balaam."
+				}
+			],
+			"context": [
+				"Balaam speaks of what he sees far off: “a star shall come out of Jacob, and a scepter shall rise out of Israel”. This ruler crushes Moab and takes Edom, as David does in 2 Samuel 8."
+			],
+			"nt": "No New Testament book quotes the verse. The star of Matthew 2 may recall it, but Matthew, who often says that Scripture is fulfilled, does not say so here.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The scrolls from Qumran read the star and the scepter as coming leaders. According to later rabbinic tradition Rabbi Akiva applied the verse to Simon, the leader of the revolt of 132, who was called Bar Kokhba, son of the star."
+				},
+				{
+					"name": "Christian",
+					"text": "Justin and later writers join the star to Matthew’s and read the verse of Jesus."
+				},
+				{
+					"name": "Critical",
+					"text": "The oracle praises David’s victories over Moab and Edom."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The verse fits David closely. The hope for a second ruler of the same kind is an early Jewish reading, which Christians took over.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"levine-numbers",
+				"collins-scepter",
+				"justin-trypho"
+			],
+			"related": [
+				"scepter-of-judah",
+				"house-of-david"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/prophets-beyond-israel"
+			]
+		},
+		{
+			"id": "prophet-like-moses",
+			"title": "The prophet like Moses",
+			"question": "Whom does Moses promise in Deuteronomy 18?",
+			"summary": "Deuteronomy 18 promises a prophet like Moses. A line of prophets, one figure to come, Jesus, or Muhammad: the readings and what they rest on.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Deuteronomy 18:15",
+					"note": "Moses to Israel."
+				},
+				{
+					"ref": "Deuteronomy 18:18",
+					"note": "God to Moses."
+				},
+				{
+					"ref": "Deuteronomy 34:10",
+					"note": "The end of the book."
+				},
+				{
+					"ref": "John 6:14",
+					"note": "The crowd after the feeding of the five thousand."
+				},
+				{
+					"ref": "Acts 3:22-23",
+					"note": "Peter in the temple."
+				},
+				{
+					"ref": "Acts 7:37",
+					"note": "Stephen before the council."
+				}
+			],
+			"context": [
+				"The chapter lists the leaders of Israel: judges, the king, the priests and the prophet. Just before the promise it forbids diviners and those who ask the dead. Israel will not need them, because God will send a prophet “from among you, from your brothers”. The next verses say how to test a prophet, and so suppose that there will be more than one."
+			],
+			"nt": "Peter applies the promise to Jesus in Acts 3:22-23. In John the crowd says “This is indeed the Prophet who is to come into the world!” John the Baptist is asked whether he is the Prophet, apart from the question whether he is the Christ, so some kept the two apart.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Rashi reads it of prophet after prophet through the ages. Maimonides says the same: Israel is promised prophets, so that it does not go to diviners."
+				},
+				{
+					"name": "Christian",
+					"text": "The singular and the end of Deuteronomy, “there has not arisen a prophet since in Israel like Moses”, point to one who was still to come, and he is Jesus."
+				},
+				{
+					"name": "Muslim",
+					"text": "From the early centuries of Islam the brothers of Israel have been read as the children of Ishmael, and the prophet as Muhammad, who like Moses brought a law and led a people. Maimonides answers this reading in his letter to Yemen."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The setting favours a line of prophets. The hope for one great prophet is an early reading and is older than Christianity. The studies linked below take up the words “from your brothers” and each reading in turn.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp",
+				"allison-moses",
+				"teeple",
+				"rashi",
+				"maimonides-yemen",
+				"tabari-religion"
+			],
+			"related": [
+				"star-out-of-jacob",
+				"elijah-and-the-messenger"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/deuteronomy-18",
+				"prophetology/from-your-brothers",
+				"prophetology/waiting-for-the-prophet",
+				"prophetology/moses-and-jesus",
+				"prophetology/moses-and-muhammad"
+			]
+		},
+		{
+			"id": "house-of-david",
+			"title": "A son for David",
+			"question": "Who is the son promised to David?",
+			"summary": "Nathan promises David a son whose throne will last for ever. Solomon, the dynasty and the Messiah in 2 Samuel 7, and its use in Hebrews.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "2 Samuel 7:12-16",
+					"note": "Nathan’s words to David, who wanted to build a temple."
+				},
+				{
+					"ref": "Hebrews 1:5",
+					"note": "Applied to Jesus."
+				},
+				{
+					"ref": "Psalm 89:38-39",
+					"note": "A later psalm complains that the promise has failed."
+				}
+			],
+			"context": [
+				"The son will build the temple that David may not build: “He shall build a house for my name”. This is Solomon. God adds “When he commits iniquity, I will discipline him with the rod of men”, so the words cover kings who do wrong.",
+				"The house of David ruled Judah for about four centuries, until 586 BCE. Psalm 89 asks how the promise can stand when the king has been “cast off and rejected”."
+			],
+			"nt": "Hebrews quotes one line, “I will be to him a father, and he shall be to me a son”, and leaves out the line about iniquity that follows it.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The promise holds. The line of David will be restored in the Messiah."
+				},
+				{
+					"name": "Christian",
+					"text": "Solomon is the first fulfilment and Jesus the last, since only he reigns for ever."
+				},
+				{
+					"name": "Critical",
+					"text": "The promise speaks for the ruling house. After the fall of Jerusalem it became the root of the hope for a Messiah."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The passage is about Solomon and his successors. The hope for a coming son of David grew from it because the throne was empty.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"mccarter-2",
+				"collins-scepter",
+				"juel"
+			],
+			"related": [
+				"you-are-my-son",
+				"shoot-of-jesse",
+				"scepter-of-judah"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "you-are-my-son",
+			"title": "You are my Son",
+			"question": "Whom does God call his son in Psalm 2?",
+			"summary": "Psalm 2 calls the king in Zion God’s son. The enthronement of the kings of Judah, and the use of the verse for the baptism and resurrection of Jesus.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Psalm 2:6-9",
+					"note": "The king repeats what God has decreed."
+				},
+				{
+					"ref": "Acts 13:33",
+					"note": "Paul in Antioch, of the raising of Jesus."
+				},
+				{
+					"ref": "Hebrews 1:5",
+					"note": "Of his rank above the angels."
+				},
+				{
+					"ref": "Mark 1:11",
+					"note": "The voice at the baptism echoes it."
+				}
+			],
+			"context": [
+				"The psalm is about a king whom God has set “on Zion, my holy hill”. “You are my Son; today I have begotten you” is what God says to him on the day he becomes king. The word today shows that he was not a son in this sense before."
+			],
+			"nt": "Acts reads the psalm as fulfilled when God raised Jesus: “this he has fulfilled to us their children by raising Jesus”. Mark joins its words to Isaiah 42 at the baptism.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The king is David, in Rashi’s reading, or the Messiah, in the Talmud and other older sources, as Rashi himself reports."
+				},
+				{
+					"name": "Christian",
+					"text": "The psalm speaks of the Son of God, whose sonship was made known at the resurrection."
+				},
+				{
+					"name": "Critical",
+					"text": "It is a psalm for the enthronement of a king in Jerusalem. That a god calls the king his son was common language for kings."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The psalm is about the king of Judah. That Acts ties “today” to the resurrection shows an early way of speaking about when Jesus became Son, which later doctrine explained otherwise.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"craigie",
+				"collins-scepter",
+				"dunn-christology",
+				"rashi"
+			],
+			"related": [
+				"house-of-david",
+				"sit-at-my-right-hand"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "not-abandoned-to-sheol",
+			"title": "Not abandoned to Sheol",
+			"question": "Does Psalm 16 foretell a resurrection?",
+			"summary": "Psalm 16 trusts that God will not give up his faithful one to the grave. Peter reads it as a prophecy of the resurrection, with the help of the Greek.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Psalm 16:9-10",
+					"note": "A psalm of trust."
+				},
+				{
+					"ref": "Acts 2:27-31",
+					"note": "Peter at Pentecost."
+				},
+				{
+					"ref": "Acts 13:35-37",
+					"note": "Paul uses the same argument."
+				}
+			],
+			"context": [
+				"The speaker feels safe with God: “you will not abandon my soul to Sheol, or let your holy one see corruption”. In the psalms to be kept from Sheol usually means not to die now."
+			],
+			"nt": "Peter argues that David cannot have meant himself, since “he both died and was buried, and his tomb is with us to this day”. So David “foresaw and spoke about the resurrection of the Christ”.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "David speaks of himself: God will save his life and keep him from the punishment of the wicked."
+				},
+				{
+					"name": "Christian",
+					"text": "The words go beyond what was true of David, and were fulfilled when Jesus rose before his body decayed."
+				},
+				{
+					"name": "Critical",
+					"text": "The psalm speaks of rescue from an early death. The argument in Acts depends on the Greek translation."
+				}
+			],
+			"text": "The Hebrew word <em>shachat</em> is the usual word for the pit, the grave. The Greek translators took it from a verb that means to spoil, and wrote decay. The ESV follows them with “corruption”.",
+			"variants": [],
+			"assessment": {
+				"text": "The psalm is a prayer of trust by someone who hopes to live. Peter’s argument needs the word decay, which the Hebrew does not clearly have.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"craigie",
+				"fitzmyer-acts",
+				"juel"
+			],
+			"related": [
+				"you-are-my-son",
+				"the-sign-of-jonah"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "forsaken",
+			"title": "My God, why have you forsaken me?",
+			"question": "Is Psalm 22 a prophecy of the crucifixion?",
+			"summary": "Psalm 22 is the prayer of a sufferer whom God saves. The Gospels tell the death of Jesus in its words. The psalm, the Gospels and one disputed verb.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Psalm 22:1",
+					"note": "The opening."
+				},
+				{
+					"ref": "Psalm 22:16-18",
+					"note": "The enemies."
+				},
+				{
+					"ref": "Psalm 22:24",
+					"note": "The turn: God has heard."
+				},
+				{
+					"ref": "Mark 15:34",
+					"note": "The last words of Jesus in Mark."
+				},
+				{
+					"ref": "John 19:24",
+					"note": "The soldiers and the clothes."
+				}
+			],
+			"context": [
+				"The psalm complains and then gives thanks. The speaker is mocked, sick and surrounded, and his clothes are shared out as if he were dead. Then God answers: “he has not hidden his face from him, but has heard, when he cried to him”. Nothing in it is put in the future as a prediction."
+			],
+			"nt": "Mark gives the first line in Aramaic as the last words of Jesus and takes the mocking and the casting of lots from the psalm. John alone says that the soldiers did this “to fulfill the Scripture”. No New Testament writer quotes the line about hands and feet.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "David speaks, or Israel in exile speaks through him."
+				},
+				{
+					"name": "Christian",
+					"text": "David wrote more than he knew, and what he wrote came to pass in detail on the cross."
+				},
+				{
+					"name": "Critical",
+					"text": "The first Christians understood the death of Jesus through the psalms of the suffering righteous, and told it in their words. How far the details were remembered and how far they came from the psalm cannot be settled in each case."
+				}
+			],
+			"text": "",
+			"variants": [
+				{
+					"ref": "Psalm 22:16",
+					"passage": "hebrew/psalm-22-16",
+					"note": "The verb in verse 16 is disputed: “they have pierced my hands and feet”, or “like a lion”."
+				}
+			],
+			"assessment": {
+				"text": "The psalm is a prayer and not a prediction. It shaped how the crucifixion was told. The likeness is real, and it can be explained from either side.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"craigie",
+				"brown-death",
+				"tov",
+				"hays-echoes"
+			],
+			"related": [
+				"the-righteous-sufferer",
+				"the-friend-who-ate-my-bread",
+				"the-one-they-pierced"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-friend-who-ate-my-bread",
+			"title": "The friend who ate my bread",
+			"question": "Does Psalm 41 foretell Judas?",
+			"summary": "A sick man complains of a friend who turned on him. John applies the line to Judas. What the rest of Psalm 41 says about the speaker.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Psalm 41:9",
+					"note": "The complaint."
+				},
+				{
+					"ref": "Psalm 41:4",
+					"note": "The speaker confesses his own sin."
+				},
+				{
+					"ref": "John 13:18",
+					"note": "Jesus at the last supper."
+				}
+			],
+			"context": [
+				"The speaker is ill, and his enemies hope that he will die. Even his friend has “lifted his heel against me”. He prays: “heal me, for I have sinned against you!”"
+			],
+			"nt": "In John, Jesus says that “the Scripture will be fulfilled” and quotes the line about bread. He leaves out the words “in whom I trusted”, since John says that he knew from the beginning who would betray him.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "David speaks of his own illness and of a counsellor who betrayed him, often said to be Ahithophel."
+				},
+				{
+					"name": "Christian",
+					"text": "David’s betrayal is a pattern that was repeated and completed in Jesus."
+				},
+				{
+					"name": "Critical",
+					"text": "A line from a prayer was found to fit. The psalm as a whole cannot be spoken by Jesus as Christians see him, because of verse 4."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "John uses one verse as a pattern and not the psalm as a prediction. The confession of sin in verse 4 shows the limit of the application.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"craigie",
+				"brown-john"
+			],
+			"related": [
+				"the-righteous-sufferer",
+				"forsaken"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-righteous-sufferer",
+			"title": "Hated without a cause",
+			"question": "Why do the Gospels quote Psalm 69 so often?",
+			"summary": "Zeal for the house, hatred without cause, sour wine to drink: Psalm 69 in the Gospels, and the verses of it that nobody applied to Jesus.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Psalm 69:4-5",
+					"note": "The hatred, and a confession."
+				},
+				{
+					"ref": "Psalm 69:9",
+					"note": "The zeal."
+				},
+				{
+					"ref": "Psalm 69:21",
+					"note": "Poison and sour wine."
+				},
+				{
+					"ref": "John 2:17",
+					"note": "At the cleansing of the temple."
+				},
+				{
+					"ref": "John 15:25",
+					"note": "Hated without a cause."
+				},
+				{
+					"ref": "Matthew 27:34",
+					"note": "Wine mixed with gall."
+				},
+				{
+					"ref": "Psalm 69:28",
+					"note": "The prayer against the enemies."
+				}
+			],
+			"context": [
+				"A man is hated for his loyalty to God and to the temple. He asks for rescue, and for his enemies to be “blotted out of the book of the living”. He also says “O God, you know my folly; the wrongs I have done are not hidden from you”."
+			],
+			"nt": "John quotes the psalm twice, once with the word fulfilled. Matthew changes Mark’s wine mixed with myrrh into wine “mixed with gall”, which brings the scene closer to the psalm. Paul quotes it of Christ in Romans 15:3.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "David prays, or Israel among the nations."
+				},
+				{
+					"name": "Christian",
+					"text": "Jesus is the righteous sufferer of whom all such psalms speak in the end."
+				},
+				{
+					"name": "Critical",
+					"text": "The change from Mark to Matthew lets a reader see the psalm at work on the story."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The psalm gave the first Christians words for what had happened to Jesus. The confession of verse 5 and the curses that follow were passed over.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-death",
+				"davies-allison",
+				"juel"
+			],
+			"related": [
+				"forsaken",
+				"the-friend-who-ate-my-bread"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "sit-at-my-right-hand",
+			"title": "Sit at my right hand",
+			"question": "Who is my lord in Psalm 110?",
+			"summary": "The verse of the Old Testament that the New Testament uses most. A king in Jerusalem, the question Jesus asks about it, and the two words for lord.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Psalm 110:1-4",
+					"note": "A word of the LORD to the king."
+				},
+				{
+					"ref": "Mark 12:35-37",
+					"note": "Jesus in the temple."
+				},
+				{
+					"ref": "Hebrews 1:13",
+					"note": "Of his rank above the angels."
+				}
+			],
+			"context": [
+				"Someone at court reports what the LORD has said to the king, whom he calls “my Lord”. The king is to sit at God’s right hand while God defeats his enemies. He is also a priest “after the order of Melchizedek”, the priest and king of Salem in Genesis 14."
+			],
+			"nt": "The argument in Mark takes David as the speaker: “David himself calls him Lord. So how is he his son?” If someone else speaks to David or to his successor, the question does not arise. Acts, Paul and Hebrews use the verse for Jesus in heaven.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The lord is David, or Abraham, to whom Rashi and older rabbis apply the psalm. Some sources read it of the Messiah."
+				},
+				{
+					"name": "Christian",
+					"text": "David speaks of one greater than himself, who sits beside God."
+				},
+				{
+					"name": "Critical",
+					"text": "It is a psalm for a king of Judah, written by a poet of the court."
+				}
+			],
+			"text": "The Hebrew has two words. “The LORD” stands for the name of God. “My Lord” is <a href=\"/lexicon/h0113/\"><em>adoni</em></a>, which the Hebrew Bible uses for people. The Greek has the same word for both, and so the English of Mark 12 does not show the difference.",
+			"variants": [],
+			"assessment": {
+				"text": "The psalm speaks of a human king honoured by God. The second word for lord is the one used for a master or a king. The verse does not call him God, and it does set the two apart.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"hay-glory",
+				"collins-scepter",
+				"rashi",
+				"hurtado"
+			],
+			"related": [
+				"you-are-my-son",
+				"one-like-a-son-of-man"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-rejected-stone",
+			"title": "The stone the builders rejected",
+			"question": "Who is the stone in Psalm 118?",
+			"summary": "A line from a psalm of thanks, used in the Gospels, Acts and 1 Peter for Jesus. Israel, David or the Messiah as the stone that was rejected.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Psalm 118:21-23",
+					"note": "A procession enters the temple."
+				},
+				{
+					"ref": "Mark 12:10-11",
+					"note": "After the parable of the tenants."
+				},
+				{
+					"ref": "Acts 4:11",
+					"note": "Peter before the council."
+				},
+				{
+					"ref": "Psalm 118:10",
+					"note": "The war behind the thanks."
+				}
+			],
+			"context": [
+				"The psalm thanks God for a rescue in war: “All nations surrounded me; in the name of the LORD I cut them off!” The stone that was thrown aside and became “the cornerstone” is probably a proverb for a person or a people that was despised and then honoured."
+			],
+			"nt": "Jesus quotes the verse against the leaders in Mark 12. Peter makes the builders plain in Acts 4:11: “This Jesus is the stone that was rejected by you, the builders”. No writer says that the psalm was fulfilled.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The stone is Israel, despised among the nations, or David, whom his own family passed over. In his comment on Micah 5, Rashi applies the verse to the Messiah."
+				},
+				{
+					"name": "Christian",
+					"text": "The rejection is the crucifixion, and the resurrection makes him the cornerstone."
+				},
+				{
+					"name": "Critical",
+					"text": "The psalm was sung at the feasts, so the line was well known and ready to be used."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The verse is a saying that can be used of anyone who is rejected and then raised up. The first Christians had good reason to use it of Jesus. It does not point to one person of itself.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"rashi",
+				"juel",
+				"fitzmyer-acts"
+			],
+			"related": [
+				"forsaken",
+				"bethlehem"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "immanuel",
+			"title": "Immanuel",
+			"question": "Who is the child of Isaiah 7:14?",
+			"summary": "Isaiah gives King Ahaz a sign: a child called Immanuel. The war of about 734 BCE, the word for young woman, and the use of the verse in Matthew.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Isaiah 7:10-17",
+					"note": "Isaiah to King Ahaz."
+				},
+				{
+					"ref": "Isaiah 8:3-4",
+					"note": "A second child, described in much the same way."
+				},
+				{
+					"ref": "Matthew 1:22-23",
+					"note": "Of the birth of Jesus."
+				}
+			],
+			"context": [
+				"The kings of Syria and Israel march on Jerusalem, about 734 BCE, and Ahaz is afraid. Isaiah gives him a sign with a date: “before the boy knows how to refuse the evil and choose the good, the land whose two kings you dread will be deserted”. The child has to be born soon for the sign to mean anything to Ahaz."
+			],
+			"nt": "Matthew quotes the verse from the Greek, where the mother is a virgin, and says that the birth of Jesus was “to fulfill” it. He does not mention Ahaz or the war. No other New Testament writer uses the verse.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The child is a son of Isaiah, as Rashi and Ibn Ezra hold, or King Hezekiah, as Trypho tells Justin. Ibn Ezra objects that a birth centuries later could be no sign to Ahaz."
+				},
+				{
+					"name": "Christian",
+					"text": "Either the sign was always about Jesus, or it was given to Ahaz first and came true a second time and more fully."
+				},
+				{
+					"name": "Critical",
+					"text": "The child was born in Isaiah’s own day. Matthew found in the Greek text a prophecy of a birth that he already believed in."
+				}
+			],
+			"text": "The Hebrew word is <a href=\"/lexicon/h5959/\"><em>almah</em></a>, a young woman old enough to marry. It does not say whether she is a virgin. The Greek translation has <a href=\"/lexicon/g3933/\"><em>parthenos</em></a>, which usually does.",
+			"variants": [
+				{
+					"ref": "Isaiah 7:14",
+					"passage": "hebrew/isaiah-7-14",
+					"note": "The Hebrew, the Greek and the Great Isaiah Scroll side by side."
+				}
+			],
+			"assessment": {
+				"text": "In Isaiah the sign is for Ahaz and is fulfilled within a few years. Matthew’s reading is a second one. It rests on a Greek word that is narrower than the Hebrew.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-1",
+				"brown-birth",
+				"rashi",
+				"ibn-ezra-isaiah",
+				"justin-trypho",
+				"motyer"
+			],
+			"related": [
+				"a-child-is-born",
+				"bethlehem"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "a-child-is-born",
+			"title": "To us a child is born",
+			"question": "Who is the child with four names in Isaiah 9?",
+			"summary": "Isaiah 9 greets the birth or the crowning of a king in David’s line. Hezekiah or the Messiah, the names he is given, and Matthew’s use of the opening.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Isaiah 9:1-7",
+					"note": "After the ruin of the north by Assyria."
+				},
+				{
+					"ref": "Matthew 4:13-16",
+					"note": "Jesus moves to Capernaum."
+				}
+			],
+			"context": [
+				"The north of Israel has been taken by Assyria. The poem says that light has come, the rod of the oppressor is broken, and “to us a child is born, to us a son is given”. He will sit “on the throne of David”. In Hebrew the verbs of birth are in the past."
+			],
+			"nt": "Matthew quotes only the opening, about Zebulun and Naphtali, for the move to Galilee. No New Testament writer quotes the verse about the child or his names. That is worth noting, since later Christians have thought it one of the clearest.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Rashi reads the child as Hezekiah, and gives the first names to God: the Wonderful Counselor, the Mighty God, calls the child prince of peace. The Targum reads the passage of the Messiah."
+				},
+				{
+					"name": "Christian",
+					"text": "The names go beyond any king of Judah. The child is God and man."
+				},
+				{
+					"name": "Critical",
+					"text": "The poem welcomes a new king, perhaps Hezekiah. Hebrew names often say something about God and not about the one who bears them, and throne names in Egypt praised the king in high words."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The poem most naturally greets a king of Isaiah’s time in the language of the court. The hope outlived him, and Jews and Christians both read it of a king to come.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-1",
+				"childs-isaiah",
+				"rashi",
+				"targum-isaiah",
+				"collins-scepter"
+			],
+			"related": [
+				"immanuel",
+				"shoot-of-jesse"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "shoot-of-jesse",
+			"title": "The shoot from the stump of Jesse",
+			"question": "Has the kingdom of Isaiah 11 come?",
+			"summary": "A new king from David’s family, justice for the poor and peace among the animals. Isaiah 11 in Jewish and Christian hope, and what Paul quotes from it.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Isaiah 11:1-10",
+					"note": "The king and his peace."
+				},
+				{
+					"ref": "Romans 15:12",
+					"note": "Paul, of the nations."
+				},
+				{
+					"ref": "Matthew 2:23",
+					"note": "Perhaps a play on the word branch."
+				}
+			],
+			"context": [
+				"The tree of David’s house has been cut down to a stump, and a shoot grows from it. The new king judges the poor with justice, the wolf lives with the lamb, and “the earth shall be full of the knowledge of the LORD”."
+			],
+			"nt": "Paul quotes the last verse for the nations who hope in Jesus. The Gospels do not quote the chapter, although Matthew’s “he would be called a Nazarene” may play on its word for branch, <em>netser</em>.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "This is the Messiah, who is still to come, since there is no such peace. The Targum says so in the first verse."
+				},
+				{
+					"name": "Christian",
+					"text": "The king has come and rules now in the hearts of people. The peace will be complete when he returns."
+				},
+				{
+					"name": "Critical",
+					"text": "The chapter hopes for a better king of David’s line. The stump may show that it was written after the fall of the dynasty."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "Of all these passages this one is the most plainly about a future ideal king. What it says he will do has not happened, and Jews and Christians draw opposite conclusions from that.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-1",
+				"targum-isaiah",
+				"collins-scepter",
+				"kaiser-messiah"
+			],
+			"related": [
+				"a-child-is-born",
+				"he-shall-be-called-a-nazarene",
+				"house-of-david"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "a-voice-cries",
+			"title": "A voice in the wilderness",
+			"question": "Whose way is prepared in Isaiah 40?",
+			"summary": "A road through the desert for the return from Babylon. All four Gospels read the verse of John the Baptist, with a small change in the wording.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Isaiah 40:1-5",
+					"note": "To the exiles in Babylon."
+				},
+				{
+					"ref": "Mark 1:2-3",
+					"note": "The opening of Mark."
+				},
+				{
+					"ref": "Matthew 3:3",
+					"note": "Of John the Baptist."
+				}
+			],
+			"context": [
+				"Jerusalem is told “that her warfare is ended”. A road is to be made through the desert, because God is coming back with his people from Babylon. The LORD of the verse is God."
+			],
+			"nt": "All four Gospels use the verse of John the Baptist, who preaches in the desert. The way is now prepared for Jesus. Mark joins it to a line from Exodus and Malachi and calls the whole Isaiah.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The voice announces the return from exile, and for many also the last redemption."
+				},
+				{
+					"name": "Christian",
+					"text": "A word that Isaiah spoke of God is used of Jesus. Many see in this a claim about who Jesus is."
+				},
+				{
+					"name": "Critical",
+					"text": "The community at Qumran used the same verse for its own life in the desert, in the Rule of the Community. It was open to being used afresh."
+				}
+			],
+			"text": "In Hebrew the lines run in pairs: “In the wilderness prepare the way of the LORD; make straight in the desert a highway for our God”. The Greek joins the wilderness to the voice, “the voice of one crying in the wilderness”, and that is what fits John.",
+			"variants": [
+				{
+					"ref": "Mark 1:2",
+					"passage": "mark-1-2",
+					"note": "Later copies of Mark have “in the prophets”, because the first line is not from Isaiah."
+				}
+			],
+			"assessment": {
+				"text": "Isaiah speaks of the return from Babylon in the sixth century BCE. The Gospels, like Qumran, apply the verse to their own time.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-2",
+				"marcus-mark",
+				"hays-echoes"
+			],
+			"related": [
+				"elijah-and-the-messenger",
+				"the-chosen-servant"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/waiting-for-the-prophet"
+			]
+		},
+		{
+			"id": "the-chosen-servant",
+			"title": "Behold my servant",
+			"question": "Who is the servant of Isaiah 42?",
+			"summary": "The first song of the servant, who brings justice without noise. Israel, Cyrus, a prophet or Jesus, and what Matthew changes when he quotes it.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Isaiah 42:1-4",
+					"note": "God presents his servant."
+				},
+				{
+					"ref": "Isaiah 49:3-6",
+					"note": "The servant has a name, and a task to Israel."
+				},
+				{
+					"ref": "Matthew 12:17-21",
+					"note": "Of the healings of Jesus."
+				},
+				{
+					"ref": "Isaiah 42:11",
+					"note": "The villages of Kedar."
+				}
+			],
+			"context": [
+				"The servant brings “justice to the nations”, but gently: “a bruised reed he will not break”. In these chapters God calls Israel his servant again and again, as in 49:3: “You are my servant, Israel, in whom I will be glorified”. Two verses later the servant has a task to bring Israel back."
+			],
+			"nt": "Matthew gives the longest quotation of the Old Testament in his Gospel here. He uses it to explain why Jesus tells people to keep quiet about him. He reads “in his name the Gentiles will hope”, with the Greek, where the Hebrew has the coastlands waiting for his law.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The servant is Israel, or the righteous in Israel. The Targum has the Messiah here in some copies."
+				},
+				{
+					"name": "Christian",
+					"text": "The servant is Jesus, on whom God put his Spirit at the baptism."
+				},
+				{
+					"name": "Muslim",
+					"text": "Some Muslim writers read the chapter of Muhammad, because it goes on to speak of Kedar, a son of Ishmael, in verse 11."
+				},
+				{
+					"name": "Critical",
+					"text": "The songs move between a people and a person. Many think of Israel, or of the prophet himself."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The book itself names the servant Israel, and also gives him a task to Israel. That tension is in the text, and each later reading settles it in its own way.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-2",
+				"childs-isaiah",
+				"davies-allison",
+				"tabari-religion"
+			],
+			"related": [
+				"the-suffering-servant",
+				"good-news-to-the-poor"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/the-sons-of-ishmael"
+			]
+		},
+		{
+			"id": "the-suffering-servant",
+			"title": "The suffering servant",
+			"question": "Who suffers for others in Isaiah 53?",
+			"summary": "Isaiah 53 tells of a servant who suffers for the sins of others. Israel, a prophet or Jesus: the readings from the Targum and Origen to today.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Isaiah 52:13-15",
+					"note": "God speaks: the servant will be raised high."
+				},
+				{
+					"ref": "Isaiah 53:1-12",
+					"note": "Others speak of what they had not understood."
+				},
+				{
+					"ref": "Matthew 8:17",
+					"note": "Of healing the sick."
+				},
+				{
+					"ref": "Acts 8:32-35",
+					"note": "The Ethiopian asks whom the prophet means."
+				},
+				{
+					"ref": "1 Peter 2:22-25",
+					"note": "Of the death of Jesus."
+				},
+				{
+					"ref": "Luke 22:37",
+					"note": "The one place where Jesus quotes the chapter."
+				}
+			],
+			"context": [
+				"The servant was despised, and people thought that God was punishing him. Now they see that “he was pierced for our transgressions”. The verbs are in the past, and the speakers are perhaps the kings and nations of 52:15. In the end he will “see his offspring” and “prolong his days”."
+			],
+			"nt": "Matthew uses the chapter of healing the sick, and not of the cross. Acts quotes the lamb that is silent, and stops before the words about sin. First Peter is the first to use it at length of a death for others. Jesus quotes it once, in Luke 22:37.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Origen met Jews who said that the chapter speaks of the whole people, scattered and suffering among the nations. Rashi reads it so. The Targum has the Messiah, but gives the suffering to others, and one saying in the Talmud finds in verse 4 a name for the Messiah."
+				},
+				{
+					"name": "Christian",
+					"text": "The chapter describes the trial, death, burial and exaltation of Jesus, and what they were for."
+				},
+				{
+					"name": "Critical",
+					"text": "The servant is Israel or a part of it, or the prophet, whose followers wrote the poem after his death. That his suffering heals others is a new thought in the Hebrew Bible."
+				}
+			],
+			"text": "",
+			"variants": [
+				{
+					"ref": "Isaiah 53:11",
+					"passage": "hebrew/isaiah-53-11",
+					"note": "The scrolls and the Greek have “he shall see light”."
+				}
+			],
+			"assessment": {
+				"text": "The chapter does not name the servant. The chapters around it call him Israel, and yet he suffers for “my people”. It was read of the Messiah by some Jews, though not as one who dies for sins in any source that is surely older than Christianity.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-2",
+				"neubauer",
+				"janowski",
+				"rashi",
+				"targum-isaiah",
+				"talmud-sanhedrin",
+				"origen-celsus",
+				"motyer"
+			],
+			"related": [
+				"the-chosen-servant",
+				"forsaken",
+				"the-one-they-pierced"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"saviourism/substitution",
+				"saviourism/ransom"
+			]
+		},
+		{
+			"id": "good-news-to-the-poor",
+			"title": "Good news to the poor",
+			"question": "Who is anointed in Isaiah 61?",
+			"summary": "Jesus reads Isaiah 61 in Nazareth and says that it is fulfilled that day. The prophet after the exile, and the line at which the reading stops.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Isaiah 61:1-2",
+					"note": "A speaker whom God has anointed."
+				},
+				{
+					"ref": "Luke 4:17-21",
+					"note": "In the synagogue of Nazareth."
+				},
+				{
+					"ref": "Luke 4:24",
+					"note": "What Jesus says next."
+				}
+			],
+			"context": [
+				"Someone says that God has “anointed me to bring good news to the poor”. Those he speaks to live in Judah after the exile, among ruins that are to be rebuilt. The year of favour recalls the year of release in Leviticus 25."
+			],
+			"nt": "Jesus says “Today this Scripture has been fulfilled in your hearing.” The reading stops before “the day of vengeance of our God”, and has a line from Isaiah 58.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The speaker is the prophet himself. The Targum begins with the words: the prophet said."
+				},
+				{
+					"name": "Christian",
+					"text": "The speaker is the Messiah, whose name means anointed. The vengeance belongs to his second coming."
+				},
+				{
+					"name": "Critical",
+					"text": "A prophet after the exile speaks. In Luke, Jesus takes the role of this prophet and compares himself with Elijah and Elisha in the next verses."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "In Isaiah the anointed one is a prophet. That fits the scene in Nazareth, where Jesus says that “no prophet is acceptable in his hometown”.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"blenkinsopp-isaiah-3",
+				"fitzmyer-luke",
+				"targum-isaiah"
+			],
+			"related": [
+				"the-chosen-servant",
+				"prophet-like-moses"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/calling-of-a-prophet"
+			]
+		},
+		{
+			"id": "rachel-weeping",
+			"title": "Rachel weeping for her children",
+			"question": "Does Jeremiah foretell the children of Bethlehem?",
+			"summary": "Rachel weeps for the exiles in Jeremiah 31. Matthew uses the verse for the children killed at Bethlehem, and does not say that it was so planned.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Jeremiah 31:15-17",
+					"note": "The exiles pass Ramah."
+				},
+				{
+					"ref": "Matthew 2:16-18",
+					"note": "Herod and the children."
+				}
+			],
+			"context": [
+				"Rachel, the mother of Joseph and Benjamin, weeps for the tribes that were taken away. God comforts her: “they shall come back from the land of the enemy”. The children are in exile, and not dead."
+			],
+			"nt": "Matthew writes “Then was fulfilled”, and not that it happened in order to fulfil. He seems to avoid saying that God meant it to happen.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The verse is about the exile, and is read on the second day of the New Year for its promise of return."
+				},
+				{
+					"name": "Christian",
+					"text": "The grief of the exile is a pattern for the grief of Bethlehem, near which one tradition places the grave of Rachel. The hope of the next verses is meant as well."
+				},
+				{
+					"name": "Critical",
+					"text": "Matthew searches the prophets for words that fit his story. No other source mentions the killing at Bethlehem."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "Jeremiah speaks of the exile and of its end. Matthew borrows his words for a new grief. This is likeness and not prediction.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"lundbom",
+				"brown-birth",
+				"davies-allison"
+			],
+			"related": [
+				"out-of-egypt",
+				"the-new-covenant"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-new-covenant",
+			"title": "The new covenant",
+			"question": "With whom is the new covenant made?",
+			"summary": "Jeremiah promises Israel and Judah a covenant written on the heart. The last supper and Hebrews claim it. What is new in it, and for whom.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Jeremiah 31:31-34",
+					"note": "To Israel and Judah."
+				},
+				{
+					"ref": "Luke 22:20",
+					"note": "The cup at the last supper."
+				},
+				{
+					"ref": "Hebrews 8:6-13",
+					"note": "The longest quotation of the Old Testament in the New."
+				}
+			],
+			"context": [
+				"The covenant is made “with the house of Israel and the house of Judah”. What is new is not the law but where it is written: “I will put my law within them, and I will write it on their hearts”. Nobody will need to teach another, and God will “remember their sin no more”."
+			],
+			"nt": "Luke and Paul have Jesus speak of “the new covenant in my blood”. Hebrews concludes that the first covenant is “obsolete”.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "It is the same Torah, kept from the heart, and it is still to come, since people still need teaching."
+				},
+				{
+					"name": "Christian",
+					"text": "It began with the death of Jesus, and the nations have been brought into it."
+				},
+				{
+					"name": "Critical",
+					"text": "Jeremiah hopes for the renewal of the people after the exile. The community behind the Damascus Document also said that it had entered the new covenant."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "Jeremiah promises Israel a new heart for the law, and not its end. The step that Hebrews takes is its own.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"lundbom",
+				"sanders",
+				"davies"
+			],
+			"related": [
+				"rachel-weeping",
+				"the-suffering-servant"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"biblical-ethics/jesus-and-the-law"
+			]
+		},
+		{
+			"id": "one-like-a-son-of-man",
+			"title": "One like a son of man",
+			"question": "Who comes with the clouds in Daniel 7?",
+			"summary": "A human figure comes before God and receives a kingdom. The people of the saints, an angel or the Messiah, and the answer of Jesus to the high priest.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Daniel 7:13-18",
+					"note": "The vision, and the start of its explanation."
+				},
+				{
+					"ref": "Daniel 7:27",
+					"note": "The end of the explanation."
+				},
+				{
+					"ref": "Mark 14:62",
+					"note": "Jesus before the high priest."
+				}
+			],
+			"context": [
+				"Four beasts stand for four kingdoms. Then comes one who looks like a human being, “like a son of man”, and is given a kingdom. The angel explains: “the saints of the Most High shall receive the kingdom”, and at the end it goes “to the people of the saints of the Most High”. The vision is about the persecution under Antiochus IV, about 167 BCE."
+			],
+			"nt": "Jesus calls himself the Son of Man in all four Gospels. In Mark 14:62 he joins this verse to Psalm 110 and speaks of “coming with the clouds of heaven”.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Messiah, for Rashi and for a saying in the Talmud, or the people of Israel, for Ibn Ezra."
+				},
+				{
+					"name": "Christian",
+					"text": "A person who comes on the clouds as God does, and who is worshipped. He is Jesus."
+				},
+				{
+					"name": "Critical",
+					"text": "The figure stands for the faithful people, as the beasts stand for the empires, or he is their angel, Michael. The Similitudes of Enoch, about the first century, already read him as a heavenly judge."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The chapter itself explains the figure through the people who receive the kingdom. The reading of him as one person is early and Jewish, and it stands behind the Gospels.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"collins-daniel",
+				"collins-scepter",
+				"talmud-sanhedrin",
+				"hurtado"
+			],
+			"related": [
+				"sit-at-my-right-hand",
+				"the-seventy-weeks"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-seventy-weeks",
+			"title": "The seventy weeks",
+			"question": "Does Daniel 9 give the date of the Messiah?",
+			"summary": "Seventy weeks of years, an anointed one who is cut off, and a ruined temple. The Maccabean crisis, the death of Jesus, and how each is counted.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Daniel 9:2",
+					"note": "Daniel reads Jeremiah’s seventy years."
+				},
+				{
+					"ref": "Daniel 9:24-27",
+					"note": "The angel’s answer."
+				},
+				{
+					"ref": "Matthew 24:15",
+					"note": "The abomination of desolation."
+				}
+			],
+			"context": [
+				"Jeremiah had said that Jerusalem would lie waste for seventy years. The angel makes them seventy weeks of years, 490 years. There are two anointed ones: one after seven weeks, and one “cut off” after sixty-two more. Then a prince will “put an end to sacrifice and offering” for half a week."
+			],
+			"nt": "Matthew and Mark take from it only “the abomination of desolation”, which is still to come for them. No New Testament writer says that the weeks date the birth or the death of Jesus.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Rashi counts the weeks to the ruin of the second temple in 70, with King Agrippa as the anointed one."
+				},
+				{
+					"name": "Christian",
+					"text": "The weeks run from a Persian decree to the baptism or the death of Jesus. The start is set in 458 or 445 BCE, and some count years of 360 days. Others leave the last week for the end of time."
+				},
+				{
+					"name": "Critical",
+					"text": "The last week is the crisis of 171 to 164 BCE: the high priest Onias III is murdered, and Antiochus IV stops the sacrifices. The first part of the count does not fit the calendar exactly, since the number comes from Jeremiah and not from records."
+				}
+			],
+			"text": "The Hebrew accents, which are medieval, put the first anointed one after seven weeks, as the ESV does. The KJV joins the seven weeks and the sixty-two, and so has only one, “the Messiah the Prince”.",
+			"variants": [],
+			"assessment": {
+				"text": "The same crisis stands at the centre of Daniel 7, 8 and 11, which speaks for the critical reading. Each count that ends with Jesus has to choose its starting point and its kind of year to come out right.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"collins-daniel",
+				"hengstenberg",
+				"rashi"
+			],
+			"related": [
+				"one-like-a-son-of-man",
+				"the-new-covenant"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "out-of-egypt",
+			"title": "Out of Egypt I called my son",
+			"question": "Is Hosea 11:1 a prophecy?",
+			"summary": "Hosea looks back to the exodus: Israel is the son. Matthew says that the verse was fulfilled when Jesus came back from Egypt. How he reads it.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Hosea 11:1-5",
+					"note": "God remembers the exodus."
+				},
+				{
+					"ref": "Matthew 2:15",
+					"note": "The return of Joseph, Mary and Jesus."
+				}
+			],
+			"context": [
+				"The verse looks back: “When Israel was a child, I loved him, and out of Egypt I called my son”. The next verse goes on: “The more they were called, the more they went away”. The son is Israel, and he is not obedient."
+			],
+			"nt": "Matthew quotes the second half, in words nearer to the Hebrew than to the Greek, which has his children.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "It is a memory of the exodus, as the first half says."
+				},
+				{
+					"name": "Christian",
+					"text": "Jesus goes again through the story of Israel, as Matthew shows in the desert too, and he is the son that Israel was not."
+				},
+				{
+					"name": "Critical",
+					"text": "A sentence about the past is used for a new event. Ancient readers did this often, and the pesharim from Qumran do it too."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "Hosea does not predict anything here. Matthew’s word fulfil must mean something wider than a forecast coming true, and this verse is the clearest proof of that.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"andersen-hosea",
+				"brown-birth",
+				"davies-allison",
+				"gundry"
+			],
+			"related": [
+				"rachel-weeping",
+				"he-shall-be-called-a-nazarene"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "bethlehem",
+			"title": "A ruler from Bethlehem",
+			"question": "Does Micah foretell the birthplace of the Messiah?",
+			"summary": "Micah looks for a ruler from Bethlehem, the town of David, who will stop Assyria. Matthew and John on the verse, and the word that Matthew adds.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Micah 5:1-6",
+					"note": "Jerusalem is besieged."
+				},
+				{
+					"ref": "Matthew 2:5-6",
+					"note": "The answer of the priests and scribes."
+				},
+				{
+					"ref": "John 7:41-42",
+					"note": "Some object that Jesus is from Galilee."
+				}
+			],
+			"context": [
+				"Jerusalem is under siege. A new ruler will come from Bethlehem Ephrathah, the small clan of David’s family, “whose coming forth is from of old, from ancient days”. He will “deliver us from the Assyrian”."
+			],
+			"nt": "In Matthew the scribes quote the verse to Herod. They say that Bethlehem is “by no means least”, where Micah calls it “too little”, and they add a line from 2 Samuel 5:2. In John the crowd knows the verse and thinks that Jesus fails the test, and John does not correct them.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Messiah, son of David. Rashi says so. He need not be born in the town, since the verse names the family’s home."
+				},
+				{
+					"name": "Christian",
+					"text": "Jesus was born there, and the words “from ancient days” show that he existed before."
+				},
+				{
+					"name": "Critical",
+					"text": "The ancient days are those of David. Many historians think that the stories of the birth were placed in Bethlehem because of this verse. Others hold that Matthew and Luke knew it separately."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The verse was read of the Messiah before Christianity and by both sides after. It ties him to David’s family. The enemy he is to defeat is Assyria.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"andersen-micah",
+				"rashi",
+				"brown-birth",
+				"davies-allison"
+			],
+			"related": [
+				"the-rejected-stone",
+				"immanuel",
+				"house-of-david"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-king-on-a-donkey",
+			"title": "The king on a donkey",
+			"question": "What kind of king comes in Zechariah 9?",
+			"summary": "A humble king rides into Jerusalem and ends war. The entry of Jesus in the Gospels, the two animals in Matthew, and the peace that was to follow.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Zechariah 9:9-10",
+					"note": "The king and his peace."
+				},
+				{
+					"ref": "Matthew 21:4-7",
+					"note": "The entry into Jerusalem."
+				},
+				{
+					"ref": "John 12:14-16",
+					"note": "The disciples understood it later."
+				}
+			],
+			"context": [
+				"A king comes to Jerusalem, “righteous and having salvation is he, humble and mounted on a donkey”. He puts away chariots and war horses, and “he shall speak peace to the nations”. The donkey and the colt are one animal, named twice, as Hebrew poetry does."
+			],
+			"nt": "Matthew quotes the verse and has the disciples bring two animals, “the donkey and the colt”. Mark and Luke have one, and do not quote the verse. John says that the disciples “did not understand these things at first”.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Messiah. The Talmud sets this verse beside Daniel 7: if Israel is worthy he comes with the clouds, and if not, on a donkey."
+				},
+				{
+					"name": "Christian",
+					"text": "Jesus chose the donkey to say what kind of king he was. The peace of verse 10 is still to be completed."
+				},
+				{
+					"name": "Critical",
+					"text": "If Jesus rode in on purpose in this way, he acted out the verse. That would be a claim, and not a prediction coming true by itself."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The verse is about a coming king, in its own setting too. Jesus may well have meant to recall it. The end of war that belongs to it did not follow.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"meyers",
+				"talmud-sanhedrin",
+				"sanders-jesus",
+				"davies-allison"
+			],
+			"related": [
+				"thirty-pieces-of-silver",
+				"one-like-a-son-of-man"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "thirty-pieces-of-silver",
+			"title": "Thirty pieces of silver",
+			"question": "Which prophet spoke of the thirty pieces of silver?",
+			"summary": "Matthew names Jeremiah, and the words are closest to Zechariah 11. A shepherd’s wages, a potter and a field, and how the quotation was put together.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Zechariah 11:12-13",
+					"note": "The prophet acts as a shepherd and is paid off."
+				},
+				{
+					"ref": "Matthew 27:9-10",
+					"note": "The chief priests buy a field."
+				},
+				{
+					"ref": "Jeremiah 32:9",
+					"note": "Jeremiah buys a field."
+				}
+			],
+			"context": [
+				"The prophet plays the part of a shepherd whom the flock does not want. He is paid off with thirty pieces of silver, the price of a slave in Exodus 21:32, and throws the money into the temple, “to the potter”."
+			],
+			"nt": "Matthew says that the words are those “spoken by the prophet Jeremiah”. The thirty pieces and the potter come from Zechariah. The field is in neither the Hebrew nor the Greek of Zechariah, and may come from Jeremiah 32. Only Matthew names the sum that Judas was paid.",
+			"readings": [
+				{
+					"name": "Harmonising",
+					"text": "Matthew joins two prophets and names the greater one, as Mark does in Mark 1:2."
+				},
+				{
+					"name": "Jewish",
+					"text": "The passage is about the leaders of Israel in the prophet’s time and about what God’s care is thought to be worth."
+				},
+				{
+					"name": "Critical",
+					"text": "The story of Judas in Matthew grew together with these texts, so the money, the temple and the potter are there because Zechariah has them. Others think that the field was a known place, and that the texts were found to suit it."
+				}
+			],
+			"text": "The Hebrew has potter. The Syriac has treasury, which is one letter away in Hebrew and suits the temple better. Matthew seems to know both, since the priests say that the money may not go into the treasury.",
+			"variants": [],
+			"assessment": {
+				"text": "Zechariah acts out a judgement on the leaders of his own day. Matthew’s quotation is a blend, and his name for its source is not exact.",
+				"confidence": "established",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"meyers",
+				"davies-allison",
+				"brown-death"
+			],
+			"related": [
+				"the-king-on-a-donkey",
+				"the-one-they-pierced"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		},
+		{
+			"id": "the-one-they-pierced",
+			"title": "Him whom they have pierced",
+			"question": "Who is pierced in Zechariah 12?",
+			"summary": "Jerusalem mourns for someone who was pierced. The word me in the Hebrew, a Messiah who dies in the Talmud, and the spear in the Gospel of John.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Zechariah 12:10-11",
+					"note": "The mourning in Jerusalem."
+				},
+				{
+					"ref": "John 19:36-37",
+					"note": "The spear."
+				},
+				{
+					"ref": "Revelation 1:7",
+					"note": "Of the coming of Jesus."
+				}
+			],
+			"context": [
+				"After a war in which God saves the city, the people mourn for one who was pierced, “as one mourns for an only child”. The text does not say who he was. It compares the mourning with one at Megiddo, where King Josiah was killed."
+			],
+			"nt": "John reads “They will look on him whom they have pierced” of the wound in the side of Jesus. Revelation uses it of his return, when “all tribes of the earth will wail on account of him”.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "The Talmud asks who is mourned and gives two answers: the Messiah son of Joseph, who falls in battle before the son of David comes, or the evil inclination."
+				},
+				{
+					"name": "Christian",
+					"text": "God says “when they look on me”, and it is Jesus who is pierced. Many see here that God himself was pierced in him."
+				},
+				{
+					"name": "Critical",
+					"text": "A leader or a prophet who was killed in the prophet’s own time, perhaps a priest. Who he was is lost."
+				}
+			],
+			"text": "The Hebrew runs “they look on me, on him whom they have pierced”, and changes from me to him in mid sentence. Some Hebrew manuscripts have to him, which is what John’s wording has.",
+			"variants": [],
+			"assessment": {
+				"text": "The person was probably known to the first hearers and is unknown to us. A Messiah who dies is found in Jewish sources, but he dies in war and not for sins.",
+				"confidence": "disputed",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"meyers",
+				"talmud-sukkah",
+				"brown-john",
+				"collins-scepter"
+			],
+			"related": [
+				"the-suffering-servant",
+				"forsaken",
+				"thirty-pieces-of-silver"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"saviourism/blood-atonement"
+			]
+		},
+		{
+			"id": "elijah-and-the-messenger",
+			"title": "Elijah and the messenger",
+			"question": "Did Elijah come before the great day?",
+			"summary": "Malachi promises a messenger and the return of Elijah. John the Baptist is Elijah in Matthew and says that he is not in John.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Malachi 3:1",
+					"note": "The messenger."
+				},
+				{
+					"ref": "Malachi 4:5-6",
+					"note": "Elijah."
+				},
+				{
+					"ref": "Matthew 11:10-14",
+					"note": "Jesus on John the Baptist."
+				},
+				{
+					"ref": "John 1:21",
+					"note": "John the Baptist on himself."
+				}
+			],
+			"context": [
+				"The messenger prepares the way for God, who comes to judge the priests and to clean the temple. The end of the book names Elijah, who will turn parents and children to each other “before the great and awesome day of the LORD comes”."
+			],
+			"nt": "Matthew has Jesus say of John the Baptist: “he is Elijah who is to come”. In the Fourth Gospel John is asked “Are you Elijah?” and says “I am not.” Where Malachi has “before me”, the Gospels have “before you”, so that the way is prepared for Jesus.",
+			"readings": [
+				{
+					"name": "Jewish",
+					"text": "Elijah will come before the Messiah and settle what is in doubt. At the Passover meal a cup is set for him."
+				},
+				{
+					"name": "Christian",
+					"text": "John came in the spirit and power of Elijah, as Luke 1:17 says, and not as Elijah in person. That is why he could say no."
+				},
+				{
+					"name": "Critical",
+					"text": "The Gospels had to answer why Elijah had not come first. They answered in two ways."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "Malachi expects Elijah before the day of judgement, and not before a Messiah, whom he does not mention. The two Gospels are at odds in their words, and Luke’s phrase is the usual way to join them.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"davies-allison",
+				"brown-john",
+				"marcus-mark",
+				"fitzmyer-one"
+			],
+			"related": [
+				"a-voice-cries",
+				"prophet-like-moses"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/waiting-for-the-prophet"
+			]
+		},
+		{
+			"id": "the-sign-of-jonah",
+			"title": "The sign of Jonah",
+			"question": "What was the sign of Jonah?",
+			"summary": "Three days and three nights in the fish, or the preaching to Nineveh. Two accounts of one saying, and how to count from Friday to Sunday.",
+			"use": "applied",
+			"passages": [
+				{
+					"ref": "Jonah 1:17",
+					"note": "Jonah in the fish."
+				},
+				{
+					"ref": "Matthew 12:39-41",
+					"note": "Matthew’s form of the saying."
+				},
+				{
+					"ref": "Luke 11:29-32",
+					"note": "Luke’s form."
+				},
+				{
+					"ref": "Mark 8:11-12",
+					"note": "In Mark there is no sign at all."
+				}
+			],
+			"context": [
+				"Jonah is a story about a prophet and not a book of predictions. The fish keeps him from drowning. When he preaches, Nineveh repents."
+			],
+			"nt": "Matthew explains the sign by the “three days and three nights in the belly of the great fish”. Luke explains it by Jonah himself: “as Jonah became a sign to the people of Nineveh, so will the Son of Man be to this generation”. In Mark Jesus says that “no sign will be given to this generation”.",
+			"readings": [
+				{
+					"name": "Christian",
+					"text": "Jonah in the fish is a picture of the burial and the resurrection. Part of a day was counted as a day and a night."
+				},
+				{
+					"name": "Muslim",
+					"text": "Some modern Muslim writers argue that the likeness lies in Jonah being alive in the fish, and so that Jesus did not die."
+				},
+				{
+					"name": "Critical",
+					"text": "The sign was first the preaching of repentance, as in Luke and in Matthew 12:41. The fish was added in the light of Easter."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "Matthew’s explanation is probably the later one. From Friday evening to Sunday morning there are two nights, and the counting of part for whole explains the days better than the nights. On the question of death, Matthew himself says elsewhere that Jesus died.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"davies-allison",
+				"fitzmyer-luke",
+				"sanders-historical",
+				"deedat-jonah"
+			],
+			"related": [
+				"not-abandoned-to-sheol",
+				"the-seventy-weeks"
+			],
+			"updated": "2026-12-25",
+			"studies": [
+				"prophetology/the-prophets-commission"
+			]
+		},
+		{
+			"id": "he-shall-be-called-a-nazarene",
+			"title": "He would be called a Nazarene",
+			"question": "Which prophet said that he would be a Nazarene?",
+			"summary": "Matthew quotes the prophets for a sentence that is in none of them. The Nazirite, the branch and the town, and what the ancient readers made of it.",
+			"use": "fulfilled",
+			"passages": [
+				{
+					"ref": "Matthew 2:23",
+					"note": "The family settles in Nazareth."
+				},
+				{
+					"ref": "Judges 13:5",
+					"note": "Samson the Nazirite."
+				},
+				{
+					"ref": "Isaiah 11:1",
+					"note": "The branch."
+				}
+			],
+			"context": [
+				"No book of the Old Testament has the sentence. Nazareth is not named in the Old Testament, in Josephus or in the Talmud."
+			],
+			"nt": "Matthew says “what was spoken by the prophets”, in the plural, and brings no exact quotation. This is the only one of his formulas that does so.",
+			"readings": [
+				{
+					"name": "The branch",
+					"text": "In Isaiah 11:1 the branch of David’s family is <em>netser</em>, which has the consonants of Nazareth."
+				},
+				{
+					"name": "The Nazirite",
+					"text": "Samson is to be “a Nazirite to God from the womb”. Jesus did not live as a Nazirite, since he drank wine."
+				},
+				{
+					"name": "The despised",
+					"text": "The prophets say in general that he will be despised, and Nazareth was a place that people looked down on, as John 1:46 shows."
+				}
+			],
+			"text": "",
+			"variants": [],
+			"assessment": {
+				"text": "The verse is a play on words, probably on the branch of Isaiah 11, and perhaps on Nazirite as well. No text now known has the sentence.",
+				"confidence": "probable",
+				"reception": "mainstream"
+			},
+			"sources": [
+				"brown-birth",
+				"davies-allison",
+				"gundry"
+			],
+			"related": [
+				"shoot-of-jesse",
+				"out-of-egypt"
+			],
+			"updated": "2026-12-25",
+			"studies": []
+		}
+	],
+	"review": "pending"
+}

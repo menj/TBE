@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.70
+Stable tag: 0.10.71
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -28,13 +28,14 @@ What a visitor gets:
 * Gospel parallels at /parallels/: 366 passages of Matthew, Mark, Luke and John in columns side by side, with how many Greek words each pair shares, and notes on the places where the Gospels change one another or disagree. Each passage can be read in four translations, with the Greek of two Gospels set in line, and saved as a file.
 * The crucifixion and the resurrection compared point by point, at /parallels/crucifixion/ and /parallels/resurrection/.
 * The manuscripts themselves, at /manuscripts/witnesses/: 31 papyri, codices and Hebrew scrolls, with their dates, where they were found, where they are and what they have at the disputed places.
-* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches.
+* Theological Studies at /theological-studies/: twelve subjects in biblical theology, ten of them one page with four questions each, answered from the texts. Biblical Ethics has 20 studies of its own, from the Hebrew Bible to Jesus, Paul and the churches. Prophetology has 19, on the prophet like Moses, the Paraclete, Ishmael and his descendants, and prophets and their calling.
 * The Words of Jesus at /words-of-jesus/: every passage in which he speaks, by book and by audience, with his words set apart from the narrator's.
 * Verse pages, such as /bible/john/3/16/, and a passage comparison at /compare/: the ESV beside the King James Version, the American Standard Version and the World English Bible, with ways to cite, print and share.
 * A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
 * A Biblical Encyclopedia at /encyclopedia/: 4,188 people, places, peoples and feasts, with every verse that names them.
 * An evidence database at /evidence/: 25 propositions about the Bible, each with the passages that support it, qualify it or appear to conflict with it, and an index of every question the studies answer at /questions/.
 * A database of biblical difficulties at /difficulties/: 49 places where two passages do not seem to agree, with both sides of each question.
+* The Messianic prophecies at /prophecies/: 32 passages of the Old Testament, each in its own setting, in the New Testament, and as Jewish, Christian, Muslim and critical readers understand it.
 * Eighteen verses of the Old Testament compared in the Hebrew, Samaritan, Greek and Dead Sea texts, at /manuscripts/hebrew/.
 * Commentary notes marked by type, such as textual or historical, with separate labels for the strength of the evidence and how widely a reading is held.
 * Two subject hubs: Peccatism at /peccatism/, on sin and responsibility, and Saviourism at /saviourism/, on salvation and atonement, with 32 studies that give the passages, the words, the different readings, their history and the sources.
@@ -180,6 +181,11 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.71 =
+* Messianic prophecies, at /prophecies/: 32 passages such as Isaiah 7:14, Isaiah 53, Psalm 22 and Daniel 9. Each page gives the passage in its own time, what the New Testament does with it, how it has been read, the text and its translation, and an assessment.
+* Prophetology has 19 studies: the prophet like Moses, the Paraclete, Ishmael and his descendants, and how prophets are called and tested.
+* Bible chapters, verse pages and the search list the new pages.
 
 = 0.10.70 =
 * The crucifixion and the resurrection, point by point: what each writer says, where they differ, the proposed harmonies and the critical responses.
@@ -436,6 +442,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.71 =
+New pages at /prophecies/ and under /prophetology/. Open an admin screen once after the upload.
 
 = 0.10.70 =
 New pages in the Gospel parallels and the Manuscripts section. Open an admin screen once after the upload.

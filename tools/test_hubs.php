@@ -62,6 +62,7 @@ require TBE_DIR . '/inc/theology.php';
 require TBE_DIR . '/inc/filters.php';
 require TBE_DIR . '/inc/evidence.php';
 require TBE_DIR . '/inc/difficulties.php';
+require TBE_DIR . '/inc/prophecies.php';
 require TBE_DIR . '/inc/manuscripts.php';
 require TBE_DIR . '/inc/text-comparisons.php';
 require TBE_DIR . '/inc/witnesses.php';
@@ -108,7 +109,9 @@ $expect = array(
 	'saviourism' => array( 'god-as-saviour', 'salvation-words', 'human-saviours', 'jesus-as-saviour', 'salvation-before-jesus', 'blood-atonement', 'forgiveness-without-blood', 'substitution', 'penal-substitution', 'ransom', 'christus-victor', 'moral-influence', 'faith-and-works', 'salvation-according-to-jesus', 'pauline-soteriology', 'universal-salvation', 'exclusivism-inclusivism', 'atonement-theories', 'denominations' ),
 );
 // The subject of Theological Studies that has studies too (0.10.64). Its own page is checked by test_theology.php.
-$ethics   = array( 'hebrew-ethics', 'jewish-context', 'justice-and-the-poor', 'ethics-of-jesus', 'kingdom-of-god', 'sermon-on-the-mount', 'interior-morality', 'love-of-enemies', 'forgiveness-between-people', 'wealth-and-renunciation', 'jesus-and-the-law', 'religious-observance', 'religious-institutions', 'asceticism', 'pauline-ethics', 'jesus-and-paul', 'ethics-and-salvation', 'community-of-goods', 'household-and-slavery', 'church-and-state' );
+$ethics = array( 'hebrew-ethics', 'jewish-context', 'justice-and-the-poor', 'ethics-of-jesus', 'kingdom-of-god', 'sermon-on-the-mount', 'interior-morality', 'love-of-enemies', 'forgiveness-between-people', 'wealth-and-renunciation', 'jesus-and-the-law', 'religious-observance', 'religious-institutions', 'asceticism', 'pauline-ethics', 'jesus-and-paul', 'ethics-and-salvation', 'community-of-goods', 'household-and-slavery', 'church-and-state' );
+// Since 0.10.71 Prophetology has studies as well.
+$prophets = array( 'deuteronomy-18', 'from-your-brothers', 'waiting-for-the-prophet', 'moses-and-jesus', 'moses-and-muhammad', 'paraclete-sayings', 'paraclete-and-spirit', 'who-the-paraclete-is', 'hagar-and-ishmael', 'the-blessing-of-ishmael', 'the-sons-of-ishmael', 'paran', 'ishmael-in-later-tradition', 'calling-of-a-prophet', 'the-prophets-commission', 'prophets-and-the-spirit', 'women-prophets', 'prophets-beyond-israel', 'the-end-of-prophecy' );
 $quoted   = 0;
 $titles   = array();
 $labels   = tbe_hub_labels();
@@ -122,9 +125,10 @@ foreach ( TBE_Evidence::all() as $proposition ) {
 }
 $used = $cited_by;
 check( array_keys( $expect ) === array_keys( TBE_Hubs::all() ), 'both hubs load' );
-check( array( 'peccatism', 'saviourism', 'biblical-ethics' ) === array_keys( TBE_Hubs::parents() ) && null === TBE_Hubs::hub( 'biblical-ethics' ) && null === TBE_Hubs::parent( 'christology' ), 'one subject has studies, and it is not a hub' );
+check( array( 'peccatism', 'saviourism', 'biblical-ethics', 'prophetology' ) === array_keys( TBE_Hubs::parents() ) && null === TBE_Hubs::hub( 'biblical-ethics' ) && null === TBE_Hubs::parent( 'christology' ), 'two subjects have studies, and neither is a hub' );
 check( array_keys( TBE_Hubs::topics( 'biblical-ethics' ) ) === $ethics, 'biblical-ethics: the studies, in order' );
 check( str_contains( TBE_Hubs::parent( 'biblical-ethics' )['description'], count( $ethics ) . ' studies' ), 'biblical-ethics: the count of studies is right' );
+check( array_keys( TBE_Hubs::topics( 'prophetology' ) ) === $prophets && str_contains( TBE_Hubs::parent( 'prophetology' )['description'], count( $prophets ) . ' studies' ), 'prophetology: the studies, in order, and their count' );
 check( null === TBE_Hubs::hub( 'saviorism' ) && null === TBE_Hubs::hub( '../canons' ), 'no other name is a hub' );
 
 foreach ( TBE_Hubs::all() as $id => $hub ) {
@@ -208,6 +212,7 @@ foreach ( array( 'difficulties/difficulties.json', 'manuscripts/old-testament.js
 foreach ( array(
 	'gospels/narratives.json'    => 'narratives',
 	'manuscripts/witnesses.json' => 'witnesses',
+	'prophecies/prophecies.json' => 'prophecies',
 ) as $file => $list ) {
 	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
 	$used = array_merge( $used, ...array_column( $data[ $list ], 'sources' ) );
