@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.82
+
+Nothing to do by hand. Only the development tools changed; run `npm ci` if you lint locally.
+
 ### To 0.10.81
 
 Nothing to do by hand. Torah chapters open in the Samaritan Hebrew; a visitor who chose ESV or JPS before is not carried over and can choose again.

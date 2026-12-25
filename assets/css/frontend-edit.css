@@ -4,13 +4,13 @@
 	padding: .6rem 1.1rem; border: 1px solid var(--tbe-gold); border-radius: 999px;
 	background: var(--tbe-accent); color: #fff; font: 600 .85rem/1 var(--tbe-ui); cursor: pointer;
 	display: inline-flex; align-items: center; gap: .5rem;
-	box-shadow: 0 4px 14px rgba(0, 0, 0, .25); transition: transform .15s ease, box-shadow .15s ease;
+	box-shadow: 0 4px 14px rgb(0, 0, 0, .25); transition: transform .15s ease, box-shadow .15s ease;
 }
-.tbe-edit__open:hover, .tbe-edit__open:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, .3); }
+.tbe-edit__open:hover, .tbe-edit__open:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px rgb(0, 0, 0, .3); }
 .tbe-edit__drawer {
 	position: fixed; top: 0; right: 0; bottom: 0; z-index: 99999; display: flex; flex-direction: column;
 	width: min(46rem, 100vw); background: var(--tbe-surface); color: var(--tbe-ink);
-	border-left: 1px solid var(--tbe-line); box-shadow: -10px 0 30px rgba(0, 0, 0, .25);
+	border-left: 1px solid var(--tbe-line); box-shadow: -10px 0 30px rgb(0, 0, 0, .25);
 }
 .tbe-edit__drawer--loading { align-items: center; justify-content: center; font-family: var(--tbe-ui); }
 .tbe-edit__bar { display: flex; gap: .5rem; align-items: center; padding: .7rem 1rem; border-bottom: 1px solid var(--tbe-line); }
