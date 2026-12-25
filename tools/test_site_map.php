@@ -147,6 +147,9 @@ require TBE_DIR . '/inc/grammar.php';
 require TBE_DIR . '/inc/concordance.php';
 require TBE_DIR . '/inc/word-frequency.php';
 require TBE_DIR . '/inc/encyclopedia.php';
+require TBE_DIR . '/inc/atlas.php';
+require TBE_DIR . '/inc/genealogy.php';
+require TBE_DIR . '/inc/chronology.php';
 require TBE_DIR . '/inc/site-map.php';
 
 $fail = 0;

@@ -680,5 +680,48 @@
   ],
   "path": "/glossary/",
   "at": 40
+ },
+ "atlas": {
+  "caption": "Wenceslaus Hollar, a view of Jerusalem, 1660.",
+  "alt": "An etched view of a walled city on hills with the temple in front.",
+  "museum": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "page": "https://www.metmuseum.org/art/collection/search/360075",
+  "source": "https://images.metmuseum.org/CRDImages/dp/original/DP-44812-001.jpg",
+  "inset": 3,
+  "focus": [
+   50,
+   55
+  ],
+  "path": "/atlas/"
+ },
+ "genealogy": {
+  "caption": "A page of family lines from the Nuremberg Chronicle, 1493.",
+  "alt": "A printed page with small portraits of kings and priests joined by lines.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1942.540",
+  "source": "https://openaccess-cdn.clevelandart.org/1942.540/1942.540_print.jpg",
+  "inset": 6,
+  "focus": [
+   50,
+   35
+  ],
+  "path": "/genealogy/"
+ },
+ "chronology": {
+  "caption": "A relief from the palace of Ashurnasirpal II, king of Assyria, 883 to 859 BCE.",
+  "alt": "A stone relief of a bearded winged figure with one hand raised.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1943.246",
+  "source": "https://openaccess-cdn.clevelandart.org/1943.246/1943.246_print.jpg",
+  "inset": 1,
+  "focus": [
+   50,
+   20
+  ],
+  "path": "/chronology/",
+  "at": 12
  }
 }

@@ -1,0 +1,1264 @@
+{
+ "updated": "2026-12-25",
+ "review": "pending",
+ "before": {
+  "names": [
+   "Adam",
+   "Seth",
+   "Enosh",
+   "Kenan",
+   "Mahalalel",
+   "Jared",
+   "Enoch",
+   "Methuselah",
+   "Lamech",
+   "Noah"
+  ],
+  "mt": [
+   [
+    130,
+    930
+   ],
+   [
+    105,
+    912
+   ],
+   [
+    90,
+    905
+   ],
+   [
+    70,
+    910
+   ],
+   [
+    65,
+    895
+   ],
+   [
+    162,
+    962
+   ],
+   [
+    65,
+    365
+   ],
+   [
+    187,
+    969
+   ],
+   [
+    182,
+    777
+   ],
+   [
+    500,
+    950
+   ]
+  ],
+  "sp": [
+   [
+    130,
+    930
+   ],
+   [
+    105,
+    912
+   ],
+   [
+    90,
+    905
+   ],
+   [
+    70,
+    910
+   ],
+   [
+    65,
+    895
+   ],
+   [
+    62,
+    847
+   ],
+   [
+    65,
+    365
+   ],
+   [
+    67,
+    720
+   ],
+   [
+    53,
+    653
+   ],
+   [
+    500,
+    950
+   ]
+  ],
+  "lxx": [
+   [
+    230,
+    930
+   ],
+   [
+    205,
+    912
+   ],
+   [
+    190,
+    905
+   ],
+   [
+    170,
+    910
+   ],
+   [
+    165,
+    895
+   ],
+   [
+    162,
+    962
+   ],
+   [
+    165,
+    365
+   ],
+   [
+    167,
+    969
+   ],
+   [
+    188,
+    753
+   ],
+   [
+    500,
+    950
+   ]
+  ]
+ },
+ "flood": {
+  "mt": 1656,
+  "sp": 1307,
+  "lxx": 2242
+ },
+ "after": {
+  "names": [
+   "Shem",
+   "Arpachshad",
+   "Cainan",
+   "Shelah",
+   "Eber",
+   "Peleg",
+   "Reu",
+   "Serug",
+   "Nahor",
+   "Terah"
+  ],
+  "mt": [
+   100,
+   35,
+   null,
+   30,
+   34,
+   30,
+   32,
+   30,
+   29,
+   70
+  ],
+  "sp": [
+   100,
+   135,
+   null,
+   130,
+   134,
+   130,
+   132,
+   130,
+   79,
+   70
+  ],
+  "lxx": [
+   100,
+   135,
+   130,
+   130,
+   134,
+   130,
+   132,
+   130,
+   179,
+   70
+  ]
+ },
+ "abram": {
+  "mt": 292,
+  "sp": 942,
+  "lxx": 1172
+ },
+ "kings": {
+  "judah": [
+   {
+    "name": "Rehoboam",
+    "e": "rehoboam",
+    "reign": [
+     17,
+     "y"
+    ],
+    "ref": "1 Kings 14:21",
+    "dates": "930–913"
+   },
+   {
+    "name": "Abijam",
+    "e": "abijah-1-kings-14-31",
+    "reign": [
+     3,
+     "y"
+    ],
+    "ref": "1 Kings 15:2",
+    "dates": "913–910"
+   },
+   {
+    "name": "Asa",
+    "e": "asa-1-kings-15-8",
+    "reign": [
+     41,
+     "y"
+    ],
+    "ref": "1 Kings 15:10",
+    "dates": "910–869"
+   },
+   {
+    "name": "Jehoshaphat",
+    "e": "jehoshaphat-1-kings-15-24",
+    "reign": [
+     25,
+     "y"
+    ],
+    "ref": "1 Kings 22:42",
+    "dates": "872–848"
+   },
+   {
+    "name": "Jehoram",
+    "e": "jehoram-1-kings-22-50",
+    "reign": [
+     8,
+     "y"
+    ],
+    "ref": "2 Kings 8:17",
+    "dates": "853–841"
+   },
+   {
+    "name": "Ahaziah",
+    "e": "ahaziah-2-kings-8-24",
+    "reign": [
+     1,
+     "y"
+    ],
+    "ref": "2 Kings 8:26",
+    "dates": "841"
+   },
+   {
+    "name": "Athaliah",
+    "e": "athaliah-2-kings-8-26",
+    "reign": [
+     6,
+     "y"
+    ],
+    "ref": "2 Kings 11:3",
+    "dates": "841–835"
+   },
+   {
+    "name": "Jehoash",
+    "e": "joash-2-kings-11-2",
+    "reign": [
+     40,
+     "y"
+    ],
+    "ref": "2 Kings 12:1",
+    "dates": "835–796"
+   },
+   {
+    "name": "Amaziah",
+    "e": "amaziah-2-kings-12-21",
+    "reign": [
+     29,
+     "y"
+    ],
+    "ref": "2 Kings 14:2",
+    "dates": "796–767"
+   },
+   {
+    "name": "Azariah (Uzziah)",
+    "e": "uzziah-2-kings-14-21",
+    "reign": [
+     52,
+     "y"
+    ],
+    "ref": "2 Kings 15:2",
+    "dates": "792–740"
+   },
+   {
+    "name": "Jotham",
+    "e": "jotham-2-kings-15-5",
+    "reign": [
+     16,
+     "y"
+    ],
+    "ref": "2 Kings 15:33",
+    "dates": "750–732"
+   },
+   {
+    "name": "Ahaz",
+    "e": "ahaz-2-kings-15-38",
+    "reign": [
+     16,
+     "y"
+    ],
+    "ref": "2 Kings 16:2",
+    "dates": "735–716"
+   },
+   {
+    "name": "Hezekiah",
+    "e": "hezekiah-2-kings-16-20",
+    "reign": [
+     29,
+     "y"
+    ],
+    "ref": "2 Kings 18:2",
+    "dates": "716–687"
+   },
+   {
+    "name": "Manasseh",
+    "e": "manasseh-2-kings-20-21",
+    "reign": [
+     55,
+     "y"
+    ],
+    "ref": "2 Kings 21:1",
+    "dates": "697–643"
+   },
+   {
+    "name": "Amon",
+    "e": "amon-2-kings-21-18",
+    "reign": [
+     2,
+     "y"
+    ],
+    "ref": "2 Kings 21:19",
+    "dates": "643–641"
+   },
+   {
+    "name": "Josiah",
+    "e": "josiah-1-kings-13-2",
+    "reign": [
+     31,
+     "y"
+    ],
+    "ref": "2 Kings 22:1",
+    "dates": "641–609"
+   },
+   {
+    "name": "Jehoahaz",
+    "e": "jehoahaz-2-kings-23-30",
+    "reign": [
+     3,
+     "m"
+    ],
+    "ref": "2 Kings 23:31",
+    "dates": "609"
+   },
+   {
+    "name": "Jehoiakim",
+    "e": "jehoiakim",
+    "reign": [
+     11,
+     "y"
+    ],
+    "ref": "2 Kings 23:36",
+    "dates": "609–598"
+   },
+   {
+    "name": "Jehoiachin",
+    "e": "jehoiachin",
+    "reign": [
+     3,
+     "m"
+    ],
+    "ref": "2 Kings 24:8",
+    "dates": "598–597"
+   },
+   {
+    "name": "Zedekiah",
+    "e": "zedekiah-2-kings-24-17",
+    "reign": [
+     11,
+     "y"
+    ],
+    "ref": "2 Kings 24:18",
+    "dates": "597–586"
+   }
+  ],
+  "israel": [
+   {
+    "name": "Jeroboam I",
+    "e": "jeroboam-1-kings-11-26",
+    "reign": [
+     22,
+     "y"
+    ],
+    "ref": "1 Kings 14:20",
+    "dates": "930–909"
+   },
+   {
+    "name": "Nadab",
+    "e": "nadab-1-kings-14-20",
+    "reign": [
+     2,
+     "y"
+    ],
+    "ref": "1 Kings 15:25",
+    "dates": "909–908"
+   },
+   {
+    "name": "Baasha",
+    "e": "baasha",
+    "reign": [
+     24,
+     "y"
+    ],
+    "ref": "1 Kings 15:33",
+    "dates": "908–886"
+   },
+   {
+    "name": "Elah",
+    "e": "elah-1-kings-16-6",
+    "reign": [
+     2,
+     "y"
+    ],
+    "ref": "1 Kings 16:8",
+    "dates": "886–885"
+   },
+   {
+    "name": "Zimri",
+    "e": "zimri-1-kings-16-9",
+    "reign": [
+     7,
+     "d"
+    ],
+    "ref": "1 Kings 16:15",
+    "dates": "885"
+   },
+   {
+    "name": "Omri",
+    "e": "omri-1-kings-16-16",
+    "reign": [
+     12,
+     "y"
+    ],
+    "ref": "1 Kings 16:23",
+    "dates": "885–874"
+   },
+   {
+    "name": "Ahab",
+    "e": "ahab-1-kings-16-28",
+    "reign": [
+     22,
+     "y"
+    ],
+    "ref": "1 Kings 16:29",
+    "dates": "874–853"
+   },
+   {
+    "name": "Ahaziah",
+    "e": "ahaziah-1-kings-22-40",
+    "reign": [
+     2,
+     "y"
+    ],
+    "ref": "1 Kings 22:51",
+    "dates": "853–852"
+   },
+   {
+    "name": "Jehoram",
+    "e": "joram-2-kings-1-17",
+    "reign": [
+     12,
+     "y"
+    ],
+    "ref": "2 Kings 3:1",
+    "dates": "852–841"
+   },
+   {
+    "name": "Jehu",
+    "e": "jehu-1-kings-19-16",
+    "reign": [
+     28,
+     "y"
+    ],
+    "ref": "2 Kings 10:36",
+    "dates": "841–814"
+   },
+   {
+    "name": "Jehoahaz",
+    "e": "jehoahaz-2-kings-10-35",
+    "reign": [
+     17,
+     "y"
+    ],
+    "ref": "2 Kings 13:1",
+    "dates": "814–798"
+   },
+   {
+    "name": "Jehoash",
+    "e": "joash-2-kings-13-9",
+    "reign": [
+     16,
+     "y"
+    ],
+    "ref": "2 Kings 13:10",
+    "dates": "798–782"
+   },
+   {
+    "name": "Jeroboam II",
+    "e": "jeroboam-2-kings-13-13",
+    "reign": [
+     41,
+     "y"
+    ],
+    "ref": "2 Kings 14:23",
+    "dates": "793–753"
+   },
+   {
+    "name": "Zechariah",
+    "e": "zechariah-2-kings-14-29",
+    "reign": [
+     6,
+     "m"
+    ],
+    "ref": "2 Kings 15:8",
+    "dates": "753"
+   },
+   {
+    "name": "Shallum",
+    "e": "shallum-2-kings-15-10",
+    "reign": [
+     1,
+     "m"
+    ],
+    "ref": "2 Kings 15:13",
+    "dates": "752"
+   },
+   {
+    "name": "Menahem",
+    "e": "menahem",
+    "reign": [
+     10,
+     "y"
+    ],
+    "ref": "2 Kings 15:17",
+    "dates": "752–742"
+   },
+   {
+    "name": "Pekahiah",
+    "e": "pekahiah",
+    "reign": [
+     2,
+     "y"
+    ],
+    "ref": "2 Kings 15:23",
+    "dates": "742–740"
+   },
+   {
+    "name": "Pekah",
+    "e": "pekah",
+    "reign": [
+     20,
+     "y"
+    ],
+    "ref": "2 Kings 15:27",
+    "dates": "752–732"
+   },
+   {
+    "name": "Hoshea",
+    "e": "hoshea-2-kings-15-30",
+    "reign": [
+     9,
+     "y"
+    ],
+    "ref": "2 Kings 17:1",
+    "dates": "732–722"
+   }
+  ]
+ },
+ "sources": {"genesis": ["hughes-secrets", "finegan"], "kings": ["thiele", "galil", "hughes-secrets", "cogan"]},
+ "events": [
+  {
+   "id": "merneptah",
+   "date": "About 1208 BC",
+   "title": "Israel is first named",
+   "era": "early",
+   "text": "A king of Egypt lists the peoples he has beaten in Canaan, and Israel is among them. The Bible does not mention him.",
+   "basis": "The victory stone of Merneptah, from the fifth year of his reign. It is the oldest known mention of Israel.",
+   "passages": [
+    "Judges 2:10"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "finkelstein"
+   ],
+   "see": [
+    "from-the-exodus-to-the-temple"
+   ]
+  },
+  {
+   "id": "shishak",
+   "date": "About 925 BC",
+   "title": "Shishak of Egypt marches through the land",
+   "era": "kingdoms",
+   "text": "He takes the treasures of the temple in the fifth year of Rehoboam, says Kings. The date gives the starting point for the reigns before the Assyrian records begin.",
+   "basis": "His own list of towns is cut on the temple at Karnak. It names many places, but Jerusalem is not among those that can be read.",
+   "passages": [
+    "1 Kings 14:25–26"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "pritchard",
+    "thiele",
+    "kitchen"
+   ]
+  },
+  {
+   "id": "qarqar",
+   "date": "853 BC",
+   "title": "Ahab fights at Qarqar",
+   "era": "kingdoms",
+   "text": "Shalmaneser III of Assyria counts “Ahab the Israelite” among the kings who faced him, with two thousand chariots. The Bible says nothing of the battle.",
+   "basis": "The monolith that Shalmaneser set up at Kurkh. This is the earliest date that ties a king of Israel to the records of another country.",
+   "passages": [
+    "1 Kings 22:1"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "thiele",
+    "cogan"
+   ]
+  },
+  {
+   "id": "jehu",
+   "date": "841 BC",
+   "title": "Jehu pays tribute to Assyria",
+   "era": "kingdoms",
+   "text": "He bows before Shalmaneser III. Ahab and Jehu are twelve years apart in Assyrian records, which leaves just enough room for the two kings that the Bible puts between them.",
+   "basis": "The Black Obelisk of Shalmaneser, which shows the scene and names Jehu.",
+   "passages": [
+    "2 Kings 10:36"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "thiele"
+   ]
+  },
+  {
+   "id": "mesha",
+   "date": "About 840 BC",
+   "title": "Moab breaks free",
+   "era": "kingdoms",
+   "text": "Mesha of Moab rebels against Israel after the death of Ahab. Kings says that Israel invaded and withdrew. Mesha says that his god Chemosh gave him the victory.",
+   "basis": "The stone of Mesha, found at Dhiban in 1868, which names Omri, Israel and the God of Israel.",
+   "passages": [
+    "2 Kings 3:4–5",
+    "2 Kings 3:27"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "kitchen"
+   ]
+  },
+  {
+   "id": "tel-dan",
+   "date": "Between about 840 and 800 BC",
+   "title": "“The house of David” is named",
+   "era": "kingdoms",
+   "text": "A king of Aram boasts that he has killed a king of Israel and a king of the house of David. Kings says that Jehu killed them both.",
+   "basis": "Pieces of a stone found at Tel Dan in 1993 and 1994. Most scholars read “house of David”, the oldest mention of him outside the Bible.",
+   "passages": [
+    "2 Kings 9:24",
+    "2 Kings 9:27"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "kitchen",
+    "finkelstein"
+   ]
+  },
+  {
+   "id": "menahem",
+   "date": "738 BC",
+   "title": "Menahem buys off Assyria",
+   "era": "kingdoms",
+   "text": "He gives a thousand talents of silver to the king called Pul, who is Tiglath-pileser III.",
+   "basis": "The records of Tiglath-pileser list Menahem of Samaria among those who paid him.",
+   "passages": [
+    "2 Kings 15:19"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "thiele"
+   ]
+  },
+  {
+   "id": "damascus",
+   "date": "732 BC",
+   "title": "Damascus falls, and Israel loses its north",
+   "era": "kingdoms",
+   "text": "Assyria takes Galilee and Damascus. Hoshea kills Pekah and becomes the last king of Israel.",
+   "basis": "The records of Tiglath-pileser say that he set Hoshea over Israel. Pekah cannot have reigned twenty years before this unless he began as a rival king.",
+   "passages": [
+    "2 Kings 15:29–30",
+    "2 Kings 16:9"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "thiele",
+    "galil"
+   ]
+  },
+  {
+   "id": "samaria",
+   "date": "722 BC",
+   "title": "Samaria falls",
+   "era": "kingdoms",
+   "text": "The northern kingdom ends, and its people are sent away. Kings names Shalmaneser as the king who came up against it.",
+   "basis": "The Babylonian Chronicle gives the taking of Samaria to Shalmaneser V. Sargon II, who came to the throne that winter, claims it for himself.",
+   "passages": [
+    "2 Kings 17:5–6",
+    "2 Kings 18:9–10"
+   ],
+   "confidence": "established",
+   "sources": [
+    "grayson",
+    "pritchard",
+    "galil"
+   ]
+  },
+  {
+   "id": "sennacherib",
+   "date": "701 BC",
+   "title": "Sennacherib invades Judah",
+   "era": "kingdoms",
+   "text": "He takes the walled cities, and Hezekiah pays. Kings says that an angel then struck the Assyrian camp. Sennacherib says that he shut Hezekiah up “like a bird in a cage”, and does not claim to have taken the city.",
+   "basis": "The annals of Sennacherib and the pictures of the siege of Lachish from his palace.",
+   "passages": [
+    "2 Kings 18:13–14",
+    "2 Kings 19:35"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "kitchen"
+   ]
+  },
+  {
+   "id": "manasseh",
+   "date": "About 673 to 667 BC",
+   "title": "Manasseh serves Assyria",
+   "era": "kingdoms",
+   "text": "Two kings of Assyria name him among those who sent building timber and troops. Kings speaks only of his idols. Chronicles says that Assyria took him to Babylon and that he repented.",
+   "basis": "The records of Esarhaddon and Ashurbanipal. They say nothing of an arrest.",
+   "passages": [
+    "2 Kings 21:1",
+    "2 Chronicles 33:11"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "japhet"
+   ]
+  },
+  {
+   "id": "nineveh",
+   "date": "612 BC",
+   "title": "Nineveh falls",
+   "era": "empires",
+   "text": "Babylon and the Medes destroy the capital of Assyria, as the book of Nahum had hoped.",
+   "basis": "The Babylonian Chronicle, year by year.",
+   "passages": [
+    "Nahum 3:7"
+   ],
+   "confidence": "established",
+   "sources": [
+    "grayson"
+   ]
+  },
+  {
+   "id": "josiah",
+   "date": "609 BC",
+   "title": "Josiah is killed at Megiddo",
+   "era": "empires",
+   "text": "He dies at the hands of Pharaoh Neco, who was on his way to help what was left of Assyria.",
+   "basis": "The Babylonian Chronicle records the Egyptian march to the Euphrates in this year.",
+   "passages": [
+    "2 Kings 23:29"
+   ],
+   "confidence": "established",
+   "sources": [
+    "grayson",
+    "thiele"
+   ]
+  },
+  {
+   "id": "carchemish",
+   "date": "605 BC",
+   "title": "Babylon beats Egypt at Carchemish",
+   "era": "empires",
+   "text": "Nebuchadnezzar becomes king the same summer. Jeremiah dates the battle to the fourth year of Jehoiakim.",
+   "basis": "The Babylonian Chronicle.",
+   "passages": [
+    "Jeremiah 46:2"
+   ],
+   "confidence": "established",
+   "sources": [
+    "grayson"
+   ]
+  },
+  {
+   "id": "jehoiachin",
+   "date": "March 597 BC",
+   "title": "Jerusalem surrenders, and Jehoiachin is taken",
+   "era": "empires",
+   "text": "The young king goes to Babylon with the leading families, and Zedekiah is set in his place.",
+   "basis": "The Babylonian Chronicle gives the day: the second of Adar in the seventh year of Nebuchadnezzar. Few events in the Old Testament have a firmer date.",
+   "passages": [
+    "2 Kings 24:12",
+    "2 Kings 24:17"
+   ],
+   "confidence": "established",
+   "sources": [
+    "grayson",
+    "thiele"
+   ],
+   "see": [
+    "jehoiachins-age"
+   ]
+  },
+  {
+   "id": "fall-of-jerusalem",
+   "date": "587 or 586 BC",
+   "title": "Jerusalem and the temple are destroyed",
+   "era": "empires",
+   "text": "The city falls in the eleventh year of Zedekiah. Kings and Jeremiah differ by a year on the reign of Nebuchadnezzar.",
+   "basis": "The surviving Babylonian Chronicle breaks off in 594, so the year has to be worked out from the Bible. It depends on when each writer began to count.",
+   "passages": [
+    "2 Kings 25:8–9",
+    "Jeremiah 52:29"
+   ],
+   "confidence": "disputed",
+   "sources": [
+    "thiele",
+    "galil",
+    "finegan"
+   ]
+  },
+  {
+   "id": "jehoiachin-freed",
+   "date": "562 or 561 BC",
+   "title": "Jehoiachin is let out of prison",
+   "era": "empires",
+   "text": "This is the last event in Kings, so the book was finished after it.",
+   "basis": "Clay tablets from Babylon list oil for “Jehoiachin, king of Judah” and his five sons, one of them dated to 592.",
+   "passages": [
+    "2 Kings 25:27"
+   ],
+   "confidence": "established",
+   "sources": [
+    "pritchard",
+    "thiele"
+   ]
+  },
+  {
+   "id": "babylon",
+   "date": "539 BC",
+   "title": "Cyrus takes Babylon",
+   "era": "empires",
+   "text": "Daniel says that Belshazzar was killed and that “Darius the Mede” received the kingdom. The records of the time know no such king: the city passed to Cyrus the Persian.",
+   "basis": "The Nabonidus Chronicle and the Cyrus Cylinder.",
+   "passages": [
+    "Daniel 5:30–31"
+   ],
+   "confidence": "established",
+   "sources": [
+    "grayson",
+    "pritchard"
+   ]
+  },
+  {
+   "id": "return",
+   "date": "538 BC",
+   "title": "The exiles may go home",
+   "era": "empires",
+   "text": "Ezra gives a decree of Cyrus that names the Lord and orders the temple rebuilt.",
+   "basis": "The Cyrus Cylinder shows that he sent gods and peoples back to their homes. It names places in Mesopotamia, and does not mention the Jews.",
+   "passages": [
+    "Ezra 1:1–2"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "pritchard",
+    "kitchen"
+   ],
+   "see": [
+    "the-list-of-the-return"
+   ]
+  },
+  {
+   "id": "second-temple",
+   "date": "516 or 515 BC",
+   "title": "The second temple is finished",
+   "era": "empires",
+   "text": "It is completed in the sixth year of Darius.",
+   "basis": "The years of Darius I are fixed by Babylonian tablets, and Ezra gives the day.",
+   "passages": [
+    "Ezra 6:15"
+   ],
+   "confidence": "established",
+   "sources": [
+    "finegan"
+   ]
+  },
+  {
+   "id": "ezra",
+   "date": "458 or 398 BC",
+   "title": "Ezra comes to Jerusalem",
+   "era": "empires",
+   "text": "He arrives in the seventh year of Artaxerxes. Two kings of that name are possible.",
+   "basis": "No record outside the Bible names him. Some scholars place him after Nehemiah, since neither takes much notice of the other.",
+   "passages": [
+    "Ezra 7:7–8"
+   ],
+   "confidence": "disputed",
+   "sources": [
+    "finegan",
+    "kitchen"
+   ]
+  },
+  {
+   "id": "nehemiah",
+   "date": "445 BC",
+   "title": "Nehemiah rebuilds the wall",
+   "era": "empires",
+   "text": "He comes in the twentieth year of Artaxerxes.",
+   "basis": "A letter from Elephantine of 407 names the sons of Sanballat, who opposed him, so the king is the first Artaxerxes.",
+   "passages": [
+    "Nehemiah 2:1",
+    "Nehemiah 4:1"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "pritchard",
+    "finegan"
+   ]
+  },
+  {
+   "id": "alexander",
+   "date": "332 BC",
+   "title": "Alexander takes the land",
+   "era": "empires",
+   "text": "Persian rule ends. Daniel pictures him as a goat with one great horn, and explains that this is the king of Greece.",
+   "basis": "The Greek historians of Alexander.",
+   "passages": [
+    "Daniel 8:21"
+   ],
+   "confidence": "established",
+   "sources": [
+    "finegan"
+   ]
+  },
+  {
+   "id": "antiochus",
+   "date": "167 to 164 BC",
+   "title": "The temple is defiled and restored",
+   "era": "empires",
+   "text": "Antiochus IV stops the daily offering. Daniel describes these years closely, which is why most scholars date the book to them.",
+   "basis": "1 Maccabees dates both the altar of 167 and the cleansing three years later.",
+   "passages": [
+    "Daniel 11:31"
+   ],
+   "confidence": "established",
+   "sources": [
+    "1-maccabees-text",
+    "finegan"
+   ]
+  },
+  {
+   "id": "pompey",
+   "date": "63 BC",
+   "title": "Rome takes Jerusalem",
+   "era": "empires",
+   "text": "Pompey walks into the holiest part of the temple. Judea is under Roman power from now on.",
+   "basis": "Josephus, who dates it by the consuls of the year.",
+   "passages": [],
+   "confidence": "established",
+   "sources": [
+    "josephus-14",
+    "finegan"
+   ]
+  },
+  {
+   "id": "herod",
+   "date": "4 BC",
+   "title": "Herod the Great dies",
+   "era": "new-testament",
+   "text": "Matthew sets the birth of Jesus before this. A few scholars prefer 1 BC.",
+   "basis": "Josephus gives the length of his reign and an eclipse of the moon before his death. The reigns of his sons are counted from 4 BC.",
+   "passages": [
+    "Matthew 2:1",
+    "Matthew 2:19"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "josephus-antiquities",
+    "finegan",
+    "brown-birth"
+   ]
+  },
+  {
+   "id": "birth-of-jesus",
+   "date": "Before 4 BC, or AD 6",
+   "title": "Jesus is born",
+   "era": "new-testament",
+   "text": "Matthew puts the birth under Herod. Luke puts it at the census of Quirinius, about ten years after Herod died.",
+   "basis": "The two Gospels are the only early accounts, and give no year. Most scholars take 6 to 4 BC.",
+   "passages": [
+    "Matthew 2:1",
+    "Luke 2:1–2"
+   ],
+   "confidence": "disputed",
+   "sources": [
+    "brown-birth",
+    "fitzmyer-luke",
+    "josephus-18"
+   ],
+   "see": [
+    "the-census-of-quirinius"
+   ]
+  },
+  {
+   "id": "census",
+   "date": "AD 6",
+   "title": "Quirinius takes a census of Judea",
+   "era": "new-testament",
+   "text": "Rome removes the son of Herod and counts the people for tax. Acts recalls the revolt of Judas the Galilean at that time.",
+   "basis": "Josephus dates the census to the thirty-seventh year after Actium.",
+   "passages": [
+    "Luke 2:2",
+    "Acts 5:37"
+   ],
+   "confidence": "established",
+   "sources": [
+    "josephus-18",
+    "brown-birth"
+   ],
+   "see": [
+    "the-census-of-quirinius"
+   ]
+  },
+  {
+   "id": "pilate",
+   "date": "AD 26 to 36",
+   "title": "Pontius Pilate governs Judea",
+   "era": "new-testament",
+   "text": "All four Gospels name him as the governor who sent Jesus to the cross.",
+   "basis": "Josephus and Philo describe his rule, and a stone found at Caesarea in 1961 carries his name.",
+   "passages": [
+    "Luke 3:1",
+    "John 19:16"
+   ],
+   "confidence": "established",
+   "sources": [
+    "josephus-18",
+    "finegan"
+   ]
+  },
+  {
+   "id": "john-the-baptist",
+   "date": "About AD 28 or 29",
+   "title": "John begins to preach",
+   "era": "new-testament",
+   "text": "Luke dates it to the fifteenth year of Tiberius, the only such date in the Gospels.",
+   "basis": "The year depends on whether Luke counts from the death of Augustus in AD 14 or from an earlier share in power.",
+   "passages": [
+    "Luke 3:1–2"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "finegan",
+    "fitzmyer-luke"
+   ]
+  },
+  {
+   "id": "crucifixion",
+   "date": "AD 30 or 33",
+   "title": "Jesus is crucified, by the Gospels",
+   "era": "new-testament",
+   "text": "The Gospels agree on a Friday at Passover, and differ on whether the feast had begun. The Qur’an denies that he was killed or crucified.",
+   "basis": "In both years the fourteenth of Nisan could fall on a Friday, by the moon. Other years are possible.",
+   "passages": [
+    "Mark 14:12",
+    "John 19:14"
+   ],
+   "confidence": "disputed",
+   "sources": [
+    "finegan",
+    "brown-body"
+   ],
+   "see": [
+    "the-day-of-the-crucifixion"
+   ]
+  },
+  {
+   "id": "aretas",
+   "date": "Before AD 40",
+   "title": "Paul escapes from Damascus",
+   "era": "new-testament",
+   "text": "He says that an officer of King Aretas was guarding the city, and that he was let down in a basket.",
+   "basis": "Aretas IV of Nabatea died about AD 40. This is the earliest limit on the life of Paul.",
+   "passages": [
+    "2 Corinthians 11:32–33",
+    "Acts 9:25"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "finegan",
+    "fitzmyer-acts"
+   ],
+   "see": [
+    "paul-after-damascus"
+   ]
+  },
+  {
+   "id": "agrippa",
+   "date": "AD 44",
+   "title": "Herod Agrippa dies",
+   "era": "new-testament",
+   "text": "Acts and Josephus both say that he was struck down after a crowd hailed him as a god.",
+   "basis": "Josephus gives the years of his reign.",
+   "passages": [
+    "Acts 12:22–23"
+   ],
+   "confidence": "established",
+   "sources": [
+    "josephus-19",
+    "fitzmyer-acts"
+   ]
+  },
+  {
+   "id": "claudius",
+   "date": "About AD 49",
+   "title": "Claudius sends Jews out of Rome",
+   "era": "new-testament",
+   "text": "Aquila and Priscilla come to Corinth, and Paul lodges with them.",
+   "basis": "Suetonius says that the Jews were in uproar “at the instigation of Chrestus”. A late writer, Orosius, gives the year.",
+   "passages": [
+    "Acts 18:2"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "suetonius-claudius",
+    "fitzmyer-acts"
+   ]
+  },
+  {
+   "id": "gallio",
+   "date": "AD 51 or 52",
+   "title": "Paul stands before Gallio",
+   "era": "new-testament",
+   "text": "The governor of Achaia refuses to hear the charge. The travels and letters of Paul are dated backwards and forwards from here.",
+   "basis": "A letter of Claudius cut in stone at Delphi names Gallio and can be dated to the first part of AD 52.",
+   "passages": [
+    "Acts 18:12"
+   ],
+   "confidence": "established",
+   "sources": [
+    "finegan",
+    "fitzmyer-acts"
+   ]
+  },
+  {
+   "id": "festus",
+   "date": "About AD 59 or 60",
+   "title": "Festus follows Felix as governor",
+   "era": "new-testament",
+   "text": "Paul has been held for two years, and now appeals to Caesar.",
+   "basis": "Josephus tells of both men, but does not give the year. Dates from AD 55 to 61 have been proposed.",
+   "passages": [
+    "Acts 24:27",
+    "Acts 25:11"
+   ],
+   "confidence": "disputed",
+   "sources": [
+    "josephus-antiquities",
+    "fitzmyer-acts"
+   ]
+  },
+  {
+   "id": "james",
+   "date": "AD 62",
+   "title": "James the brother of Jesus is killed",
+   "era": "new-testament",
+   "text": "The high priest has him stoned while there is no governor in Judea. The New Testament does not tell of it.",
+   "basis": "Josephus, who calls him the brother of “Jesus, who was called Christ”.",
+   "passages": [
+    "Galatians 1:19"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "josephus-antiquities"
+   ]
+  },
+  {
+   "id": "nero",
+   "date": "AD 64",
+   "title": "Rome burns, and Nero blames the Christians",
+   "era": "new-testament",
+   "text": "It is the first time that the government of Rome acts against Christians as such. Later writers place the deaths of Peter and Paul in these years.",
+   "basis": "Tacitus, writing about fifty years later. Acts ends before this, with Paul alive in Rome.",
+   "passages": [
+    "Acts 28:30"
+   ],
+   "confidence": "established",
+   "sources": [
+    "tacitus-annals"
+   ]
+  },
+  {
+   "id": "temple-falls",
+   "date": "AD 70",
+   "title": "The second temple is destroyed",
+   "era": "new-testament",
+   "text": "Titus takes Jerusalem after a siege. Jesus says in Mark that not one stone will be left on another. Whether Mark was written before or after the event is debated.",
+   "basis": "Josephus was there, on the Roman side. The arch of Titus in Rome shows the lampstand carried away.",
+   "passages": [
+    "Mark 13:2",
+    "Luke 21:20"
+   ],
+   "confidence": "established",
+   "sources": [
+    "josephus-war",
+    "finegan"
+   ]
+  }
+ ]
+}

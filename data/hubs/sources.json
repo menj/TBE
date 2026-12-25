@@ -3093,5 +3093,96 @@
 		"title": "The Complete Dead Sea Scrolls in English",
 		"publisher": "Allen Lane",
 		"year": "1997"
+	},
+	"finegan": {
+		"kind": "study",
+		"author": "Jack Finegan",
+		"title": "Handbook of Biblical Chronology",
+		"publisher": "Hendrickson, revised edition",
+		"year": "1998"
+	},
+	"pritchard": {
+		"kind": "study",
+		"author": "James B. Pritchard, editor",
+		"title": "Ancient Near Eastern Texts Relating to the Old Testament",
+		"publisher": "Princeton University Press, third edition",
+		"year": "1969"
+	},
+	"grayson": {
+		"kind": "study",
+		"author": "A. K. Grayson",
+		"title": "Assyrian and Babylonian Chronicles",
+		"publisher": "J. J. Augustin",
+		"year": "1975"
+	},
+	"galil": {
+		"kind": "study",
+		"author": "Gershon Galil",
+		"title": "The Chronology of the Kings of Israel and Judah",
+		"publisher": "Brill",
+		"year": "1996"
+	},
+	"hughes-secrets": {
+		"kind": "study",
+		"author": "Jeremy Hughes",
+		"title": "Secrets of the Times: Myth and History in Biblical Chronology",
+		"publisher": "JSOT Press",
+		"year": "1990"
+	},
+	"kitchen": {
+		"kind": "study",
+		"author": "K. A. Kitchen",
+		"title": "On the Reliability of the Old Testament",
+		"publisher": "Eerdmans",
+		"year": "2003"
+	},
+	"finkelstein": {
+		"kind": "study",
+		"author": "Israel Finkelstein and Neil Asher Silberman",
+		"title": "The Bible Unearthed",
+		"publisher": "Free Press",
+		"year": "2001"
+	},
+	"josephus-14": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Jewish Antiquities, book 14, chapter 4",
+		"publisher": "translated by William Whiston, Project Gutenberg",
+		"year": "about 94",
+		"url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm"
+	},
+	"josephus-19": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "Jewish Antiquities, book 19, chapter 8",
+		"publisher": "translated by William Whiston, Project Gutenberg",
+		"year": "about 94",
+		"url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm"
+	},
+	"suetonius-claudius": {
+		"kind": "primary",
+		"author": "Suetonius",
+		"title": "The Lives of the Caesars: Claudius 25",
+		"year": "about 120"
+	},
+	"tacitus-annals": {
+		"kind": "primary",
+		"author": "Tacitus",
+		"title": "Annals 15.44",
+		"year": "about 116"
+	},
+	"josephus-war": {
+		"kind": "primary",
+		"author": "Josephus",
+		"title": "The Jewish War, book 6",
+		"year": "about 75",
+		"publisher": "Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/2850"
+	},
+	"1-maccabees-text": {
+		"kind": "primary",
+		"author": "1 Maccabees",
+		"title": "1 Maccabees 1:54 and 4:52",
+		"year": "about 100 BC"
 	}
 }

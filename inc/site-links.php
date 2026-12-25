@@ -11,7 +11,7 @@ defined( 'ABSPATH' ) || exit;
 
 /** The root paths the theme's templates link to: the first segment of each. */
 function tbe_site_link_sections(): array {
-	return array( 'bible', 'canon-of-scripture', 'commentary', 'compare', 'concordance', 'councils', 'creeds', 'glossary', 'history-of-doctrine', 'credits', 'difficulties', 'early-christian-movements', 'encyclopedia', 'evidence', 'questions', 'sources', 'lexicon', 'lost-books', 'manuscripts', 'parallels', 'patristic-library', 'peccatism', 'prophecies', 'saviourism', 'second-temple-judaism', 'septuagint', 'theological-studies', 'who-wrote-the-bible', 'word-frequency', 'words-of-jesus', 'worship' );
+	return array( 'atlas', 'bible', 'canon-of-scripture', 'chronology', 'commentary', 'compare', 'concordance', 'councils', 'creeds', 'glossary', 'history-of-doctrine', 'credits', 'difficulties', 'early-christian-movements', 'encyclopedia', 'evidence', 'genealogy', 'questions', 'sources', 'lexicon', 'lost-books', 'manuscripts', 'parallels', 'patristic-library', 'peccatism', 'prophecies', 'saviourism', 'second-temple-judaism', 'septuagint', 'theological-studies', 'who-wrote-the-bible', 'word-frequency', 'words-of-jesus', 'worship' );
 }
 
 /**

@@ -1,0 +1,83 @@
+/* The atlas, the genealogies and the chronology (0.10.77): /atlas/, /genealogy/ and /chronology/. */
+
+.tbe-atlas__tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin: 1.5rem 0; padding: 0; list-style: none; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-atlas__tabs a { display: block; padding: 0.5rem 1rem; color: var(--tbe-ink); background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 99px; text-decoration: none; }
+.tbe-atlas__tabs a[aria-current] { color: var(--tbe-surface); background: var(--tbe-accent); border-color: var(--tbe-accent); }
+
+.tbe-atlas__frame { --z: 1; position: relative; margin: 1rem 0 0.75rem; }
+.tbe-atlas__window { overflow: hidden; border: 1px solid var(--tbe-line); border-radius: 8px; }
+.tbe-atlas__map { display: block; width: 100%; height: auto; background: color-mix(in srgb, #5f8fa8 26%, var(--tbe-surface)); }
+.tbe-atlas__frame.is-close .tbe-atlas__map { cursor: grab; touch-action: none; }
+.tbe-atlas__land { fill: color-mix(in srgb, var(--tbe-gold) 9%, var(--tbe-surface)); stroke: color-mix(in srgb, #5f8fa8 70%, var(--tbe-ink)); stroke-width: calc(1px / var(--z, 1)); }
+.tbe-atlas__water { fill: color-mix(in srgb, #5f8fa8 34%, var(--tbe-surface)); stroke: color-mix(in srgb, #5f8fa8 70%, var(--tbe-ink)); stroke-width: calc(1px / var(--z, 1)); }
+.tbe-atlas__river { fill: none; stroke: color-mix(in srgb, #5f8fa8 80%, var(--tbe-surface)); stroke-width: calc(2px / var(--z, 1)); }
+.tbe-atlas__dot { r: calc(4.5px / var(--z, 1)); stroke: var(--tbe-surface); stroke-width: calc(1px / var(--z, 1)); }
+.tbe-atlas__dot--sure { fill: var(--tbe-accent); }
+.tbe-atlas__dot--likely { fill: var(--tbe-gold); }
+.tbe-atlas__dot--open { fill: var(--tbe-surface); stroke: var(--tbe-muted); stroke-width: calc(1.6px / var(--z, 1)); }
+.tbe-atlas__frame.is-live .tbe-atlas__dot { cursor: pointer; }
+.tbe-atlas__dot.is-chosen { r: calc(8px / var(--z, 1)); }
+.tbe-atlas__name { font-family: var(--tbe-ui); font-size: calc(15px / var(--z, 1)); fill: var(--tbe-ink); stroke: var(--tbe-surface); stroke-width: calc(3px / var(--z, 1)); paint-order: stroke; stroke-linejoin: round; dominant-baseline: central; transform: translateX(calc(8px / var(--z, 1))); pointer-events: none; }
+.tbe-atlas__name--3, .tbe-atlas__name--4 { display: none; }
+.tbe-atlas__frame.is-2 .tbe-atlas__name--3, .tbe-atlas__frame.is-4 .tbe-atlas__name--4 { display: inline; }
+.tbe-atlas__route { fill: none; stroke: var(--tbe-accent); stroke-width: calc(2.5px / var(--z, 1)); stroke-dasharray: calc(7px / var(--z, 1)) calc(5px / var(--z, 1)); stroke-linejoin: round; opacity: 0.75; }
+
+.tbe-atlas__tools { position: absolute; inset-block-start: 0.75rem; inset-inline-end: 0.75rem; display: grid; gap: 0.4rem; }
+.tbe-atlas__tools[hidden], .tbe-atlas__card[hidden] { display: none; }
+.tbe-atlas__zoom { width: 2.75rem; height: 2.75rem; padding: 0; color: var(--tbe-ink); background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 8px; font-size: 1.25rem; line-height: 1; cursor: pointer; }
+.tbe-atlas__zoom:hover { border-color: var(--tbe-accent); }
+.tbe-atlas__zoom:disabled { color: var(--tbe-muted); cursor: default; }
+.tbe-atlas__card { position: absolute; inset-block-end: 0.75rem; inset-inline-start: 0.75rem; max-width: min(18rem, calc(100% - 1.5rem)); padding: 0.75rem 1rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 8px; box-shadow: 0 4px 18px color-mix(in srgb, var(--tbe-ink) 18%, transparent); font-family: var(--tbe-ui); font-size: 0.85rem; line-height: 1.5; }
+.tbe-atlas__card strong { display: block; font-size: 1rem; }
+.tbe-atlas__card span { display: block; }
+
+.tbe-atlas__key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0 0 2rem; padding: 0; list-style: none; font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-muted); }
+.tbe-atlas__key svg { vertical-align: -0.1em; }
+.tbe-atlas__key .tbe-atlas__dot { r: 6px; }
+.tbe-atlas__list table { min-width: 40rem; }
+.tbe-atlas__list th[scope="row"] { font-weight: 600; }
+.tbe-atlas__credit { margin-top: 2.5rem; font-family: var(--tbe-ui); font-size: 0.8rem; }
+.tbe-atlas__stops { padding-inline-start: 1.6rem; }
+.tbe-atlas__stops li { margin: 0 0 0.6rem; }
+.tbe-atlas__what { margin-inline: 0.35rem; }
+.tbe-atlas__small { max-width: 22rem; margin: 1.5rem auto; }
+.tbe-atlas__small .tbe-atlas__map { border: 1px solid var(--tbe-line); border-radius: 8px; }
+.tbe-atlas__small .tbe-atlas__dot { r: 16px; }
+.tbe-atlas__small .tbe-atlas__name { font-size: 46px; stroke-width: 9px; transform: translateX(26px); }
+.tbe-atlas__small figcaption { margin-top: 0.5rem; font-family: var(--tbe-ui); font-size: 0.82rem; }
+
+/* The genealogies. */
+.tbe-kin__line { display: flex; flex-wrap: wrap; gap: 0.4rem 0; margin: 1rem 0 1.5rem; padding: 0; list-style: none; }
+.tbe-kin__line li { display: flex; align-items: center; }
+.tbe-kin__line li:not(:last-child)::after { content: "›"; margin-inline: 0.45rem; color: var(--tbe-gold); }
+.tbe-kin__line a, .tbe-kin__line strong { padding: 0.25rem 0.6rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 6px; font-size: 0.95rem; font-weight: 400; text-decoration: none; }
+.tbe-kin__line strong { border-color: var(--tbe-accent); }
+.tbe-kin__line a:hover { border-color: var(--tbe-accent); }
+.tbe-kin__tree, .tbe-kin__tree ul { margin: 0; padding: 0; list-style: none; }
+.tbe-kin__tree ul { margin-inline-start: 0.55rem; padding-inline-start: 1.1rem; border-inline-start: 1px solid var(--tbe-line); }
+.tbe-kin__tree li { padding-block: 0.15rem; }
+.tbe-kin__tree summary { cursor: pointer; }
+.tbe-kin__path { padding-inline-start: 1.6rem; }
+.tbe-kin__answer { margin: 1.5rem 0 0.5rem; font-size: 1.2rem; }
+.tbe-kin__lists td, .tbe-kin__lists th { width: 50%; }
+.tbe-kin__lists .is-shared { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
+
+/* The chronology. */
+.tbe-chron__table { min-width: 40rem; font-variant-numeric: tabular-nums; }
+.tbe-chron__table th[scope="row"] { font-weight: 600; }
+.tbe-chron__table .is-other { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
+.tbe-chron__table tfoot td, .tbe-chron__table tfoot th { font-weight: 700; border-top: 2px solid var(--tbe-line); }
+
+@media (max-width: 40rem) {
+	.tbe-atlas__name { font-size: calc(26px / var(--z, 1)); stroke-width: calc(5px / var(--z, 1)); transform: translateX(calc(13px / var(--z, 1))); }
+	.tbe-atlas__dot { r: calc(7px / var(--z, 1)); }
+	.tbe-atlas__dot.is-chosen { r: calc(13px / var(--z, 1)); }
+	/* The letters are twice as large beside the map, so each step waits for one more zoom. */
+	.tbe-atlas__name--2, .tbe-atlas__frame.is-2 .tbe-atlas__name--3, .tbe-atlas__frame.is-4 .tbe-atlas__name--4 { display: none; }
+	.tbe-atlas__frame.is-2 .tbe-atlas__name--2, .tbe-atlas__frame.is-4 .tbe-atlas__name--3, .tbe-atlas__frame.is-8 .tbe-atlas__name--4 { display: inline; }
+}
+
+@media print {
+	.tbe-atlas__tools, .tbe-atlas__card { display: none; }
+	.tbe-atlas__list table, .tbe-chron__table { min-width: 0; }
+}

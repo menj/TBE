@@ -126,6 +126,11 @@ function tbe_seo_route_description( array $request ): string {
 		case 'passage':
 			/* translators: %s: passage, such as John 3:16 */
 			return tbe_seo_clip( sprintf( __( '%s in several translations, with the words of the original, the manuscripts, the notes and studies that read it, and how to cite it.', 'tbe-child' ), TBE_Passage::label( $request['passage'] ) ) );
+		case 'atlas-journey':
+			return tbe_seo_clip( (string) $request['journey']['summary'] );
+		case 'genealogy-person':
+			/* translators: 1: name, 2: first verse that names the person, 3: a sentence on the size of the family */
+			return tbe_seo_clip( sprintf( __( 'The family of %1$s (%2$s) in the Bible: parents, brothers and sisters, children and descendants. %3$s', 'tbe-child' ), (string) $request['person']['n'], tbe_encyclopedia_first( (array) TBE_Encyclopedia::row( (string) $request['person']['id'] ) ), tbe_kin_summary( $request['person'] ) ) );
 		case 'encyclopedia-letter':
 			/* translators: %s: letter */
 			return sprintf( __( 'People, places, peoples and feasts of the Bible that begin with %s, with the studies, books and terms on this site.', 'tbe-child' ), strtoupper( (string) $request['letter'] ) );
@@ -185,6 +190,9 @@ function tbe_seo_route_description( array $request ): string {
 		'compare'            => __( 'Put any passages of the Bible side by side, or read one passage in several English translations, verse by verse, and share the address.', 'tbe-child' ),
 		'concordance'        => __( 'Every place a Hebrew or Greek word of the Bible is used: search by meaning, Strong\'s number or grammar, and see the word, its form and the verse.', 'tbe-child' ),
 		'word-frequency'     => __( 'How often each Hebrew and Greek word is used in a testament, a book or a chapter of the Bible, and which words stand out there.', 'tbe-child' ),
+		'atlas'              => __( 'Maps of the places the Bible names, with their modern names, how sure each site is, and seven journeys from Abraham to Paul.', 'tbe-child' ),
+		'genealogy'          => __( 'The families of the Bible: search a person, see how two people are related, and compare the two family lines of Jesus name by name.', 'tbe-child' ),
+		'chronology'         => __( 'The ages of Genesis in the Hebrew, Samaritan and Greek texts, the reigns of the kings, and the events that other records can date.', 'tbe-child' ),
 		'encyclopedia'       => __( 'The people, places, peoples and feasts of the Bible from A to Z, with every verse that names them, their family and their names in Hebrew and Greek.', 'tbe-child' ),
 		'questions'          => __( 'Every question the studies answer, on God, Christ, sin, salvation, ethics, scripture and the end, by subject, book and strength of evidence.', 'tbe-child' ),
 		'words'              => __( 'Every passage in which Jesus speaks in the New Testament, by book and by audience, with his words set apart from the narrator and notes on open questions.', 'tbe-child' ),
@@ -242,13 +250,13 @@ function tbe_seo_meta( bool $fresh = false ): array {
 		$meta['route'] = true;
 		$title         = tbe_seo_route_title();
 		$meta['title'] = '' === $title ? $site : $title . ' | ' . $site;
-		if ( in_array( $request['view'], array( 'search', 'missing', 'encyclopedia-name' ), true ) || is_404() || ( 'encyclopedia-entry' === $request['view'] && ! TBE_Encyclopedia::listed( TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) ) ) {
+		if ( in_array( $request['view'], array( 'search', 'missing', 'encyclopedia-name' ), true ) || is_404() || ( 'encyclopedia-entry' === $request['view'] && ! TBE_Encyclopedia::listed( TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) ) || ( 'genealogy-person' === $request['view'] && ! TBE_Genealogy::listed( (string) $request['person']['id'] ) ) ) {
 			$meta['noindex'] = true;
 		} else {
 			$meta['description'] = tbe_seo_route_description( $request );
 			// A verse page repeats words of its chapter, so the chapter is the address to index (0.10.67).
 			$meta['canonical'] = 'passage' === $request['view'] ? TBE_Bible::url( (string) $request['book']['slug'], (int) $request['chapter'] ) : tbe_seo_current_path_url();
-			$meta['type']      = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic', 'theology-section', 'encyclopedia-entry' ), true ) ? 'article' : 'website';
+			$meta['type']      = in_array( $request['view'], array( 'chapter', 'further-chapter', 'lxx-chapter', 'lexicon-entry', 'hub-topic', 'theology-section', 'encyclopedia-entry', 'atlas-journey', 'genealogy-person' ), true ) ? 'article' : 'website';
 		}
 	} elseif ( is_404() || is_search() ) {
 		$meta['noindex'] = true;

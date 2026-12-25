@@ -67,6 +67,9 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/pictures.php`, `data/pictures.json`, `assets/img/pages/` | The picture on a page, with its caption and credit; `tools/build_pictures.py` writes them |
 | `inc/concordance.php`, `inc/grammar.php`, `data/concordance/` | The concordance at `/concordance/`; the grammar codes, their fields and words |
 | `inc/word-frequency.php` | Word frequency at `/word-frequency/` |
+| `inc/atlas.php`, `data/atlas/`, `assets/js/atlas.js`, `assets/css/atlas.css` (0.10.77) | The atlas at `/atlas/` and its journeys |
+| `inc/genealogy.php`, `data/family.json`, `data/genealogies.json` (0.10.77) | The families at `/genealogy/` |
+| `inc/chronology.php`, `data/chronology.json` (0.10.77) | The chronology at `/chronology/` |
 | `inc/encyclopedia.php`, `data/encyclopedia/` | The Biblical Encyclopedia at `/encyclopedia/` |
 | `inc/rate-limit.php` | The limit on costly searches |
 | `inc/compare.php` | The passage comparison at `/compare/` |
@@ -109,7 +112,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.76. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.10.77. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -419,6 +422,23 @@ Pictures open enlarged over the page with Lightbox2 2.12.0 by Lokesh Dhakar (MIT
 - **Pictures.** `tbe_picture( $id )` prints a picture of `data/pictures.json`, or nothing. To add one: name its Commons file, write its caption and alt text after looking at it, download it with [commons-image-dl](https://github.com/menj/commons-image-dl), run `python3 tools/build_pictures.py FOLDER`, and print it on a page. The script refuses a licence other than public domain, CC0, CC BY and CC BY-SA.
 - **Featured pictures.** `tbe_featured_for( $request )` says which picture of `data/featured.json` a page takes: a full banner on the front page of a section, a slim one on a book or a page inside a section, and none on a page for reading (a chapter, an interlinear, an entry), where only a shared link carries it. The `tbe/featured` block prints the banner in the commentary and index templates; an entry's own featured image comes first. The filter `tbe_featured_picture` changes the choice: `array( $id, 'full' | 'slim' | 'share' )`. A tile whose link is an entry's `path` gets its picture. To add one: list the work with its museum's file and page, run `python3 tools/build_featured.py ID`, look at it, then write the caption and the alt text. Only works given under CC0 belong there (`tools/test_featured.php`).
 - **Search engines.** A verse page repeats its chapter's text, so its canonical address is the chapter and it is in no sitemap.
+
+## Atlas, genealogies and chronology (0.10.77)
+
+| Address | View | Data |
+|---|---|---|
+| `/atlas/` | `atlas` | `data/atlas/places.json`, `data/atlas/maps.json` |
+| `/atlas/{journey}/` | `atlas-journey` | `data/atlas/journeys.json` |
+| `/genealogy/` | `genealogy` | `data/family.json`, `data/genealogies.json` |
+| `/genealogy/{person}/` | `genealogy-person` | `data/family.json`; the id is the entry's in the encyclopedia |
+| `/chronology/` | `chronology` | `data/chronology.json` |
+
+- **Places.** `python3 tools/build_atlas.py` (needs `shapely`) downloads the Bible Geocoding data of OpenBible.info and the Natural Earth outlines, and writes the places and the maps. `c` is the agreement from 0 to 100: `TBE_Atlas::sure()` calls 80 and over widely agreed, 50 and over likely, and the rest uncertain. Do not edit `places.json` by hand.
+- **Maps.** `tbe_atlas_svg()` draws a map on the server. `tbe_atlas_labels()` decides at which zoom a name has room. The map is one picture to a screen reader; the list under it gives the same places in words. `atlas.js` only adds zoom, drag and the card, and calls no other site.
+- **Journeys.** Each stop is `[place id, reference, what happens]`. One map must hold every stop.
+- **Families.** `python3 tools/build_family.py` builds `family.json` from `data/encyclopedia/`. `TBE_Genealogy::relation()` looks for the closest ancestor that two people share, and then for the shortest way through marriages. In an address, `~id` stands for one person and a plain word for a name. A family of fewer than `TBE_GENEALOGY_MIN` people is `noindex`.
+- **Chronology.** `before`, `flood`, `after` and `abram` hold the ages and sums of the three texts (`mt`, `sp`, `lxx`); `kings` the reigns; `events` the dated events, each with `basis`, `confidence` and `sources`.
+- `tools/test_research.php` compares the ages and reigns with the text of the ESV, works out the sums again, and checks the links, relations and pages.
 
 ## Concordance, word frequency and encyclopedia (0.10.68)
 

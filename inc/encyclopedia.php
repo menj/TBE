@@ -404,6 +404,12 @@ function tbe_view_encyclopedia_entry( array $entry ): string {
 		$out .= '</dl>';
 	}
 
+	$out .= tbe_atlas_small( array( 'slug' => $slug ) + $entry );
+	if ( TBE_Genealogy::person( $slug ) ) {
+		/* translators: %s: name */
+		$out .= '<p><a href="' . esc_url( TBE_Genealogy::url( $slug ) ) . '">' . esc_html( sprintf( __( 'The family of %s: the line back, and the descendants', 'tbe-child' ), $name ) ) . '</a></p>';
+	}
+
 	if ( ! empty( $entry['f'] ) ) {
 		$out .= '<h2 class="tbe-ornament">' . esc_html__( 'In Hebrew and Greek', 'tbe-child' ) . '</h2><ul class="tbe-lex__list">';
 		foreach ( $entry['f'] as [ $num, $word ] ) {

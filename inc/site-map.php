@@ -124,6 +124,15 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Evidence::all() ) as $id ) {
 				$urls[] = TBE_Evidence::url( (string) $id );
 			}
+			$urls[] = TBE_Atlas::url();
+			foreach ( array_keys( TBE_Atlas::journeys() ) as $id ) {
+				$urls[] = TBE_Atlas::url( (string) $id );
+			}
+			$urls[] = TBE_Chronology::url();
+			$urls[] = TBE_Genealogy::url();
+			foreach ( array_filter( array_map( 'strval', array_keys( TBE_Genealogy::all() ) ), array( 'TBE_Genealogy', 'listed' ) ) as $id ) {
+				$urls[] = TBE_Genealogy::url( $id );
+			}
 			$urls[] = tbe_compare_url();
 			$urls[] = TBE_Concordance::url();
 			$urls[] = tbe_frequency_url();
@@ -166,7 +175,7 @@ function tbe_sitemap_urls( string $part ): array {
 function tbe_sitemap_lastmod(): string {
 	$time = (int) @filemtime( TBE_DIR . '/style.css' ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	$hubs = array_map( static fn( $id ) => 'hubs/' . $id . '.json', array_merge( array( 'theological-studies' ), TBE_Theology::IDS, TBE_Hubs::IDS ) );
-	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'prophecies/prophecies.json', 'lost/books.json', 'history/councils.json', 'history/creeds.json', 'history/movements.json', 'history/timeline.json', 'history/fathers.json', 'history/authors.json', 'history/canon.json', 'history/second-temple.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json' ), $hubs ) as $file ) {
+	foreach ( array_merge( array( 'books.json', 'canons.json', 'lxx/index.json', 'lexicon/g-index.json', 'gospels/words.json', 'evidence/propositions.json', 'difficulties/difficulties.json', 'prophecies/prophecies.json', 'lost/books.json', 'history/councils.json', 'history/creeds.json', 'history/movements.json', 'history/timeline.json', 'history/fathers.json', 'history/authors.json', 'history/canon.json', 'history/second-temple.json', 'manuscripts/passages.json', 'manuscripts/old-testament.json', 'manuscripts/witnesses.json', 'gospels/narratives.json', 'atlas/places.json', 'atlas/journeys.json', 'family.json', 'genealogies.json', 'chronology.json' ), $hubs ) as $file ) {
 		$time = max( $time, (int) @filemtime( TBE_DIR . '/data/' . $file ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	}
 	return gmdate( 'c', $time ? $time : time() );
@@ -439,6 +448,9 @@ function tbe_view_site_map(): string {
 		array( TBE_Concordance::url(), __( 'Concordance', 'tbe-child' ), __( 'Every place a Hebrew or Greek word is used', 'tbe-child' ) ),
 		array( tbe_frequency_url(), __( 'Word frequency', 'tbe-child' ), __( 'Which words a book uses most', 'tbe-child' ) ),
 		array( TBE_Encyclopedia::url(), __( 'Biblical Encyclopedia', 'tbe-child' ), __( 'People, places and subjects from A to Z', 'tbe-child' ) ),
+		array( TBE_Atlas::url(), __( 'Biblical Atlas', 'tbe-child' ), __( 'Where the places were, and how sure we can be', 'tbe-child' ) ),
+		array( TBE_Genealogy::url(), __( 'Genealogy Explorer', 'tbe-child' ), __( 'The families of the Bible, and how two people are related', 'tbe-child' ) ),
+		array( TBE_Chronology::url(), __( 'Bible Chronology', 'tbe-child' ), __( 'Ages, reigns and dated events', 'tbe-child' ) ),
 		array( TBE_Manuscripts::url(), __( 'Manuscripts', 'tbe-child' ), __( 'Where the witnesses disagree', 'tbe-child' ) ),
 		array( home_url( '/manuscripts/hebrew/' ), __( 'Written one way, read another', 'tbe-child' ), __( 'Ketiv and qere', 'tbe-child' ) ),
 		array( TBE_Gospels::url(), __( 'Gospel parallels', 'tbe-child' ), __( 'The four Gospels side by side', 'tbe-child' ) ),

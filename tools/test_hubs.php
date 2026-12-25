@@ -240,6 +240,8 @@ foreach ( array(
 	$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/' . $file ), true );
 	$used = array_merge( $used, ...array_column( $data[ $list ], 'sources' ) );
 }
+$data = json_decode( (string) file_get_contents( TBE_DIR . '/data/chronology.json' ), true );
+$used = array_merge( $used, ...array_values( $data['sources'] ), ...array_column( $data['events'], 'sources' ) );
 check( ! array_diff( array_keys( $sources ), $used ), 'no source is listed without use: ' . implode( ', ', array_diff( array_keys( $sources ), $used ) ) );
 check( $quoted > 50, "quotations checked ($quoted)" );
 

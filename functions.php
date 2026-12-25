@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TBE_VERSION', '0.10.76' );
+define( 'TBE_VERSION', '0.10.77' );
 define( 'TBE_DIR', get_stylesheet_directory() );
 define( 'TBE_MIN_PHP', '8.4' );
 
@@ -30,7 +30,7 @@ define( 'TBE_URI', get_stylesheet_directory_uri() );
 
 /** The theme's files in inc/, in the order they load, without ".php". */
 function tbe_theme_files(): array {
-	return array( 'settings', 'login-address', 'bible', 'canon', 'further', 'septuagint', 'which-bible', 'interlinear', 'dss', 'pictures', 'featured', 'samaritan', 'manuscripts', 'text-comparisons', 'witnesses', 'gospels', 'gospel-tools', 'hubs', 'theology', 'filters', 'translations', 'passages', 'compare', 'passage-cite', 'passage-page', 'words', 'evidence', 'difficulties', 'prophecies', 'lost-books', 'history', 'questions', 'bible-history', 'lexicon', 'rate-limit', 'grammar', 'concordance', 'word-frequency', 'audio', 'esv-api', 'quran', 'commentary', 'frontend-edit', 'live-notes', 'entry-fields', 'note-types', 'starter-commentary', 'glossary', 'enrich', 'encyclopedia', 'search', 'schema', 'routes', 'seo', 'reader', 'blocks', 'article', 'toc', 'contextual-links', 'enqueue', 'text-setting', 'inline-notes', 'link-previews', 'publishing-compat', 'publishing-settings', 'citations', 'citation-stats', 'closing-marks', 'publishing', 'lightbox', 'style-bundle', 'branding', 'error-pages', 'social', 'progress', 'unlist', 'post-order', 'search-permalinks', 'login', 'site-links', 'site-map', 'hardening', 'sitemaps', 'dev-files', 'update-steps', 'updater' );
+	return array( 'settings', 'login-address', 'bible', 'canon', 'further', 'septuagint', 'which-bible', 'interlinear', 'dss', 'pictures', 'featured', 'samaritan', 'manuscripts', 'text-comparisons', 'witnesses', 'gospels', 'gospel-tools', 'hubs', 'theology', 'filters', 'translations', 'passages', 'compare', 'passage-cite', 'passage-page', 'words', 'evidence', 'difficulties', 'prophecies', 'lost-books', 'history', 'questions', 'bible-history', 'lexicon', 'rate-limit', 'grammar', 'concordance', 'word-frequency', 'audio', 'esv-api', 'quran', 'commentary', 'frontend-edit', 'live-notes', 'entry-fields', 'note-types', 'starter-commentary', 'glossary', 'enrich', 'encyclopedia', 'atlas', 'genealogy', 'chronology', 'search', 'schema', 'routes', 'seo', 'reader', 'blocks', 'article', 'toc', 'contextual-links', 'enqueue', 'text-setting', 'inline-notes', 'link-previews', 'publishing-compat', 'publishing-settings', 'citations', 'citation-stats', 'closing-marks', 'publishing', 'lightbox', 'style-bundle', 'branding', 'error-pages', 'social', 'progress', 'unlist', 'post-order', 'search-permalinks', 'login', 'site-links', 'site-map', 'hardening', 'sitemaps', 'dev-files', 'update-steps', 'updater' );
 }
 
 /**

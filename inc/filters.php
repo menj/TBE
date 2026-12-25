@@ -25,8 +25,8 @@ function tbe_filter_choice( array $get, string $key, array $allowed ): string {
 }
 
 /** A labelled search field over the full width of the form. */
-function tbe_filter_search( string $id, string $label, string $value ): string {
-	return '<p class="tbe-filter__field tbe-filter__field--wide"><label for="' . esc_attr( $id ) . '">' . esc_html( $label ) . '</label><input type="search" id="' . esc_attr( $id ) . '" name="q" maxlength="120" value="' . esc_attr( $value ) . '"></p>';
+function tbe_filter_search( string $id, string $label, string $value, string $name = 'q' ): string {
+	return '<p class="tbe-filter__field tbe-filter__field--wide"><label for="' . esc_attr( $id ) . '">' . esc_html( $label ) . '</label><input type="search" id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '" maxlength="120" value="' . esc_attr( $value ) . '"></p>';
 }
 
 /**

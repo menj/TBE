@@ -62,6 +62,12 @@ add_action(
 		// The concordance, word frequency and the encyclopedia: its letters, its entries and the names several share (0.10.68).
 		add_rewrite_rule( '^concordance/?$', 'index.php?tbe_view=concordance', 'top' );
 		add_rewrite_rule( '^word-frequency/?$', 'index.php?tbe_view=word-frequency', 'top' );
+		// The atlas and its journeys, the genealogies and the chronology (0.10.77).
+		add_rewrite_rule( '^atlas/?$', 'index.php?tbe_view=atlas', 'top' );
+		add_rewrite_rule( '^atlas/([a-z0-9-]+)/?$', 'index.php?tbe_view=atlas-journey&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^genealogy/?$', 'index.php?tbe_view=genealogy', 'top' );
+		add_rewrite_rule( '^genealogy/([a-z0-9-]+)/?$', 'index.php?tbe_view=genealogy-person&tbe_ms=$matches[1]', 'top' );
+		add_rewrite_rule( '^chronology/?$', 'index.php?tbe_view=chronology', 'top' );
 		add_rewrite_rule( '^encyclopedia/?$', 'index.php?tbe_view=encyclopedia', 'top' );
 		add_rewrite_rule( '^encyclopedia/([a-z0-9-]+)/?$', 'index.php?tbe_view=encyclopedia-entry&tbe_ms=$matches[1]', 'top' );
 		add_rewrite_rule( '^sitemap/?$', 'index.php?tbe_view=sitemap', 'top' );
@@ -97,8 +103,17 @@ function tbe_request(): ?array {
 	if ( '' === $view ) {
 		return $request = null;
 	}
-	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'councils' === $view || 'creeds' === $view || 'movements' === $view || 'doctrine' === $view || 'fathers' === $view || 'authors' === $view || 'canon' === $view || 'second-temple' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view ) {
+	if ( 'books' === $view || 'index' === $view || 'interlinear-index' === $view || 'credits' === $view || 'which-bible' === $view || 'manuscripts' === $view || 'manuscripts-hebrew' === $view || 'witnesses' === $view || 'lexicon' === $view || 'lexicon-frequency' === $view || 'sitemap' === $view || 'gospels' === $view || 'words' === $view || 'evidence' === $view || 'difficulties' === $view || 'prophecies' === $view || 'lost-books' === $view || 'councils' === $view || 'creeds' === $view || 'movements' === $view || 'doctrine' === $view || 'fathers' === $view || 'authors' === $view || 'canon' === $view || 'second-temple' === $view || 'questions' === $view || 'compare' === $view || 'concordance' === $view || 'word-frequency' === $view || 'encyclopedia' === $view || 'atlas' === $view || 'genealogy' === $view || 'chronology' === $view ) {
 		return $request = array( 'view' => $view );
+	}
+	if ( 'atlas-journey' === $view || 'genealogy-person' === $view ) {
+		$id             = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
+		$key            = 'atlas-journey' === $view ? 'journey' : 'person';
+		$found          = 'journey' === $key ? TBE_Atlas::journey( $id ) : TBE_Genealogy::person( $id );
+		return $request = $found ? array(
+			'view' => $view,
+			$key   => $found,
+		) : array( 'view' => 'missing' );
 	}
 	if ( 'encyclopedia-entry' === $view ) {
 		$slug = sanitize_key( (string) get_query_var( 'tbe_ms' ) );
@@ -570,6 +585,23 @@ add_filter(
 				break;
 			case 'word-frequency':
 				$parts['title'] = __( 'Word frequency', 'tbe-child' );
+				break;
+			case 'atlas':
+				$parts['title'] = __( 'Biblical Atlas: where the places of the Bible were', 'tbe-child' );
+				break;
+			case 'atlas-journey':
+				/* translators: %s: title of a journey */
+				$parts['title'] = sprintf( __( '%s: map and stops', 'tbe-child' ), (string) $request['journey']['title'] );
+				break;
+			case 'genealogy':
+				$parts['title'] = __( 'Genealogy Explorer: the families of the Bible', 'tbe-child' );
+				break;
+			case 'genealogy-person':
+				/* translators: 1: name, 2: first verse that names the person */
+				$parts['title'] = sprintf( __( 'The family of %1$s (%2$s)', 'tbe-child' ), (string) $request['person']['n'], tbe_encyclopedia_first( (array) TBE_Encyclopedia::row( (string) $request['person']['id'] ) ) );
+				break;
+			case 'chronology':
+				$parts['title'] = __( 'Bible Chronology: ages, reigns and dated events', 'tbe-child' );
 				break;
 			case 'encyclopedia':
 				$parts['title'] = __( 'Biblical Encyclopedia', 'tbe-child' );
