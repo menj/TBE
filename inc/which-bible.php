@@ -91,7 +91,7 @@ function tbe_view_which_bible(): string {
 	$out .= '<p>' . wp_kses_post(
 		sprintf(
 			/* translators: 1: link to the canon page, 2: link to the authorship pages */
-			__( 'The New Testament is not the same everywhere either: the old Syriac Bible has twenty-two books and not twenty-seven. %1$s sets the ancient lists side by side, and %2$s takes the books one by one.', 'tbe-child' ),
+			__( 'The New Testament is not the same everywhere either: the old Syriac Bible has twenty-two books and not twenty-seven. The ancient lists are set side by side in %1$s. For the author of each book, see %2$s', 'tbe-child' ),
 			$link( TBE_History::url( 'canon' ), TBE_History::names()['canon'] ),
 			$link( TBE_History::url( 'authors' ), TBE_History::names()['authors'] )
 		)

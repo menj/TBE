@@ -61,7 +61,7 @@ function tbe_author_of( string $book ): ?array {
 /** On a book's page: a line that leads to who wrote it. */
 function tbe_author_line( array $book ): string {
 	$entry = tbe_author_of( (string) $book['slug'] );
-	return $entry ? '<p class="tbe-history__author"><strong>' . esc_html__( 'Who wrote it?', 'tbe-child' ) . '</strong> ' . esc_html( (string) $entry['summary'] ) . ' <a href="' . esc_url( TBE_History::url( 'authors', (string) $entry['id'] ) ) . '">'
+	return $entry ? '<p class="tbe-author-line"><strong>' . esc_html__( 'Who wrote it?', 'tbe-child' ) . '</strong> ' . esc_html( (string) $entry['summary'] ) . ' <a href="' . esc_url( TBE_History::url( 'authors', (string) $entry['id'] ) ) . '">'
 		/* translators: %s: name of a book or group of books */
 		. esc_html( sprintf( __( 'The authorship of %s', 'tbe-child' ), (string) $entry['title'] ) ) . '</a></p>' : '';
 }

@@ -99,7 +99,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Lost books (0.10.72): `/lost-books/`, with the filters `q`, `state` and `book`; each writing has an anchor.
 - Historical Christianity (0.10.73): `/history-of-doctrine/` (filters `q`, `strand`), `/councils/` (filters `q`, `kind`, `church`) and `/councils/{council}/`, `/creeds/`, `/early-christian-movements/` (filter `q`) and `/early-christian-movements/{movement}/`.
 - Patristic Library (0.10.74): `/patristic-library/` (filters `q`, `period`, `language`) and `/patristic-library/{writer}/`.
-- How the Bible came to be (0.10.75): `/who-wrote-the-bible/` (filters `q`, `part`, `status`) and `/who-wrote-the-bible/{book}/`; `/canon-of-scripture/` (filters `q`, `part`) and `/second-temple-judaism/` (filters `q`, `kind`), with an anchor for each entry.
+- How the Bible came to be (0.10.75): `/who-wrote-the-bible/` (filters `q`, `part`, `status`) and `/who-wrote-the-bible/{id}/`; `/canon-of-scripture/` (filters `q`, `part`) and `/second-temple-judaism/` (filters `q`, `kind`), with an anchor for each entry.
 - Evidence database and questions index (0.10.65): `/evidence/`, `/evidence/{id}/` and `/questions/`, with the filters `q`, `subject`, `book`, `evidence` and `reception`; types of commentary: `/commentary-type/{kind}/`.
 - Biblical difficulties (0.10.69): `/difficulties/`, with the filters `q`, `kind`, `book`, `evidence` and `reception`, and `/difficulties/{id}/`; compared texts: `/manuscripts/hebrew/{id}/`.
 - Messianic prophecies (0.10.71): `/prophecies/`, with the filters `q`, `use`, `book`, `evidence` and `reception`, and `/prophecies/{id}/`.

@@ -125,7 +125,7 @@ $bible = array_column( TBE_Bible::books(), 'slug' );
 check( count( $covered ) === count( $bible ) && ! array_diff( $bible, $covered ), 'the authorship pages cover each of the 66 books once' );
 $last = 0;
 foreach ( TBE_History::all( 'canon' ) as $id => $l ) {
-	check( $l['year'] >= $last && isset( tbe_canon_parts()[ $l['part'] ], $labels[ $l['confidence'] ] ) && ( ! isset( $l['ot'] ) && ! isset( $l['nt'] ) || '' !== $l['short'] ), "$id: in order, with a part and evidence" );
+	check( $l['year'] >= $last && isset( tbe_canon_parts()[ $l['part'] ], $labels[ $l['confidence'] ] ) && ( ! isset( $l['ot'] ) && ! isset( $l['nt'] ) || '' !== ( $l['short'] ?? '' ) ), "$id: in order, with a part and evidence" );
 	check( ! array_diff( array_merge( array_values( $l['ot'] ?? array() ), array_values( $l['nt'] ?? array() ) ), array( 'yes', 'disputed', 'reading', 'no', 'silent' ) ), "$id: the marks in the tables" );
 	$last = $l['year'];
 	$to   = explode( '/', ( $l['link'] ?? 'which-bible' ) . '/' );

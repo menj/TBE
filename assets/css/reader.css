@@ -294,6 +294,7 @@
 .tbe-canon__chip--samaritan { --chip: #5f7f3a; }
 .tbe-canon-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem 0.9rem; margin: -0.4rem auto 1.6rem; }
 .tbe-canon-line__label { font: 500 0.75rem var(--tbe-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--tbe-muted); }
+.tbe-author-line { max-width: 38rem; margin: 0 auto 1.6rem; font-size: 0.95rem; text-align: center; }
 
 .tbe-canon-filter { justify-content: center; margin-block: 0.5rem 1.5rem; }
 .tbe-booklist li, .tbe-testament { transition: opacity 0.25s var(--tbe-ease, ease), filter 0.25s var(--tbe-ease, ease); }
