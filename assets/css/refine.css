@@ -1,0 +1,249 @@
+/*
+ * The Bible Exposed: refinements from the second design audit (0.11.0). Loaded after polish.css and
+ * apparatus.css, so it has the last word on what it touches. Script-driven parts: assets/js/shell.js. The page
+ * reads and works without the script.
+ */
+
+/* Header: it leaves on the way down and returns on the way up. ------------ */
+header.wp-block-template-part {
+	position: sticky;
+	top: var(--wp-admin--admin-bar--height, 0);
+	z-index: 40;
+	background: var(--tbe-paper);
+	transition: transform 0.25s ease;
+}
+header.wp-block-template-part.is-away { transform: translateY(calc(-100% - var(--wp-admin--admin-bar--height, 0px))); }
+header.wp-block-template-part:focus-within { transform: none; }
+
+/* Back to the top. */
+.tbe-totop {
+	position: fixed;
+	inset-inline-end: 1rem;
+	bottom: 1rem;
+	z-index: 30;
+	width: 2.75rem;
+	height: 2.75rem;
+	border-radius: 50%;
+	border: 1px solid var(--tbe-line);
+	background: var(--tbe-surface);
+	color: var(--tbe-accent);
+	font: var(--tbe-fs-l) / 1 var(--tbe-ui);
+	cursor: pointer;
+	box-shadow: 0 4px 14px color-mix(in srgb, var(--tbe-ink) 14%, transparent);
+}
+.tbe-totop[hidden] { display: none; }
+
+/* Phone menu. ------------------------------------------------------------ */
+.wp-block-navigation__responsive-container-open,
+.wp-block-navigation__responsive-container-close {
+	min-width: 2.75rem;
+	min-height: 2.75rem;
+	align-items: center;
+	justify-content: center;
+}
+.wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+@media (min-width: 600px) { .wp-block-navigation__responsive-container-open:not(.always-shown) { display: none; } }
+.tbe-header .wp-block-navigation__responsive-container.is-menu-open {
+	background-color: var(--tbe-paper);
+	color: var(--tbe-ink);
+}
+.tbe-header .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container,
+.tbe-header .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content { align-items: flex-start; }
+.tbe-menu-extra { display: none; }
+.wp-block-navigation__responsive-container.is-menu-open .tbe-menu-extra {
+	display: block;
+	width: 100%;
+	margin-top: 1.5rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--tbe-line);
+	font-variant-caps: normal;
+	letter-spacing: 0;
+	text-align: start;
+}
+.tbe-menu-extra h2 {
+	margin: 1.25rem 0 0.35rem;
+	font: 600 var(--tbe-fs-l) / 1.3 var(--tbe-ui);
+	font-variant-caps: all-small-caps;
+	letter-spacing: 0.1em;
+	color: var(--tbe-rubric);
+}
+.tbe-menu-extra ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; margin: 0; padding: 0; list-style: none; }
+.tbe-menu-extra a { display: block; padding: 0.55rem 0; font-size: var(--tbe-fs-m); color: inherit; text-decoration: none; }
+.tbe-menu-extra .tbe-search { margin: 0; }
+
+/* Search: the field and the button share a line; a page with its own search needs no second one. */
+.tbe-search { display: flex; flex-wrap: nowrap; align-items: stretch; gap: 0.5rem; }
+.tbe-search input[type="search"] { flex: 1 1 auto; width: 100%; min-width: 0; }
+.tbe-search .tbe-btn { flex: 0 0 auto; width: auto; }
+.tbe-main:has(.tbe-search-page, .tbe-index) > .tbe-search { display: none; }
+
+/* Stacked boxes keep their distance. */
+.tbe-reader > :is(.tbe-notice, details.tbe-notice, aside.tbe-notice) + :is(.tbe-notice, aside, details) { margin-top: 0.85rem; }
+
+/* Reading tools, folded. ------------------------------------------------- */
+.tbe-tools { margin: 1rem auto 1.25rem; border-block: 1px solid var(--tbe-line); }
+.tbe-tools > summary {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	min-height: 2.75rem;
+	cursor: pointer;
+	list-style: none;
+	font: 600 var(--tbe-fs-l) / 1.3 var(--tbe-ui);
+	font-variant-caps: all-small-caps;
+	letter-spacing: 0.1em;
+	color: var(--tbe-accent);
+}
+.tbe-tools > summary::-webkit-details-marker { display: none; }
+.tbe-tools > summary::after { content: "▾"; transition: transform 0.2s; }
+.tbe-tools[open] > summary::after { transform: rotate(180deg); }
+.tbe-tools__body { display: flex; flex-direction: column; gap: 0.85rem; padding-bottom: 1rem; }
+.tbe-tools__body > * { margin-block: 0; }
+
+/* Chapter map: a strip with a mark for each note and each difference. */
+.tbe-map { position: relative; height: 1.75rem; margin: 0.75rem 0 1.25rem; }
+.tbe-map::before { content: ""; position: absolute; inset-inline: 0; top: 50%; border-top: 1px solid var(--tbe-line); }
+.tbe-map a {
+	position: absolute;
+	top: 50%;
+	width: 0.75rem;
+	height: 1.5rem;
+	transform: translate(-50%, -50%);
+}
+.tbe-map a::before { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 3px; height: 0.9rem; border-radius: 2px; background: var(--tbe-gold); }
+.tbe-map a[data-kind="differs"]::before { height: 0.5rem; background: var(--tbe-rubric); }
+.tbe-map a:is(:hover, :focus-visible)::before { height: 1.4rem; }
+.tbe-map__key { margin: -0.9rem 0 1rem; font: var(--tbe-fs-xs) / 1.4 var(--tbe-ui); color: var(--tbe-muted); text-align: center; }
+
+/* Mark the words that differ between translations. */
+.tbe-diff { background: color-mix(in srgb, var(--tbe-gold) 30%, transparent); border-bottom: 2px solid var(--tbe-gold); color: inherit; }
+.tbe-diffbar { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; justify-content: center; margin: 1rem 0 0; }
+
+/* Quick jump. ------------------------------------------------------------ */
+.tbe-jump {
+	width: min(36rem, calc(100vw - 2rem));
+	margin: 10vh auto auto;
+	padding: 1rem;
+	border: 1px solid var(--tbe-line);
+	border-radius: 12px;
+	background: var(--tbe-surface);
+	color: var(--tbe-ink);
+	box-shadow: 0 20px 60px color-mix(in srgb, var(--tbe-ink) 25%, transparent);
+}
+.tbe-jump::backdrop { background: color-mix(in srgb, var(--tbe-ink) 35%, transparent); }
+.tbe-jump label { display: block; margin-bottom: 0.4rem; font: var(--tbe-fs-s) var(--tbe-ui); color: var(--tbe-muted); }
+.tbe-jump input { width: 100%; box-sizing: border-box; padding: 0.7rem 0.9rem; font: var(--tbe-fs-l) var(--tbe-ui); border: 1px solid var(--tbe-line); border-radius: 8px; background: var(--tbe-paper); color: var(--tbe-ink); }
+.tbe-jump ul { max-height: 45vh; overflow-y: auto; margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.tbe-jump a { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0.6rem; border-radius: 6px; color: inherit; text-decoration: none; }
+.tbe-jump a small { color: var(--tbe-muted); }
+.tbe-jump a:is(:hover, :focus-visible, [aria-selected="true"]) { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
+
+/* Tables that scroll say so; long ones keep their headings. --------------- */
+.tbe-tablewrap.is-scrollable:not(.is-end),
+.tbe-scroll.is-scrollable:not(.is-end) {
+	-webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent);
+	mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent);
+}
+.is-scrollable table tr > :first-child {
+	position: sticky;
+	left: 0;
+	z-index: 1;
+	max-width: 11rem;
+	background: var(--tbe-paper);
+	box-shadow: 1px 0 0 var(--tbe-line);
+}
+.tbe-swipe { margin: 0 0 0.35rem; font: var(--tbe-fs-xs) var(--tbe-ui); color: var(--tbe-muted); text-align: end; }
+.tbe-tablewrap.is-tall { max-height: 80vh; overflow: auto; overscroll-behavior: contain auto; }
+.tbe-tablewrap.is-tall thead th { position: sticky; top: 0; z-index: 2; background: var(--tbe-paper); }
+.tbe-tablewrap.is-tall thead tr > :first-child { z-index: 3; }
+
+/* One page opening: breadcrumbs, headings and picture captions. ---------- */
+.tbe-breadcrumb,
+.tbe-article .tbe-breadcrumbs,
+.tbe-breadcrumbs {
+	font-family: var(--tbe-ui);
+	font-size: var(--tbe-fs-l);
+	letter-spacing: 0.06em;
+	font-variant-caps: all-small-caps;
+	color: var(--tbe-muted);
+}
+.tbe-breadcrumbs a { color: inherit; text-decoration: none; }
+.tbe-breadcrumbs a:hover { color: var(--tbe-accent); }
+.post-type-archive .tbe-main > .wp-block-query-title,
+.tax-tbe_section .tbe-main > .wp-block-query-title { max-width: none !important; text-align: center; }
+.tbe-featured figcaption,
+.tbe-article .tbe-featured figcaption { text-align: center; font-style: normal; text-wrap: balance; }
+@media (max-width: 40rem) {
+	.tbe-featured__img,
+	.tbe-featured--slim .tbe-featured__img { aspect-ratio: 3 / 1; }
+	.tbe-featured { margin-bottom: 1.25rem; }
+}
+
+/* Actions, choices and labels look different. ---------------------------- */
+.tbe-btn,
+.wp-element-button { border-radius: 8px; }
+.tbe-btn:active,
+.wp-element-button:active { transform: translateY(1px); }
+.tbe-btn[aria-pressed],
+.tbe-atlas__tabs a { border-radius: 999px; }
+.tbe-chips .tbe-chip,
+.tbe-chips a[rel="tag"],
+.wp-block-post-terms.tbe-chips a {
+	border: 0;
+	border-inline-start: 3px solid currentColor;
+	border-radius: 2px;
+	background: color-mix(in srgb, currentColor 9%, transparent);
+	padding: 0.05rem 0.55rem;
+	font-size: var(--tbe-fs-s);
+}
+
+/* Forms: one height, one corner, one focus ring. ------------------------- */
+.tbe-main :is(input[type="text"], input[type="search"], input[type="email"], input[type="url"], select, textarea) { border-radius: 8px; }
+.tbe-main :is(input[type="text"], input[type="search"], input[type="email"], input[type="url"], select) { min-height: 2.75rem; }
+.tbe-main :is(input, select, textarea, .tbe-btn):focus-visible { outline: 2px solid var(--tbe-accent); outline-offset: 2px; }
+
+/* Ragged text where the column is narrow: phones, and notes in the margin. */
+@media (max-width: 40rem) {
+	body :is(.wp-block-post-content p, .tbe-box__body p, .tbe-text, .tbe-lex__def, .tbe-reader > p, .tbe-credits p, .tbe-ms__en p, .tbe-ms__book > p, .tbe-ms__note p, .tbe-extra__intro):not(.tbe-center, .has-text-align-center, .has-text-align-right, [dir="rtl"], .tbe-eyebrow, .tbe-title-sub) {
+		text-align: start !important;
+		-webkit-hyphens: manual !important;
+		hyphens: manual !important;
+	}
+}
+@media (min-width: 1340px) {
+	body .tbe-text .tbe-box :is(p, li, .tbe-box__title) { text-align: start !important; }
+}
+
+/* Search results: the words that were asked for. */
+.tbe-results mark { padding: 0 0.1em; color: inherit; background: color-mix(in srgb, var(--tbe-gold) 30%, transparent); }
+.tbe-results .wp-block-post-title { margin-bottom: 0.25rem; }
+.tbe-results li + li { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--tbe-line); }
+
+/* Quiet motion, for those who have not asked for less. ------------------- */
+.tbe-verse:target { animation: none; }
+@media (prefers-reduced-motion: no-preference) {
+	@view-transition { navigation: auto; }
+	::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.18s; }
+	.tbe-tile { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+	.tbe-tile:is(:hover, :focus-visible) { transform: translateY(-3px); }
+	.tbe-verse:target { animation: tbe-arrive 1.8s ease-out; }
+	details[open] > :not(summary) { animation: tbe-open 0.2s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) {
+	header.wp-block-template-part,
+	.tbe-tools > summary::after { transition: none; }
+}
+@keyframes tbe-arrive { 0%, 35% { background-color: color-mix(in srgb, var(--tbe-gold) 45%, transparent); } }
+@keyframes tbe-open { from { transform: translateY(-3px); } }
+
+@media print {
+	.tbe-tools, .tbe-map, .tbe-map__key, .tbe-totop, .tbe-diffbar, .tbe-swipe, .tbe-jump { display: none !important; }
+	header.wp-block-template-part { position: static; }
+}
+
+/* On a phone the choice of text is one row to swipe, not three. */
+@media (max-width: 40rem) {
+	.tbe-toolbar.tbe-parallel { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; }
+	.tbe-toolbar.tbe-parallel .tbe-btn { flex: 0 0 auto; }
+}

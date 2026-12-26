@@ -138,7 +138,9 @@ function tbe_atlas_labels( array $spots, float $size ): array {
 		$taken = array();
 		$box   = static function ( array $spot ) use ( $size, $zoom ): array {
 			$h = $size / $zoom;
-			return array( $spot[0], $spot[1] - $h * 0.7, $spot[0] + $h * ( 1.1 + 0.56 * mb_strlen( $spot[2] ) ), $spot[1] + $h * 0.7 );
+			// The whole map is shown with wide margins about each name (0.11.0); a closer look packs them tighter.
+			$air = $zoom <= 1 ? $h * 0.9 : 0;
+			return array( $spot[0] - $air, $spot[1] - $h * 0.7 - $air, $spot[0] + $h * ( 1.1 + 0.56 * mb_strlen( $spot[2] ) ) + $air, $spot[1] + $h * 0.7 + $air );
 		};
 		foreach ( array_keys( $level ) as $id ) {
 			$taken[] = $box( $spots[ $id ] );

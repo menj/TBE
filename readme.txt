@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.87
+Stable tag: 0.11.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -169,8 +169,14 @@ Yes, on the Reading bar and Login screen tabs.
 
 Browsers ask for /favicon.ico at the top of the domain, such as example.com/favicon.ico, even when the site lives in example.com/blog/. WordPress never sees that request, so put a copy of the theme's favicon.ico in the domain root folder. The icon tags in each page cover the pages either way. If you have set a Site Icon, put that icon there, converted to an ICO file named favicon.ico, instead.
 
+== Page speed ==
+
+Appearance > Web Vitals measures how quickly pages load and respond for your readers. It is off until you tick the box. No cookie, network address or account is stored, signed-in people are not measured, and figures are deleted after 90 days.
+
 == Credits ==
 
+* web-vitals by Google (Apache License 2.0) measures page speed.
+* Prism by Lea Verou (MIT licence) colours the code on the research API page.
 TBE is distributed under the GNU General Public License v3 or later. The full text is in the LICENSE file.
 
 * The ESV text is copyright Crossway, used by permission. The copyright line in the footer is set under ESV and licence.
@@ -194,6 +200,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.11.0 =
+* Easier reading: the chapter tools fold into one bar, the header returns when you scroll up, a button takes you back to the top, and the phone menu holds every part of the site.
+* New: press / to jump to a passage, a person or a study; mark the words that differ between translations; see where a chapter has notes; measure page speed (Appearance > Web Vitals, off until you turn it on).
+* Fixed: translations take their columns, printing no longer leaves wide gaps, wide tables show that they scroll, and Hebrew verse numbers sit on the right.
+* "Index of commentary" is now "Commentary by passage".
 
 = 0.10.87 =
 * More on the Second Temple page: books written in another's name, and what the label "rewritten Bible" assumes. The canon page notes that Esther is missing from the Dead Sea Scrolls.
@@ -523,6 +535,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.11.0 =
+A round of design and usability changes. Clear any page cache after uploading. Web Vitals is off until you turn it on.
 
 = 0.10.87 =
 New text on the Second Temple and canon pages. Nothing to do by hand.

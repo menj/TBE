@@ -329,6 +329,18 @@ add_action(
 		if ( $request && in_array( $request['view'], array( 'graph', 'graph-node', 'api' ), true ) ) {
 			tbe_enqueue_theme_style( 'tbe-graph', 'assets/css/graph.css', array( 'tbe-components' ) );
 		}
+		// Colour for the two code examples of the research API, and only there (0.11.0).
+		if ( $request && 'api' === $request['view'] ) {
+			tbe_enqueue_theme_script(
+				'tbe-prism',
+				'assets/js/lib/prism.js',
+				array(),
+				array(
+					'in_footer' => true,
+					'strategy'  => 'defer',
+				)
+			);
+		}
 		// The atlas, the genealogies and the chronology (0.10.77), and the small map of a place in the encyclopedia.
 		if ( $request && in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'chronology', 'encyclopedia-entry' ), true ) ) {
 			tbe_enqueue_theme_style( 'tbe-atlas', 'assets/css/atlas.css', array( 'tbe-components' ) );
@@ -421,6 +433,18 @@ add_action(
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
 		// Note numbers, links and quotations (0.10.84); after polish so it has the last word on them.
 		tbe_enqueue_theme_style( 'tbe-apparatus', 'assets/css/apparatus.css', array( 'tbe-polish' ) );
+		// The second audit's refinements (0.11.0), and the script for the header, menu, tables and quick jump.
+		tbe_enqueue_theme_style( 'tbe-refine', 'assets/css/refine.css', array( 'tbe-apparatus' ) );
+		tbe_enqueue_theme_script(
+			'tbe-shell',
+			'assets/js/shell.js',
+			array(),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
+		wp_localize_script( 'tbe-shell', 'tbeShell', tbe_shell_strings() );
 
 		if ( $request && in_array( $request['view'], array( 'chapter', 'interlinear' ), true ) ) {
 			tbe_enqueue_theme_script(
@@ -448,11 +472,34 @@ add_action(
 	}
 );
 
+/** The words assets/js/shell.js shows, and the two addresses it asks. */
+function tbe_shell_strings(): array {
+	return array(
+		'home'      => home_url( '/' ),
+		'api'       => function_exists( 'tbe_api_on' ) && tbe_api_on() ? rest_url( 'tbe/v1/search' ) : '',
+		'top'       => __( 'Back to top', 'tbe-child' ),
+		'search'    => __( 'Go to a passage or search', 'tbe-child' ),
+		'go'        => __( 'Go', 'tbe-child' ),
+		'swipe'     => __( 'Scroll sideways for more →', 'tbe-child' ),
+		'map'       => __( 'Notes and differences in this chapter', 'tbe-child' ),
+		/* translators: %s: verse number */
+		'noteAt'    => __( 'Note at verse %s', 'tbe-child' ),
+		/* translators: %s: verse number */
+		'differsAt' => __( 'Difference at verse %s', 'tbe-child' ),
+		'diff'      => __( 'Mark differences', 'tbe-child' ),
+		'diffNote'  => __( 'Words are compared with the first translation shown.', 'tbe-child' ),
+		'jump'      => __( 'Go to a passage, a person or a study', 'tbe-child' ),
+		'links'     => __( 'Links', 'tbe-child' ),
+	);
+}
+
 /** Start fetching the Bible font early on reader pages. */
 add_action(
 	'wp_head',
 	static function () {
-		if ( tbe_request() ) {
+		$request = tbe_request();
+		// Only the pages that open with scripture (0.11.0); elsewhere the font is fetched if and when a verse shows.
+		if ( $request && in_array( $request['view'], array( 'chapter', 'interlinear', 'passage', 'further-chapter', 'lxx-chapter' ), true ) ) {
 			echo tbe_font_preload( 'assets/fonts/SBL_BLit.woff2' ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in tbe_font_preload().
 		}
 		// The text and interface font sets every line, toolbar and button; fetched late, it re-wrapped the reading toolbar and
@@ -482,7 +529,7 @@ add_action(
 add_action(
 	'wp_enqueue_scripts',
 	static function () {
-		tbe_enqueue_theme_style( 'tbe-mobile-first', 'assets/css/mobile-first.css', array( 'tbe-polish' ) );
+		tbe_enqueue_theme_style( 'tbe-mobile-first', 'assets/css/mobile-first.css', array( 'tbe-refine' ) );
 		// Print and "Save as PDF" (0.10.27): last of all, for paper only.
 		tbe_enqueue_theme_style( 'tbe-print', 'assets/css/print.css', array( 'tbe-mobile-first' ) );
 		$styles = wp_styles();

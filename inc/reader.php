@@ -256,7 +256,7 @@ function tbe_view_credits(): string {
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Typefaces', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Bible text is set in the SBL BibLit, SBL Hebrew and SBL Greek fonts, by the Society of Biblical Literature. Ge’ez text is set in Abyssinica SIL, by SIL Global (SIL Open Font License). The text, headings, labels and menus are set in EB Garamond, by Georg Duffner, Octavio Pardo and the EB Garamond Project Authors (SIL Open Font License).', 'tbe-child' ) . '</p><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The site name is set in Angel, a freeware font by JuliaL of %s.', 'tbe-child' ), '<a href="http://nocturne.simplenet.com/angel/" rel="noopener">Tangled in Destiny</a>' ) ) . '</p>';
-	$out .= '<p>' . wp_kses_post( sprintf( /* translators: 1: link to Font Awesome, 2: link to the licence */ __( 'The profile icons are from the Minimalist Social and Platform Icons Pack, GPL. The LinkedIn and Scribd icons are by %1$s, %2$s. The print styles follow the Hartija CSS Print Framework by Vladimir Carrer, MIT licence. Pictures open in Lightbox2 by Lokesh Dhakar, MIT licence. Previews of Wikipedia articles use a script by the Wikimedia Foundation and contributors, MIT licence, and show Wikipedia\'s text under its own licence. The hand-set post order follows the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.', 'tbe-child' ), '<a href="https://fontawesome.com" rel="noopener">Font Awesome</a>', '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>' ) ) . '</p>';
+	$out .= '<p>' . wp_kses_post( sprintf( /* translators: 1: link to Font Awesome, 2: link to the licence */ __( 'Page speed is measured with web-vitals by Google (Apache License 2.0), and code on the research API page is coloured with Prism by Lea Verou (MIT licence). The profile icons are from the Minimalist Social and Platform Icons Pack, GPL. The LinkedIn and Scribd icons are by %1$s, %2$s. The print styles follow the Hartija CSS Print Framework by Vladimir Carrer, MIT licence. Pictures open in Lightbox2 by Lokesh Dhakar, MIT licence. Previews of Wikipedia articles use a script by the Wikimedia Foundation and contributors, MIT licence, and show Wikipedia\'s text under its own licence. The hand-set post order follows the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.', 'tbe-child' ), '<a href="https://fontawesome.com" rel="noopener">Font Awesome</a>', '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>' ) ) . '</p>';
 
 	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Pictures', 'tbe-child' ) . '</h2><p>'
 		. wp_kses_post( sprintf( /* translators: 1: link to the Metropolitan Museum, 2: link to the Cleveland Museum of Art, 3: link to the licence */ __( 'The pictures over the titles are photographs of works in %1$s and %2$s, which both museums give freely under %3$s. Each is credited under the picture, with a link to its page at the museum.', 'tbe-child' ), '<a href="https://www.metmuseum.org/art/collection" rel="noopener">The Metropolitan Museum of Art</a>', '<a href="https://www.clevelandart.org/art/collection/search" rel="noopener">The Cleveland Museum of Art</a>', '<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>' ) ) . '</p>';
@@ -320,7 +320,7 @@ function tbe_view_interlinear_index(): string {
 function tbe_view_books(): string {
 	$out  = '<div class="tbe-reader tbe-books">';
 	$out .= '<h1 class="tbe-title">' . esc_html__( 'The Books of the Bible', 'tbe-child' ) . '</h1>';
-	$out .= '<p class="tbe-center"><a href="' . esc_url( home_url( '/bible/interlinear/' ) ) . '">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Manuscripts::url() ) . '">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( tbe_which_bible_url() ) . '">' . esc_html__( 'Which Bible?', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Lexicon::url() ) . '">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( home_url( '/bible/index/' ) ) . '">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</a></p>';
+	$out .= '<p class="tbe-center"><a href="' . esc_url( home_url( '/bible/interlinear/' ) ) . '">' . esc_html__( 'Interlinear', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Manuscripts::url() ) . '">' . esc_html__( 'Manuscripts', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( tbe_which_bible_url() ) . '">' . esc_html__( 'Which Bible?', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Lexicon::url() ) . '">' . esc_html__( 'Lexicon', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( TBE_Septuagint::url() ) . '">' . esc_html__( 'Septuagint', 'tbe-child' ) . '</a> &nbsp;·&nbsp; <a href="' . esc_url( home_url( '/bible/index/' ) ) . '">' . esc_html__( 'Commentary by passage', 'tbe-child' ) . '</a></p>';
 
 	$out .= tbe_canon_filter();
 
@@ -392,16 +392,17 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	$out .= '<p class="tbe-eyebrow">' . esc_html( sprintf( /* translators: %d: chapter number */ __( 'Chapter %d', 'tbe-child' ), $chapter ) ) . '</p>';
 	$out .= '<h1 class="tbe-title">' . esc_html( $book['name'] ) . '</h1>';
 	$out .= tbe_book_subtitle( $book );
-	$out .= tbe_reader_toolbar();
+	// The reading tools fold into one bar (0.11.0), so the first verse is near the top of the page.
+	$tools = tbe_reader_toolbar();
 	if ( TBE_Interlinear::available( $slug, $chapter ) ) {
 		$out  .= '<p class="tbe-center tbe-il-link"><a class="tbe-btn tbe-btn--solid" href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html( 'OT' === $book['testament'] ? __( 'Hebrew interlinear', 'tbe-child' ) : __( 'Greek interlinear', 'tbe-child' ) ) . ' <span aria-hidden="true">→</span></a></p>';
 		$audio = TBE_Audio::chapter( $slug, $chapter );
 		if ( $audio ) {
-			$out .= '<figure class="tbe-il__audio tbe-il__audio--inline"><figcaption>' . esc_html( 'OT' === $book['testament'] ? __( 'Listen to the Hebrew reading', 'tbe-child' ) : __( 'Listen to the Greek reading', 'tbe-child' ) ) . ' <a href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html__( 'Follow it word by word', 'tbe-child' ) . '</a></figcaption><audio data-tbe-audio controls preload="metadata" src="' . esc_url( $audio['url'] ) . '"></audio>';
+			$tools .= '<figure class="tbe-il__audio tbe-il__audio--inline"><figcaption>' . esc_html( 'OT' === $book['testament'] ? __( 'Listen to the Hebrew reading', 'tbe-child' ) : __( 'Listen to the Greek reading', 'tbe-child' ) ) . ' <a href="' . esc_url( TBE_Interlinear::url( $slug, $chapter ) ) . '">' . esc_html__( 'Follow it word by word', 'tbe-child' ) . '</a></figcaption><audio data-tbe-audio controls preload="metadata" src="' . esc_url( $audio['url'] ) . '"></audio>';
 			if ( '' !== trim( (string) $audio['credit'] ) ) {
-				$out .= '<p class="tbe-muted tbe-il__credit">' . esc_html( (string) $audio['credit'] ) . '</p>';
+				$tools .= '<p class="tbe-muted tbe-il__credit">' . esc_html( (string) $audio['credit'] ) . '</p>';
 			}
-			$out .= '</figure>';
+			$tools .= '</figure>';
 		}
 	}
 
@@ -425,15 +426,16 @@ function tbe_view_chapter( array $book, int $chapter ): string {
 	foreach ( $intro as $entry ) {
 		$out .= tbe_render_box( $entry, $slug, $chapter, true );
 	}
-	$out .= tbe_manuscripts_chapter_note( $slug, $chapter );
-	$out .= tbe_gospels_chapter_note( $slug, $chapter );
-	$out .= tbe_words_chapter_note( $slug, $chapter );
-	$out .= tbe_hub_chapter_note( $slug, $chapter );
-	$out .= tbe_polyglot_note( $slug, $chapter );
-	$out .= tbe_lxx_chapter_link( $slug, $chapter );
-	$out .= tbe_passage_chapter_form( $slug, $chapter );
-	$out .= tbe_render_notes_contents( $starts, $slug, $chapter );
-	$out .= tbe_render_related_essays( $entries );
+	$out   .= tbe_manuscripts_chapter_note( $slug, $chapter );
+	$out   .= tbe_gospels_chapter_note( $slug, $chapter );
+	$out   .= tbe_words_chapter_note( $slug, $chapter );
+	$tools .= tbe_hub_chapter_note( $slug, $chapter );
+	$tools .= tbe_polyglot_note( $slug, $chapter );
+	$tools .= tbe_lxx_chapter_link( $slug, $chapter );
+	$tools .= tbe_passage_chapter_form( $slug, $chapter );
+	$out   .= '<details class="tbe-tools"><summary>' . esc_html__( 'Reading tools', 'tbe-child' ) . '</summary><div class="tbe-tools__body">' . $tools . '</div></details>';
+	$out   .= tbe_render_notes_contents( $starts, $slug, $chapter );
+	$out   .= tbe_render_related_essays( $entries );
 
 	if ( ! $verses ) {
 		return $out . '<p class="tbe-notice">' . esc_html__( 'The text of this chapter is not available right now.', 'tbe-child' ) . '</p></div>';
@@ -684,7 +686,7 @@ function tbe_render_box( WP_Post $entry, string $slug, int $chapter, bool $is_in
 	);
 }
 
-/* Index of commentary ------------------------------------------------------ */
+/* Commentary by passage ------------------------------------------------------ */
 
 function tbe_view_index(): string {
 	$posts = get_posts(
@@ -695,7 +697,7 @@ function tbe_view_index(): string {
 			'no_found_rows' => true,
 		)
 	);
-	$out   = '<div class="tbe-reader tbe-index"><h1 class="tbe-title">' . esc_html__( 'Index of commentary', 'tbe-child' ) . '</h1>' . tbe_search_form()
+	$out   = '<div class="tbe-reader tbe-index"><h1 class="tbe-title">' . esc_html__( 'Commentary by passage', 'tbe-child' ) . '</h1>' . tbe_search_form()
 		. '<p class="tbe-center"><a href="' . esc_url( TBE_Encyclopedia::url() ) . '">' . esc_html__( 'People, places and subjects from A to Z: the encyclopedia', 'tbe-child' ) . '</a></p>';
 
 	if ( ! $posts ) {

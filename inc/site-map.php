@@ -478,7 +478,7 @@ function tbe_view_site_map(): string {
 		array( TBE_Questions::url(), __( 'Questions index', 'tbe-child' ), __( 'Every question the studies answer', 'tbe-child' ) ),
 		array( TBE_Words::url(), __( 'The Words of Jesus', 'tbe-child' ), __( 'What he says, where, and to whom', 'tbe-child' ) ),
 		array( tbe_which_bible_url(), __( 'Which Bible?', 'tbe-child' ), __( 'The canons compared', 'tbe-child' ) ),
-		array( home_url( '/bible/index/' ), __( 'Index of commentary', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
+		array( home_url( '/bible/index/' ), __( 'Commentary by passage', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
 		array( home_url( '/bible/search/' ), __( 'Search', 'tbe-child' ), '' ),
 	);
 	if ( tbe_api_on() ) {
