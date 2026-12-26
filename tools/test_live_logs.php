@@ -330,7 +330,7 @@ foreach ( glob( __DIR__ . '/*.php' ) as $f ) {
 $branding = (string) file_get_contents( __DIR__ . '/../inc/branding.php' );
 check( false !== strpos( $branding, "add_action( 'parse_request', 'tbe_serve_favicon_png', 0 );" ) && false !== strpos( $branding, "tbe_send_brand_file( 'assets/img/brand/icon-192.png', 'image/png' )" ) && is_readable( __DIR__ . '/../assets/img/brand/icon-192.png' ), '/favicon.png is answered with the brand icon' );
 $enqueue = (string) file_get_contents( __DIR__ . '/../inc/enqueue.php' );
-check( false !== strpos( $enqueue, "tbe_font_preload( 'assets/fonts/Montserrat-Regular.woff2' )" ) && false !== strpos( $enqueue, 'Montserrat Fallback' ) && false !== strpos( (string) file_get_contents( __DIR__ . '/../assets/css/base.css' ), '"Montserrat", "Montserrat Fallback"' ), 'the interface font is preloaded and has a size-matched fallback' );
+check( false !== strpos( $enqueue, "tbe_font_preload( 'assets/fonts/EBGaramond-Regular.woff2' )" ) && false !== strpos( $enqueue, 'EB Garamond Fallback' ) && false !== strpos( (string) file_get_contents( __DIR__ . '/../assets/css/base.css' ), '"EB Garamond UI", "EB Garamond Fallback"' ), 'the interface font is preloaded and has a size-matched fallback' );
 
 echo $fail ? "$fail failed\n" : "all passed\n";
 exit( $fail ? 1 : 0 );

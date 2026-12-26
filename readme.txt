@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.83
+Stable tag: 0.10.84
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -184,7 +184,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * The deuterocanonical books, Ezra Sutu'el and 5 and 6 Ezra are the King James Version with the Apocrypha (1769), public domain, from eBible.org. The passage the KJV lacks in Ezra Sutu'el, 2 Esdras 7:36-105, is the English Revised Version Apocrypha (1895), public domain, from eBible.org.
 * The Brown-Driver-Briggs articles are the 1906 Clarendon Press lexicon (public domain), as set out in the Enhanced Brown-Driver-Briggs pages at ericlevy.com.
 * The Samaritan Pentateuch comparison is built from the CACCHT dataset of Stefan Schorch's edition (Christian Canu Højgaard, Martijn Naaijer and Stefan Schorch), CC BY-NC 4.0, and shares that licence.
-* Fonts: SBL BibLit, SBL Hebrew and SBL Greek under the SBL and Tiro Typeworks licence; Angel, freeware by JuliaL; Noto Naskh Arabic, Abyssinica SIL and Montserrat under the SIL Open Font License.
+* Fonts: SBL BibLit, SBL Hebrew and SBL Greek under the SBL and Tiro Typeworks licence; Angel, freeware by JuliaL; Noto Naskh Arabic, Abyssinica SIL, EB Garamond and Montserrat under the SIL Open Font License.
 * Profile icons: the Minimalist Social and Platform Icons Pack, GPL; the LinkedIn and Scribd icons by Font Awesome, CC BY 4.0.
 * Print styles: after the Hartija CSS Print Framework by Vladimir Carrer, MIT.
 * Lightbox: Lightbox2 by Lokesh Dhakar, MIT.
@@ -194,6 +194,11 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.84 =
+* A new look for the type and the notes. The site is set in EB Garamond, with slightly warmer colours and larger text.
+* Note numbers are easier to tap. Notes show in the margin on wide screens, and on a slip at the foot of a phone. Each note's way back quotes the words you were reading.
+* Verses with commentary are marked with half brackets. Links, scripture references, glossary words and quotations have their own clear styles.
 
 = 0.10.83 =
 * Six more translations to compare: the Berean Standard Bible, the Revised Version, Young's Literal Translation, Darby, Webster and the Bible in Basic English.
@@ -509,6 +514,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.84 =
+New typeface and note styles. If you use a caching plugin or CDN, clear it after the upload.
 
 = 0.10.83 =
 Adds six translations, about 26 MB. Open an admin screen once after the upload.

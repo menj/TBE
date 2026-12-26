@@ -127,6 +127,11 @@ function tbe_notes_build( string $html, int $post_id, array $opts ): array {
 	}
 	$total = count( $notes ) + $start - 1;
 	$base  = $opts['full'] ? get_permalink( $post_id ) : '';
+	// The words before each number, so the way back can quote the place it goes to (0.10.84).
+	$quotes = array();
+	foreach ( $found as $i => $m ) {
+		$quotes[ $i ] = tbe_notes_quote( substr( $html, 0, $m[0][1] ), $open, $close );
+	}
 	// Replace from the end, so the earlier offsets stay right.
 	for ( $i = count( $found ) - 1; $i >= 0; $i-- ) {
 		$key   = $uses[ $i ];
@@ -140,13 +145,23 @@ function tbe_notes_build( string $html, int $post_id, array $opts ): array {
 		$n     = $key + $start;
 		$list .= '<li id="tbe-note-' . $post_id . '-' . $n . '">' . ( 'symbol' === $style ? esc_html( tbe_notes_label( $n, $style, $total ) ) . ' ' : '' ) . wp_kses_post( $note['text'] );
 		foreach ( $note['refs'] as $j => $ref ) {
+			$quote = $quotes[ $ref ];
 			/* translators: %d: position among the places in the text that point to this note. */
-			$list .= ' <a href="' . esc_url( $base . '#tbe-noteref-' . $post_id . '-' . ( $ref + 1 ) ) . '" class="tbe-note__back" role="doc-backlink" aria-label="' . esc_attr( sprintf( __( 'Back to reference %d', 'tbe-child' ), $j + 1 ) ) . '">↩' . ( count( $note['refs'] ) > 1 ? '<sup>' . ( $j + 1 ) . '</sup>' : '' ) . '</a>';
+			$list .= ' <a href="' . esc_url( $base . '#tbe-noteref-' . $post_id . '-' . ( $ref + 1 ) ) . '" class="tbe-note__back" role="doc-backlink" aria-label="' . esc_attr( sprintf( __( 'Back to reference %d', 'tbe-child' ), $j + 1 ) . ( '' === $quote ? '' : ': ' . $quote ) ) . '">↑&#xFE0E;' . ( '' === $quote ? '' : ' “' . esc_html( $quote ) . '”' ) . ( count( $note['refs'] ) > 1 ? '<sup>' . ( $j + 1 ) . '</sup>' : '' ) . '</a>';
 		}
 		$list .= '</li>';
 	}
 	$list .= '</ol>';
 	return array( $restore( $html ), $list );
+}
+
+/** The last three words before a note, within its own paragraph, without other notes or tags. */
+function tbe_notes_quote( string $before, string $open, string $close ): string {
+	$before = (string) preg_replace( '/' . preg_quote( $open, '/' ) . '.+?' . preg_quote( $close, '/' ) . '/s', '', $before );
+	$before = (string) preg_replace( '#</(?:p|li|h[1-6]|td|th|blockquote|figcaption|cite)>|<br\s*/?>#i', "\n", $before );
+	$lines  = explode( "\n", html_entity_decode( wp_strip_all_tags( $before ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+	$words  = preg_split( '/\s+/u', trim( (string) end( $lines ) ), -1, PREG_SPLIT_NO_EMPTY );
+	return (string) preg_replace( '/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/u', '', implode( ' ', array_slice( (array) $words, -3 ) ) );
 }
 
 /** The options for this entry. */

@@ -86,22 +86,29 @@ function tbe_asset_url( string $rel ): string {
  */
 function tbe_font_faces(): array {
 	return array(
-		'angel'      => array( 'Angel', 'assets/fonts/Angel.woff2', '' ),
-		'montserrat' => array( 'Montserrat', 'assets/fonts/Montserrat-Regular.woff2', 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD' ),
-		'naskh'      => array( 'Noto Naskh Arabic', 'assets/fonts/NotoNaskhArabic-Regular.woff2', 'U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF' ),
-		'biblit'     => array( 'SBL BibLit', 'assets/fonts/SBL_BLit.woff2', '' ),
-		'hebrew'     => array( 'SBL Hebrew', 'assets/fonts/SBL_Hbrw.woff2', 'U+0590-05FF, U+FB1D-FB4F' ),
-		'greek'      => array( 'SBL Greek', 'assets/fonts/SBL_grk.woff2', 'U+0370-03FF, U+1F00-1FFF' ),
-		'geez'       => array( 'Abyssinica SIL', 'assets/fonts/AbyssinicaSIL-Ethiopic.woff2', 'U+1200-139F, U+2D80-2DDF, U+AB00-AB2F' ),
-		'estrangela' => array( 'Estrangela', 'assets/fonts/Estrangela.woff2', 'U+0700-074F' ),
+		'angel'         => array( 'Angel', 'assets/fonts/Angel.woff2', '' ),
+		// EB Garamond (0.10.84): the text face, and the same files a tenth larger for labels, buttons and menus.
+		'garamond'      => array( 'EB Garamond', 'assets/fonts/EBGaramond-Regular.woff2', '', '400 500', 'normal' ),
+		'garamond-i'    => array( 'EB Garamond', 'assets/fonts/EBGaramond-Italic.woff2', '', '400 500', 'italic' ),
+		'garamond-b'    => array( 'EB Garamond', 'assets/fonts/EBGaramond-SemiBold.woff2', '', '600 700', 'normal' ),
+		'garamond-bi'   => array( 'EB Garamond', 'assets/fonts/EBGaramond-SemiBoldItalic.woff2', '', '600 700', 'italic' ),
+		'garamond-ui'   => array( 'EB Garamond UI', 'assets/fonts/EBGaramond-Regular.woff2', '', '400 500', 'normal', '110%' ),
+		'garamond-ui-i' => array( 'EB Garamond UI', 'assets/fonts/EBGaramond-Italic.woff2', '', '400 500', 'italic', '110%' ),
+		'garamond-ui-b' => array( 'EB Garamond UI', 'assets/fonts/EBGaramond-SemiBold.woff2', '', '600 700', 'normal', '110%' ),
+		'naskh'         => array( 'Noto Naskh Arabic', 'assets/fonts/NotoNaskhArabic-Regular.woff2', 'U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF' ),
+		'biblit'        => array( 'SBL BibLit', 'assets/fonts/SBL_BLit.woff2', '' ),
+		'hebrew'        => array( 'SBL Hebrew', 'assets/fonts/SBL_Hbrw.woff2', 'U+0590-05FF, U+FB1D-FB4F' ),
+		'greek'         => array( 'SBL Greek', 'assets/fonts/SBL_grk.woff2', 'U+0370-03FF, U+1F00-1FFF' ),
+		'geez'          => array( 'Abyssinica SIL', 'assets/fonts/AbyssinicaSIL-Ethiopic.woff2', 'U+1200-139F, U+2D80-2DDF, U+AB00-AB2F' ),
+		'estrangela'    => array( 'Estrangela', 'assets/fonts/Estrangela.woff2', 'U+0700-074F' ),
 	);
 }
 
 /** The fonts each stylesheet carries the rules for. */
 function tbe_font_face_handles(): array {
 	return array(
-		'tbe-base'      => array( 'angel', 'montserrat' ),
-		'tbe-login'     => array( 'angel', 'montserrat' ),
+		'tbe-base'      => array( 'angel', 'garamond', 'garamond-i', 'garamond-b', 'garamond-bi', 'garamond-ui', 'garamond-ui-i', 'garamond-ui-b' ),
+		'tbe-login'     => array( 'angel', 'garamond', 'garamond-i', 'garamond-b', 'garamond-bi', 'garamond-ui', 'garamond-ui-i', 'garamond-ui-b' ),
 		'tbe-reader'    => array( 'naskh' ),
 		'tbe-scripture' => array( 'biblit', 'hebrew', 'greek', 'estrangela', 'geez' ),
 	);
@@ -122,14 +129,17 @@ function tbe_font_face_css( array $keys, string $q = '"' ): string {
 			continue;
 		}
 		list( $family, $rel, $range ) = $faces[ $key ];
+		$weight                       = $faces[ $key ][3] ?? 'normal';
+		$style                        = $faces[ $key ][4] ?? 'normal';
+		$adjust                       = $faces[ $key ][5] ?? '';
 		$url                          = tbe_asset_url( $rel );
 		if ( '' === $url ) {
 			continue;
 		}
-		$css .= '@font-face{font-family:' . $q . $family . $q . ';src:url(' . $q . esc_url( $url ) . $q . ') format(' . $q . 'woff2' . $q . ');font-weight:normal;font-style:normal;font-display:swap' . ( '' !== $range ? ';unicode-range:' . $range : '' ) . '}';
-		if ( 'montserrat' === $key ) {
-			// Until Montserrat arrives, Arial scaled to its measurements stands in, so the swap moves nothing (0.10.29).
-			$css .= '@font-face{font-family:' . $q . 'Montserrat Fallback' . $q . ';src:local(' . $q . 'Arial' . $q . '),local(' . $q . 'Helvetica' . $q . '),local(' . $q . 'Liberation Sans' . $q . ');size-adjust:112.83%;ascent-override:85.79%;descent-override:22.25%;line-gap-override:0%}';
+		$css .= '@font-face{font-family:' . $q . $family . $q . ';src:url(' . $q . esc_url( $url ) . $q . ') format(' . $q . 'woff2' . $q . ');font-weight:' . $weight . ';font-style:' . $style . ';font-display:swap' . ( '' !== $adjust ? ';size-adjust:' . $adjust : '' ) . ( '' !== $range ? ';unicode-range:' . $range : '' ) . '}';
+		if ( 'garamond' === $key ) {
+			// Until EB Garamond arrives, Times scaled to its measurements stands in, so the swap moves little (0.10.29, 0.10.84).
+			$css .= '@font-face{font-family:' . $q . 'EB Garamond Fallback' . $q . ';src:local(' . $q . 'Times New Roman' . $q . '),local(' . $q . 'Liberation Serif' . $q . ');size-adjust:93.88%;ascent-override:107.26%;descent-override:31.74%;line-gap-override:0%}';
 		}
 	}
 	return $css;
@@ -210,7 +220,7 @@ add_filter( 'tiny_mce_before_init', 'tbe_mce_font_faces' );
 
 /** The fonts the editor styles (base.css, scripture.css) use. */
 function tbe_editor_font_keys(): array {
-	return array( 'angel', 'biblit', 'hebrew', 'greek', 'estrangela' );
+	return array( 'angel', 'garamond', 'garamond-i', 'garamond-b', 'garamond-bi', 'garamond-ui', 'garamond-ui-i', 'garamond-ui-b', 'biblit', 'hebrew', 'greek', 'estrangela' );
 }
 
 /** The editor loads base.css and scripture.css as editor styles; the fonts they use come with them. */
@@ -236,6 +246,25 @@ add_action(
 		tbe_enqueue_theme_style( 'tbe-scripture', 'assets/css/scripture.css', array( 'tbe-reader' ) );
 		tbe_enqueue_theme_style( 'tbe-components', 'assets/css/components.css', array( 'tbe-reader' ) );
 		wp_add_inline_style( 'tbe-base', tbe_scheme_css() );
+		tbe_enqueue_theme_script(
+			'tbe-apparatus',
+			'assets/js/apparatus.js',
+			array(),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
+		wp_localize_script(
+			'tbe-apparatus',
+			'tbeApparatus',
+			array(
+				/* translators: %s: the note's number */
+				'note'  => __( 'Note %s', 'tbe-child' ),
+				'close' => __( 'Close', 'tbe-child' ),
+				'list'  => __( 'Go to the list of notes', 'tbe-child' ),
+			)
+		);
 
 		tbe_enqueue_theme_script(
 			'tbe-tooltips',
@@ -390,6 +419,8 @@ add_action(
 			$polish_deps[] = 'tbe-difficulties';
 		}
 		tbe_enqueue_theme_style( 'tbe-polish', 'assets/css/polish.css', $polish_deps );
+		// Note numbers, links and quotations (0.10.84); after polish so it has the last word on them.
+		tbe_enqueue_theme_style( 'tbe-apparatus', 'assets/css/apparatus.css', array( 'tbe-polish' ) );
 
 		if ( $request && in_array( $request['view'], array( 'chapter', 'interlinear' ), true ) ) {
 			tbe_enqueue_theme_script(
@@ -424,9 +455,9 @@ add_action(
 		if ( tbe_request() ) {
 			echo tbe_font_preload( 'assets/fonts/SBL_BLit.woff2' ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in tbe_font_preload().
 		}
-		// The interface font sets every toolbar and button; fetched late, it re-wrapped the reading toolbar and
+		// The text and interface font sets every line, toolbar and button; fetched late, it re-wrapped the reading toolbar and
 		// moved the page (layout shift 0.061 on the interlinear at 375 px). Fetch it first on every page (0.10.29).
-		echo tbe_font_preload( 'assets/fonts/Montserrat-Regular.woff2' ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in tbe_font_preload().
+		echo tbe_font_preload( 'assets/fonts/EBGaramond-Regular.woff2' ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in tbe_font_preload().
 	},
 	1
 );

@@ -138,7 +138,8 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Filters: `tbe_core_sitemaps`, `tbe_plugin_sitemap_url`, `tbe_login_plugin_active`, `tbe_search_permalinks_enabled`, `tbe_search_reserved_bases`, `tbe_social_meta`, `tbe_social_networks`, `tbe_unlist_enabled`, `tbe_contextual_links_map`, `tbe_contextual_links_enabled`, `tbe_toc_post_types`, `tbe_post_order_enabled`, `tbe_post_order_statuses`, `tbe_post_order_applies`, `tbe_post_order_adjacent_term`, `tbe_post_order_capability`. The functions `get_rpwc2_order()` and `get_adjacent_rpwc2_posts()`, kept compatible with the plugin. Shortcodes: `[wp_toc]` and `[auto_toc]`, kept compatible with the WP TOC plugin.
 - Block and shortcode: `tbe/social`, `[tbe_social]`. The commentary page blocks: `tbe/breadcrumbs`, `tbe/dek`, `tbe/article-meta`, `tbe/answer-box`, `tbe/contents`, `tbe/sources`, `tbe/next-step`, `tbe/related`. The block style `is-style-faq` on `core/details` and the pattern `tbe/faq`.
 - Design tokens in `assets/css/base.css`: `--tbe-paper`, `--tbe-surface`, `--tbe-ink`, `--tbe-muted`, `--tbe-accent`, `--tbe-rubric`, `--tbe-gold`, `--tbe-line`, `--tbe-scale`, `--tbe-ui`, and the radius tokens in `assets/css/polish.css`.
-- The default scheme: paper `#f4eedc`, ink `#231d14`, accent (burgundy) `#6e1f2e`, gold `#a67c2e`.
+- The default scheme: paper `#f6f1e3`, ink `#1f1a14`, accent (oxblood) `#6a1b24`, rubric `#96331f`, gold `#a67c2e` (rules and marks, not body text). Verdigris `#2c574b` marks glossary words.
+- Type (0.10.84, approved by the owner): EB Garamond for text, headings and interface; the SBL fonts for scripture; Angel for the site name.
 
 ## Credits that must stay
 
@@ -161,7 +162,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Sir Lancelot Brenton (3 and 4 Maccabees, Psalm 151) and earlychristianwritings.com (the transcription of Lightfoot's Apostolic Fathers and James's Acts of Paul), on the Sources page and on each book.
 - Richard Laurence, R. H. Charles, J. B. Lightfoot and Andrew Rutherfurd as translators of Jubilees, Hermas and the Apocalypse of Peter, on the Sources page and on each book.
 - Wikisource contributors for the 1 to 3 Meqabyan translation, with the CC BY-SA 4.0 licence and a link to each page, on the Sources page and on every page of those books. The licence requires it.
-- The licences in `assets/fonts/` for SBL, Angel, Noto Naskh Arabic, Abyssinica SIL and Montserrat, and the Angel credit with its link on the Sources page.
+- The licences in `assets/fonts/` for SBL, Angel, Noto Naskh Arabic, Abyssinica SIL, EB Garamond and Montserrat, and the Angel credit with its link on the Sources page.
 - The Minimalist Social and Platform Icons Pack (GPL) for the profile icons, and Font Awesome (CC BY 4.0) for the LinkedIn and Scribd icons, on the Sources page. The CC BY licence requires it.
 - Vladimir Carrer's Hartija CSS Print Framework (MIT) for the print styles, on the Sources page and in `assets/css/LICENSE-HARTIJA.txt`.
 - Lokesh Dhakar's Lightbox2 (MIT) for enlarged pictures, on the Sources page and in `assets/vendor/lightbox2/LICENSE.txt` (0.10.46).

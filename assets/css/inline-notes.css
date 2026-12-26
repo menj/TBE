@@ -1,33 +1,4 @@
-/* Inline notes (inc/inline-notes.php). The note numbers in the text and the hover note. */
-.tbe-noteref { line-height: 0; }
-.tbe-noteref a { color: var(--tbe-accent); text-decoration: none; padding-inline: 0.1em; }
-.tbe-noteref a:hover, .tbe-noteref a:focus-visible { text-decoration: underline; }
-.tbe-noteref a[data-tbe-note] { position: relative; }
-.tbe-noteref a[data-tbe-note]:is(:hover, :focus-visible)::after {
-	content: attr(data-tbe-note);
-	position: absolute;
-	z-index: 20;
-	inset-block-end: 1.6em;
-	inset-inline-start: 50%;
-	transform: translateX(-50%);
-	width: max-content;
-	max-width: min(22rem, 80vw);
-	padding: 0.55rem 0.75rem;
-	background: var(--tbe-paper);
-	color: var(--tbe-ink);
-	border: 1px solid var(--tbe-line);
-	border-radius: 4px;
-	box-shadow: 0 6px 18px rgb(0 0 0 / 0.12);
-	font-family: var(--tbe-ui, inherit);
-	font-size: 0.85rem;
-	font-weight: 400;
-	line-height: 1.45;
-	text-align: start;
-	white-space: normal;
-	pointer-events: none;
-}
+/* Inline notes (inc/inline-notes.php). The note numbers in the text and the list; their look is in apparatus.css (0.10.84). */
 .tbe-notes-section { margin-block-start: 2rem; padding-block-start: 1rem; border-top: 1px solid var(--tbe-line); }
-.tbe-notes { font-size: 0.92rem; padding-inline-start: 1.4rem; }
 .tbe-notes li + li { margin-block-start: 0.4rem; }
-.tbe-note__back { text-decoration: none; margin-inline-start: 0.25em; }
-@media print { .tbe-noteref a[data-tbe-note]::after { display: none; } }
+.tbe-note__back { margin-inline-start: 0.35em; }

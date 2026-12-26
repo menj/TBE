@@ -218,13 +218,13 @@ function tbe_sitemap_xsl(): string {
 	$pages = esc_html__( 'addresses', 'tbe-child' );
 	// The active colour scheme, as the front end, the login and the update screens have it (0.10.49).
 	$colors = array(
-		'paper'   => '#f4eedc',
-		'surface' => '#fbf7ea',
-		'ink'     => '#231d14',
-		'muted'   => '#6b604f',
-		'accent'  => '#6e1f2e',
+		'paper'   => '#f6f1e3',
+		'surface' => '#fbf8ee',
+		'ink'     => '#1f1a14',
+		'muted'   => '#66594a',
+		'accent'  => '#6a1b24',
 		'gold'    => '#a67c2e',
-		'line'    => '#d9cdb0',
+		'line'    => '#d5c9a8',
 	);
 	if ( function_exists( 'tbe_active_colors' ) ) {
 		foreach ( tbe_active_colors() as $role => $hex ) {

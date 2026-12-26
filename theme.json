@@ -24,12 +24,12 @@
 				{
 					"slug": "manuscript",
 					"name": "Manuscript serif",
-					"fontFamily": "\"Iowan Old Style\", \"Palatino Linotype\", Palatino, \"Book Antiqua\", Georgia, serif"
+					"fontFamily": "\"EB Garamond\", \"EB Garamond Fallback\", Georgia, serif"
 				},
 				{
 					"slug": "interface",
 					"name": "Interface sans",
-					"fontFamily": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+					"fontFamily": "\"EB Garamond UI\", \"EB Garamond Fallback\", Georgia, serif"
 				}
 			]
 		},
@@ -43,8 +43,8 @@
 		},
 		"typography": {
 			"fontFamily": "var(--wp--preset--font-family--manuscript)",
-			"fontSize": "1.125rem",
-			"lineHeight": "1.75"
+			"fontSize": "1.25rem",
+			"lineHeight": "1.65"
 		},
 		"spacing": { "padding": { "left": "1.25rem", "right": "1.25rem" } },
 		"elements": {

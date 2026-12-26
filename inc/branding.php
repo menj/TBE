@@ -42,7 +42,7 @@ function tbe_brand_icon_tags(): void {
 		tbe_brand_tag( '<link rel="manifest" href="%s">', 'site.webmanifest' );
 	}
 	$colors = tbe_active_colors();
-	printf( '<meta name="theme-color" content="%s">' . "\n", esc_attr( (string) ( $colors['accent'] ?? '#6e1f2e' ) ) );
+	printf( '<meta name="theme-color" content="%s">' . "\n", esc_attr( (string) ( $colors['accent'] ?? '#6a1b24' ) ) );
 }
 add_action( 'login_head', 'tbe_brand_icon_tags' );
 add_action( 'admin_head', 'tbe_brand_icon_tags' );

@@ -1,12 +1,12 @@
 /* The Bible Exposed — interlinear: one unit per word, Hebrew flowing right to left. */
 
 .tbe-il-page { max-width: 72rem; }
-.tbe-il-link { margin: -0.5rem 0 1.5rem; font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-il-link { margin: -0.5rem 0 1.5rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
 
 .tbe-il__verse { margin: 0 0 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--tbe-line); scroll-margin-top: 5rem; }
 .tbe-il__ref { display: flex; gap: 0.75rem; align-items: baseline; margin: 0 0 0.75rem; }
-.tbe-il__ref .tbe-vn { font-size: 0.8rem; vertical-align: baseline; }
-.tbe-il__esv { font-size: 1rem; line-height: 1.6; color: var(--tbe-muted); }
+.tbe-il__ref .tbe-vn { font-size: var(--tbe-fs-xs); vertical-align: baseline; }
+.tbe-il__esv { font-size: var(--tbe-fs-m); line-height: 1.6; color: var(--tbe-muted); }
 
 /* Words wrap in reading order: right to left for Hebrew (dir is set on the container). */
 .tbe-il__words { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; }
@@ -26,17 +26,17 @@
 }
 .tbe-il__w:hover, .tbe-il__w:focus-visible { border-color: var(--tbe-accent); }
 
-.tbe-il__he { font-size: 1.75rem; line-height: 1.5; color: var(--tbe-ink); }
-.tbe-il__gr { font-size: 1.45rem; line-height: 1.4; color: var(--tbe-ink); }
-.tbe-il__gloss { font-family: var(--tbe-ui); font-size: 0.85rem; line-height: 1.25; color: var(--tbe-accent); max-width: 9rem; }
-.tbe-il__translit { font-family: var(--tbe-ui); font-size: 0.75rem; font-style: italic; color: var(--tbe-muted); }
-.tbe-il__strongs { font-family: var(--tbe-ui); font-size: 0.7rem; letter-spacing: 0.04em; color: var(--tbe-rubric); }
-.tbe-il__lemma { font-size: 1.05rem; color: var(--tbe-muted); }
-.tbe-il__morph { font-family: var(--tbe-ui); font-size: 0.68rem; line-height: 1.3; color: var(--tbe-muted); max-width: 9rem; }
+.tbe-il__he { font-size: var(--tbe-fs-2xl); line-height: 1.5; color: var(--tbe-ink); }
+.tbe-il__gr { font-size: var(--tbe-fs-xl); line-height: 1.4; color: var(--tbe-ink); }
+.tbe-il__gloss { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); line-height: 1.25; color: var(--tbe-accent); max-width: 9rem; }
+.tbe-il__translit { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); font-style: italic; color: var(--tbe-muted); }
+.tbe-il__strongs { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); letter-spacing: 0.04em; color: var(--tbe-rubric); }
+.tbe-il__lemma { font-size: var(--tbe-fs-m); color: var(--tbe-muted); }
+.tbe-il__morph { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); line-height: 1.3; color: var(--tbe-muted); max-width: 9rem; }
 
 /* A word that carries a variant reading or scribal correction */
 .tbe-il__w--variant { border-style: dashed; border-color: var(--tbe-gold); }
-.tbe-il__flag { position: absolute; margin-top: -0.9rem; font-size: 0.7rem; color: var(--tbe-rubric); }
+.tbe-il__flag { position: absolute; margin-top: -0.9rem; font-size: var(--tbe-fs-xs); color: var(--tbe-rubric); }
 .tbe-il__w { position: relative; }
 .tbe-il__w--outside { border-style: dotted; border-color: var(--tbe-muted); } /* Dimming with opacity dropped the muted text below 4.5:1 (WCAG 1.4.3); a dotted frame marks the words outside the verse instead. */
 
@@ -50,21 +50,21 @@
 .tbe-il--no-variants .tbe-il__flag { display: none; }
 
 @media (max-width: 600px) {
-	.tbe-il__he { font-size: 1.5rem; }
+	.tbe-il__he { font-size: var(--tbe-fs-2xl); }
 	.tbe-il__w { min-width: 3rem; padding: 0.35rem 0.4rem; }
 }
 
 /* Recorded reading */
 .tbe-il__audio { max-width: 44rem; margin: 0 auto 1.5rem; text-align: center; }
-.tbe-il__audio figcaption { font-family: var(--tbe-ui); font-size: 0.9rem; margin-bottom: 0.5rem; }
+.tbe-il__audio figcaption { font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); margin-bottom: 0.5rem; }
 .tbe-il__audio audio { width: 100%; }
-.tbe-il__credit { font-size: 0.8rem; margin: 0.35rem 0 0; }
+.tbe-il__credit { font-size: var(--tbe-fs-xs); margin: 0.35rem 0 0; }
 .tbe-il__play {
 	flex: none;
 	width: 1.7rem; height: 1.7rem;
 	border: 1px solid var(--tbe-accent); border-radius: 50%;
 	background: transparent; color: var(--tbe-accent);
-	font-size: 0.65rem; line-height: 1; cursor: pointer;
+	font-size: var(--tbe-fs-xs); line-height: 1; cursor: pointer;
 	transition: background-color 0.15s, color 0.15s;
 }
 .tbe-il__play:hover { background: var(--tbe-accent); color: var(--tbe-paper); }
@@ -79,11 +79,11 @@
 .tbe-il--dss-spelling .tbe-il__w--dss-s { border-color: color-mix(in srgb, var(--tbe-dss) 55%, var(--tbe-line)); box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--tbe-dss) 45%, transparent); }
 .tbe-il--dss-off .tbe-il__w--dss-m, .tbe-il--dss-off .tbe-il__w--dss-s { border-color: var(--tbe-line); box-shadow: none; }
 .tbe-btn--dss[aria-pressed="true"] { border-color: var(--tbe-dss, #2a6f8a); color: var(--tbe-dss, #2a6f8a); }
-.tbe-dss-summary { max-width: 44rem; margin: 0.25rem auto 1.1rem; text-align: center; font-family: var(--tbe-ui); font-size: 0.88rem; color: var(--tbe-muted); }
-.tbe-dss { list-style: none; margin: 0.6rem 0 0; padding: 0.7rem 1rem; border-radius: var(--tbe-radius, 14px); background: color-mix(in srgb, var(--tbe-dss) 9%, var(--tbe-surface)); border-inline-start: 4px solid var(--tbe-dss); font-family: var(--tbe-ui); font-size: 0.88rem; line-height: 1.7; }
+.tbe-dss-summary { max-width: 44rem; margin: 0.25rem auto 1.1rem; text-align: center; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); color: var(--tbe-muted); }
+.tbe-dss { list-style: none; margin: 0.6rem 0 0; padding: 0.7rem 1rem; border-radius: var(--tbe-radius, 14px); background: color-mix(in srgb, var(--tbe-dss) 9%, var(--tbe-surface)); border-inline-start: 4px solid var(--tbe-dss); font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); line-height: 1.7; }
 .tbe-dss__item + .tbe-dss__item { margin-top: 0.3rem; }
 .tbe-dss__item--s { display: none; }
 .tbe-il--dss-spelling .tbe-dss__item--s { display: list-item; opacity: 0.8; }
 .tbe-il--dss-off .tbe-dss { display: none; }
-.tbe-dss__he { font-family: "SBL Hebrew", "SBL BibLit", serif; font-size: 1.15rem; padding-inline: 0.15rem; }
-.tbe-dss__flag { font-size: 0.78rem; color: var(--tbe-rubric); border: 1px solid currentColor; border-radius: 999px; padding: 0 0.5rem; white-space: nowrap; }
+.tbe-dss__he { font-family: "SBL Hebrew", "SBL BibLit", serif; font-size: var(--tbe-fs-l); padding-inline: 0.15rem; }
+.tbe-dss__flag { font-size: var(--tbe-fs-xs); color: var(--tbe-rubric); border: 1px solid currentColor; border-radius: 999px; padding: 0 0.5rem; white-space: nowrap; }

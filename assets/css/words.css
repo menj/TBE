@@ -14,10 +14,10 @@
 .tbe-ornament + .tbe-words__unit, p + .tbe-words__unit { border-top: 0; }
 .tbe-words__unit:target { box-shadow: -1rem 0 0 -0.8rem var(--tbe-gold); }
 .tbe-words__unit header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; }
-.tbe-words__unit h3 { margin: 0; font-size: 1.15rem; line-height: 1.35; }
-.tbe-words__ref { font-family: var(--tbe-ui); font-size: 0.9rem; white-space: nowrap; }
+.tbe-words__unit h3 { margin: 0; font-size: var(--tbe-fs-l); line-height: 1.35; }
+.tbe-words__ref { font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); white-space: nowrap; }
 
-.tbe-words__facts { display: flex; flex-wrap: wrap; gap: 0.2rem 1.5rem; margin: 0.4rem 0 0.9rem; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-words__facts { display: flex; flex-wrap: wrap; gap: 0.2rem 1.5rem; margin: 0.4rem 0 0.9rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 .tbe-words__facts > div { display: flex; flex-wrap: wrap; gap: 0 0.4rem; }
 .tbe-words__facts dt { color: var(--tbe-muted); font-weight: 400; }
 .tbe-words__facts dd { margin: 0; }
@@ -26,10 +26,10 @@
 .tbe-words__said { color: var(--tbe-ink); }
 .tbe-words__told, .tbe-words__gap { color: var(--tbe-muted); }
 
-.tbe-words__notes { margin: 0.9rem 0 0; padding: 0.7rem 1rem; list-style: none; border-inline-start: 3px solid var(--tbe-gold); background: var(--tbe-surface); font-size: 0.95rem; }
+.tbe-words__notes { margin: 0.9rem 0 0; padding: 0.7rem 1rem; list-style: none; border-inline-start: 3px solid var(--tbe-gold); background: var(--tbe-surface); font-size: var(--tbe-fs-s); }
 .tbe-words__notes li { margin: 0; }
 .tbe-words__notes li + li { margin-top: 0.5rem; }
-.tbe-words__notes strong { font-family: var(--tbe-ui); font-size: 0.85rem; }
-.tbe-words__credit { margin-top: 2.5rem; font-size: 0.85rem; }
+.tbe-words__notes strong { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
+.tbe-words__credit { margin-top: 2.5rem; font-size: var(--tbe-fs-xs); }
 
 @media print { .tbe-words__jump { display: none; } }

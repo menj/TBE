@@ -5,9 +5,9 @@
 	margin: 1rem 0 0;
 	text-align: center;
 	font-family: var(--tbe-ui);
-	font-size: 0.8rem;
+	font-size: var(--tbe-fs-l);
 	letter-spacing: 0.2em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	color: var(--tbe-rubric);
 }
 .tbe-eyebrow + .tbe-title { margin-top: 0.2rem; }
@@ -23,14 +23,14 @@
 	border-radius: 3px;
 	box-shadow: 0 6px 24px rgb(0, 0, 0, 0.25);
 	font-family: var(--tbe-ui);
-	font-size: 0.85rem;
+	font-size: var(--tbe-fs-xs);
 	line-height: 1.5;
 	/* WCAG 1.4.13: hoverable. The pointer can rest on the tip; Escape dismisses it. */
 	pointer-events: auto;
 }
 .tbe-tooltip[hidden] { display: none; }
 .tbe-tooltip__title { display: block; margin-bottom: 0.2rem; font-weight: 600; letter-spacing: 0.02em; }
-.tbe-tooltip__text--scripture { font-family: var(--tbe-scripture, serif); font-size: 0.95rem; }
+.tbe-tooltip__text--scripture { font-family: var(--tbe-scripture, serif); font-size: var(--tbe-fs-s); }
 
 /* Glossary terms and scripture references inside commentary */
 a.tbe-term {
@@ -54,15 +54,15 @@ a.tbe-ref--quran::after { content: " ↗"; font-size: 0.75em; }
 .tbe-sub {
 	margin: 1.5rem 0 0.5rem;
 	font-family: var(--tbe-ui);
-	font-size: 0.75rem;
+	font-size: var(--tbe-fs-l);
 	letter-spacing: 0.1em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	color: var(--tbe-muted);
 }
 .tbe-tablewrap { overflow-x: auto; }
 .tbe-table { width: 100%; border-collapse: collapse; font-size: 0.95em; }
 .tbe-table th, .tbe-table td { padding: 0.5rem 0.75rem; text-align: start; vertical-align: top; border-bottom: 1px solid var(--tbe-line); }
-.tbe-table thead th { font-family: var(--tbe-ui); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tbe-muted); }
+.tbe-table thead th { font-family: var(--tbe-ui); font-size: var(--tbe-fs-l); letter-spacing: 0.08em; font-variant-caps: all-small-caps; color: var(--tbe-muted); }
 .tbe-table .tbe-unit th { background: color-mix(in srgb, var(--tbe-gold) 14%, transparent); font-weight: 600; color: var(--tbe-rubric); }
 .tbe-reading { font-style: italic; }
 
@@ -71,14 +71,13 @@ a.tbe-ref--quran::after { content: " ↗"; font-size: 0.75em; }
 .tbe-quranrefs li { margin-block: 0.25rem; }
 
 /* Notes contents */
-.tbe-toc { margin: 0 0 1.75rem; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-toc { margin: 0 0 1.75rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 .tbe-toc > summary { cursor: pointer; color: var(--tbe-muted); }
 .tbe-toc ol { margin: 0.5rem 0 0; padding-inline-start: 1.25rem; columns: 2 16rem; }
 .tbe-toc a { text-decoration: none; }
 .tbe-toc__ref { display: inline-block; min-width: 2rem; font-weight: 600; color: var(--tbe-rubric); }
 
 /* Footnotes inside a commentary box */
-.tbe-box sup.fn a { text-decoration: none; font-family: var(--tbe-ui); font-size: 0.85em; color: var(--tbe-accent); }
 .tbe-box .wp-block-footnotes { margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--tbe-line); font-size: 0.9em; }
 
 /* Glossary page */
@@ -93,16 +92,16 @@ a.tbe-ref--quran::after { content: " ↗"; font-size: 0.75em; }
 /* Search results */
 .tbe-hits { list-style: none; padding: 0; margin: 0 0 1rem; }
 .tbe-hits li { padding: 0.65rem 0; border-bottom: 1px solid var(--tbe-line); }
-.tbe-hit__ref { font-family: var(--tbe-ui); font-weight: 600; font-size: 0.85rem; color: var(--tbe-rubric); text-decoration: none; margin-inline-end: 0.5rem; }
+.tbe-hit__ref { font-family: var(--tbe-ui); font-weight: 600; font-size: var(--tbe-fs-xs); color: var(--tbe-rubric); text-decoration: none; margin-inline-end: 0.5rem; }
 .tbe-hit__text mark, .tbe-hits mark { background: color-mix(in srgb, var(--tbe-gold) 35%, transparent); color: inherit; padding: 0 0.1em; }
 .tbe-search-page .tbe-search { max-width: none; }
 
 /* Index of commentary */
-.tbe-index__book { margin: 1.5rem 0 0.25rem; font-size: 1.15rem; }
+.tbe-index__book { margin: 1.5rem 0 0.25rem; font-size: var(--tbe-fs-l); }
 .tbe-index__book a { text-decoration: none; }
 .tbe-index__list { margin: 0; padding-inline-start: 1.1rem; }
 .tbe-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; }
-.tbe-tags a { display: inline-block; padding: 0.15rem 0.7rem; border: 1px solid var(--tbe-line); border-radius: 999px; text-decoration: none; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-tags a { display: inline-block; padding: 0.15rem 0.7rem; border: 1px solid var(--tbe-line); border-radius: 999px; text-decoration: none; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 
 /* A long button that wraps keeps one outline. */
 .tbe-center > .tbe-btn { display: inline-block; }
@@ -110,6 +109,6 @@ a.tbe-ref--quran::after { content: " ↗"; font-size: 0.75em; }
 /* A page's picture (inc/pictures.php): its whole height fits a phone screen, and a click opens it large. */
 .tbe-picture { margin: 0 auto 2rem; text-align: center; }
 .tbe-picture img { display: block; width: auto; max-width: 100%; height: auto; max-height: min(26rem, 70vh); margin-inline: auto; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); }
-.tbe-picture figcaption { max-width: 40rem; margin: 0.6rem auto 0; font-family: var(--tbe-ui); font-size: 0.82rem; line-height: 1.5; }
+.tbe-picture figcaption { max-width: 40rem; margin: 0.6rem auto 0; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); line-height: 1.5; }
 .tbe-pictures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; align-items: end; margin-block: 1.5rem; }
 .tbe-pictures:empty { display: none; }

@@ -207,13 +207,13 @@ check( 6 === substr_count( $index, '<sitemap>' ) && str_contains( $index, '<loc>
 // The stylesheet.
 $xsl = new DOMDocument();
 check( $xsl->loadXML( tbe_sitemap_xsl() ), 'the stylesheet is well-formed XML' );
-check( str_contains( tbe_sitemap_xsl(), ':root{--paper:#f4eedc;' ) && str_contains( tbe_sitemap_xsl(), 'color-scheme:light}' ), 'the stylesheet carries the colour scheme and stays light' );
+check( str_contains( tbe_sitemap_xsl(), ':root{--paper:#f6f1e3;' ) && str_contains( tbe_sitemap_xsl(), 'color-scheme:light}' ), 'the stylesheet carries the colour scheme and stays light' );
 function tbe_active_colors() {
 	return array(
 		'accent' => '#1f4e6e',
 		'paper'  => 'red;}body{',
 	); }
-check( str_contains( tbe_sitemap_xsl(), '--accent:#1f4e6e;' ) && str_contains( tbe_sitemap_xsl(), '--paper:#f4eedc;' ), 'the active scheme\'s colours are used, and a value that is not a colour is not' );
+check( str_contains( tbe_sitemap_xsl(), '--accent:#1f4e6e;' ) && str_contains( tbe_sitemap_xsl(), '--paper:#f6f1e3;' ), 'the active scheme\'s colours are used, and a value that is not a colour is not' );
 if ( class_exists( 'XSLTProcessor' ) ) {
 	$proc = new XSLTProcessor();
 	$proc->importStylesheet( $xsl );
