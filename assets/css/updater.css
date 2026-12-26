@@ -7,13 +7,13 @@
 
 .tbe-update {
 	color-scheme: light;
-	--u-bg: var(--tbe-paper, #f4eedc);
-	--u-card: var(--tbe-surface, #fbf7ea);
-	--u-ink: var(--tbe-ink, #231d14);
-	--u-muted: var(--tbe-muted, #6b604f);
-	--u-accent: var(--tbe-accent, #6e1f2e);
+	--u-bg: var(--tbe-paper, #f6f1e3);
+	--u-card: var(--tbe-surface, #fbf8ee);
+	--u-ink: var(--tbe-ink, #1f1a14);
+	--u-muted: var(--tbe-muted, #66594a);
+	--u-accent: var(--tbe-accent, #6a1b24);
 	--u-done: var(--tbe-gold, #a67c2e);
-	--u-line: var(--tbe-line, #d9cdb0);
+	--u-line: var(--tbe-line, #d5c9a8);
 	--u-track: color-mix(in srgb, var(--u-line) 60%, transparent);
 	--u-font: var(--tbe-ui, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
 	margin: 0;

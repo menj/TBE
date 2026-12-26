@@ -12,7 +12,7 @@
 	padding: 0;
 	list-style: none;
 	font-family: var(--tbe-ui);
-	font-size: 0.85rem;
+	font-size: var(--tbe-fs-xs);
 	counter-reset: tbe-section;
 }
 
@@ -21,7 +21,7 @@
 
 .tbe-gospels__index { min-width: 36rem; table-layout: fixed; }
 .tbe-gospels__index th:first-child { width: 40%; }
-.tbe-gospels__index td:not(:first-child) { font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-gospels__index td:not(:first-child) { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 
 .tbe-gospels__flag {
 	display: inline-block;
@@ -30,15 +30,15 @@
 	border: 1px solid var(--tbe-rubric);
 	border-radius: 999px;
 	font-family: var(--tbe-ui);
-	font-size: 0.68rem;
+	font-size: var(--tbe-fs-l);
 	letter-spacing: 0.06em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	color: var(--tbe-rubric);
 	vertical-align: 0.1em;
 }
 
 .tbe-gospels__method { margin: 1.5rem 0; font-size: 0.95em; }
-.tbe-gospels__method summary { cursor: pointer; font-family: var(--tbe-ui); font-size: 0.85rem; color: var(--tbe-accent); }
+.tbe-gospels__method summary { cursor: pointer; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-accent); }
 
 .tbe-gospels__cols {
 	display: grid;
@@ -75,7 +75,7 @@
 	border-radius: 0 0 var(--tbe-radius, 12px) var(--tbe-radius, 12px);
 }
 
-.tbe-gospels__book { margin: 0 0 0.75rem; font-family: var(--tbe-ui); font-size: 0.95rem; letter-spacing: 0.04em; }
+.tbe-gospels__book { margin: 0 0 0.75rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); letter-spacing: 0.04em; }
 .tbe-gospels__book a { color: var(--tbe-ink); text-decoration: none; }
 .tbe-gospels__book a:hover .tbe-gospels__ref, .tbe-gospels__book a:focus-visible .tbe-gospels__ref { color: var(--tbe-accent); }
 .tbe-gospels__ref { color: var(--tbe-muted); font-weight: 400; }
@@ -93,37 +93,37 @@
 	background: color-mix(in srgb, var(--tbe-rubric) 5%, var(--tbe-paper));
 }
 
-.tbe-gospels__note h3 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.tbe-gospels__note h3 { margin: 0 0 0.6rem; font-size: var(--tbe-fs-m); }
 .tbe-gospels__quotes { margin: 0 0 0.75rem; padding: 0; list-style: none; }
 .tbe-gospels__quotes li { margin: 0.25rem 0; }
-.tbe-gospels__qref { display: inline-block; min-width: 7.5rem; font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-muted); }
+.tbe-gospels__qref { display: inline-block; min-width: 7.5rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-muted); }
 
 .tbe-gospels__shares td:first-of-type { font-variant-numeric: tabular-nums; }
 
 .tbe-gospels__chapter ul { margin: 0.5rem 0 0; padding-inline-start: 1.2rem; }
 .tbe-gospels__chapter summary { cursor: pointer; }
 
-.tbe-gospels__credit { margin-top: 2.5rem; font-size: 0.85rem; }
+.tbe-gospels__credit { margin-top: 2.5rem; font-size: var(--tbe-fs-xs); }
 
 /* The tools of a passage (0.10.70): the translation, the files, the Greek in line. */
 .tbe-gospels__tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; margin: 2rem 0 0; scroll-margin-top: 5rem; }
-.tbe-gospels__choice { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; font-family: var(--tbe-ui); font-size: 0.85rem; }
+.tbe-gospels__choice { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 .tbe-gospels__choice .tbe-chips { margin: 0; }
 .tbe-gospels__choice [aria-current] { background: var(--tbe-accent); border-color: var(--tbe-accent); color: var(--tbe-paper); }
 .tbe-gospels__files { margin: 0; justify-content: flex-start; }
 .tbe-gospels--narrative .tbe-gospels__files { margin: 1.5rem 0; }
 
 .tbe-gospels__runs li { margin: 0.4rem 0; }
-.tbe-gospels__runs .tbe-muted { display: block; font-family: var(--tbe-ui); font-size: 0.8rem; }
-.tbe-gospels__lines summary { cursor: pointer; font-family: var(--tbe-ui); font-size: 0.9rem; color: var(--tbe-accent); }
+.tbe-gospels__runs .tbe-muted { display: block; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
+.tbe-gospels__lines summary { cursor: pointer; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); color: var(--tbe-accent); }
 .tbe-gospels__inline { table-layout: fixed; }
 .tbe-gospels__inline td { vertical-align: top; }
-.tbe-gospels__inline .tbe-vn { font-size: 0.72rem; color: var(--tbe-muted); }
+.tbe-gospels__inline .tbe-vn { font-size: var(--tbe-fs-xs); color: var(--tbe-muted); }
 .tbe-gospels__w { display: inline-block; margin: 0.1rem 0; padding: 0 0.2rem; border-bottom: 2px solid transparent; line-height: 1.35; }
 .tbe-gospels__w.is-same { border-bottom-color: var(--tbe-gold); }
 .tbe-gospels__w.is-long { border-bottom-color: var(--tbe-accent); background: color-mix(in srgb, var(--tbe-accent) 8%, transparent); }
-.tbe-gospels__gloss { display: block; font-family: var(--tbe-ui); font-size: 0.68rem; color: var(--tbe-muted); }
-.tbe-gospels__key { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-family: var(--tbe-ui); font-size: 0.8rem; }
+.tbe-gospels__gloss { display: block; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-muted); }
+.tbe-gospels__key { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 
 /* The crucifixion and the resurrection, point by point. */
 .tbe-gospels__cards { display: grid; gap: 1rem; margin: 1rem 0; padding: 0; list-style: none; }
@@ -133,10 +133,10 @@
 .tbe-gospels__points td { vertical-align: top; }
 .tbe-gospels__points tbody { scroll-margin-top: 5rem; }
 .tbe-gospels__point th { background: var(--tbe-surface); }
-.tbe-gospels__name { font-size: 1.05rem; }
-.tbe-gospels__kind { margin-inline-start: 0.6rem; font-family: var(--tbe-ui); font-size: 0.72rem; font-weight: 400; color: var(--tbe-muted); }
+.tbe-gospels__name { font-size: var(--tbe-fs-m); }
+.tbe-gospels__kind { margin-inline-start: 0.6rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); font-weight: 400; color: var(--tbe-muted); }
 .tbe-gospels__kind.is-differ { color: var(--tbe-rubric); }
-.tbe-gospels__at { display: block; font-family: var(--tbe-ui); font-size: 0.8rem; }
+.tbe-gospels__at { display: block; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 .tbe-gospels__remark td { font-size: 0.95em; color: var(--tbe-muted); }
 .tbe-gospels__points .is-empty { color: var(--tbe-muted); }
 
@@ -155,7 +155,7 @@
 	.tbe-gospels__points tr { position: relative; }
 	/* Out of sight, but still read out: the names of the writers, and who does not mention a point. */
 	.tbe-gospels__points thead, .tbe-gospels__points td.is-empty { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-	.tbe-gospels__points td[data-label]::before { content: attr(data-label); display: block; font-family: var(--tbe-ui); font-size: 0.8rem; font-weight: 600; }
+	.tbe-gospels__points td[data-label]::before { content: attr(data-label); display: block; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); font-weight: 600; }
 	.tbe-gospels__at { display: inline; }
 }
 

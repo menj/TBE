@@ -42,7 +42,7 @@
 .tbe-header .wp-block-site-title a:hover { color: var(--tbe-accent); }
 
 /* Navigation: quiet pills. Medium weight, wide tracking, a wash of colour on hover, a gold dot for the page you are on. */
-.tbe-header .wp-block-navigation { font-weight: 500; letter-spacing: 0.09em; font-size: 0.78rem; }
+.tbe-header .wp-block-navigation { font-weight: 500; letter-spacing: 0.09em; font-size: var(--tbe-fs-l); }
 .tbe-header .wp-block-navigation .wp-block-navigation__container { gap: 0.15rem; }
 .tbe-header .wp-block-navigation .wp-block-navigation-item__content {
 	position: relative;
@@ -312,7 +312,7 @@ a.tbe-ref--quran:hover { background: color-mix(in srgb, var(--tbe-gold) 26%, tra
 	right: 1.1rem;
 	display: flex;
 	align-items: center;
-	font-size: 1.7rem;
+	font-size: var(--tbe-fs-2xl);
 	line-height: 1;
 	color: var(--tbe-accent);
 	opacity: 0;

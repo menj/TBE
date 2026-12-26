@@ -12,15 +12,15 @@
 /* The @font-face rule for "Angel" is written by inc/enqueue.php (tbe_font_face_css()), with the file's version, and left out while the file is missing. */
 
 :root {
-	--tbe-paper: #f4eedc;
-	--tbe-surface: #fbf7ea;
-	--tbe-ink: #231d14;
-	--tbe-muted: #6b604f;
-	--tbe-accent: #6e1f2e;
-	--tbe-rubric: #9b2c2c;
+	--tbe-paper: #f6f1e3;
+	--tbe-surface: #fbf8ee;
+	--tbe-ink: #1f1a14;
+	--tbe-muted: #66594a;
+	--tbe-accent: #6a1b24;
+	--tbe-rubric: #96331f;
 	--tbe-gold: #a67c2e;
-	--tbe-line: #d9cdb0;
-	--tbe-ui: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--tbe-line: #d5c9a8;
+	--tbe-ui: "EB Garamond UI", "EB Garamond Fallback", Georgia, serif;
 	--tbe-book: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
 }
 

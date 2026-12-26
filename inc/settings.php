@@ -27,14 +27,14 @@ function tbe_schemes(): array {
 		'manuscript' => array(
 			'label'  => __( 'Manuscript — cream, burgundy and gold', 'tbe-child' ),
 			'colors' => array(
-				'paper'   => '#f4eedc',
-				'surface' => '#fbf7ea',
-				'ink'     => '#231d14',
-				'muted'   => '#6b604f',
-				'accent'  => '#6e1f2e',
-				'rubric'  => '#9b2c2c',
+				'paper'   => '#f6f1e3',
+				'surface' => '#fbf8ee',
+				'ink'     => '#1f1a14',
+				'muted'   => '#66594a',
+				'accent'  => '#6a1b24',
+				'rubric'  => '#96331f',
 				'gold'    => '#a67c2e',
-				'line'    => '#d9cdb0',
+				'line'    => '#d5c9a8',
 			),
 		),
 		'emerald'    => array(

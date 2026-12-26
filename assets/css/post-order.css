@@ -77,9 +77,9 @@
 .tbe-order__title:hover { color: var(--tbe-a); text-decoration: underline; }
 .tbe-order__status {
 	align-self: start;
-	font-size: 0.7rem;
+	font-size: var(--tbe-fs-l);
 	letter-spacing: 0.04em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	color: #50575e;
 	border: 1px solid var(--tbe-line);
 	border-radius: 999px;

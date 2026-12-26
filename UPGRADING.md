@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.84
+
+Clear any page cache or CDN after the upload, so pages ask for the new stylesheets. Custom colours saved under Appearance, TBE are kept; fonts chosen in the Site Editor override the new typeface.
+
 ### To 0.10.83
 
 The upload is larger: `data/en/` adds 396 files, about 26 MB. Open an admin screen once so the cached lists refresh. Nothing else to do by hand; the search still reads the ESV, KJV, ASV and WEB.

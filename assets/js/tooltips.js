@@ -1,6 +1,6 @@
 /**
  * Tooltips: one floating, accessible element shared by glossary terms, scripture reference cards,
- * section labels, verse markers and footnote markers. Works on hover, keyboard focus and touch.
+ * section labels and verse markers. Works on hover, keyboard focus and touch.
  * Without JavaScript the links still work; only the preview is missing.
  */
 ( function () {
@@ -19,20 +19,8 @@
 		document.body.appendChild( tip );
 	}
 
-	/** Text for a trigger: its own data, or for a footnote marker the note it points to. */
+	/** Text for a trigger, from its own data. Footnote numbers are assets/js/apparatus.js's. */
 	function describe( el ) {
-		var footnote = el.closest( 'sup[data-fn]' );
-		if ( footnote ) {
-			var target = document.getElementById( el.getAttribute( 'href' ).replace( /^.*#/, '' ) );
-			if ( ! target ) {
-				return null;
-			}
-			var clone = target.cloneNode( true );
-			clone.querySelectorAll( 'a[href$="-link"], a[aria-label]' ).forEach( function ( a ) {
-				a.remove();
-			} );
-			return { title: '', text: clone.textContent.trim(), scripture: false };
-		}
 		var text = el.getAttribute( 'data-tbe-tip' );
 		if ( ! text ) {
 			return null;
@@ -97,7 +85,7 @@
 	}
 
 	function trigger( target ) {
-		return target && target.closest ? target.closest( '[data-tbe-tip], sup[data-fn] a' ) : null;
+		return target && target.closest ? target.closest( '[data-tbe-tip]' ) : null;
 	}
 
 	function init() {

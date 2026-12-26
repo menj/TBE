@@ -25,14 +25,14 @@
 .tbe-citation__title {
 	padding: .9rem 1.125rem;
 	color: var(--tbe-accent);
-	font: 600 .95rem/1.5 var(--tbe-ui);
+	font: 600 var(--tbe-fs-s)/1.5 var(--tbe-ui);
 }
 strong.tbe-citation__title { display: block; }
 summary.tbe-citation__title { cursor: pointer; }
 .tbe-citation__title::marker { color: var(--tbe-rubric); }
 .tbe-citation__body { padding: 0 1.125rem 1.125rem; }
-.tbe-citation__text { margin-block: .85rem; line-height: 1.6; font-size: 1rem; }
-.tbe-citation [data-style="wikipedia"] { font: .9rem/1.6 monospace; }
+.tbe-citation__text { margin-block: .85rem; line-height: 1.6; font-size: var(--tbe-fs-m); }
+.tbe-citation [data-style="wikipedia"] { font: var(--tbe-fs-s)/1.6 monospace; }
 .tbe-citation__actions,
 .tbe-citation__formats {
 	display: flex;
@@ -40,7 +40,7 @@ summary.tbe-citation__title { cursor: pointer; }
 	align-items: center;
 	gap: .4rem;
 	color: var(--tbe-muted);
-	font: .8rem/1.4 var(--tbe-ui);
+	font: var(--tbe-fs-xs)/1.4 var(--tbe-ui);
 }
 .tbe-citation button,
 .tbe-citation select {
@@ -52,7 +52,7 @@ summary.tbe-citation__title { cursor: pointer; }
 	border: 1px solid var(--tbe-line);
 	border-radius: .32rem;
 	color: var(--tbe-ink);
-	font: 500 .83rem/1.4 var(--tbe-ui);
+	font: 500 var(--tbe-fs-xs)/1.4 var(--tbe-ui);
 	cursor: pointer;
 }
 .tbe-citation button:hover,

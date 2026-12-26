@@ -254,7 +254,7 @@ function tbe_view_credits(): string {
 		. '<blockquote class="tbe-credits__quote"><p class="tbe-hadith-ar" lang="ar" dir="rtl">' . esc_html( 'حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا الزُّهْرِيُّ، قَالَ أَخْبَرَنِي سَعِيدُ بْنُ الْمُسَيَّبِ، سَمِعَ أَبَا هُرَيْرَةَ ـ رضى الله عنه ـ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ: «لاَ تَقُومُ السَّاعَةُ حَتَّى يَنْزِلَ فِيكُمُ ابْنُ مَرْيَمَ حَكَمًا مُقْسِطًا، فَيَكْسِرَ الصَّلِيبَ، وَيَقْتُلَ الْخِنْزِيرَ، وَيَضَعَ الْجِزْيَةَ، وَيَفِيضَ الْمَالُ حَتَّى لاَ يَقْبَلَهُ أَحَدٌ».' ) . '</p><p>' . esc_html__( 'Narrated Abu Huraira: Allah’s Messenger (peace be upon him) said, “The Hour will not be established until the son of Mary (i.e. Jesus) descends amongst you as a just ruler, he will break the cross, kill the pigs, and abolish the Jizya tax. Money will be in abundance so that nobody will accept it (as charitable gifts).”', 'tbe-child' ) . '</p>'
 		. '<cite>' . esc_html__( 'Sahih al-Bukhari 2476, in the chapter “The breaking of the cross and the killing of the pigs”. In-book reference: Book 46, Hadith 37. USC-MSA web (English) reference: Vol. 3, Book 43, Hadith 656 (deprecated numbering scheme).', 'tbe-child' ) . '</cite></blockquote>';
 
-	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Typefaces', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Bible text is set in the SBL BibLit, SBL Hebrew and SBL Greek fonts, by the Society of Biblical Literature. Ge’ez text is set in Abyssinica SIL, by SIL Global (SIL Open Font License). Labels, buttons and menus are set in Montserrat, by Julieta Ulanovsky and the Montserrat Project Authors (SIL Open Font License).', 'tbe-child' ) . '</p><p>'
+	$out .= '<h2 class="tbe-ornament">' . esc_html__( 'Typefaces', 'tbe-child' ) . '</h2><p>' . esc_html__( 'Bible text is set in the SBL BibLit, SBL Hebrew and SBL Greek fonts, by the Society of Biblical Literature. Ge’ez text is set in Abyssinica SIL, by SIL Global (SIL Open Font License). The text, headings, labels and menus are set in EB Garamond, by Georg Duffner, Octavio Pardo and the EB Garamond Project Authors (SIL Open Font License).', 'tbe-child' ) . '</p><p>'
 		. wp_kses_post( sprintf( /* translators: %s: link */ __( 'The site name is set in Angel, a freeware font by JuliaL of %s.', 'tbe-child' ), '<a href="http://nocturne.simplenet.com/angel/" rel="noopener">Tangled in Destiny</a>' ) ) . '</p>';
 	$out .= '<p>' . wp_kses_post( sprintf( /* translators: 1: link to Font Awesome, 2: link to the licence */ __( 'The profile icons are from the Minimalist Social and Platform Icons Pack, GPL. The LinkedIn and Scribd icons are by %1$s, %2$s. The print styles follow the Hartija CSS Print Framework by Vladimir Carrer, MIT licence. Pictures open in Lightbox2 by Lokesh Dhakar, MIT licence. Previews of Wikipedia articles use a script by the Wikimedia Foundation and contributors, MIT licence, and show Wikipedia\'s text under its own licence. The hand-set post order follows the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.', 'tbe-child' ), '<a href="https://fontawesome.com" rel="noopener">Font Awesome</a>', '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>' ) ) . '</p>';
 
@@ -531,8 +531,11 @@ function tbe_render_verses( array $verses, array $starts, array $covered, string
 		$text    = (string) $verse['t'];
 		$is_poem = false !== strpos( $text, "\n" ) || preg_match( '/^\s{2,}/', $text );
 		$classes = 'tbe-verse' . ( isset( $covered[ $n ] ) ? ' has-note' : '' );
-		$marks   = '';
-		$boxes   = '';
+		// Where a run of verses with commentary opens and closes, for the half brackets (assets/css/apparatus.css).
+		$classes .= isset( $covered[ $n ] ) && ! isset( $covered[ $n - 1 ] ) ? ' tbe-note-open' : '';
+		$classes .= isset( $covered[ $n ] ) && ! isset( $covered[ $n + 1 ] ) ? ' tbe-note-close' : '';
+		$marks    = '';
+		$boxes    = '';
 		foreach ( $starts[ $n ] ?? array() as $entry ) {
 			$marks .= sprintf(
 				'<a class="tbe-mark" href="#note-%1$d" aria-label="%2$s" data-tbe-tip="%3$s">✦</a>',

@@ -2,13 +2,13 @@
 
 .tbe-reader { max-width: 44rem; margin-inline: auto; }
 
-.tbe-breadcrumb { font-family: var(--tbe-ui); font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tbe-muted); }
+.tbe-breadcrumb { font-family: var(--tbe-ui); font-size: var(--tbe-fs-l); letter-spacing: 0.06em; font-variant-caps: all-small-caps; color: var(--tbe-muted); }
 .tbe-breadcrumb a { color: inherit; text-decoration: none; }
 .tbe-breadcrumb a:hover { color: var(--tbe-accent); }
 
 .tbe-title { font-size: clamp(2rem, 5vw, 3rem); font-weight: 400; margin: 0.4rem 0 1rem; text-align: center; }
 
-.tbe-notice { background: var(--tbe-surface); border-inline-start: 3px solid var(--tbe-rubric); padding: 0.75rem 1rem; font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-notice { background: var(--tbe-surface); border-inline-start: 3px solid var(--tbe-rubric); padding: 0.75rem 1rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
 
 /* Toolbar */
 .tbe-toolbar { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 2rem; }
@@ -23,7 +23,7 @@
 	transition: border-color 0.15s;
 }
 .tbe-booklist a:hover { border-color: var(--tbe-accent); }
-.tbe-booklist__count { font-family: var(--tbe-ui); font-size: 0.72rem; color: var(--tbe-muted); white-space: nowrap; }
+.tbe-booklist__count { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-muted); white-space: nowrap; }
 
 /* Chapter grid */
 .tbe-chapters { list-style: none; padding: 0; display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(3.5rem, 1fr)); }
@@ -51,7 +51,6 @@
 .tbe-hide-numbers .tbe-vn { display: none; }
 
 .tbe-verse { scroll-margin-top: 6rem; transition: background-color 0.3s; }
-.tbe-verse.has-note { text-decoration: underline; text-decoration-color: var(--tbe-gold); text-decoration-style: dotted; text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
 .tbe-verse.is-target,
 .tbe-verse:target { background: color-mix(in srgb, var(--tbe-gold) 22%, transparent); }
 
@@ -76,7 +75,7 @@
 .tbe-stanza { display: block; height: 1em; }
 
 /* Chapter pager */
-.tbe-pager { display: flex; justify-content: space-between; gap: 1rem; margin: 3rem 0; padding-top: 1rem; border-top: 1px solid var(--tbe-line); font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-pager { display: flex; justify-content: space-between; gap: 1rem; margin: 3rem 0; padding-top: 1rem; border-top: 1px solid var(--tbe-line); font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
 .tbe-pager a { text-decoration: none; }
 
 /* Commentary boxes, set under the verse they discuss */
@@ -108,17 +107,17 @@
 .tbe-box:not([open]) > summary::after { transform: rotate(-90deg); }
 .tbe-box__ref {
 	font-family: var(--tbe-ui);
-	font-size: 0.75rem;
+	font-size: var(--tbe-fs-l);
 	font-weight: 600;
 	letter-spacing: 0.08em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	color: var(--tbe-rubric);
 	white-space: nowrap;
 }
 .tbe-box__title { font-size: 1.15em; font-weight: 500; }
 .tbe-box__body > :first-child { margin-top: 0.5rem; }
 .tbe-box__body p { margin-block: 0.7em; }
-.tbe-box__link { margin: 0.75rem 0 0; font-family: var(--tbe-ui); font-size: 0.75rem; text-align: end; }
+.tbe-box__link { margin: 0.75rem 0 0; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); text-align: end; }
 .tbe-box__link a { color: var(--tbe-muted); text-decoration: none; }
 .tbe-box--intro { border-inline-start-color: var(--tbe-accent); margin-bottom: 2rem; }
 .tbe-box--intro > summary { cursor: default; }
@@ -150,7 +149,7 @@
 	padding-top: 0.6rem;
 	border-top: 1px solid var(--tbe-line);
 	font-family: var(--tbe-ui);
-	font-size: 0.78rem;
+	font-size: var(--tbe-fs-xs);
 	line-height: 1.5;
 	color: var(--tbe-muted);
 }
@@ -158,14 +157,14 @@
 
 /* Hebrew reading player shown on the ESV reading page too */
 .tbe-il__audio--inline { max-width: 36rem; margin: 0 auto 1.75rem; text-align: center; }
-.tbe-il__audio--inline figcaption { font-family: var(--tbe-ui); font-size: 0.9rem; margin-bottom: 0.5rem; }
+.tbe-il__audio--inline figcaption { font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); margin-bottom: 0.5rem; }
 .tbe-il__audio--inline audio { width: 100%; border-radius: var(--tbe-radius-pill, 999px); }
 
 /* Audio controls: play/pause, stop, seek, time (built by audio.js) ------------- */
 .tbe-player { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem 0.65rem; margin-top: 0.6rem; font-family: var(--tbe-ui); }
 .tbe-player .tbe-btn { min-width: 6rem; padding-block: 0.4rem; }
 .tbe-player__seek { flex: 1 1 10rem; min-width: 8rem; accent-color: var(--tbe-accent); }
-.tbe-player__time { font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--tbe-muted, inherit); min-width: 5.5rem; text-align: right; }
+.tbe-player__time { font-size: var(--tbe-fs-xs); font-variant-numeric: tabular-nums; color: var(--tbe-muted, inherit); min-width: 5.5rem; text-align: right; }
 .tbe-player.is-playing .tbe-player__play { border-color: var(--tbe-accent); color: var(--tbe-accent); }
 
 /* Interlinear chapter list */
@@ -175,12 +174,12 @@
 
 /* The Arabic of the hadith on the Credits page: Noto Naskh Arabic (SIL OFL; see assets/fonts/LICENSE-NOTO-NASKH-ARABIC.txt), used here and nowhere else. */
 /* The @font-face rule for "Noto Naskh Arabic" is written by inc/enqueue.php (tbe_font_face_css()), with the file's version, and left out while the file is missing. */
-.tbe-hadith-ar { font-family: "Noto Naskh Arabic", serif; font-size: 1.45rem; line-height: 2.1; text-align: start; }
+.tbe-hadith-ar { font-family: "Noto Naskh Arabic", serif; font-size: var(--tbe-fs-xl); line-height: 2.1; text-align: start; }
 
 /* Credits */
 .tbe-credits__quote { margin: 1rem 0; padding: 0.9rem 1.25rem; border-inline-start: 3px solid var(--tbe-gold); background: var(--tbe-surface); border-radius: var(--tbe-radius, 4px); }
 .tbe-credits__quote p { margin: 0 0 0.6rem; }
-.tbe-credits__quote cite { display: block; font-family: var(--tbe-ui); font-size: 0.85rem; font-style: normal; color: var(--tbe-muted); }
+.tbe-credits__quote cite { display: block; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); font-style: normal; color: var(--tbe-muted); }
 
 /* Notes in the margin: on wide screens each note sits to the right of the verse it begins at, like a marginal gloss. */
 @media (min-width: 1340px) {
@@ -195,15 +194,15 @@
 		text-indent: 0;
 	}
 	.tbe-text .tbe-box > summary { position: relative; flex-wrap: wrap; row-gap: 0.15rem; padding-block: 0.7rem 0.5rem; padding-inline-end: 1.6rem; }
-	.tbe-text .tbe-box > summary::after { position: absolute; top: 0.65rem; right: 0; margin: 0; font-size: 1.2rem; line-height: 1; color: var(--tbe-gold); }
+	.tbe-text .tbe-box > summary::after { position: absolute; top: 0.65rem; right: 0; margin: 0; font-size: var(--tbe-fs-l); line-height: 1; color: var(--tbe-gold); }
 	.tbe-text .tbe-box__title { flex: 1 1 100%; }
 	.tbe-text .tbe-box .tbe-table { display: block; overflow-x: auto; }
 	.tbe-layout-flow .tbe-text .tbe-para { overflow: visible; }
 }
 
 .tbe-title-sub { display: flex; justify-content: center; align-items: baseline; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: -0.5rem 0 1.4rem; text-align: center; color: var(--tbe-muted); }
-.tbe-title-sub__he { font-size: 1.6rem; line-height: 1.3; color: var(--tbe-accent); }
-.tbe-title-sub__tr { font-family: var(--tbe-ui); font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.tbe-title-sub__he { font-size: var(--tbe-fs-2xl); line-height: 1.3; color: var(--tbe-accent); }
+.tbe-title-sub__tr { font-family: var(--tbe-ui); font-size: var(--tbe-fs-l); letter-spacing: 0.16em; font-variant-caps: all-small-caps; }
 .tbe-title-sub__tr::before { content: ""; display: inline-block; width: 1.4rem; height: 1px; background: var(--tbe-gold); vertical-align: middle; margin-inline-end: 0.9rem; }
 
 /* Parallel view: the Christian (ESV) and Jewish (JPS 1917) texts, one or the other or side by side; and the Samaritan Hebrew
@@ -224,9 +223,9 @@
 	padding: 0 0 0.6rem 1.6rem;
 	margin-bottom: 0.9rem;
 	border-bottom: 1px solid var(--tbe-line);
-	font: 600 0.72rem/1 var(--tbe-ui);
+	font: 600 var(--tbe-fs-l)/1 var(--tbe-ui);
 	letter-spacing: 0.14em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	color: var(--tbe-accent);
 }
 .tbe-text:is([data-tbe-view="both"], [data-tbe-view="sp"]) .tbe-parallel-head span + span { color: var(--tbe-ink); }
@@ -262,12 +261,12 @@
 .tbe-text[data-tbe-view="sp"] .tbe-sp { display: block; min-width: 0; }
 .tbe-sp__he { display: block; font-family: "SBL Hebrew", "SBL BibLit", serif; font-size: 1.2em; line-height: 1.75; text-align: start; overflow-wrap: anywhere; }
 .tbe-sp__mark { padding: 0 0.12em; color: inherit; background: color-mix(in srgb, var(--tbe-gold) 20%, transparent); border-bottom: 2px solid var(--tbe-gold); }
-.tbe-sp__note { display: block; margin-top: 0.3rem; font: 0.85rem/1.55 var(--tbe-ui); color: var(--tbe-muted); text-align: start; text-indent: 0; }
+.tbe-sp__note { display: block; margin-top: 0.3rem; font: var(--tbe-fs-xs)/1.55 var(--tbe-ui); color: var(--tbe-muted); text-align: start; text-indent: 0; }
 .tbe-sp__note:last-child { margin-bottom: 0.7rem; }
 .tbe-sp__note bdi { font-family: "SBL Hebrew", "SBL BibLit", serif; font-size: 1.2em; color: var(--tbe-ink); }
-.tbe-text:is([data-tbe-view="sp"], [data-tbe-view="spo"]) .tbe-sp-intro { display: block; margin-bottom: 1.5rem; padding: 1rem 1.2rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); font: 0.92rem/1.6 var(--tbe-ui); }
+.tbe-text:is([data-tbe-view="sp"], [data-tbe-view="spo"]) .tbe-sp-intro { display: block; margin-bottom: 1.5rem; padding: 1rem 1.2rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); font: var(--tbe-fs-s)/1.6 var(--tbe-ui); }
 .tbe-sp-intro p { margin: 0; }
-.tbe-sp-intro p + p { margin-top: 0.5rem; font-size: 0.85rem; }
+.tbe-sp-intro p + p { margin-top: 0.5rem; font-size: var(--tbe-fs-xs); }
 /* The Samaritan Hebrew alone (the Torah's default): the ESV and the Jewish text are hidden, the Samaritan column fills the line. */
 .tbe-text[data-tbe-view="spo"] .tbe-vt,
 .tbe-text[data-tbe-view="spo"] .tbe-pv { display: none; }
@@ -295,9 +294,9 @@
 	border-radius: 999px;
 	background: color-mix(in srgb, var(--chip) 9%, var(--tbe-surface));
 	color: color-mix(in srgb, var(--chip) 80%, var(--tbe-ink));
-	font: 600 0.7rem/1.5 var(--tbe-ui);
+	font: 600 var(--tbe-fs-l)/1.5 var(--tbe-ui);
 	letter-spacing: 0.1em;
-	text-transform: uppercase;
+	font-variant-caps: all-small-caps;
 	cursor: default;
 }
 .tbe-canon__chip--jewish { --chip: color-mix(in srgb, var(--tbe-gold) 78%, var(--tbe-ink)); }
@@ -307,8 +306,8 @@
 .tbe-canon__chip--ethiopian { --chip: #2a6f8a; }
 .tbe-canon__chip--samaritan { --chip: #5f7f3a; }
 .tbe-canon-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem 0.9rem; margin: -0.4rem auto 1.6rem; }
-.tbe-canon-line__label { font: 500 0.75rem var(--tbe-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--tbe-muted); }
-.tbe-author-line { max-width: 38rem; margin: 0 auto 1.6rem; font-size: 0.95rem; text-align: center; }
+.tbe-canon-line__label { font: 500 var(--tbe-fs-l) var(--tbe-ui); letter-spacing: 0.1em; font-variant-caps: all-small-caps; color: var(--tbe-muted); }
+.tbe-author-line { max-width: 38rem; margin: 0 auto 1.6rem; font-size: var(--tbe-fs-s); text-align: center; }
 
 .tbe-canon-filter { justify-content: center; margin-block: 0.5rem 1.5rem; }
 .tbe-booklist li, .tbe-testament { transition: opacity 0.25s var(--tbe-ease, ease), filter 0.25s var(--tbe-ease, ease); }
@@ -328,13 +327,13 @@
 	color: var(--tbe-muted);
 }
 .tbe-booklist--planned .tbe-canon { padding-inline: 0.4rem; }
-.tbe-booklist__note { font-size: 0.78rem; line-height: 1.45; color: var(--tbe-muted); font-style: italic; }
+.tbe-booklist__note { font-size: var(--tbe-fs-xs); line-height: 1.45; color: var(--tbe-muted); font-style: italic; }
 .tbe-canon__chip--past { --chip: var(--tbe-muted); border-style: dashed; }
 
 /* Manuscripts (0.10.18): /manuscripts/ and its passage pages, and the note under a chapter heading. */
 .tbe-ms__summary { margin-block: 1rem; }
 .tbe-ms__en { max-width: 44rem; margin-inline: auto; }
-.tbe-ms__en .tbe-vn { font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-rubric); margin-inline-end: 0.35rem; }
+.tbe-ms__en .tbe-vn { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-rubric); margin-inline-end: 0.35rem; }
 .tbe-ms__modern { padding-inline-start: 1.2rem; }
 .tbe-ms__modern li { margin-block: 0.35rem; }
 .tbe-ms__state { font-weight: 600; }
@@ -353,10 +352,10 @@
 .tbe-ms__text[open] summary { margin-bottom: 0.6rem; }
 .tbe-ms__verse { margin-block: 0.6rem; padding-inline-start: 0.75rem; border-inline-start: 3px solid transparent; opacity: 0.7; }
 .tbe-ms__verse--in { border-inline-start-color: var(--tbe-gold); opacity: 1; }
-.tbe-ms__ref { margin: 0; font: 500 0.75rem var(--tbe-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tbe-muted); }
-.tbe-ms__greek { margin: 0.2rem 0 0; font-family: var(--tbe-scripture, "SBL Greek", serif); font-size: 1.1rem; line-height: 1.55; overflow-wrap: anywhere; }
+.tbe-ms__ref { margin: 0; font: 500 var(--tbe-fs-l) var(--tbe-ui); letter-spacing: 0.06em; font-variant-caps: all-small-caps; color: var(--tbe-muted); }
+.tbe-ms__greek { margin: 0.2rem 0 0; font-family: var(--tbe-scripture, "SBL Greek", serif); font-size: var(--tbe-fs-l); line-height: 1.55; overflow-wrap: anywhere; }
 .tbe-ms__gap { margin: 0.4rem 0 0; font-style: italic; color: var(--tbe-rubric); }
-.tbe-ms__credit { margin-top: 2rem; font-size: 0.85rem; }
+.tbe-ms__credit { margin-top: 2rem; font-size: var(--tbe-fs-xs); }
 .tbe-ms__note {
 	max-width: 44rem;
 	margin: 0 auto 1.5rem;
@@ -364,43 +363,43 @@
 	border-inline-start: 3px solid var(--tbe-gold);
 	background: var(--tbe-surface);
 	border-radius: var(--tbe-radius, 4px);
-	font-size: 0.95rem;
+	font-size: var(--tbe-fs-s);
 }
 .tbe-ms__note p { margin: 0 0 0.3rem; }
 .tbe-ms__note ul { margin: 0; padding-inline-start: 1.1rem; }
 .tbe-ms__gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 1.25rem; align-items: start; }
 .tbe-ms__figure { margin: 0; }
 .tbe-ms__figure img { display: block; width: 100%; height: auto; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); background: #fff; }
-.tbe-ms__figure figcaption { margin-top: 0.45rem; font-size: 0.9rem; line-height: 1.45; }
+.tbe-ms__figure figcaption { margin-top: 0.45rem; font-size: var(--tbe-fs-s); line-height: 1.45; }
 .tbe-ms__book { margin-block: 1rem 1.5rem; }
 .tbe-ms__readings { margin: 0.5rem 0; }
 .tbe-ms__readings dt { font-weight: 600; margin-top: 0.6rem; }
 .tbe-ms__readings dd { margin: 0.15rem 0 0; padding-inline-start: 1rem; font-family: var(--tbe-scripture, serif); overflow-wrap: anywhere; }
-.tbe-ms__scan summary, .tbe-ms__key summary { cursor: pointer; font-family: var(--tbe-ui); font-size: 0.9rem; color: var(--tbe-accent); }
+.tbe-ms__scan summary, .tbe-ms__key summary { cursor: pointer; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); color: var(--tbe-accent); }
 .tbe-ms__scan img { display: block; width: 100%; max-width: 40rem; height: auto; margin-top: 0.6rem; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); background: #fff; }
-.tbe-ms__key { margin-block: 1rem; font-size: 0.92rem; }
+.tbe-ms__key { margin-block: 1rem; font-size: var(--tbe-fs-s); }
 
 /* Lexicon (0.10.18): /lexicon/, the lists by letter, Metzger's frequency list and each entry. */
 .tbe-lex__lookup { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: center; margin: 1rem auto 1.5rem; font-family: var(--tbe-ui); }
 .tbe-lex__lookup input { padding: 0.45rem 0.7rem; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); font: inherit; width: 11rem; background: #fff; }
 .tbe-lex__letters { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; }
-.tbe-lex__letters a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.6rem; height: 2.6rem; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); font-family: var(--tbe-scripture, serif); font-size: 1.35rem; text-decoration: none; color: var(--tbe-ink); background: var(--tbe-surface); }
+.tbe-lex__letters a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.6rem; height: 2.6rem; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 4px); font-family: var(--tbe-scripture, serif); font-size: var(--tbe-fs-xl); text-decoration: none; color: var(--tbe-ink); background: var(--tbe-surface); }
 .tbe-lex__letters a:hover, .tbe-lex__letters [aria-current] a { border-color: var(--tbe-gold); color: var(--tbe-accent); }
-.tbe-lex__letters--small a { min-width: 2rem; height: 2rem; font-size: 1.05rem; }
+.tbe-lex__letters--small a { min-width: 2rem; height: 2rem; font-size: var(--tbe-fs-m); }
 .tbe-lex__list { list-style: none; padding: 0; columns: 2 18rem; column-gap: 2rem; }
 .tbe-lex__list li { break-inside: avoid; padding: 0.25rem 0; border-bottom: 1px solid color-mix(in srgb, var(--tbe-line) 60%, transparent); }
 .tbe-lex__list a { text-decoration: none; }
-.tbe-lex__word { font-family: var(--tbe-scripture, serif); font-size: 1.1rem; color: var(--tbe-ink); }
+.tbe-lex__word { font-family: var(--tbe-scripture, serif); font-size: var(--tbe-fs-l); color: var(--tbe-ink); }
 .tbe-lex__gloss { color: var(--tbe-muted); }
-.tbe-lex__num { font-family: var(--tbe-ui); font-size: 0.75rem; }
+.tbe-lex__num { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); }
 .tbe-lex__head { font-family: var(--tbe-scripture, serif); }
-.tbe-lex__meta { font-size: 1.1rem; }
+.tbe-lex__meta { font-size: var(--tbe-fs-l); }
 .tbe-lex__metzger { max-width: 44rem; margin: 1rem auto; padding: 0.6rem 1rem; border-inline-start: 3px solid var(--tbe-gold); background: var(--tbe-surface); border-radius: var(--tbe-radius, 4px); }
 .tbe-lex__metzger p { margin: 0; }
-.tbe-lex__sense { font-size: 1.15rem; margin-top: 1.6rem; }
+.tbe-lex__sense { font-size: var(--tbe-fs-l); margin-top: 1.6rem; }
 .tbe-lex__def { max-width: 46rem; margin-inline: auto; line-height: 1.65; }
 .tbe-lex__refs { line-height: 1.9; }
-.tbe-lex__credit { margin-top: 2rem; font-size: 0.85rem; }
+.tbe-lex__credit { margin-top: 2rem; font-size: var(--tbe-fs-xs); }
 .tbe-il__strongs a { color: inherit; text-decoration: none; }
 .tbe-il__strongs a:hover { text-decoration: underline; }
 
@@ -408,14 +407,14 @@
 .tbe-booklist__geez { font-weight: 400; color: var(--tbe-muted); white-space: nowrap; }
 .tbe-booklist__geez--latin { font-style: italic; font-size: 0.85em; }
 .tbe-booklist--planned li > a { flex-direction: row; }
-.tbe-further__credit { max-width: 42rem; margin: 0 auto 1.6rem; font-size: 0.9rem; }
+.tbe-further__credit { max-width: 42rem; margin: 0 auto 1.6rem; font-size: var(--tbe-fs-s); }
 .tbe-further__heading { font-style: italic; text-align: center; color: var(--tbe-muted); margin-block: 0 1.2rem; }
 .tbe-further__background { max-width: 40rem; margin: 0 auto 1.6rem; }
 .tbe-further__background p { margin: 0 0 1rem; }
-.tbe-further__names { max-width: 34rem; margin: 0 auto 1.4rem; padding: 0.9rem 1.1rem; border: 1px solid var(--tbe-line); border-radius: 0.4rem; color: var(--tbe-muted); font-size: 0.95rem; }
-.tbe-further__names-title { margin: 0 0 0.4rem; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tbe-accent); }
+.tbe-further__names { max-width: 34rem; margin: 0 auto 1.4rem; padding: 0.9rem 1.1rem; border: 1px solid var(--tbe-line); border-radius: 0.4rem; color: var(--tbe-muted); font-size: var(--tbe-fs-s); }
+.tbe-further__names-title { margin: 0 0 0.4rem; font-size: var(--tbe-fs-l); letter-spacing: 0.08em; font-variant-caps: all-small-caps; color: var(--tbe-accent); }
 .tbe-further__names ul { margin: 0 0 0.5rem; padding-left: 1.1rem; }
-.tbe-further__names p { margin: 0; font-size: 0.9rem; }
+.tbe-further__names p { margin: 0; font-size: var(--tbe-fs-s); }
 .tbe-further__parts { list-style: none; padding: 0; display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
 .tbe-further__parts a { display: block; text-align: center; padding: 0.55rem 0.4rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 14px); text-decoration: none; color: var(--tbe-ink); }
 .tbe-further__parts a:hover { border-color: var(--tbe-accent); }
@@ -428,11 +427,11 @@
 /* Which Bible? (0.10.28) */
 .tbe-which__graphic { max-width: 26rem; margin: 0 auto 2rem; text-align: center; }
 .tbe-which__graphic img { width: 100%; height: auto; border-radius: var(--tbe-radius, 14px); box-shadow: var(--tbe-shadow); }
-.tbe-which__graphic figcaption { font: 0.8rem var(--tbe-ui); color: var(--tbe-muted); margin-top: 0.5rem; }
-.tbe-which__count { font: 700 1.3rem var(--tbe-ui); color: var(--tbe-accent); text-align: center; white-space: nowrap; }
+.tbe-which__graphic figcaption { font: var(--tbe-fs-xs) var(--tbe-ui); color: var(--tbe-muted); margin-top: 0.5rem; }
+.tbe-which__count { font: 700 var(--tbe-fs-xl) var(--tbe-ui); color: var(--tbe-accent); text-align: center; white-space: nowrap; }
 
 /* Hebrew: written and read (0.10.29) */
-.tbe-ms-he__kinds { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; justify-content: center; list-style: none; padding: 0; font: 0.85rem var(--tbe-ui); }
+.tbe-ms-he__kinds { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; justify-content: center; list-style: none; padding: 0; font: var(--tbe-fs-xs) var(--tbe-ui); }
 .tbe-ms-he__he { font-family: var(--tbe-hebrew, "SBL Hebrew", serif); font-size: 1.15em; }
 .tbe-ms-he tr.is-meaning th a { font-weight: 700; }
 
@@ -442,8 +441,8 @@
 
 /* A second translation below the chapter (4 Baruch: S. E. Robinson's), with its own verse numbers. */
 .tbe-parallel { margin-block: 2.5rem 1.5rem; padding-block-start: 1.25rem; border-block-start: 1px solid color-mix(in srgb, var(--tbe-ink) 20%, transparent); }
-.tbe-parallel__title { font: 700 1.05rem/1.3 var(--tbe-ui); margin: 0 0 0.25rem; }
-.tbe-parallel__credit { font: 0.8rem/1.4 var(--tbe-ui); opacity: 0.8; margin: 0 0 1rem; }
+.tbe-parallel__title { font: 700 var(--tbe-fs-m)/1.3 var(--tbe-ui); margin: 0 0 0.25rem; }
+.tbe-parallel__credit { font: var(--tbe-fs-xs)/1.4 var(--tbe-ui); opacity: 0.8; margin: 0 0 1rem; }
 .tbe-parallel__text .tbe-vn { font: 700 0.62em/1 var(--tbe-ui); color: var(--tbe-rubric); }
 @media (min-width: 1100px) {
 	.tbe-twin { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }
@@ -460,7 +459,7 @@
 @media (max-width: 760px) {
 	.tbe-lxx-text[data-tbe-view="both"] .tbe-vt { padding-inline-start: 0.9rem; border-inline-start: 2px solid var(--tbe-gold); }
 }
-.tbe-lxx-link { text-align: center; font: 0.9rem/1.5 var(--tbe-ui); color: var(--tbe-muted); margin-block: 0 1.2rem; }
+.tbe-lxx-link { text-align: center; font: var(--tbe-fs-s)/1.5 var(--tbe-ui); color: var(--tbe-muted); margin-block: 0 1.2rem; }
 
 /* Site map (0.10.40): /sitemap/, the whole site by subject. Each part is a card with a banner in its own
    colour from the scheme; the Bible runs full width, the other parts sit side by side. ------------------ */
@@ -483,7 +482,7 @@
 
 .tbe-sitemap__group { break-inside: avoid; margin: 0 0 1.5rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: 12px; overflow: hidden; scroll-margin-top: 5rem; }
 .tbe-sitemap__banner {
-	margin: 0; padding: 0.7rem 1.1rem 0.65rem; color: #fff; font-family: var(--tbe-ui); font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+	margin: 0; padding: 0.7rem 1.1rem 0.65rem; color: #fff; font-family: var(--tbe-ui); font-size: var(--tbe-fs-l); font-weight: 700; letter-spacing: 0.08em; font-variant-caps: all-small-caps;
 	background:
 		radial-gradient(circle at 92% 30%, rgb(255 255 255 / 0.18) 0 1.6rem, transparent 1.65rem),
 		radial-gradient(circle at 84% 120%, rgb(255 255 255 / 0.1) 0 2.6rem, transparent 2.65rem),
@@ -491,13 +490,13 @@
 	text-shadow: 0 1px 1px rgb(0 0 0 / 0.25);
 }
 .tbe-sitemap__body { padding: 0.9rem 1.1rem 1.1rem; }
-.tbe-reader .tbe-sitemap__lead { color: var(--tbe-muted); font-size: 0.92rem; margin: 0 0 0.75rem; text-align: start; }
+.tbe-reader .tbe-sitemap__lead { color: var(--tbe-muted); font-size: var(--tbe-fs-s); margin: 0 0 0.75rem; text-align: start; }
 .tbe-sitemap__grid { columns: 2 22rem; column-gap: 1.5rem; }
 .tbe-sitemap__grid .tbe-sitemap__links { columns: 2 10rem; }
 .tbe-sitemap__grid .tbe-sitemap__group--further .tbe-sitemap__links, .tbe-sitemap__grid .tbe-sitemap__group--septuagint .tbe-sitemap__links { columns: 1; }
 .tbe-sitemap__grid .tbe-sitemap__group { display: inline-block; width: 100%; }
 
-.tbe-sitemap__sub { font-family: var(--tbe-ui); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sm-colour); margin: 1rem 0 0.4rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--tbe-line); }
+.tbe-sitemap__sub { font-family: var(--tbe-ui); font-size: var(--tbe-fs-l); font-weight: 700; letter-spacing: 0.1em; font-variant-caps: all-small-caps; color: var(--sm-colour); margin: 1rem 0 0.4rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--tbe-line); }
 .tbe-sitemap__body > .tbe-sitemap__sub:first-child, .tbe-sitemap__lead + .tbe-sitemap__sub { margin-top: 0.25rem; }
 .tbe-sitemap__sub a { color: inherit; text-decoration: none; }
 .tbe-sitemap__sub a:hover { text-decoration: underline; }
@@ -510,16 +509,16 @@
 .tbe-sitemap__links li::before { content: ""; position: absolute; left: 0.1rem; top: 0.72em; border: 0.27rem solid transparent; border-left: 0.38rem solid var(--sm-colour); }
 .tbe-sitemap__links a { color: var(--tbe-ink); text-decoration: none; }
 .tbe-sitemap__links a:hover, .tbe-sitemap__links a:focus-visible { color: var(--sm-colour); text-decoration: underline; text-underline-offset: 0.18em; }
-.tbe-sitemap__note { font-family: var(--tbe-ui); font-size: 0.68rem; color: var(--tbe-muted); white-space: nowrap; }
+.tbe-sitemap__note { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-muted); white-space: nowrap; }
 .tbe-sitemap__links--described li { display: block; padding-block: 0.3rem; }
 .tbe-sitemap__links--described a { font-weight: 700; color: var(--sm-colour); }
-.tbe-sitemap__links--described .tbe-sitemap__note { font-family: inherit; font-size: 0.92rem; white-space: normal; }
+.tbe-sitemap__links--described .tbe-sitemap__note { font-family: inherit; font-size: var(--tbe-fs-s); white-space: normal; }
 
 .tbe-sitemap__letters { grid-template-columns: repeat(auto-fill, minmax(2.3rem, 1fr)); gap: 0.35rem; margin: 0 0 0.25rem; }
-.tbe-sitemap__letters a { font-size: 1.05rem; text-align: center; padding-block: 0.3rem; }
-.tbe-sitemap__more { font-family: var(--tbe-ui); font-size: 0.75rem; letter-spacing: 0.04em; margin: 0.6rem 0 0; }
+.tbe-sitemap__letters a { font-size: var(--tbe-fs-m); text-align: center; padding-block: 0.3rem; }
+.tbe-sitemap__more { font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); letter-spacing: 0.04em; margin: 0.6rem 0 0; }
 .tbe-sitemap__more a { color: var(--sm-colour); font-weight: 600; }
-.tbe-sitemap__xml { text-align: center; font-family: var(--tbe-ui); font-size: 0.8rem; color: var(--tbe-muted); margin-top: 0.5rem; }
+.tbe-sitemap__xml { text-align: center; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-muted); margin-top: 0.5rem; }
 .tbe-sitemap__xml a { color: var(--tbe-accent); }
 @media (max-width: 30rem) {
 	.tbe-sitemap__links { columns: 1; }
@@ -528,6 +527,6 @@
 }
 
 /* On a chapter page: compare its translations, or open one verse (0.10.67). */
-.tbe-passage__open { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.4rem 0.6rem; margin: 0 0 1.5rem; font-family: var(--tbe-ui); font-size: 0.9rem; }
+.tbe-passage__open { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.4rem 0.6rem; margin: 0 0 1.5rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
 .tbe-passage__open input[type="text"] { width: 5.5rem; min-height: 2.5rem; padding: 0.3rem 0.6rem; border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 8px); background: var(--tbe-surface); color: var(--tbe-ink); font: inherit; }
 @media print { .tbe-passage__open { display: none; } }

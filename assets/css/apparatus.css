@@ -1,0 +1,167 @@
+/*
+ * The apparatus (0.10.84): note numbers, notes in the margin or on a slip, the note list, the kinds of link,
+ * quotations and the brackets round verses that have commentary. Script: assets/js/apparatus.js.
+ */
+
+/* Note numbers: bold rubric figures, with a target much larger than the figure. */
+body .tbe-noteref, body sup.fn, body sup[data-fn] { line-height: 0; }
+body .tbe-noteref a, body sup.fn a, body sup[data-fn] a {
+	position: relative;
+	padding-inline: 0.14em;
+	font-family: var(--tbe-serif);
+	font-size: 1em;
+	font-weight: 600;
+	font-variant-numeric: lining-nums;
+	color: var(--tbe-rubric);
+	text-decoration: none;
+	border-radius: 1px;
+}
+body .tbe-noteref a::before, body sup.fn a::before, body sup[data-fn] a::before { content: ""; position: absolute; inset: -0.6em -0.35em; }
+body .tbe-noteref a:is(:hover, :focus-visible, .is-on), body sup.fn a:is(:hover, :focus-visible, .is-on), body sup[data-fn] a:is(:hover, :focus-visible, .is-on) {
+	color: var(--tbe-paper);
+	background: var(--tbe-accent);
+	text-decoration: none;
+}
+
+/* The note list: hanging figures under a fine rule, and a way back that quotes the place. */
+body .tbe-notes, body .wp-block-footnotes {
+	padding-block-start: 0.75rem;
+	padding-inline-start: 2.2em;
+	border-block-start: 1px solid var(--tbe-ink);
+	font-size: var(--tbe-fs-m);
+	line-height: 1.5;
+}
+body .tbe-sources .wp-block-footnotes, body .tbe-notes-section .tbe-notes { border-block-start: 0; }
+body .tbe-notes-section { border-block-start: 1px solid var(--tbe-ink); }
+body .tbe-notes li::marker, body .wp-block-footnotes li::marker { color: var(--tbe-rubric); font-weight: 600; font-variant-numeric: lining-nums; }
+body .tbe-notes li:target, body .wp-block-footnotes li:target { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
+body .tbe-note__back, body .wp-block-footnotes a[href$="-link"] { font-style: italic; color: var(--tbe-accent); text-decoration: none; }
+body .tbe-note__back:hover, body .wp-block-footnotes a[href$="-link"]:hover { text-decoration: underline; }
+
+/* Ordinary links in the text: ink, with a fine gold rule that darkens. */
+body :is(.wp-block-post-content, .tbe-box__body, .tbe-notes, .wp-block-footnotes) a:not([class], sup a, [href$="-link"]) {
+	color: var(--tbe-ink);
+	text-decoration: underline;
+	text-decoration-color: var(--tbe-gold);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+}
+body :is(.wp-block-post-content, .tbe-box__body, .tbe-notes, .wp-block-footnotes) a:not([class], sup a, [href$="-link"]):hover {
+	color: var(--tbe-accent);
+	text-decoration-color: var(--tbe-accent);
+	text-decoration-thickness: 2px;
+}
+/* Scripture references: small capitals over a dotted rule. */
+body a.tbe-ref:not(.tbe-ref--quran) {
+	color: var(--tbe-accent);
+	font-variant-caps: all-small-caps;
+	font-size: 1.08em;
+	letter-spacing: 0.04em;
+	text-decoration: underline dotted;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.22em;
+}
+body a.tbe-ref:not(.tbe-ref--quran):is(:hover, :focus-visible) { text-decoration-style: solid; }
+/* Glossary words: a small ring after the word. */
+body a.tbe-term { color: inherit; text-decoration: none; }
+body a.tbe-term::after { content: "\00B0"; content: "\00B0" / ""; margin-inline-start: 0.06em; color: var(--tbe-verdigris); font-weight: 600; }
+body a.tbe-term:is(:hover, :focus-visible) { color: var(--tbe-verdigris); text-decoration: underline 1px; text-underline-offset: 0.2em; }
+/* Links that leave the site (marked by the script; the site's name is the link's title). */
+body a.tbe-ext::after { content: "\2197\FE0E"; content: "\2197\FE0E" / ""; margin-inline-start: 0.12em; font-size: 0.75em; }
+
+/* Quotations: a hanging mark, no side rule, the source at the end in small capitals. */
+body :is(.wp-block-post-content, .tbe-box__body) .wp-block-quote:not(.is-style-plain) {
+	position: relative;
+	margin: 1.5em 0;
+	padding: 0;
+	padding-inline-start: 1.6rem;
+	border: 0;
+}
+body :is(.wp-block-post-content, .tbe-box__body) .wp-block-quote:not(.is-style-plain)::before {
+	content: "\201C";
+	content: "\201C" / "";
+	position: absolute;
+	inset-inline-start: -0.05em;
+	inset-block-start: -0.12em;
+	font-family: var(--tbe-serif);
+	font-size: 3.2em;
+	line-height: 1;
+	color: var(--tbe-gold);
+}
+body .wp-block-quote:not(.is-style-plain) cite {
+	display: block;
+	margin-block-start: 0.4em;
+	text-align: end;
+	font-family: var(--tbe-serif);
+	font-style: normal;
+	font-variant-caps: all-small-caps;
+	font-size: 1.05em;
+	letter-spacing: 0.08em;
+	color: var(--tbe-muted);
+}
+body .wp-block-quote:not(.is-style-plain) cite::before { content: "\2014\2009"; content: "\2014\2009" / ""; }
+body .tbe-lord { font-family: var(--tbe-serif); font-variant-caps: all-small-caps; letter-spacing: 0.04em; }
+body .wp-block-quote:not(.is-style-plain) p:last-of-type { margin-block-end: 0; }
+
+/* Verses with commentary: half brackets, as critical editions mark a reading that has a note. */
+.tbe-text .tbe-note-open > .tbe-vt::before,
+.tbe-text .tbe-note-open .tbe-line:first-of-type::before,
+.tbe-text[data-tbe-view="jps"] .tbe-note-open > .tbe-jps::after { content: "\2E22"; content: "\2E22" / ""; font-family: var(--tbe-serif); color: var(--tbe-gold); font-weight: 600; }
+.tbe-text .tbe-note-close > .tbe-vt::after,
+.tbe-text .tbe-note-close .tbe-line:last-of-type::after { content: "\2E23"; content: "\2E23" / ""; font-family: var(--tbe-serif); color: var(--tbe-gold); font-weight: 600; }
+
+/* A note in the margin, on screens with room for it. */
+.tbe-side {
+	position: absolute;
+	z-index: 2;
+	box-sizing: border-box;
+	padding-block-start: 0.45rem;
+	border-block-start: 1px solid var(--tbe-line);
+	font-family: var(--tbe-serif);
+	font-size: var(--tbe-fs-s);
+	line-height: 1.45;
+	text-align: start;
+	color: var(--tbe-muted);
+}
+.tbe-side.is-on { color: var(--tbe-ink); border-block-start: 2px solid var(--tbe-accent); }
+.tbe-side b, .tbe-slip b, .tbe-fncard b { margin-inline-end: 0.45em; font-variant-numeric: lining-nums; color: var(--tbe-rubric); }
+.tbe-side a { color: inherit; }
+
+/* The card over a number where there is no margin, and the slip at the foot of a phone. */
+.tbe-fncard, .tbe-slip {
+	box-sizing: border-box;
+	background: var(--tbe-surface);
+	color: var(--tbe-ink);
+	font-family: var(--tbe-serif);
+	font-size: var(--tbe-fs-m);
+	line-height: 1.45;
+	text-align: start;
+}
+.tbe-fncard {
+	position: absolute;
+	z-index: 60;
+	width: min(22rem, calc(100vw - 16px));
+	max-height: 50vh;
+	overflow: auto;
+	padding: 0.7rem 0.9rem;
+	border: 1px solid var(--tbe-line);
+	border-block-start: 2px solid var(--tbe-accent);
+	box-shadow: 0 10px 24px -12px rgb(35, 29, 20, 0.45);
+}
+.tbe-slip {
+	position: fixed;
+	z-index: 100000;
+	inset-inline: 0;
+	inset-block-end: 0;
+	max-height: 55vh;
+	overflow: auto;
+	padding: 0.9rem 1.25rem calc(1rem + env(safe-area-inset-bottom, 0px));
+	border-block-start: 2px solid var(--tbe-accent);
+	box-shadow: 0 -10px 24px -16px rgb(0, 0, 0, 0.6);
+}
+.tbe-slip__body { margin: 0 0 0.6rem; }
+.tbe-slip__foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.tbe-slip__foot :is(a, button) { display: inline-flex; align-items: center; min-height: 2.75rem; font: inherit; color: var(--tbe-accent); }
+.tbe-slip__foot button { padding: 0 0.9rem; background: transparent; border: 1px solid var(--tbe-line); cursor: pointer; }
+
+@media print { .tbe-side, .tbe-slip, .tbe-fncard { display: none !important; } }

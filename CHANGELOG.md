@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.10.84
+
+The type and the apparatus redrawn. Nothing removed; no settings or saved text change.
+
+### Added
+- EB Garamond for text, headings and interface, self-hosted in four weights and styles, with a size-matched fallback; `tools/build_garamond.py`.
+- `assets/css/apparatus.css` and `assets/js/apparatus.js`: margin notes on wide article pages, a card elsewhere, a slip on phones; marks on links that leave the site; LORD in small capitals in quotations.
+- Half brackets round verses with commentary, in place of the dotted underline.
+- A fixed type scale, `--tbe-fs-xs` to `--tbe-fs-4xl`.
+- Test: `tools/test_apparatus.php`.
+
+### Changed
+- The Manuscript colours are a little warmer and darker. Small labels are set in small capitals, and body text is larger.
+- Note numbers are bold rubric figures with a larger target. Note lists have hanging figures, and the way back reads ↑ with the words before the number.
+- Ordinary links, scripture references and glossary words each have their own style. Quotations have a hanging mark and no side rule.
+
+### Fixed
+- A note's hover box no longer runs off a phone screen.
+- Quotations are no longer indented twice.
+- Labels are no longer drawn in a faked bold.
+
 ## 0.10.83
 
 Six more English translations to compare. Nothing removed, nothing renamed.
