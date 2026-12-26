@@ -66,7 +66,59 @@ function tbe_verse_snippet( array $parsed ): string {
 	return mb_strlen( $snippet, 'UTF-8' ) > 320 ? mb_substr( $snippet, 0, 317, 'UTF-8' ) . '…' : $snippet;
 }
 
-/** Turn "John 3:16" and "Qur'an 2:255" in commentary into links with hover cards. */
+/**
+ * The further books a written reference can name, longest name first: name => slug. The Shepherd of Hermas and the
+ * Testament of Abraham are left out: their verse numbers here are not the ones a printed reference means.
+ */
+function tbe_further_reference_names(): array {
+	static $names = null;
+	if ( null === $names ) {
+		$names = array();
+		foreach ( class_exists( 'TBE_Further' ) ? TBE_Further::books() : array() as $slug => $book ) {
+			if ( 'hermas' !== $slug && 'testament-of-abraham' !== $slug ) {
+				$names[ trim( (string) preg_replace( '/\s*\(.*?\)/', '', (string) $book['name'] ) ) ] = (string) $slug;
+			}
+		}
+		// The usual name of Ezra Sutu'el, which the site titles otherwise.
+		if ( $names && TBE_Further::book( '4-ezra' ) ) {
+			$names['4 Ezra'] = '4-ezra';
+		}
+		uksort( $names, static fn( $a, $b ) => strlen( $b ) <=> strlen( $a ) );
+	}
+	return $names;
+}
+
+/**
+ * The site's chapter for a printed one. Ezra Sutuel and 5 and 6 Ezra keep the chapter numbers of 2 Esdras, named in
+ * each chapter's title, so "4 Ezra 7:28" is the chapter titled "2 Esdras 7".
+ */
+function tbe_further_chapter_number( string $slug, int $printed ): int {
+	$book   = TBE_Further::book( $slug );
+	$titled = false;
+	foreach ( (array) ( $book['chapters'] ?? array() ) as $i => $ch ) {
+		if ( preg_match( '/^2 Esdras (\d+)$/', (string) ( $ch['title'] ?? '' ), $m ) ) {
+			$titled = true;
+			if ( (int) $m[1] === $printed ) {
+				return $i + 1;
+			}
+		}
+	}
+	return $titled ? 0 : $printed;
+}
+
+/** A verse of a further book: its text, or '' when the book has no such chapter and verse. */
+function tbe_further_verse_text( string $slug, int $chapter, int $verse ): string {
+	$book = TBE_Further::book( $slug );
+	$ch   = $book && $chapter ? TBE_Further::chapter( $book, $chapter ) : null;
+	foreach ( (array) ( $ch['verses'] ?? array() ) as $row ) {
+		if ( (int) $row['n'] === $verse ) {
+			return trim( (string) preg_replace( '/\s+/u', ' ', (string) $row['t'] ) );
+		}
+	}
+	return '';
+}
+
+/** Turn "John 3:16", "1 Enoch 1:9" and "Qur'an 2:255" in commentary into links with hover cards. */
 function tbe_linkify_references( string $html ): string {
 	if ( ! tbe_setting( 'ref_cards' ) ) {
 		return $html;
@@ -88,6 +140,27 @@ function tbe_linkify_references( string $html ): string {
 				}
 			}
 
+			// Further books first, so "4 Ezra 7:28" is not read as Ezra. A number before the name means another book.
+			$names = tbe_further_reference_names();
+			$taken = array(); // Spans that name a further book, linked or not: no canonical book may claim part of one.
+			if ( $names ) {
+				$further_re = '/(?<![\p{L}\p{N}])(?<!\d\s)(' . implode( '|', array_map( static fn( $n ) => preg_quote( $n, '/' ), array_keys( $names ) ) ) . ')\s(\d{1,3}):(\d{1,3})(?:\s?[-–]\s?(\d{1,3}))?(?![\p{L}\p{N}])/u';
+				preg_match_all( $further_re, $text, $found, PREG_OFFSET_CAPTURE | PREG_SET_ORDER );
+				foreach ( $found as $m ) {
+					$taken[] = array( $m[0][1], strlen( $m[0][0] ) );
+					$data    = array(
+						'book'    => $names[ $m[1][0] ],
+						'chapter' => tbe_further_chapter_number( $names[ $m[1][0] ], (int) $m[2][0] ),
+						'vstart'  => (int) $m[3][0],
+						'vend'    => max( (int) $m[3][0], (int) ( $m[4][0] ?? 0 ) ),
+					);
+					$snippet = tbe_further_verse_text( $data['book'], $data['chapter'], $data['vstart'] );
+					if ( '' !== $snippet ) {
+						$hits[] = array( $m[0][1], strlen( $m[0][0] ), 'further', $data + array( 'snippet' => $snippet ), $m[0][0] );
+					}
+				}
+			}
+
 			if ( preg_match_all( $bible_re, $text, $found, PREG_OFFSET_CAPTURE | PREG_SET_ORDER ) ) {
 				foreach ( $found as $m ) {
 					$whole  = $m[0][0];
@@ -101,7 +174,7 @@ function tbe_linkify_references( string $html ): string {
 					}
 					if ( $parsed && $parsed['vstart'] ) {
 						$overlap = false;
-						foreach ( $hits as $h ) {
+						foreach ( array_merge( $hits, $taken ) as $h ) {
 							if ( $offset < $h[0] + $h[1] && $offset + strlen( $whole ) > $h[0] ) {
 								$overlap = true;
 							}
@@ -123,7 +196,14 @@ function tbe_linkify_references( string $html ): string {
 				$fragment->appendChild( $doc->createTextNode( substr( $text, $cursor, $offset - $cursor ) ) );
 				$link = $doc->createElement( 'a' );
 				$link->appendChild( $doc->createTextNode( $shown ) );
-				if ( 'bible' === $type ) {
+				if ( 'further' === $type ) {
+					$link->setAttribute( 'class', 'tbe-ref' );
+					$link->setAttribute( 'href', TBE_Bible::url( $data['book'], $data['chapter'], $data['vstart'] ) );
+					// 1 Enoch here is Laurence's translation, whose numbering differs from the usual one.
+					$link->setAttribute( 'data-tbe-tip-title', $shown . ( '1-enoch' === $data['book'] ? ' (' . __( 'Laurence’s numbering', 'tbe-child' ) . ')' : '' ) );
+					$link->setAttribute( 'data-tbe-tip', mb_strlen( $data['snippet'], 'UTF-8' ) > 320 ? mb_substr( $data['snippet'], 0, 317, 'UTF-8' ) . '…' : $data['snippet'] );
+					$link->setAttribute( 'data-tbe-tip-scripture', '1' );
+				} elseif ( 'bible' === $type ) {
 					$link->setAttribute( 'class', 'tbe-ref' );
 					$link->setAttribute( 'href', TBE_Bible::url( $data['book'], $data['chapter'], $data['vstart'] ?: null ) );
 					$link->setAttribute( 'data-tbe-tip-title', TBE_Bible::label( $data['book'], $data['chapter'], $data['vstart'], $data['vend'] ) );

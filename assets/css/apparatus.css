@@ -110,6 +110,9 @@ body .wp-block-quote:not(.is-style-plain) p:last-of-type { margin-block-end: 0; 
 .tbe-text .tbe-note-close > .tbe-vt::after,
 .tbe-text .tbe-note-close .tbe-line:last-of-type::after { content: "\2E23"; content: "\2E23" / ""; font-family: var(--tbe-serif); color: var(--tbe-gold); font-weight: 600; }
 
+/* The verse an address names in a second translation. */
+.tbe-parallel__v:target { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
+
 /* A note in the margin, on screens with room for it. */
 .tbe-side {
 	position: absolute;

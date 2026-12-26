@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.84
+Stable tag: 0.10.86
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -195,6 +195,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 
 == Changelog ==
 
+= 0.10.86 =
+* More on the Jewish writings between the Testaments: the "silent years" answered, Judith added, and new notes on 1 Enoch, the name Apocrypha and the doubts about Esther.
+
+= 0.10.85 =
+* The books outside the canon are numbered and linked like the others. The Testament of Abraham now has verse numbers (one to a sentence, the site's own), verses that had run together in 1 Enoch are separated, and references such as "Jubilees 4:17" or "4 Ezra 7:28" in commentary become links.
+
 = 0.10.84 =
 * A new look for the type and the notes. The site is set in EB Garamond, with slightly warmer colours and larger text.
 * Note numbers are easier to tap. Notes show in the margin on wide screens, and on a slip at the foot of a phone. Each note's way back quotes the words you were reading.
@@ -234,7 +240,7 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 = 0.10.75 =
 * Who wrote the Bible, at /who-wrote-the-bible/: what each book says of its author, what tradition says, the evidence, and what scholars hold.
 * The canon of scripture, at /canon-of-scripture/: 23 steps in the making of the list, and two tables that compare the lists book by book.
-* Second Temple Judaism, at /second-temple-judaism/: 20 writings and why they matter for the Bible.
+* Second Temple Judaism, at /second-temple-judaism/: 21 writings and why they matter for the Bible.
 * The five Ethiopian books not yet on the site now say where they have been published.
 
 = 0.10.74 =
@@ -514,6 +520,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.86 =
+New text on the Second Temple and canon pages. Nothing to do by hand.
+
+= 0.10.85 =
+Verse numbers and links for the books outside the canon. Nothing to do by hand.
 
 = 0.10.84 =
 New typeface and note styles. If you use a caching plugin or CDN, clear it after the upload.

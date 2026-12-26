@@ -103,7 +103,7 @@ foreach ( array_keys( TBE_History::names() ) as $list ) {
 		}
 	}
 }
-check( $count['councils'] >= 19 && 6 === $count['creeds'] && 15 === $count['movements'] && $count['timeline'] >= 34 && 34 === $count['fathers'] && 37 === $count['authors'] && 23 === $count['canon'] && 20 === $count['second-temple'], 'the lists are whole: ' . implode( ', ', $count ) );
+check( $count['councils'] >= 19 && 6 === $count['creeds'] && 15 === $count['movements'] && $count['timeline'] >= 34 && 34 === $count['fathers'] && 37 === $count['authors'] && 23 === $count['canon'] && 21 === $count['second-temple'], 'the lists are whole: ' . implode( ', ', $count ) );
 foreach ( TBE_History::all( 'councils' ) as $id => $c ) {
 	check( isset( TBE_History::kinds()[ $c['kind'] ] ) && ! array_diff( $c['accepted'], array_keys( TBE_History::churches() ) ), "$id: kind and churches" );
 	check( 'ecumenical' !== $c['kind'] || ! array_diff( array( 'catholic', 'orthodox' ), $c['accepted'] ), "$id: an ecumenical council is one that both count" );
@@ -182,7 +182,7 @@ check( str_contains( tbe_view_doctrine( array( 'strand' => 'spirit' ) ), 'gregor
 check( array( 'ephrem' ) === array_keys( TBE_History::filter( 'fathers', '', array( 'language' => 'syriac' ) ) ) && str_contains( tbe_view_fathers( array( 'period' => 'later' ) ), 'patristic-library/leo/' ), 'the writers filter by language and period' );
 check( str_contains( tbe_view_authors( array( 'status' => 'accepted' ) ), 'who-wrote-the-bible/ezekiel/' ) && ! str_contains( tbe_view_authors( array( 'status' => 'accepted' ) ), 'who-wrote-the-bible/daniel/' ), 'the books filter by the author today' );
 check( str_contains( tbe_view_canon( array( 'part' => 'hebrew' ) ), 'id="josephus"' ) && ! str_contains( tbe_view_canon( array( 'part' => 'hebrew' ) ), '<table' ) && 2 === substr_count( $pages['canon'], '<table' ), 'the lists filter by part, and the whole page has two tables' );
-check( str_contains( tbe_view_second_temple( array( 'kind' => 'community' ) ), 'id="temple-scroll"' ) && 20 === substr_count( $pages['temple'], 'class="tbe-history__entry"' ), 'the Second Temple writings filter by kind' );
+check( str_contains( tbe_view_second_temple( array( 'kind' => 'community' ) ), 'id="temple-scroll"' ) && 21 === substr_count( $pages['temple'], 'class="tbe-history__entry"' ), 'the Second Temple writings filter by kind' );
 check( str_contains( tbe_author_line( TBE_Bible::book( 'hebrews' ) ), 'who-wrote-the-bible/hebrews/' ), 'the page of a book leads to who wrote it' );
 check( str_contains( tbe_history_search_items( array( 'Marcion' ) ), '/early-christian-movements/marcionites/' ) && '' === tbe_history_search_items( array() ), 'the search finds a movement' );
 check( str_contains( tbe_hub_chapter_note( 'proverbs', 8 ), '/councils/nicaea-325/' ), 'Proverbs 8 lists the council of Nicaea' );

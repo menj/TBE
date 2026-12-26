@@ -103,9 +103,10 @@ def verses_of(text):
     text = re.sub(r"^1[.,]\s*", "", text)
     marks, want = [], 2
     for m in re.finditer(r"(?<![\w(])(\d{1,3})[.,]\s*(?=[\[(‘“\"'A-Z])", text):
-        if int(m.group(1)) == want:
-            marks.append((want, m.start(), m.end()))
-            want += 1
+        got = int(m.group(1))
+        if want <= got <= want + 2:  # the scan loses a number now and then; the ones after it still count
+            marks.append((got, m.start(), m.end()))
+            want = got + 1
     starts = [(1, 0, 0)] + marks
     out = []
     for i, (v, s, e) in enumerate(starts):

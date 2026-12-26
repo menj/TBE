@@ -76,6 +76,12 @@ def write(slug, data):
     print("%s: %d chapters, %d verses" % (slug, len(data["chapters"]), sum(len(c["verses"]) for c in data["chapters"])))
 
 
+def sentences(text):
+    """A paragraph's sentences, numbered. Craigie prints none, so these numbers are the site's, for linking."""
+    parts = re.split(r'(?:(?<=[.?!])|(?<=[.?!]["\'”’]))\s+(?=["\'“‘(]?[A-Z])', text.strip())
+    return [{"n": i + 1, "t": t} for i, t in enumerate(parts)]
+
+
 def abraham():
     chapters = []
     for page, version in (("anf09.ix.iii.i", "Longer version"), ("anf09.ix.iii.ii", "Shorter version")):
@@ -84,14 +90,14 @@ def abraham():
             if not m:
                 continue
             chapters.append({"n": len(chapters) + 1, "title": "%s, %s" % (version, m.group(1)), "heading": "",
-                             "verses": [{"n": 1, "l": m.group(1), "t": m.group(2)}]})
+                             "verses": sentences(m.group(2))})
     write("testament-of-abraham", {
         "slug": "testament-of-abraham", "name": "Testament of Abraham", "language": "Greek",
         "translation": "W. A. Craigie, 1896",
         "source": source("The Testament of Abraham, translated by W. A. Craigie", CCEL + "anf09.ix.iii.html",
                          "The translation from Greek by W. A. Craigie, in The Ante-Nicene Fathers, vol. 9 (1896), as transcribed by the Christian Classics Ethereal Library",
                          "W. A. Craigie, 1896", "William A. Craigie", "https://en.wikipedia.org/wiki/William_A._Craigie",
-                         "Both Greek versions are given: the longer (chapters I to XX) and the shorter (I to XIV), each chapter as one paragraph. " + NOTE),
+                         "Both Greek versions are given: the longer (chapters I to XX) and the shorter (I to XIV), each chapter one paragraph. The translation prints no verse numbers: those shown, one to a sentence, are this site's own, for linking. " + NOTE),
         "chapters": chapters,
     })
 

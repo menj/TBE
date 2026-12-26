@@ -268,7 +268,9 @@ function tbe_further_parallel( array $book, int $chapter ): string {
 		. '<h2 class="tbe-parallel__title" id="' . esc_attr( $id ) . '">' . esc_html( (string) ( $par['title'] ?? '' ) ) . '</h2>'
 		. '<p class="tbe-parallel__credit">' . esc_html( (string) ( $par['credit'] ?? '' ) ) . '</p><p class="tbe-parallel__text">';
 	foreach ( $verses as $i => $text ) {
-		$out .= '<span class="tbe-parallel__v"><sup class="tbe-vn">' . ( (int) $i + 1 ) . '</sup> ' . esc_html( (string) $text ) . '</span> ';
+		// Anchored like the chapter's own verses, under p, since this translation numbers them differently (0.10.85).
+		$n    = (int) $i + 1;
+		$out .= '<span class="tbe-parallel__v" id="p' . $n . '"><sup><a class="tbe-vn" href="#p' . $n . '">' . $n . '</a></sup> ' . esc_html( (string) $text ) . '</span> ';
 	}
 	return $out . '</p></section>';
 }

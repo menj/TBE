@@ -88,12 +88,14 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Links to other sites (0.10.72): `data/hubs/elsewhere.json`, seven pages of Bismika Allahuma and Islamic Dilemma. Each link names the site and says that it is a Muslim site that argues for Islam. They are never listed as sources.
 - Historical Christianity (0.10.73): 19 councils, 6 creeds, 15 movements and 34 timeline entries in `data/history/`, checked by `tools/test_history.php`. Marked `review: pending`. Councils that were set aside are listed with those that are counted, and movements are described with what the evidence for them is. The count of ecumenical councils is seven, those that the Catholic and Orthodox churches share.
 - Patristic Library (0.10.74): 34 writers in `data/history/fathers.json`, checked by `tools/test_history.php`. Marked `review: pending`. The links to the works lead to New Advent, which each page names as a Catholic site.
-- Authorship, canon and Second Temple Judaism (0.10.75): 37 entries for the 66 books, 23 lists and 20 writings in `data/history/{authors,canon,second-temple}.json`, checked by `tools/test_history.php`. Marked `review: pending`.
+- Authorship, canon and Second Temple Judaism (0.10.75): 37 entries for the 66 books, 23 lists and 21 writings in `data/history/{authors,canon,second-temple}.json`, checked by `tools/test_history.php`. Marked `review: pending`.
 - Ethiopian books not on the site (0.10.75): complete older English translations are known for the Didascalia only (Harden, 1920); Horner’s Statutes of the Apostles (1904) covers part of the Sinodos. None is known for the Zena Ayhud, the Book of the Covenant or Ethiopic Clement.
 - Types of commentary (0.10.65): linguistic, textual, historical, comparative, theological, patristic, interreligious, ethical and exegetical. Strength of evidence (established, probable, disputed, uncertain) and reception (widely held, a minority view, held in one tradition, unknown) are separate labels and are never set automatically.
 - Theological Studies (0.10.63): ten subjects with four questions each in `data/hubs/`, written for the site; every scripture quotation is from the bundled ESV and checked by `tools/test_theology.php`. Marked `review: pending` until the owner has read them.
 - Subject hubs (0.10.62): Peccatism (sin, 13 studies) and Saviourism (salvation, 19 studies) in `data/hubs/`, with their sources in `data/hubs/sources.json`. Written for the site; every scripture quotation is from the bundled ESV and checked by `tools/test_hubs.php`. Each study is marked `review: pending` until the owner has read it.
 - The brand mark is a broken inverted cross. It follows Sahih al-Bukhari 2476, cited on the Sources page.
+
+- Numbering (0.10.85, asked by the owner): the books outside the canon are numbered and anchored like the 66. The Testament of Abraham's translation prints no verse numbers; the site's run one to a sentence and the page says they are the site's own. Never present them as an edition's.
 
 ## Addresses
 
