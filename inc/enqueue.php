@@ -490,6 +490,8 @@ function tbe_shell_strings(): array {
 		'diffNote'  => __( 'Words are compared with the first translation shown.', 'tbe-child' ),
 		'jump'      => __( 'Go to a passage, a person or a study', 'tbe-child' ),
 		'links'     => __( 'Links', 'tbe-child' ),
+		/* translators: %d: number of suggestions */
+		'results'   => __( '%d suggestions', 'tbe-child' ),
 	);
 }
 

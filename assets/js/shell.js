@@ -142,27 +142,49 @@
 			return;
 		}
 		var map = el( 'nav', { 'class': 'tbe-map', 'aria-label': t.map || 'Notes and differences in this chapter' } );
-		var found = 0;
+		var marks = [];
 		Array.prototype.forEach.call( verses, function ( verse, i ) {
 			var note = verse.querySelector( '.tbe-mark' );
-			var differs = verse.querySelector( '.tbe-sp__mark' );
-			if ( ! note && ! differs ) {
-				return;
+			if ( note || verse.querySelector( '.tbe-sp__mark' ) ) {
+				marks.push( {
+					id: verse.id,
+					note: Boolean( note ),
+					at: ( i + 0.5 ) / verses.length,
+					label: ( note ? t.noteAt || 'Note at verse %s' : t.differsAt || 'Difference at verse %s' ).replace( '%s', verse.getAttribute( 'data-v' ) )
+				} );
 			}
-			var kind = note ? 'note' : 'differs';
-			var link = el( 'a', {
-				href: '#' + verse.id,
-				'data-kind': kind,
-				style: 'left:' + ( ( i + 0.5 ) / verses.length * 100 ) + '%',
-				'aria-label': ( note ? t.noteAt || 'Note at verse %s' : t.differsAt || 'Difference at verse %s' ).replace( '%s', verse.getAttribute( 'data-v' ) )
-			} );
-			link.title = link.getAttribute( 'aria-label' );
-			map.appendChild( link );
-			found++;
 		} );
-		if ( found ) {
-			text.parentNode.insertBefore( map, text );
+		if ( ! marks.length ) {
+			return;
 		}
+		text.parentNode.insertBefore( map, text );
+		// Marks nearer than a fingertip share one target, which goes to the first and names them all.
+		function draw() {
+			var gap = 24 / Math.max( 1, map.clientWidth - 24 );
+			var last = null;
+			map.textContent = '';
+			marks.forEach( function ( mark ) {
+				if ( last && mark.at - last.at < gap ) {
+					last.link.setAttribute( 'aria-label', last.link.getAttribute( 'aria-label' ) + '; ' + mark.label );
+					last.link.title = last.link.getAttribute( 'aria-label' );
+					if ( mark.note ) {
+						last.link.setAttribute( 'data-kind', 'note' );
+					}
+					return;
+				}
+				var link = el( 'a', {
+					href: '#' + mark.id,
+					'data-kind': mark.note ? 'note' : 'differs',
+					style: 'left:calc(0.75rem + (100% - 1.5rem) * ' + mark.at + ')',
+					'aria-label': mark.label,
+					title: mark.label
+				} );
+				map.appendChild( link );
+				last = { at: mark.at, link: link };
+			} );
+		}
+		draw();
+		window.addEventListener( 'resize', draw );
 	}() );
 
 	/* Mark the words of each translation that the first does not have, in order. */
@@ -248,20 +270,41 @@
 		var dialog;
 		var input;
 		var list;
+		var status;
+		var active = -1;
 		var timer;
 		var sections = [];
 		if ( ! window.HTMLDialogElement ) {
 			return;
 		}
+		function select( at ) {
+			var options = list.querySelectorAll( '[role="option"]' );
+			active = options.length ? ( at + options.length + 1 ) % ( options.length + 1 ) : -1;
+			if ( active === options.length ) {
+				active = -1;
+			}
+			Array.prototype.forEach.call( options, function ( option, i ) {
+				option.setAttribute( 'aria-selected', String( i === active ) );
+			} );
+			if ( -1 === active ) {
+				input.removeAttribute( 'aria-activedescendant' );
+			} else {
+				input.setAttribute( 'aria-activedescendant', options[ active ].id );
+				options[ active ].scrollIntoView( { block: 'nearest' } );
+			}
+		}
 		function render( items ) {
 			list.textContent = '';
-			items.slice( 0, 12 ).forEach( function ( item ) {
-				var li = el( 'li', {} );
-				var a = el( 'a', { href: item.url }, item.title );
+			items.slice( 0, 12 ).forEach( function ( item, i ) {
+				var li = el( 'li', { role: 'presentation' } );
+				var a = el( 'a', { role: 'option', id: 'tbe-jump-' + i, 'aria-selected': 'false', href: item.url, tabindex: '-1' }, item.title );
 				a.appendChild( el( 'small', {}, item.about || '' ) );
 				li.appendChild( a );
 				list.appendChild( li );
 			} );
+			select( -1 );
+			input.setAttribute( 'aria-expanded', String( list.children.length > 0 ) );
+			status.textContent = ( t.results || '%d suggestions' ).replace( '%d', list.children.length );
 		}
 		function suggest() {
 			var q = input.value.trim();
@@ -294,10 +337,12 @@
 			dialog = el( 'dialog', { 'class': 'tbe-jump', 'aria-label': t.jump || 'Go to a passage, a person or a study' } );
 			var form = el( 'form', { action: t.home || '/', method: 'get' } );
 			form.appendChild( el( 'label', { 'for': 'tbe-jump-q' }, t.jump || 'Go to a passage, a person or a study' ) );
-			input = el( 'input', { id: 'tbe-jump-q', type: 'search', name: 'tbe_ref', autocomplete: 'off' } );
+			input = el( 'input', { id: 'tbe-jump-q', type: 'search', name: 'tbe_ref', autocomplete: 'off', role: 'combobox', 'aria-autocomplete': 'list', 'aria-controls': 'tbe-jump-list', 'aria-expanded': 'false' } );
 			form.appendChild( input );
-			list = el( 'ul', {} );
+			list = el( 'ul', { id: 'tbe-jump-list', role: 'listbox', 'aria-label': t.jump || 'Suggestions' } );
 			form.appendChild( list );
+			status = el( 'p', { 'class': 'screen-reader-text', role: 'status' } );
+			form.appendChild( status );
 			dialog.appendChild( form );
 			doc.body.appendChild( dialog );
 			input.addEventListener( 'input', suggest );
@@ -306,14 +351,14 @@
 					dialog.close();
 				}
 			} );
-			dialog.addEventListener( 'keydown', function ( e ) {
-				if ( 'ArrowDown' !== e.key && 'ArrowUp' !== e.key ) {
-					return;
+			input.addEventListener( 'keydown', function ( e ) {
+				if ( 'ArrowDown' === e.key || 'ArrowUp' === e.key ) {
+					e.preventDefault();
+					select( 'ArrowDown' === e.key ? active + 1 : ( -1 === active ? list.children.length - 1 : active - 1 ) );
+				} else if ( 'Enter' === e.key && -1 !== active ) {
+					e.preventDefault();
+					window.location.assign( list.querySelectorAll( 'a' )[ active ].href );
 				}
-				var links = Array.prototype.slice.call( list.querySelectorAll( 'a' ) );
-				var at = links.indexOf( doc.activeElement ) + ( 'ArrowDown' === e.key ? 1 : -1 );
-				e.preventDefault();
-				( links[ at ] || input ).focus();
 			} );
 		}
 		doc.addEventListener( 'keydown', function ( e ) {

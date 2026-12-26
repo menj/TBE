@@ -263,6 +263,9 @@ function tbe_vitals_screen(): void {
 		echo '<p>' . esc_html__( 'Nothing has been measured in the last 28 days.', 'tbe-child' ) . '</p></div>';
 		return;
 	}
+	if ( 60000 === count( (array) $rows ) ) {
+		echo '<p><strong>' . esc_html__( 'There are more figures than one report reads: what follows is from the latest 60,000, not the whole 28 days.', 'tbe-child' ) . '</strong></p>';
+	}
 	echo '<h2>' . esc_html__( 'The last 28 days: the figure three readers in four are within', 'tbe-child' ) . '</h2><table class="widefat striped"><thead><tr><th>' . esc_html__( 'Measure', 'tbe-child' ) . '</th><th>' . esc_html__( 'Figure', 'tbe-child' ) . '</th><th>' . esc_html__( 'Views measured', 'tbe-child' ) . '</th></tr></thead><tbody>';
 	foreach ( tbe_vitals_metrics() as $key => $metric ) {
 		if ( isset( $sum['overall'][ $key ] ) ) {

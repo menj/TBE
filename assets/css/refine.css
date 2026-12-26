@@ -102,13 +102,13 @@ header.wp-block-template-part:focus-within { transform: none; }
 .tbe-tools__body > * { margin-block: 0; }
 
 /* Chapter map: a strip with a mark for each note and each difference. */
-.tbe-map { position: relative; height: 1.75rem; margin: 0.75rem 0 1.25rem; }
+.tbe-map { position: relative; height: 1.75rem; padding-inline: 0.75rem; margin: 0.75rem 0 1.25rem; }
 .tbe-map::before { content: ""; position: absolute; inset-inline: 0; top: 50%; border-top: 1px solid var(--tbe-line); }
 .tbe-map a {
 	position: absolute;
 	top: 50%;
-	width: 0.75rem;
-	height: 1.5rem;
+	width: 1.5rem;
+	height: 1.75rem;
 	transform: translate(-50%, -50%);
 }
 .tbe-map a::before { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 3px; height: 0.9rem; border-radius: 2px; background: var(--tbe-gold); }
@@ -126,7 +126,7 @@ header.wp-block-template-part:focus-within { transform: none; }
 	margin: 10vh auto auto;
 	padding: 1rem;
 	border: 1px solid var(--tbe-line);
-	border-radius: 12px;
+	border-radius: var(--tbe-radius, 12px);
 	background: var(--tbe-surface);
 	color: var(--tbe-ink);
 	box-shadow: 0 20px 60px color-mix(in srgb, var(--tbe-ink) 25%, transparent);
@@ -137,7 +137,7 @@ header.wp-block-template-part:focus-within { transform: none; }
 .tbe-jump ul { max-height: 45vh; overflow-y: auto; margin: 0.5rem 0 0; padding: 0; list-style: none; }
 .tbe-jump a { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0.6rem; border-radius: 6px; color: inherit; text-decoration: none; }
 .tbe-jump a small { color: var(--tbe-muted); }
-.tbe-jump a:is(:hover, :focus-visible, [aria-selected="true"]) { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
+.tbe-jump a:is(:hover, :focus-visible), .tbe-jump a[aria-selected="true"] { background: color-mix(in srgb, var(--tbe-gold) 18%, transparent); }
 
 /* Tables that scroll say so; long ones keep their headings. --------------- */
 .tbe-tablewrap.is-scrollable:not(.is-end),
