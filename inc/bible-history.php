@@ -256,7 +256,8 @@ function tbe_view_second_temple( array $get ): string {
 		array(
 			__( 'The years between the last book of the Old Testament and the first of the New are often called silent. They were not. These were among the busiest centuries of Jewish writing, and Daniel, which stands in the Bible, was written in the middle of them (George Athas, Bridging the Testaments, 2023; George W. E. Nickelsburg, Jewish Literature between the Bible and the Mishnah, 2005; John J. Collins, Daniel, 1993).', 'tbe-child' ),
 			__( 'The second temple stood in Jerusalem from about 516 BC to AD 70. Many Jewish books from that time are not in the Hebrew Bible. Some became scripture for one church or another, and others were lost until the last two centuries.', 'tbe-child' ),
-			__( 'Jesus and his first followers lived among these ideas. The writings show what Jews of the time said of the Messiah, angels, the life to come and the word of God, and how far they differed from each other.', 'tbe-child' ),
+			__( 'Many of these books speak in the name of someone long dead, such as Enoch, Moses or Ezra. Some scholars hold that the name told readers what kind of book they had, as David stood for psalms and Solomon for wisdom (Hindy Najman, Seconding Sinai, 2003). Others hold that a false name was meant to be believed (Bart D. Ehrman, Forgery and Counterforgery, 2013).', 'tbe-child' ),
+			__( 'Jesus and his first followers lived among these ideas. The writings show what Jews of the time said of the Messiah, angels, the life to come and the word of God, and how far they differed from each other. Many can be read in English in Outside the Bible, edited by Louis Feldman, James Kugel and Lawrence Schiffman (2013).', 'tbe-child' ),
 		)
 	) . tbe_filter_form(
 		__( 'Writings', 'tbe-child' ),

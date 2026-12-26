@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.86
+Stable tag: 0.10.87
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -194,6 +194,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.87 =
+* More on the Second Temple page: books written in another's name, and what the label "rewritten Bible" assumes. The canon page notes that Esther is missing from the Dead Sea Scrolls.
 
 = 0.10.86 =
 * More on the Jewish writings between the Testaments: the "silent years" answered, Judith added, and new notes on 1 Enoch, the name Apocrypha and the doubts about Esther.
@@ -520,6 +523,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.87 =
+New text on the Second Temple and canon pages. Nothing to do by hand.
 
 = 0.10.86 =
 New text on the Second Temple and canon pages. Nothing to do by hand.

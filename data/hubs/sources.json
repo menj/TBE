@@ -1661,6 +1661,13 @@
 		"publisher": "Gruber Rare Books Collection",
 		"url": "https://gruber.lstc.edu/luthers_bible/1534.php"
 	},
+	"zahn-rewriting": {
+		"kind": "study",
+		"author": "Molly M. Zahn",
+		"title": "Genres of Rewriting in Second Temple Judaism",
+		"publisher": "Cambridge University Press",
+		"year": "2020"
+	},
 	"talmud-sanhedrin": {
 		"kind": "primary",
 		"author": "Babylonian Talmud",
