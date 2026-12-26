@@ -1633,6 +1633,12 @@
 		"title": "Megillah 14a",
 		"url": "https://www.sefaria.org/Megillah.14a"
 	},
+	"talmud-megillah-7a": {
+		"kind": "primary",
+		"author": "Babylonian Talmud",
+		"title": "Megillah 7a",
+		"url": "https://www.sefaria.org/Megillah.7a"
+	},
 	"talmud-sanhedrin": {
 		"kind": "primary",
 		"author": "Babylonian Talmud",

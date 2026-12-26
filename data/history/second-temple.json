@@ -29,7 +29,7 @@
 			"language": "Aramaic, whole only in Ge’ez",
 			"summary": "Five books in one: fallen angels, the courses of the stars, dreams of history, and a judge called the Son of Man.",
 			"text": "Angels come down, take wives and teach evil, and so bring on the flood. Aramaic copies of most parts were found at Qumran. The part on the Son of Man was not among them, and is usually dated to about the time of Jesus.",
-			"bearing": "Jude quotes it as prophecy. It is the best evidence that the title Son of Man could be used of a heavenly judge.",
+			"bearing": "Jude quotes it as prophecy. It is the best evidence that the title Son of Man could be used of a heavenly judge. With its dream of Israel as a flock, called the Animal Apocalypse, it shows that Daniel and Revelation belong to a large family of such books.",
 			"read": "bible/1-enoch",
 			"held": "Scripture in the Ethiopian and Eritrean Orthodox churches",
 			"passages": [
@@ -108,6 +108,27 @@
 			],
 			"review": "pending",
 			"updated": "2026-12-25"
+		},
+		{
+			"id": "judith",
+			"title": "Judith",
+			"date": "About 100 BC",
+			"kind": "story",
+			"language": "Greek, probably from Hebrew",
+			"summary": "A devout widow saves her town by entering the enemy camp, winning the general’s trust and cutting off his head.",
+			"text": "The story calls Nebuchadnezzar king of the Assyrians, although he ruled Babylon, and sets him after the return from exile. Many readers take these mistakes as a sign that it is not meant as history.",
+			"bearing": "It shows that a Jewish writer of the time could teach through a made story told in the manner of the histories.",
+			"read": "bible/judith",
+			"held": "Scripture for Catholics and Orthodox",
+			"passages": [
+				"Judges 4:21"
+			],
+			"confidence": "established",
+			"sources": [
+				"nickelsburg"
+			],
+			"review": "pending",
+			"updated": "2026-12-26"
 		},
 		{
 			"id": "jubilees",

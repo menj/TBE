@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.10.86
+
+Text added from material the owner supplied, a discussion by Joel Baden and Megan Kraege, rewritten and checked against the site's own data.
+
+### Added
+- Judith among the Second Temple writings, now 21.
+- On that page: that the years between the Testaments were not silent; on 1 Enoch, the Animal Apocalypse and the family of Daniel and Revelation.
+- The name Apocrypha and Luther’s placing of the books, on the book list; the doubt about Esther (Megillah 7a), on the canon page.
+
 ## 0.10.85
 
 The books outside the canon numbered and anchored like the 66.

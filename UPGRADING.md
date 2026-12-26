@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.86
+
+Nothing to do by hand.
+
 ### To 0.10.85
 
 Nothing to do by hand. A saved link to a chapter of the Testament of Abraham still opens it; its verses are now numbered.

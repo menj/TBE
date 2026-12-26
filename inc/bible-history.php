@@ -254,6 +254,7 @@ function tbe_view_second_temple( array $get ): string {
 		'second-temple',
 		__( 'Jewish writings from Ezra to the generation after the temple fell', 'tbe-child' ),
 		array(
+			__( 'The years between the last book of the Old Testament and the first of the New are often called silent. They were not. These were among the busiest centuries of Jewish writing, and Daniel, which stands in the Bible, was written in the middle of them.', 'tbe-child' ),
 			__( 'The second temple stood in Jerusalem from about 516 BC to AD 70. Many Jewish books from that time are not in the Hebrew Bible. Some became scripture for one church or another, and others were lost until the last two centuries.', 'tbe-child' ),
 			__( 'Jesus and his first followers lived among these ideas. The writings show what Jews of the time said of the Messiah, angels, the life to come and the word of God, and how far they differed from each other.', 'tbe-child' ),
 		)
