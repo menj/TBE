@@ -160,16 +160,14 @@ header.wp-block-template-part:focus-within { transform: none; }
 
 /* One page opening: breadcrumbs, headings and picture captions. ---------- */
 .tbe-breadcrumb,
-.tbe-article .tbe-breadcrumbs,
-.tbe-breadcrumbs {
+.tbe-crumbs {
 	font-family: var(--tbe-ui);
 	font-size: var(--tbe-fs-l);
 	letter-spacing: 0.06em;
 	font-variant-caps: all-small-caps;
 	color: var(--tbe-muted);
 }
-.tbe-breadcrumbs a { color: inherit; text-decoration: none; }
-.tbe-breadcrumbs a:hover { color: var(--tbe-accent); }
+.tbe-crumbs a { text-decoration: none; }
 .post-type-archive .tbe-main > .wp-block-query-title,
 .tax-tbe_section .tbe-main > .wp-block-query-title { max-width: none !important; text-align: center; }
 .tbe-featured figcaption,
