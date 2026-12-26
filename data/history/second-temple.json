@@ -140,7 +140,7 @@
 			"language": "Hebrew, whole only in Ge’ez",
 			"summary": "Genesis and part of Exodus told again by an angel to Moses, with the time counted in periods of forty-nine years.",
 			"text": "The fathers keep the feasts and the Sabbath before Sinai. The year has 364 days. More than a dozen copies were found at Qumran, more than of most books in the Hebrew Bible.",
-			"bearing": "It rewrites scripture and claims to be revealed itself. The line between the Bible and what came from it was not yet where it is now.",
+			"bearing": "It rewrites scripture and claims to be revealed itself. The line between the Bible and what came from it was not yet where it is now. Such books are often called rewritten Bible, a name that assumes a Bible already fixed.",
 			"read": "bible/jubilees",
 			"held": "Scripture in the Ethiopian and Eritrean Orthodox churches",
 			"passages": [
@@ -150,7 +150,8 @@
 			"sources": [
 				"nickelsburg",
 				"jubilees",
-				"vanderkam-introduction"
+				"vanderkam-introduction",
+				"zahn-rewriting"
 			],
 			"review": "pending",
 			"updated": "2026-12-25"

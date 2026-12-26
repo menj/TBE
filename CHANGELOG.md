@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.87
+
+### Added
+- Second Temple page: writing in another’s name, as a question scholars dispute (Najman, Ehrman); where to read the texts in English (Outside the Bible); on Jubilees, what the name “rewritten Bible” assumes (Zahn).
+- Canon page: no copy of Esther among the Dead Sea Scrolls.
+
 ## 0.10.86
 
 New text on the Jewish writings between the Testaments, with scholarly references: Athas, Nickelsburg and Collins on the Second Temple page; Moore and the New American Bible on Judith; the 1534 title page and Metzger on the Apocrypha; Megillah 7a on Esther.

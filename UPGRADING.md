@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.10.87
+
+Nothing to do by hand.
+
 ### To 0.10.86
 
 Nothing to do by hand.
