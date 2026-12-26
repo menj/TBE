@@ -2,6 +2,8 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
+	// Other people's libraries, shipped as released.
+	{ ignores: [ 'assets/js/lib/**' ] },
 	js.configs.recommended,
 	{
 		files: [ 'assets/js/**/*.js' ],

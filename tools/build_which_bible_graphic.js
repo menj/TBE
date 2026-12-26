@@ -5,7 +5,7 @@
  * Five panels in the escalating format of a well-known meme, but about a claim rather than about people: "1 Bible",
  * then the book counts of the churches side by side, then the oldest manuscripts ending Mark at 16:8, then the
  * question and the site's address. Every number comes from the page's sources (data/canons.json and the
- * manuscripts section). Drawn in the site's colours and its interface font (Montserrat) by Playwright's Chromium.
+ * manuscripts section). Drawn in the site's colours and its typeface (EB Garamond) by Playwright's Chromium.
  *
  * Usage:  node tools/build_which_bible_graphic.js
  */
@@ -13,7 +13,7 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const root = path.join(__dirname, '..');
-const font = 'file://' + path.join(root, 'assets/fonts/Montserrat-Regular.woff2');
+const font = 'file://' + path.join(root, 'assets/fonts/EBGaramond-SemiBold.woff2');
 const out = path.join(root, 'assets/img/which-bible.png');
 
 const book = (label, count, colour, h = 150) => `
@@ -24,14 +24,14 @@ const book = (label, count, colour, h = 150) => `
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face { font-family: M; src: url('${font}'); font-weight: 100 900; }
 * { box-sizing: border-box; margin: 0; }
-body { width: 1080px; height: 1350px; background: #f4eedc; color: #231d14; font-family: M, sans-serif; }
+body { width: 1080px; height: 1350px; background: #f4eedc; color: #231d14; font-family: M, serif; }
 .panel { height: 270px; display: grid; grid-template-columns: 560px 1fr; align-items: center; border-bottom: 4px solid #231d14; padding: 0 36px; }
 .left { display: flex; gap: 14px; align-items: flex-end; justify-content: center; }
 .right { font-weight: 800; font-size: 64px; line-height: 1.05; text-align: center; }
 .right small { display: block; font-size: 24px; font-weight: 600; color: #6e1f2e; margin-top: 10px; line-height: 1.25; }
 .book { width: 78px; background: var(--c); border: 3px solid #a67c2e; border-radius: 6px 10px 10px 6px; box-shadow: 4px 6px 0 rgba(35,29,20,.25);
   display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 10px 4px; color: #f4eedc; }
-.book .t { font-size: 10px; letter-spacing: 0; word-break: break-word; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; text-align: center; line-height: 1.15; }
+.book .t { font-size: 10px; font-weight: 700; letter-spacing: 0; text-transform: uppercase; text-align: center; line-height: 1.15; }
 .book .n { font-size: 34px; font-weight: 800; color: #f2d27a; }
 .big .book { width: 180px; }
 .big .book .t { font-size: 19px; }

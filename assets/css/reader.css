@@ -276,11 +276,12 @@
 	display: block;
 	position: relative;
 	margin: 0 0 0.9em;
-	padding: 0.1em 0 0.1em 1.6rem;
+	padding: 0.1em 1.6rem;
 	border-bottom: 1px solid color-mix(in srgb, var(--tbe-line) 55%, transparent);
 }
-.tbe-text[data-tbe-view="spo"] .tbe-verse > .tbe-vn { position: absolute; left: 0; top: 0.45em; }
-.tbe-text[data-tbe-view="spo"] .tbe-mark { position: absolute; right: 0; top: 0; }
+/* Hebrew starts on the right, so the number sits there and the note mark on the left. */
+.tbe-text[data-tbe-view="spo"] .tbe-verse > .tbe-vn { position: absolute; right: 0; top: 0.45em; }
+.tbe-text[data-tbe-view="spo"] .tbe-mark { position: absolute; left: 0; top: 0; }
 @media (max-width: 760px) {
 	.tbe-text[data-tbe-view="sp"] .tbe-sp { padding-inline-start: 0.9rem; border-inline-start: 2px solid var(--tbe-gold); }
 }

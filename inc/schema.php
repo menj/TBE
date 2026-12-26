@@ -221,7 +221,7 @@ function tbe_ld_graph(): array {
 
 	} elseif ( $request && 'index' === $request['view'] ) {
 		$page['@type']      = 'CollectionPage';
-		$trail[]            = array( __( 'Index of commentary', 'tbe-child' ), home_url( '/bible/index/' ) );
+		$trail[]            = array( __( 'Commentary by passage', 'tbe-child' ), home_url( '/bible/index/' ) );
 		$posts              = get_posts(
 			array(
 				'post_type'   => 'tbe_commentary',
@@ -229,7 +229,7 @@ function tbe_ld_graph(): array {
 				'numberposts' => 500,
 			)
 		);
-		$extra[]            = tbe_ld_post_list( $url . '#notes', $posts, 'Index of commentary' );
+		$extra[]            = tbe_ld_post_list( $url . '#notes', $posts, 'Commentary by passage' );
 		$page['mainEntity'] = tbe_ld_ref( $url . '#notes' );
 
 	} elseif ( $request && in_array( $request['view'], array( 'lexicon', 'lexicon-letter', 'lexicon-frequency' ), true ) ) {

@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.11.0
+
+The proposals of the second design audit.
+
+### Added
+- Web Vitals: real readers' page speed, on its own screen under Appearance, off until turned on.
+- Quick jump on `/`; "Mark differences" between translations; a chapter map of notes and differences; back to top; search and every section in the phone menu; a marked current section in the menu; code colouring on the research API page.
+
+### Changed
+- A chapter's reading tools fold into one bar, and the choice of text is one row on phones.
+- The header leaves on the way down and returns on the way up. The footer has four columns: Read, Study, History, About.
+- WordPress search shows short results with the words marked.
+- One style for breadcrumbs and picture captions; tags look unlike buttons; forms share a corner and focus ring; ragged text on phones; shorter banners on phones; quiet motion that respects reduced-motion settings.
+- Fewer names on the whole atlas map until you zoom in. The Which Bible graphic is set in EB Garamond.
+- "Index of commentary" is now "Commentary by passage".
+- The Bible font is preloaded only on pages that open with scripture.
+
+### Fixed
+- Three or more translations showed in two columns that ran outside the text.
+- Printed pages stretched lines around web addresses; outside links are now listed at the end.
+- Wide tables were cut off on phones with no sign that they scroll; tall ones now keep their headings.
+- Verse numbers in the Samaritan Hebrew view sat at the end of the line.
+- The home and 404 banners showed a hard-edged panel.
+
 ## 0.10.87
 
 ### Added

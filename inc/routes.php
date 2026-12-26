@@ -491,7 +491,7 @@ add_filter(
 				$parts['title'] = '' !== $request['q'] ? sprintf( /* translators: %s: search words */ __( 'Search: %s', 'tbe-child' ), $request['q'] ) : __( 'Search', 'tbe-child' );
 				break;
 			case 'index':
-				$parts['title'] = __( 'Index of commentary', 'tbe-child' );
+				$parts['title'] = __( 'Commentary by passage', 'tbe-child' );
 				break;
 			case 'credits':
 				$parts['title'] = __( 'Sources', 'tbe-child' );

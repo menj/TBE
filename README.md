@@ -114,10 +114,10 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.10.87. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.11.0. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
-- The theme makes no remote call from a visitor's browser. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
+- The theme makes no call to another site from a visitor's browser. With Web Vitals on, the browser sends its figures to this site only. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
 
 ## Tags (0.10.53)
 
@@ -243,7 +243,7 @@ Modelled on the verse-by-verse commentary book format, with web-only improvement
 - **Scripture references in commentary** (`John 3:16`, `Rom 8:28`, `Qur'an 112:1-4`, `Q 2:255`) become links with a hover card showing the ESV verse; Qur'an references open quran.com.
 - **Glossary terms** are underlined once per note with a tooltip and a link to the term page. The Bible text itself is never annotated.
 - **Textual variants table** and **Qur'an cross-references** (validated against the 114 surahs) can be attached to any note.
-- **Index of commentary** at `/bible/index/` (by passage, theme and section), **glossary** at `/glossary/`, **search** at `/bible/search/`.
+- **Commentary by passage** at `/bible/index/` (by passage, theme and section), **glossary** at `/glossary/`, **search** at `/bible/search/`.
 
 ## Shape and motion
 `assets/css/polish.css` (loaded last) holds the rounded corners, soft shadows and hover states. Radii are tokens (`--tbe-radius-sm`, `--tbe-radius`, `--tbe-radius-lg`, `--tbe-radius-pill`), and every hover colour is mixed from the active scheme (accent, gold, rubric), so custom colours follow automatically. Old Testament books answer in burgundy and New Testament books in gold; chapter numbers fill with burgundy, bronze or red gradients; verses wash gold; notes, interlinear words and cards lift with a coloured glow; section chips take the colour of what they name. Text on every filled hover keeps at least 4.9:1 contrast. With "reduce motion" on, colours still change but nothing moves.
@@ -599,6 +599,15 @@ The features of the ReOrder Posts within Categories plugin (Aurovrata V. and con
 | `tbe/breadcrumbs`, `tbe/dek`, `tbe/article-meta`, `tbe/answer-box`, `tbe/contents`, `tbe/sources`, `tbe/next-step`, `tbe/related` | blocks | The pieces of the single commentary page. `tbe/answer-box` takes `summary` and `points` (one a line); `tbe/next-step` takes `variant` (`end` or `mid`). |
 
 Constants the theme defines for itself: `TBE_VERSION`, `TBE_DIR`, `TBE_URI`, `TBE_DROPIN_VERSION`, `TBE_STATIC_ERRORS`, `TBE_ERROR_FONT_RELATIVE`, `TBE_UNLISTED`, `TBE_UNLISTED_META`, `TBE_SEARCH_MAX_HITS`, `TBE_SEARCH_PER_PAGE`.
+
+## Page shell and refinements (0.11.0)
+- `assets/css/refine.css` loads after `apparatus.css`; `assets/js/shell.js` adds the returning header, back to top, the fuller phone menu (copied from the footer's columns), scroll cues for wide tables, the chapter map, "Mark differences" on passage pages, quick jump on `/` (suggestions from `tbe/v1/search` while the research API is on) and the list of outside links in print. Every page works without the script.
+- A chapter's reading tools sit in `details.tbe-tools`; the browser remembers whether it was left open (`localStorage`, `tbe-tools`).
+- `templates/search.html` gives WordPress search short results with the words marked (`tbe_search_mark()` in `inc/blocks.php`); `tbe_nav_is_current()` marks the menu's current section.
+- Prism 1.30.0 (core, Bash, JSON) in `assets/js/lib/prism.js`, on the research API page only.
+
+## Web Vitals (0.11.0)
+`inc/vitals.php`, off by default (option `tbe_vitals_on`; Appearance → Web Vitals). `assets/js/lib/web-vitals.attribution.iife.js` (web-vitals 6.2.3, Apache 2.0, unmodified) and `assets/js/vitals.js` send LCP, INP, CLS, FCP and TTFB to `POST tbe/v1/vitals` when the page is hidden. The route checks the origin, limits each address to 30 calls a minute, and stores metric, value, kind of page, phone or desktop, the element's CSS selector and the hour in `{prefix}tbe_vitals`. No address, user agent, cookie or URL is stored; signed-in users are not measured; rows expire after 90 days (`tbe_vitals_retention`) and stop at 200,000. The screen shows the 75th percentile for the last 28 days.
 
 ## Performance
 - Assets are versioned by a hash of each file (`tbe_asset_version()`): about 1 ms for every stylesheet, script, font and icon together, and a browser keeps each file until it really changes.

@@ -27,3 +27,13 @@
 @media print {
 	.tbe-graph__map { display: none; }
 }
+
+/* Code colouring (Prism's token names) in the site's palette. */
+.tbe-main pre code .token.function,
+.tbe-main pre code .token.keyword { color: var(--tbe-accent); font-weight: 600; }
+.tbe-main pre code .token.string { color: var(--tbe-rubric); }
+.tbe-main pre code .token.number,
+.tbe-main pre code .token.boolean { color: color-mix(in srgb, var(--tbe-gold) 60%, var(--tbe-ink)); }
+.tbe-main pre code .token.punctuation,
+.tbe-main pre code .token.operator,
+.tbe-main pre code .token.comment { color: var(--tbe-muted); }

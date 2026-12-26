@@ -20,6 +20,13 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.11.0
+
+- Clear any page cache or CDN.
+- Upload the whole theme, including the new folder `assets/js/lib/`.
+- If you saved the header or footer in the Site Editor, reset them to take the new footer columns.
+- Web Vitals is off. Turn it on under Appearance → Web Vitals if you want the figures; it makes one database table.
+
 ### To 0.10.87
 
 Nothing to do by hand.

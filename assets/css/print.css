@@ -3,7 +3,7 @@
  *
  * After the Hartija CSS Print Framework 1.0 by Vladimir Carrer (MIT licence, see LICENSE-HARTIJA.txt beside this
  * file): black text on white, a serif face, headings kept with what follows, no widows or orphans, the address of
- * an outside link printed after it, table headers repeated on each page. Fitted to the theme: the site's chrome
+ * an outside link listed at the end, table headers repeated on each page. Fitted to the theme: the site's chrome
  * (header, menu, footer, toolbars, tooltips, progress bar, editing drawer) is left off the page, a chapter's verses,
  * notes and commentary print in full, and the Hebrew, Greek, Ge'ez and Syriac keep their own fonts.
  */
@@ -135,7 +135,7 @@ details > *:not(summary) {
 	overflow: visible !important;
 }
 
-/* Links: underlined, and the address of an outside link after it. */
+/* Links: underlined. */
 a,
 a:visited {
 	color: #000 !important;
@@ -143,19 +143,23 @@ a:visited {
 	background: transparent !important;
 }
 
-.tbe-reader a[href^="http"]:not([href*="thebible.exposed"])::after,
-.entry-content a[href^="http"]:not([href*="thebible.exposed"])::after {
-	content: " (" attr(href) ")";
-	font-size: 85%;
-	word-break: break-all;
+/* The addresses of outside links are listed once at the end (assets/js/shell.js), so none sits inside a line. */
+p,
+li,
+blockquote,
+.tbe-text {
+	text-align: start !important;
+	-webkit-hyphens: auto;
+	hyphens: auto;
 }
 
-a[href^="#"]::after,
-a[href^="javascript:"]::after,
-.tbe-vn::after,
-.tbe-booklist a::after,
-.tbe-chapters a::after {
-	content: "" !important;
+.tbe-printref {
+	font-size: 7pt;
+}
+
+.tbe-printlinks li {
+	font-size: 9pt;
+	word-break: break-all;
 }
 
 abbr[title]::after {
