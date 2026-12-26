@@ -125,7 +125,9 @@
 			],
 			"confidence": "established",
 			"sources": [
-				"nickelsburg"
+				"nickelsburg",
+				"moore-judith",
+				"usccb-judith"
 			],
 			"review": "pending",
 			"updated": "2026-12-26"

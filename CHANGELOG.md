@@ -2,7 +2,7 @@
 
 ## 0.10.86
 
-Text added from material the owner supplied, a discussion by Joel Baden and Megan Kraege, rewritten and checked against the site's own data.
+New text on the Jewish writings between the Testaments, with scholarly references: Athas, Nickelsburg and Collins on the Second Temple page; Moore and the New American Bible on Judith; the 1534 title page and Metzger on the Apocrypha; Megillah 7a on Esther.
 
 ### Added
 - Judith among the Second Temple writings, now 21.

@@ -1639,6 +1639,28 @@
 		"title": "Megillah 7a",
 		"url": "https://www.sefaria.org/Megillah.7a"
 	},
+	"moore-judith": {
+		"kind": "study",
+		"author": "Carey A. Moore",
+		"title": "Judith",
+		"publisher": "Anchor Bible 40, Doubleday",
+		"year": "1985"
+	},
+	"usccb-judith": {
+		"kind": "study",
+		"author": "United States Conference of Catholic Bishops",
+		"title": "Introduction to the Book of Judith",
+		"publisher": "New American Bible, Revised Edition",
+		"url": "https://bible.usccb.org/bible/judith/0"
+	},
+	"luther-1534": {
+		"kind": "primary",
+		"author": "Martin Luther",
+		"title": "The Apocrypha title page of the 1534 Bible",
+		"year": "1534",
+		"publisher": "Gruber Rare Books Collection",
+		"url": "https://gruber.lstc.edu/luthers_bible/1534.php"
+	},
 	"talmud-sanhedrin": {
 		"kind": "primary",
 		"author": "Babylonian Talmud",
