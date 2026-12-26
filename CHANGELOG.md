@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.10.85
+
+The books outside the canon numbered and anchored like the 66.
+
+### Added
+- References to further books in commentary ("Jubilees 4:17", "4 Ezra 7:28", "Sirach 24:8") become links with hover cards.
+- Anchors on the second translation of 4 Baruch.
+
+### Changed
+- The Testament of Abraham is numbered one verse to a sentence; the words are unchanged and the page says the numbers are the site's own.
+
+### Fixed
+- 1 Enoch: 84 verses the scan reader had run into the verse before are separate again (`tools/build_enoch.py` allows for a lost number).
+- "4 Ezra 7:28" no longer links to the book of Ezra.
+
 ## 0.10.84
 
 The type and the apparatus redrawn. Nothing removed; no settings or saved text change.

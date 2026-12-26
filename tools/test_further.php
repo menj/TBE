@@ -48,6 +48,7 @@ final class TBE_Bible { // phpcs:ignore
 require __DIR__ . '/../inc/canon.php';
 require __DIR__ . '/../inc/further.php';
 require __DIR__ . '/../inc/reader.php';
+require __DIR__ . '/../inc/enrich.php';
 
 $fail = 0;
 function check( $ok, $label ) {
@@ -137,6 +138,15 @@ check( 'Shepherd of Hermas, Mandate 4' === TBE_Further::label( 'hermas', 9 ), 'a
 check( false !== strpos( tbe_further_credit( $books['jubilees'] ), 'public domain' ) && false !== strpos( tbe_further_credit( $books['jubilees'] ), 'not a translation authorised' ) && false === strpos( tbe_further_credit( $books['hermas'] ), 'Tewahedo' ), 'credits: Jubilees public domain and unofficial; Hermas makes no claim about the Ethiopian church' );
 check( array( array( '1-meqabyan', 7 ), array( '2-meqabyan', 2 ) ) === TBE_Further::neighbours( '2-meqabyan', 1 ) && array( array( '3-meqabyan', 9 ), array( '4-ezra', 1 ) ) === TBE_Further::neighbours( '3-meqabyan', 10 ) && array( array( '4-ezra', 11 ), array( '4-baruch', 1 ) ) === TBE_Further::neighbours( '4-ezra', 12 ) && array( array( '4-baruch', 8 ), null ) === TBE_Further::neighbours( '4-baruch', 9 ) && array( array( '3-meqabyan', 10 ), null ) !== TBE_Further::neighbours( 'hermas', 1 ) && null === TBE_Further::neighbours( '1-clement', 1 )[0] && array( 'barnabas', 21 ) === TBE_Further::neighbours( 'hermas', 1 )[0], 'the pager crosses from one book to the next of its section and stops at the last' );
 check( false !== strpos( tbe_view_further_chapter( $books['2-meqabyan'], 16 ), 'id="v10"' ) && false === strpos( tbe_view_further_chapter( $books['2-meqabyan'], 16 ), 'id="v9"' ), 'a verse Wikisource skips (2 Meqabyan 16:9) is not invented' );
+
+// Numbering and anchors as in the 66 (0.10.85).
+$sentences = TBE_Further::chapter( $books['testament-of-abraham'], 1 )['verses'];
+check( count( $sentences ) > 1 && range( 1, count( $sentences ) ) === array_column( $sentences, 'n' ) && false !== strpos( tbe_view_further_chapter( $books['testament-of-abraham'], 1 ), 'href="#v2"' ) && false !== strpos( (string) $books['testament-of-abraham']['source']['note'], 'this site\'s own' ), 'Testament of Abraham is numbered by sentence, and says the numbers are the site\'s' );
+check( in_array( 47, array_column( TBE_Further::chapter( $books['1-enoch'], 71 )['verses'], 'n' ), true ), '1 Enoch 71 has the verses the scan had run together' );
+check( false !== strpos( tbe_view_further_chapter( $books['4-baruch'], 1 ), '<a class="tbe-vn" href="#p1">1</a>' ), 'the second translation of 4 Baruch is anchored too' );
+$names = tbe_further_reference_names();
+check( '4-ezra' === ( $names['4 Ezra'] ?? '' ) && ! isset( $names['Shepherd of Hermas'] ) && ! isset( $names['Testament of Abraham'] ), 'further books are recognised in references, except where the site numbers differ' );
+check( 5 === tbe_further_chapter_number( '4-ezra', 7 ) && 0 === tbe_further_chapter_number( '4-ezra', 2 ) && 4 === tbe_further_chapter_number( 'jubilees', 4 ) && '' !== tbe_further_verse_text( 'jubilees', 4, 17 ), '4 Ezra 7 is the chapter titled 2 Esdras 7; other books count plainly' );
 
 $routes = (string) file_get_contents( TBE_DIR . '/inc/routes.php' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 check( false !== strpos( $routes, 'TBE_Further::book( $slug )' ) && false !== strpos( $routes, "'further-chapter'" ), 'the reader routes answer a further book at /bible/{slug}/' );

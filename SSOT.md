@@ -95,6 +95,8 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Subject hubs (0.10.62): Peccatism (sin, 13 studies) and Saviourism (salvation, 19 studies) in `data/hubs/`, with their sources in `data/hubs/sources.json`. Written for the site; every scripture quotation is from the bundled ESV and checked by `tools/test_hubs.php`. Each study is marked `review: pending` until the owner has read it.
 - The brand mark is a broken inverted cross. It follows Sahih al-Bukhari 2476, cited on the Sources page.
 
+- Numbering (0.10.85, asked by the owner): the books outside the canon are numbered and anchored like the 66. The Testament of Abraham's translation prints no verse numbers; the site's run one to a sentence and the page says they are the site's own. Never present them as an edition's.
+
 ## Addresses
 
 - Which Bible?: `/which-bible/` (0.10.28).

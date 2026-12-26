@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.10.84
+Stable tag: 0.10.85
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -194,6 +194,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.10.85 =
+* The books outside the canon are numbered and linked like the others. The Testament of Abraham now has verse numbers (one to a sentence, the site's own), verses that had run together in 1 Enoch are separated, and references such as "Jubilees 4:17" or "4 Ezra 7:28" in commentary become links.
 
 = 0.10.84 =
 * A new look for the type and the notes. The site is set in EB Garamond, with slightly warmer colours and larger text.
@@ -514,6 +517,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.10.85 =
+Verse numbers and links for the books outside the canon. Nothing to do by hand.
 
 = 0.10.84 =
 New typeface and note styles. If you use a caching plugin or CDN, clear it after the upload.
