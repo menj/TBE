@@ -51,7 +51,8 @@ esther-additions.json, daniel-additions.json, 1-esdras.json, prayer-of-manasseh.
 
 laodiceans.json
   The Epistle to the Laodiceans in M. R. James's translation (The Apocryphal New Testament, 1924), supplied by the
-  site owner; built by tools/build_laodiceans.py. James's introduction is the chapter heading.
+  site owner; built by tools/build_laodiceans.py. James's introduction is the chapter heading. The Latin of each verse (o) is J. B. Lightfoot's
+  text (Project Gutenberg 50857, public domain); "original" names it. Lightfoot prints verse 17 at the end of 16.
 
 1-clement.json, 2-clement.json, didache.json, barnabas.json
   J. B. Lightfoot's translations (The Apostolic Fathers, 1891), public domain, from earlychristianwritings.com;

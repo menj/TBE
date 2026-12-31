@@ -159,7 +159,7 @@ Copied word for word from `.claude/CLAUDE.md`, oldest first. A new decision goes
 - Samuel Davidson, *The Canon of the Bible* (3rd revised ed., 1877; Project Gutenberg eBook 30132), named on the Sources page, through the `canon-history` pack's `source`, as the source of that pack and of the page references in `data/canons.json` notes.
 - Alan Bunning and the Center for New Testament Restoration for the manuscripts data, on the Sources page and on every manuscripts page, with the CC BY-SA 4.0 licence. The licence requires it.
 - MENJ as translator of 4 Baruch, on the book; in structured data the translator is the site's author Person, Mohd Elfie Nieshaem Juferi (`site_author` on the translator in `data/further/4-baruch.json`).
-- M. R. James as translator of the Epistle to the Laodiceans, on the book.
+- M. R. James as translator of the Epistle to the Laodiceans and J. B. Lightfoot as editor of its Latin text (Project Gutenberg 50857), on the book and on the Sources page.
 - Hope W. Hogg as translator of the Diatessaron (from the Arabic, 1896), on the book.
 - J. K. Elliott as translator and Bart D. Ehrman's *Lost Scriptures* (Oxford University Press) as the source of the Ethiopic Apocalypse of Peter, on the Sources page and on the book.
 - Sir Lancelot Brenton for the Septuagint's Greek text and English translation (public domain, eBible.org), on the Sources page, on the Septuagint's front page and book pages, and under each of its chapters.

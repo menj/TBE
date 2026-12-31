@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.11.2
+
+- Clear any page cache or CDN.
+
 ### To 0.11.1
 
 Nothing to do by hand.

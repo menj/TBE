@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.11.1
+Stable tag: 0.11.2
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -200,6 +200,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.11.2 =
+* The Epistle to the Laodiceans shows its Latin beside the English, verse by verse, with buttons for Latin only or English only.
 
 = 0.11.1 =
 * More on Paul’s missing letters to Corinth and Laodicea, on the Lost Books page.
@@ -538,6 +541,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.11.2 =
+The Latin of the Epistle to the Laodiceans. Clear any page cache after uploading.
 
 = 0.11.1 =
 New text on the Lost Books page. Nothing to do by hand.
