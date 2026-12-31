@@ -383,10 +383,15 @@ add_action(
 		}
 
 		// The concordance, word frequency, the encyclopedia and the search's choices (0.10.68).
-		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) || in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'graph', 'graph-node', 'api' ), true ) ) ) {
+		if ( $request && ( 'search' === $request['view'] || 'concordance' === $request['view'] || 'word-frequency' === $request['view'] || str_starts_with( $request['view'], 'encyclopedia' ) || in_array( $request['view'], array( 'atlas', 'atlas-journey', 'genealogy', 'genealogy-person', 'graph', 'graph-node', 'api', 'plans', 'plan', 'notebook', 'notebook-shared' ), true ) ) ) {
 			tbe_enqueue_theme_style( 'tbe-hubs', 'assets/css/hubs.css', array( 'tbe-components', 'tbe-scripture' ) );
 			tbe_enqueue_theme_style( 'tbe-filters', 'assets/css/filters.css', array( 'tbe-hubs' ) );
 			tbe_enqueue_theme_style( 'tbe-study-tools', 'assets/css/study-tools.css', array( 'tbe-filters' ) );
+		}
+
+		// The reading plans (0.12.0); the notebook's own pages and its Save button load theirs in inc/notebook.php.
+		if ( $request && in_array( $request['view'], array( 'plans', 'plan' ), true ) ) {
+			tbe_enqueue_theme_style( 'tbe-notebook', 'assets/css/notebook.css', array( 'tbe-study-tools' ) );
 		}
 
 		// The verse pages and the comparison (0.10.67). A chapter page has only their small form, in reader.css.

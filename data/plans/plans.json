@@ -1,0 +1,778 @@
+{
+	"_note": "Reading plans, /reading-plans/ (inc/plans.php). Each reading: a title, its passages, what to look for, and the study on this site that goes further (hub or hub/topic, or difficulties/id). The progress of a reader is kept in the reader’s own browser by the number of the reading, so new readings are added at the end.",
+	"review": "pending",
+	"updated": "2026-12-31",
+	"plans": [
+		{
+			"id": "one-god",
+			"title": "One God",
+			"summary": "Eight readings on what the Bible says of God as one, from the Shema to the letters of Paul.",
+			"question": "What does the Bible mean when it says that God is one?",
+			"intro": "The confession that God is one stands in the Law, in the Prophets and on the lips of Jesus. Christians read it together with what the New Testament says of the Son and the Spirit; Jews and Muslims do not. Read the passages first, in their own order.",
+			"readings": [
+				{
+					"title": "Hear, O Israel",
+					"refs": [
+						"Deuteronomy 6:4-9"
+					],
+					"look": "The line can be translated in more than one way. The notes of many Bibles give the others.",
+					"study": "theology-proper/the-shema"
+				},
+				{
+					"title": "No other gods",
+					"refs": [
+						"Exodus 20:1-6"
+					],
+					"look": "The command speaks of other gods. Ask whether it says that they do not exist, or that Israel must not serve them.",
+					"study": "theology-proper/gods-beside-god"
+				},
+				{
+					"title": "None beside him",
+					"refs": [
+						"Isaiah 44:6-20",
+						"Isaiah 45:5-7"
+					],
+					"look": "Here the claim goes further than in Exodus: the idols are nothing at all.",
+					"study": "theology-proper/god-without-image"
+				},
+				{
+					"title": "A house that cannot hold him",
+					"refs": [
+						"1 Kings 8:22-30"
+					],
+					"look": "Solomon builds a house for God and says in the same prayer that no house can contain God."
+				},
+				{
+					"title": "The first commandment",
+					"refs": [
+						"Mark 12:28-34"
+					],
+					"look": "A scribe asks and Jesus answers with the Shema. Note what the scribe says in reply, and what Jesus says of the scribe.",
+					"study": "theology-proper/jesus-and-the-shema"
+				},
+				{
+					"title": "The only true God",
+					"refs": [
+						"John 17:1-5"
+					],
+					"look": "A prayer of Jesus. Ask who is called the only true God, and what is said of the one who was sent."
+				},
+				{
+					"title": "One God and one Lord",
+					"refs": [
+						"1 Corinthians 8:4-6"
+					],
+					"look": "Paul seems to have the Shema in mind. Readers differ on whether he adds Jesus beside it or places him inside it.",
+					"study": "christology"
+				},
+				{
+					"title": "One God, one mediator",
+					"refs": [
+						"1 Timothy 2:1-7",
+						"James 2:18-26"
+					],
+					"look": "Two short lines on the one God, used for two different ends.",
+					"study": "theology-proper/unity-compared"
+				}
+			],
+			"studies": [
+				"theology-proper/the-same-god"
+			]
+		},
+		{
+			"id": "abraham-and-his-sons",
+			"title": "Abraham and his sons",
+			"summary": "Nine readings on Abraham, Hagar, Ishmael, Sarah and Isaac, and on how Paul and Hebrews read them.",
+			"question": "What is promised to Abraham, and to each of his sons?",
+			"intro": "Jews, Christians and Muslims all look back to Abraham. The story in Genesis has two sons in it, and a promise is made about each. Read it straight through before you turn to what later writers made of it.",
+			"readings": [
+				{
+					"title": "The call",
+					"refs": [
+						"Genesis 12:1-9"
+					],
+					"look": "Abram is promised three things. Keep the list; the later chapters return to it."
+				},
+				{
+					"title": "The covenant of the pieces",
+					"refs": [
+						"Genesis 15"
+					],
+					"look": "Abram asks how he can know. Look at who passes between the pieces."
+				},
+				{
+					"title": "Hagar",
+					"refs": [
+						"Genesis 16"
+					],
+					"look": "An Egyptian servant is given a promise of her own, and gives God a name.",
+					"study": "prophetology/hagar-and-ishmael"
+				},
+				{
+					"title": "Circumcision",
+					"refs": [
+						"Genesis 17"
+					],
+					"look": "Both sons are spoken of in this chapter. Mark what is said of each, and who is circumcised on the same day.",
+					"study": "worship/circumcision"
+				},
+				{
+					"title": "Hagar sent away",
+					"refs": [
+						"Genesis 21:1-21"
+					],
+					"look": "Readers have long asked how old the boy is here. Look for the clues in the story.",
+					"study": "prophetology/the-blessing-of-ishmael"
+				},
+				{
+					"title": "The binding",
+					"refs": [
+						"Genesis 22:1-19"
+					],
+					"look": "The son is named here as Isaac. Note what Abraham says to the young men, and to his son."
+				},
+				{
+					"title": "Two sons at one grave",
+					"refs": [
+						"Genesis 25:1-18"
+					],
+					"look": "Isaac and Ishmael bury their father together. Twelve sons of Ishmael are then named.",
+					"study": "prophetology/the-sons-of-ishmael"
+				},
+				{
+					"title": "Paul on the two mothers",
+					"refs": [
+						"Galatians 4:21-31"
+					],
+					"look": "Paul says that he is reading the story as an allegory. Compare it with what Genesis says."
+				},
+				{
+					"title": "Faith",
+					"refs": [
+						"Hebrews 11:8-19",
+						"Romans 4:1-12"
+					],
+					"look": "Two writers use Abraham as the example of faith, and choose different moments of his life.",
+					"study": "saviourism/salvation-before-jesus"
+				}
+			],
+			"studies": [
+				"prophetology/paran",
+				"prophetology/ishmael-in-later-tradition"
+			]
+		},
+		{
+			"id": "the-calling-of-prophets",
+			"title": "The calling of the prophets",
+			"summary": "Nine readings on how prophets are called, what they are told to say, and how they are tested.",
+			"question": "How does a person become a prophet in the Bible, and how is a prophet known?",
+			"intro": "The Bible calls many people prophets, from Abraham to Anna. Some of them object, some are afraid and one says that he is no prophet at all. These readings set the callings beside the tests.",
+			"readings": [
+				{
+					"title": "Abraham the prophet",
+					"refs": [
+						"Genesis 20:1-7"
+					],
+					"look": "The first time the Bible uses the word of a person. Look at what a prophet is expected to do here."
+				},
+				{
+					"title": "Moses at the bush",
+					"refs": [
+						"Exodus 3:1-15",
+						"Exodus 4:10-17"
+					],
+					"look": "Count the objections, and the answers given to them.",
+					"study": "prophetology/calling-of-a-prophet"
+				},
+				{
+					"title": "A prophet like Moses",
+					"refs": [
+						"Deuteronomy 18:15-22"
+					],
+					"look": "A promise and a test stand side by side. Readers differ on whether one prophet is meant or a line of them.",
+					"study": "prophetology/deuteronomy-18"
+				},
+				{
+					"title": "A voice at night",
+					"refs": [
+						"1 Samuel 3"
+					],
+					"look": "Samuel does not know who is calling. The first message is a hard one."
+				},
+				{
+					"title": "Isaiah in the temple",
+					"refs": [
+						"Isaiah 6"
+					],
+					"look": "The task given to Isaiah is a strange one: read verses 9 and 10 slowly.",
+					"study": "prophetology/the-prophets-commission"
+				},
+				{
+					"title": "Before you were born",
+					"refs": [
+						"Jeremiah 1:4-19"
+					],
+					"look": "Compare the objection of Jeremiah with that of Moses."
+				},
+				{
+					"title": "No prophet, nor the son of one",
+					"refs": [
+						"Amos 7:10-17"
+					],
+					"look": "A priest tells Amos to earn his bread elsewhere. Look at what Amos says he was."
+				},
+				{
+					"title": "Women who prophesied",
+					"refs": [
+						"Exodus 15:20-21",
+						"Judges 4:4-10",
+						"2 Kings 22:11-20"
+					],
+					"look": "Miriam, Deborah and Huldah. Note who comes to them, and for what.",
+					"study": "prophetology/women-prophets"
+				},
+				{
+					"title": "Jesus among the prophets",
+					"refs": [
+						"Matthew 21:10-11",
+						"Luke 24:13-27",
+						"John 4:16-26"
+					],
+					"look": "In each of these, someone calls Jesus a prophet. Ask how the writer lets the word stand.",
+					"study": "prophetology/waiting-for-the-prophet"
+				}
+			],
+			"studies": [
+				"prophetology/the-end-of-prophecy"
+			]
+		},
+		{
+			"id": "law-of-moses-and-jesus",
+			"title": "The Law, from Sinai to Paul",
+			"summary": "Nine readings on the Law of Moses: what it asks, how Jesus speaks of it, and what Paul and James do with it.",
+			"question": "Is the Law of Moses kept, changed or set aside in the New Testament?",
+			"intro": "Few questions divided the first followers of Jesus as sharply as this one. The passages do not all point the same way, so it helps to read them one at a time and to ask who is speaking to whom.",
+			"readings": [
+				{
+					"title": "Ten words",
+					"refs": [
+						"Exodus 20:1-21"
+					],
+					"look": "Note the reasons that are given for some of the commands and not for others.",
+					"study": "biblical-law"
+				},
+				{
+					"title": "Love your neighbour",
+					"refs": [
+						"Leviticus 19:9-18",
+						"Leviticus 19:33-34"
+					],
+					"look": "The command to love comes in the middle of rules on harvest, wages and courts.",
+					"study": "biblical-ethics/hebrew-ethics"
+				},
+				{
+					"title": "What does the Lord require?",
+					"refs": [
+						"Deuteronomy 10:12-22"
+					],
+					"look": "Moses sums up the Law, and gives a reason for care of the stranger."
+				},
+				{
+					"title": "Sweeter than honey",
+					"refs": [
+						"Psalms 19:7-14"
+					],
+					"look": "A poem about the Law from someone who delights in it."
+				},
+				{
+					"title": "A law on the heart",
+					"refs": [
+						"Jeremiah 31:31-34"
+					],
+					"look": "Ask whether the law itself is new, or the place where it is written."
+				},
+				{
+					"title": "Not to abolish",
+					"refs": [
+						"Matthew 5:17-48"
+					],
+					"look": "Read verses 17 to 20 first, then test each of the six sayings that follow against them.",
+					"study": "biblical-ethics/jesus-and-the-law"
+				},
+				{
+					"title": "The meeting in Jerusalem",
+					"refs": [
+						"Acts 15:1-29"
+					],
+					"look": "The question is what Gentiles must keep. Mark the four things that are asked of them.",
+					"study": "worship/circumcision-and-paul"
+				},
+				{
+					"title": "Paul on the Law",
+					"refs": [
+						"Galatians 3:10-29",
+						"Romans 7:7-13"
+					],
+					"look": "Two letters by the same writer, with a different tone.",
+					"study": "saviourism/pauline-soteriology"
+				},
+				{
+					"title": "James on works",
+					"refs": [
+						"James 2:8-26"
+					],
+					"look": "James uses Abraham, as Paul does. Compare what each of them concludes.",
+					"study": "saviourism/faith-and-works"
+				}
+			],
+			"studies": [
+				"biblical-ethics/jesus-and-paul"
+			]
+		},
+		{
+			"id": "repentance-and-forgiveness",
+			"title": "Repentance and forgiveness",
+			"summary": "Eight readings on turning back to God, from David and Ezekiel to the parables of Jesus.",
+			"question": "What does God ask of a person who has done wrong?",
+			"intro": "In Hebrew, to repent is to turn round. These readings follow the word through a psalm, the prophets, four parables, a sermon and a letter. Look each time for what is asked, and for whether a sacrifice is part of it.",
+			"readings": [
+				{
+					"title": "A broken spirit",
+					"refs": [
+						"Psalms 51"
+					],
+					"look": "The heading connects the psalm with David and Bathsheba. Note what is said of sacrifice near the end.",
+					"study": "saviourism/forgiveness-without-blood"
+				},
+				{
+					"title": "Each for their own sin",
+					"refs": [
+						"Ezekiel 18:1-32"
+					],
+					"look": "The chapter argues against a proverb. Find the proverb, and what is put in its place.",
+					"study": "peccatism/inherited-guilt"
+				},
+				{
+					"title": "A city that turned",
+					"refs": [
+						"Jonah 3",
+						"Jonah 4"
+					],
+					"look": "Nineveh repents and is spared. The prophet is the one who objects."
+				},
+				{
+					"title": "He will abundantly pardon",
+					"refs": [
+						"Isaiah 55:1-13"
+					],
+					"look": "An invitation without a price."
+				},
+				{
+					"title": "Lost and found",
+					"refs": [
+						"Luke 15"
+					],
+					"look": "Three stories, told to people who complained. Watch the elder brother.",
+					"study": "peccatism/repentance-and-forgiveness"
+				},
+				{
+					"title": "Two men at prayer",
+					"refs": [
+						"Luke 18:9-14"
+					],
+					"look": "One of the two goes home justified. Ask what he did.",
+					"study": "saviourism/salvation-according-to-jesus"
+				},
+				{
+					"title": "What shall we do?",
+					"refs": [
+						"Acts 2:36-42"
+					],
+					"look": "The answer of Peter has two commands and two promises."
+				},
+				{
+					"title": "If we confess",
+					"refs": [
+						"1 John 1:5-10",
+						"1 John 2:1-2"
+					],
+					"look": "The letter speaks of confession and of the blood of Jesus together.",
+					"study": "saviourism/blood-atonement"
+				}
+			],
+			"studies": [
+				"peccatism/righteous-before-christ",
+				"biblical-ethics/forgiveness-between-people"
+			]
+		},
+		{
+			"id": "jesus-at-prayer",
+			"title": "Jesus at prayer",
+			"summary": "Eight readings on when, where and how Jesus prays, and what he teaches about prayer.",
+			"question": "How does Jesus pray, and to whom?",
+			"intro": "The Gospels often show Jesus alone at prayer, and Luke more than the others. Read each scene for the time, the place, the posture and the words.",
+			"readings": [
+				{
+					"title": "Before daylight",
+					"refs": [
+						"Mark 1:35-39"
+					],
+					"look": "He goes out alone, and it is still dark. Others come to look for him.",
+					"study": "worship/hours-of-prayer"
+				},
+				{
+					"title": "All night on the mountain",
+					"refs": [
+						"Luke 6:12-16"
+					],
+					"look": "What follows the night of prayer is a choice."
+				},
+				{
+					"title": "In secret",
+					"refs": [
+						"Matthew 6:5-15"
+					],
+					"look": "Two warnings come before the prayer itself. Note the line on forgiveness that comes after it.",
+					"study": "theology-proper/to-whom-jesus-prayed"
+				},
+				{
+					"title": "Teach us to pray",
+					"refs": [
+						"Luke 11:1-13"
+					],
+					"look": "The prayer is shorter here than in Matthew. Set the two side by side."
+				},
+				{
+					"title": "I thank you, Father",
+					"refs": [
+						"Matthew 11:25-30"
+					],
+					"look": "A short prayer of thanks, followed by a claim and an invitation."
+				},
+				{
+					"title": "For those who will believe",
+					"refs": [
+						"John 17"
+					],
+					"look": "The longest prayer of Jesus in the Gospels. It has three parts; find where each begins."
+				},
+				{
+					"title": "Not as I will",
+					"refs": [
+						"Matthew 26:36-46"
+					],
+					"look": "Look at the posture, and at how the words change between the first prayer and the second.",
+					"study": "worship/prostration"
+				},
+				{
+					"title": "With loud cries",
+					"refs": [
+						"Hebrews 5:7-10",
+						"Mark 15:33-37"
+					],
+					"look": "Hebrews remembers the prayers of Jesus with tears. Mark gives the last one, in Aramaic."
+				}
+			],
+			"studies": [
+				"theology-proper/what-worship-means",
+				"worship/direction-of-prayer"
+			]
+		},
+		{
+			"id": "worship-and-daily-practice",
+			"title": "Worship and daily practice",
+			"summary": "Nine readings on bowing, fasting, washing, food, alms and circumcision in the Bible.",
+			"question": "What did worship look like in the Bible, in the body and at the table?",
+			"intro": "Much of the worship in the Bible is done with the body: people bow to the ground, wash, fast and keep from some foods. Some of this was continued by the first Christians, some was argued over and some was given up.",
+			"readings": [
+				{
+					"title": "Face to the ground",
+					"refs": [
+						"Genesis 17:1-8",
+						"Nehemiah 8:1-8"
+					],
+					"look": "Two scenes of bowing, one alone and one with a whole people.",
+					"study": "worship/prostration"
+				},
+				{
+					"title": "Three times a day",
+					"refs": [
+						"Daniel 6:6-13"
+					],
+					"look": "Note the hours, the window and the direction.",
+					"study": "worship/hours-of-prayer"
+				},
+				{
+					"title": "Washing",
+					"refs": [
+						"Exodus 30:17-21"
+					],
+					"look": "The priests wash before they come near. The reason given is a serious one.",
+					"study": "worship/washing-before-prayer"
+				},
+				{
+					"title": "The fast that God chooses",
+					"refs": [
+						"Isaiah 58"
+					],
+					"look": "The prophet does not end fasting. Ask what he says is missing from it.",
+					"study": "worship/fasting"
+				},
+				{
+					"title": "Clean and unclean",
+					"refs": [
+						"Leviticus 11"
+					],
+					"look": "The rule for land animals has two parts. Several animals are named because they meet only one.",
+					"study": "worship/clean-and-unclean"
+				},
+				{
+					"title": "What defiles",
+					"refs": [
+						"Mark 7:1-23"
+					],
+					"look": "The dispute starts with washing hands. Verse 19 has a remark by the writer, and Bibles differ on how to print it.",
+					"study": "worship/pork"
+				},
+				{
+					"title": "The sheet from heaven",
+					"refs": [
+						"Acts 10:9-33"
+					],
+					"look": "Peter explains in verse 28 what he took the vision to mean.",
+					"study": "worship/clean-and-unclean"
+				},
+				{
+					"title": "Alms, prayer and fasting",
+					"refs": [
+						"Matthew 6:1-18"
+					],
+					"look": "Three practices, one warning. Jesus takes it for granted that his hearers do all three.",
+					"study": "worship/almsgiving"
+				},
+				{
+					"title": "The sign of circumcision",
+					"refs": [
+						"Genesis 17:9-14",
+						"Luke 2:21-24",
+						"Galatians 5:1-6"
+					],
+					"look": "A command to Abraham, the eighth day of Jesus, and the advice of Paul to Gentiles.",
+					"study": "worship/circumcision-and-paul"
+				}
+			],
+			"studies": [
+				"worship/pilgrimage",
+				"worship/wine"
+			]
+		},
+		{
+			"id": "who-is-jesus",
+			"title": "Who is Jesus? The writers in turn",
+			"summary": "Nine readings on how each part of the New Testament speaks of Jesus, from Mark to John.",
+			"question": "Do the New Testament writers say the same thing about who Jesus is?",
+			"intro": "This plan keeps the writers apart, so that each can be heard alone. Mark comes before the other Gospels because most scholars think that he wrote first. They date the letters of Paul earlier still.",
+			"readings": [
+				{
+					"title": "How Mark begins",
+					"refs": [
+						"Mark 1:1-15"
+					],
+					"look": "There is no birth story. Note when the voice speaks, and to whom.",
+					"study": "christology"
+				},
+				{
+					"title": "What the Son does not know",
+					"refs": [
+						"Mark 13:28-37",
+						"Mark 10:17-22"
+					],
+					"look": "Two sayings that readers have found hard: one on the last day, one on who is good."
+				},
+				{
+					"title": "Who do you say that I am?",
+					"refs": [
+						"Matthew 16:13-23"
+					],
+					"look": "The answer of Peter is longer here than in Mark 8 or Luke 9."
+				},
+				{
+					"title": "Peter at Pentecost",
+					"refs": [
+						"Acts 2:22-36"
+					],
+					"look": "Mark every verb of which God is the subject.",
+					"study": "christology"
+				},
+				{
+					"title": "Emptied and exalted",
+					"refs": [
+						"Philippians 2:1-11"
+					],
+					"look": "Many take verses 6 to 11 for a hymn older than the letter. The word behind “form” is much discussed."
+				},
+				{
+					"title": "The image of God",
+					"refs": [
+						"Colossians 1:15-20"
+					],
+					"look": "“Firstborn” can speak of time or of rank. Try the passage each way."
+				},
+				{
+					"title": "Greater than the angels",
+					"refs": [
+						"Hebrews 1",
+						"Hebrews 2:5-18"
+					],
+					"look": "Two chapters that belong together: one says how high the Son is, the other how like us."
+				},
+				{
+					"title": "The Word",
+					"refs": [
+						"John 1:1-18"
+					],
+					"look": "Read verse 1 with a note on the Greek, then ask what verse 18 adds.",
+					"study": "christology"
+				},
+				{
+					"title": "My Lord and my God",
+					"refs": [
+						"John 20:17-31"
+					],
+					"look": "The words of Jesus to Mary and the words of Thomas stand only a few verses apart."
+				}
+			],
+			"studies": [
+				"saviourism/jesus-as-saviour",
+				"theology-proper/to-whom-jesus-prayed"
+			]
+		},
+		{
+			"id": "the-empty-tomb",
+			"title": "The empty tomb, account by account",
+			"summary": "Six readings of the resurrection accounts, one writer at a time, with what each alone reports.",
+			"question": "What does each account of the resurrection say when it is read alone?",
+			"intro": "Most readers know a story made up of all four Gospels. Here each is read by itself. Keep a list as you go: who comes, what they see, what they are told and where Jesus appears.",
+			"readings": [
+				{
+					"title": "The oldest list",
+					"refs": [
+						"1 Corinthians 15:1-11"
+					],
+					"look": "Paul hands on what he had received. Note who is in the list, and who is not."
+				},
+				{
+					"title": "Mark",
+					"refs": [
+						"Mark 15:42-47",
+						"Mark 16:1-8"
+					],
+					"look": "The two oldest manuscripts of this chapter end at verse 8. Ask what kind of ending that is."
+				},
+				{
+					"title": "Matthew",
+					"refs": [
+						"Matthew 28"
+					],
+					"look": "The guard and the earthquake are found only here.",
+					"study": "difficulties/the-women-at-the-tomb"
+				},
+				{
+					"title": "Luke",
+					"refs": [
+						"Luke 24"
+					],
+					"look": "Everything takes place in or near Jerusalem, and seems to fill one day.",
+					"study": "difficulties/galilee-or-jerusalem"
+				},
+				{
+					"title": "John",
+					"refs": [
+						"John 20"
+					],
+					"look": "Mary Magdalene is the only one named at first. She then runs to fetch two others."
+				},
+				{
+					"title": "By the lake",
+					"refs": [
+						"John 21"
+					],
+					"look": "The last two verses of chapter 20 read like the end of the book. Ask what this chapter adds.",
+					"study": "difficulties/the-day-of-the-ascension"
+				}
+			],
+			"studies": []
+		},
+		{
+			"id": "how-the-books-were-handed-down",
+			"title": "How the books were handed down",
+			"summary": "Eight readings in which the Bible speaks of its own writing, copying, loss and collection.",
+			"question": "What does the Bible itself say about how its books were written and kept?",
+			"intro": "The Bible seldom explains how it came to be. Now and then it does: a scroll is found, another is burnt and written again, and a letter is passed from one church to the next.",
+			"readings": [
+				{
+					"title": "Moses writes",
+					"refs": [
+						"Exodus 24:3-8",
+						"Deuteronomy 31:9-13",
+						"Deuteronomy 31:24-26"
+					],
+					"look": "Two moments of writing. Look at where the book is put, and how often it is to be read.",
+					"study": "bibliology"
+				},
+				{
+					"title": "A book is found",
+					"refs": [
+						"2 Kings 22:3-13"
+					],
+					"look": "The king tears his clothes. Ask what that says about how well the book was known."
+				},
+				{
+					"title": "A scroll is burnt",
+					"refs": [
+						"Jeremiah 36"
+					],
+					"look": "Follow the scroll from dictation to the fire, and read the last sentence of the chapter with care."
+				},
+				{
+					"title": "The pen of the scribes",
+					"refs": [
+						"Jeremiah 8:4-12"
+					],
+					"look": "A short and much debated charge against scribes in verse 8. Commentators differ on what they had done."
+				},
+				{
+					"title": "Read aloud and explained",
+					"refs": [
+						"Nehemiah 8:1-12"
+					],
+					"look": "The people stand and listen for hours. Others help them to understand."
+				},
+				{
+					"title": "Luke explains his method",
+					"refs": [
+						"Luke 1:1-4"
+					],
+					"look": "One sentence in Greek. Note the earlier writers, and where the information came from."
+				},
+				{
+					"title": "Letters that travelled",
+					"refs": [
+						"Colossians 4:7-18",
+						"1 Corinthians 5:9-13"
+					],
+					"look": "Two letters are mentioned here that do not seem to be in the Bible. Some think that one of them is Ephesians."
+				},
+				{
+					"title": "Paul among the scriptures",
+					"refs": [
+						"2 Timothy 3:14-17",
+						"2 Peter 3:14-18"
+					],
+					"look": "The first passage speaks of the writings that Timothy knew as a child. The second already has a collection of the letters of Paul."
+				}
+			],
+			"studies": []
+		}
+	]
+}

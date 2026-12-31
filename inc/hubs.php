@@ -585,6 +585,6 @@ function tbe_hub_search_results( array $terms ): string {
 	foreach ( $terms ? array_slice( TBE_Evidence::filter( array_merge( tbe_evidence_query( array() ), array( 'q' => implode( ' ', array_map( static fn( $t ) => '"' . $t . '"', $terms ) ) ) ) ), 0, 10 ) : array() as $id => $p ) {
 		$items .= '<li><a class="tbe-hit__ref" href="' . esc_url( TBE_Evidence::url( (string) $id ) ) . '">' . esc_html( (string) $p['statement'] ) . '</a> <span class="tbe-muted">' . esc_html__( 'Evidence', 'tbe-child' ) . '</span><br><span class="tbe-hit__text">' . tbe_highlight( (string) $p['summary'], $terms ) . '</span></li>';
 	}
-	$items .= tbe_difficulties_search_items( $terms ) . tbe_prophecies_search_items( $terms ) . tbe_lost_search_items( $terms ) . tbe_history_search_items( $terms ) . tbe_witnesses_search_items( $terms );
+	$items .= tbe_difficulties_search_items( $terms ) . tbe_prophecies_search_items( $terms ) . tbe_lost_search_items( $terms ) . tbe_plan_search_items( $terms ) . tbe_history_search_items( $terms ) . tbe_witnesses_search_items( $terms );
 	return '' === $items ? '' : '<section class="tbe-results"><h2 class="tbe-ornament">' . esc_html__( 'In the studies', 'tbe-child' ) . '</h2><ul class="tbe-hits tbe-hits--notes">' . $items . '</ul></section>';
 }

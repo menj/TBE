@@ -124,6 +124,10 @@ function tbe_sitemap_urls( string $part ): array {
 			foreach ( array_keys( TBE_Evidence::all() ) as $id ) {
 				$urls[] = TBE_Evidence::url( (string) $id );
 			}
+			$urls[] = TBE_Plans::url();
+			foreach ( array_keys( TBE_Plans::all() ) as $id ) {
+				$urls[] = TBE_Plans::url( (string) $id );
+			}
 			$urls[] = TBE_Graph::url();
 			if ( tbe_api_on() ) {
 				$urls[] = tbe_api_docs_url();
@@ -452,6 +456,7 @@ function tbe_view_site_map(): string {
 		array( TBE_Concordance::url(), __( 'Concordance', 'tbe-child' ), __( 'Every place a Hebrew or Greek word is used', 'tbe-child' ) ),
 		array( tbe_frequency_url(), __( 'Word frequency', 'tbe-child' ), __( 'Which words a book uses most', 'tbe-child' ) ),
 		array( TBE_Encyclopedia::url(), __( 'Biblical Encyclopedia', 'tbe-child' ), __( 'People, places and subjects from A to Z', 'tbe-child' ) ),
+		array( TBE_Plans::url(), __( 'Reading plans', 'tbe-child' ), __( 'Short courses of passages, each on one question', 'tbe-child' ) ),
 		array( TBE_Graph::url(), __( 'Knowledge Graph', 'tbe-child' ), __( 'How people, places, passages and studies are joined', 'tbe-child' ) ),
 		array( TBE_Atlas::url(), __( 'Biblical Atlas', 'tbe-child' ), __( 'Where the places were, and how sure we can be', 'tbe-child' ) ),
 		array( TBE_Genealogy::url(), __( 'Genealogy Explorer', 'tbe-child' ), __( 'The families of the Bible, and how two people are related', 'tbe-child' ) ),
@@ -481,6 +486,9 @@ function tbe_view_site_map(): string {
 		array( home_url( '/bible/index/' ), __( 'Commentary by passage', 'tbe-child' ), __( 'By book and verse', 'tbe-child' ) ),
 		array( home_url( '/bible/search/' ), __( 'Search', 'tbe-child' ), '' ),
 	);
+	if ( tbe_notebook_on() ) {
+		$tools[] = array( tbe_notebook_url(), __( 'My notebook', 'tbe-child' ), __( 'Pages you have saved, with your notes', 'tbe-child' ) );
+	}
 	if ( tbe_api_on() ) {
 		$tools[] = array( tbe_api_docs_url(), __( 'Research API', 'tbe-child' ), __( 'The data behind the study tools, as JSON', 'tbe-child' ) );
 	}

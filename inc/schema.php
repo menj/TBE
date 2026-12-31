@@ -660,6 +660,37 @@ function tbe_ld_graph(): array {
 			$trail[] = array( (string) $request['node']['title'], TBE_Graph::url( (string) $request['node']['type'], (string) $request['node']['id'] ) );
 		}
 		$page['@type'] = 'CollectionPage';
+	} elseif ( $request && in_array( $request['view'], array( 'plans', 'plan' ), true ) ) {
+		$trail[]       = array( __( 'Reading plans', 'tbe-child' ), TBE_Plans::url() );
+		$page['@type'] = 'CollectionPage';
+		$rows          = array();
+		if ( 'plan' === $request['view'] ) {
+			$plan    = $request['plan'];
+			$trail[] = array( (string) $plan['title'], TBE_Plans::url( (string) $plan['id'] ) );
+			foreach ( $plan['readings'] as $i => $reading ) {
+				$rows[] = array( $reading['title'] . ': ' . implode( '; ', $reading['refs'] ), TBE_Plans::url( (string) $plan['id'] ) . '#r' . ( $i + 1 ) );
+			}
+		} else {
+			foreach ( TBE_Plans::all() as $id => $plan ) {
+				$rows[] = array( (string) $plan['title'], TBE_Plans::url( (string) $id ) );
+			}
+		}
+		$page['mainEntity'] = array(
+			'@type'           => 'ItemList',
+			'numberOfItems'   => count( $rows ),
+			'itemListElement' => array_map(
+				static fn( $row, $i ) => array(
+					'@type'    => 'ListItem',
+					'position' => $i + 1,
+					'name'     => $row[0],
+					'url'      => $row[1],
+				),
+				$rows,
+				array_keys( $rows )
+			),
+		);
+	} elseif ( $request && in_array( $request['view'], array( 'notebook', 'notebook-shared' ), true ) ) {
+		$trail[] = array( __( 'My notebook', 'tbe-child' ), tbe_notebook_url() );
 	} elseif ( $request && 'api' === $request['view'] ) {
 		$trail[] = array( __( 'Research API', 'tbe-child' ), tbe_api_docs_url() );
 	} elseif ( $request && in_array( $request['view'], array( 'atlas', 'atlas-journey' ), true ) ) {

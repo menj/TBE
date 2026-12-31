@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.12.0
+
+Reading plans and a notebook for readers, 31 December 2026.
+
+### Added
+- Ten reading plans at `/reading-plans/` and `/reading-plans/{id}/` (`inc/plans.php`, `data/plans/plans.json`): 83 readings, each with its passages, one thing to look for and, where there is one, the study that goes further. The plans are in the search, the site map, the footer and on the home page.
+- A notebook for every reader at `/notebook/`, without an account (`inc/notebook.php`, `assets/js/notebook.js`, `assets/css/notebook.css`). A Save button on chapters, studies and articles keeps the page, or the verses in the address (`#v16`), with a note and in collections. The notebook has a search, undo, a copy as a file, printing and a button that deletes everything. It is kept in the reader's browser and never sent to the site.
+- Sharing a collection by a link at `/notebook/shared/`. The list travels in the part of the address after the `#`, which browsers do not send to a server. The page says that a reader made the list, shows its text as text only and keeps only addresses on this site.
+- Tick boxes and a place marker on the reading plans, kept with the notebook.
+- The setting `notebook` on the General tab, on by default.
+- `tools/test_plans.php` and `tools/test_notebook.php`.
+
+### Changed
+- The starter Privacy page says what the notebook keeps and what a shared link carries.
+
+### Fixed
+- The header touched the left and right edges of the screen on phones and small tablets.
+
 ## 0.11.2
 
 The Latin of the Epistle to the Laodiceans, 31 December 2026.

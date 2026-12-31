@@ -737,5 +737,19 @@
    55
   ],
   "path": "/graph/"
+ },
+ "plans": {
+  "caption": "A Book of Hours made in Paris about 1420, closed with two clasps. Its prayers were read at set times through the day.",
+  "alt": "A small thick book lying closed, bound in dark tooled leather with two metal clasps and a green ribbon.",
+  "museum": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "page": "https://clevelandart.org/art/1951.120",
+  "source": "https://openaccess-cdn.clevelandart.org/1951.120/1951.120_print.jpg",
+  "inset": 0,
+  "focus": [
+   50,
+   50
+  ],
+  "path": "/reading-plans/"
  }
 }
