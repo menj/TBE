@@ -245,3 +245,8 @@ header.wp-block-template-part:focus-within { transform: none; }
 	.tbe-toolbar.tbe-parallel { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; }
 	.tbe-toolbar.tbe-parallel .tbe-btn { flex: 0 0 auto; }
 }
+
+/* The header keeps the page's margin on screens narrower than itself (0.12.0): it touched the edge. */
+@media (max-width: 74.5rem) {
+	.tbe-header { box-sizing: border-box; padding-inline: 1.25rem; }
+}

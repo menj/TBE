@@ -75,6 +75,14 @@ function tbe_render_view( array $request ): string {
 			return tbe_view_graph( $_GET ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only choices, each checked in inc/filters.php.
 		case 'graph-node':
 			return tbe_view_graph_node( (array) $request['node'] );
+		case 'plans':
+			return tbe_view_plans();
+		case 'plan':
+			return tbe_view_plan( (array) $request['plan'] );
+		case 'notebook':
+			return tbe_view_notebook();
+		case 'notebook-shared':
+			return tbe_view_notebook_shared();
 		case 'api':
 			return tbe_view_api();
 		case 'atlas':

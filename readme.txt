@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.11.2
+Stable tag: 0.12.0
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -40,6 +40,8 @@ What a visitor gets:
 * A concordance at /concordance/ with filters for the grammar of the Hebrew and Greek, and word frequency by book and chapter at /word-frequency/.
 * A Biblical Atlas at /atlas/: 1,210 places on three maps, how sure each site is, and seven journeys.
 * A Genealogy Explorer at /genealogy/: 2,029 people, how any two are related, and the two family lines of Jesus.
+* Ten reading plans at /reading-plans/, each a short course of passages on one question.
+* A notebook for readers at /notebook/: saved pages and verses, notes and collections, kept in the reader's own browser, without an account. A collection can be shared by a link.
 * A Knowledge Graph at /graph/: how people, places, passages, studies and events are joined.
 * A read-only research API with its handbook at /research-api/: names, places, families, dates and links as JSON.
 * A Bible Chronology at /chronology/: the ages of Genesis in three texts, the reigns of the kings, and dated events.
@@ -200,6 +202,12 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.12.0 =
+* Ten reading plans, at /reading-plans/: 83 short readings, each with one thing to look for.
+* A notebook for every reader, at /notebook/. Save a chapter, a verse, a study or an article, add a note and put pages together in collections. There is no account: the notebook stays in the reader's own browser.
+* A collection can be shared by a link that holds the list itself. The site never receives it.
+* The header no longer touches the edge of the screen on phones.
 
 = 0.11.2 =
 * The Epistle to the Laodiceans shows its Latin beside the English, verse by verse, with buttons for Latin only or English only.
@@ -541,6 +549,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.12.0 =
+New pages at /reading-plans/ and /notebook/. Open an admin screen once after the update, and add a sentence on the notebook to your Privacy page. The notebook can be switched off on the General tab.
 
 = 0.11.2 =
 The Latin of the Epistle to the Laodiceans. Clear any page cache after uploading.

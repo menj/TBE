@@ -1,0 +1,93 @@
+/*
+ * The reading plans and the reader's notebook (0.12.0): the Save button and its panel, /reading-plans/, /notebook/
+ * and /notebook/shared/. Colours and corners come from the scheme's tokens.
+ */
+
+/* Save, under a page's heading. */
+.tbe-save { max-width: 38rem; margin: 0.25rem auto 1.5rem; text-align: center; font-family: var(--tbe-ui); }
+.tbe-save .tbe-save__button { min-height: 2.75rem; padding-inline: 1.1rem; }
+.tbe-save__button::before { content: "☆"; content: "☆" / ""; margin-inline-end: 0.45rem; }
+.tbe-save__button.is-saved { border-color: var(--tbe-accent); color: var(--tbe-accent); }
+.tbe-save__button.is-saved::before { content: "★"; content: "★" / ""; }
+.tbe-save__status { display: block; margin-top: 0.35rem; font-size: var(--tbe-fs-xs); color: var(--tbe-muted); }
+.tbe-save__status:empty { margin: 0; }
+.tbe-save__panel { margin-top: 0.5rem; padding: 1.1rem 1.25rem; text-align: start; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+
+/* Fields and rows of buttons. */
+.tbe-notebook__fields, .tbe-notebook__bar, .tbe-notebook__new, .tbe-notebook__dialog { font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
+.tbe-notebook__fields label, .tbe-notebook__bar label, .tbe-notebook__new label, .tbe-notebook__dialog label { font-size: var(--tbe-fs-xs); color: var(--tbe-muted); }
+:is(.tbe-notebook__fields, .tbe-notebook__bar, .tbe-notebook__new, .tbe-notebook__dialog) :is(textarea, select, input:not([type="checkbox"])) {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	min-height: 2.75rem;
+	margin-top: 0.3rem;
+	padding: 0.5rem 0.7rem;
+	font: inherit;
+	font-size: var(--tbe-fs-m);
+	color: var(--tbe-ink);
+	background-color: var(--tbe-paper);
+	border: 1px solid color-mix(in srgb, var(--tbe-ink) 55%, var(--tbe-paper));
+	border-radius: calc(var(--tbe-radius, 10px) * 0.6);
+}
+.tbe-notebook__bar select { padding-right: 2.75rem; background-position: right 0.8rem center; }
+:is(.tbe-notebook__fields, .tbe-notebook__bar, .tbe-notebook__new, .tbe-notebook__dialog, .tbe-plan__done) :is(textarea, select, input):focus-visible { outline: 2px solid var(--tbe-accent); outline-offset: 1px; }
+.tbe-notebook__fields fieldset { min-width: 0; margin: 1rem 0 0; padding: 0; border: 0; }
+.tbe-notebook__fields legend { padding: 0; font-size: var(--tbe-fs-xs); color: var(--tbe-muted); }
+.tbe-notebook__choices { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.tbe-notebook__choices label, .tbe-notebook__check, .tbe-plan__done { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; cursor: pointer; overflow-wrap: anywhere; }
+.tbe-notebook__choices label, .tbe-notebook__dialog .tbe-notebook__check { font-size: var(--tbe-fs-s); color: var(--tbe-ink); }
+:is(.tbe-notebook__choices, .tbe-notebook__check, .tbe-plan__done) input { flex: none; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--tbe-accent); }
+.tbe-notebook__new { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 0.6rem; align-items: end; max-width: 26rem; }
+.tbe-notebook__new label { grid-column: 1 / -1; }
+.tbe-notebook__new .tbe-btn { min-height: 2.75rem; }
+.tbe-notebook__row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 0.9rem; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
+.tbe-notebook__row .tbe-btn, .tbe-notebook__status .tbe-btn, .tbe-plan__progress .tbe-btn { min-height: 2.75rem; }
+.tbe-notebook__row .tbe-notebook__new { flex: 1 1 100%; }
+.tbe-notebook .tbe-notebook__status, .tbe-notebook__status { margin: 0.5rem 0 0; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
+.tbe-notebook__status:empty { margin: 0; }
+
+/* The notebook, and a shared list. */
+.tbe-notebook__bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.9rem 1rem; margin: 1.75rem 0 0; padding: 1.1rem 1.25rem 1.25rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-notebook__bar[hidden] { display: none; }
+.tbe-notebook__bar p { margin: 0; }
+.tbe-notebook__items { list-style: none; margin: 1rem 0 0; padding: 0; }
+.tbe-notebook__item { margin: 0 0 1rem; padding: 1.1rem 1.25rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-notebook__item h2 { margin: 0; font-size: var(--tbe-fs-l); line-height: 1.35; overflow-wrap: anywhere; }
+.tbe-notebook__item .tbe-notebook__note { margin: 0.6rem 0 0; white-space: pre-line; overflow-wrap: anywhere; }
+.tbe-notebook__item :is(.tbe-notebook__in, .tbe-notebook__from) { margin: 0.5rem 0 0; font-family: var(--tbe-ui); font-size: var(--tbe-fs-xs); color: var(--tbe-muted); overflow-wrap: anywhere; }
+.tbe-notebook__item .tbe-notebook__fields { margin-top: 0.9rem; }
+
+.tbe-notebook__dialog { width: min(32rem, calc(100vw - 2rem)); box-sizing: border-box; padding: 1.5rem; color: var(--tbe-ink); background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-notebook__dialog::backdrop { background: color-mix(in srgb, var(--tbe-ink) 45%, transparent); }
+.tbe-notebook__dialog h2 { margin: 0 0 0.75rem; font-size: var(--tbe-fs-xl); overflow-wrap: anywhere; }
+.tbe-notebook__dialog p { margin: 0 0 0.75rem; }
+.tbe-notebook__dialog .tbe-notebook__check { display: flex; }
+
+/* The plans. */
+.tbe-plans__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; list-style: none; margin: 1.75rem 0; padding: 0; }
+.tbe-plans__card { padding: 1.15rem 1.25rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); }
+.tbe-plans__card h2 { margin: 0; font-size: var(--tbe-fs-l); line-height: 1.35; }
+.tbe-plans__card p { margin: 0.5rem 0 0; }
+.tbe-plan__readings { list-style: none; counter-reset: reading; margin: 0; padding: 0; }
+.tbe-plan__reading { counter-increment: reading; position: relative; margin: 0 0 1rem; padding: 1.15rem 1.25rem 1.15rem 3.75rem; background: var(--tbe-surface); border: 1px solid var(--tbe-line); border-radius: var(--tbe-radius, 10px); scroll-margin-top: 5rem; }
+.tbe-plan__reading::before { content: counter(reading); position: absolute; inset-inline-start: 1.25rem; top: 1rem; font-size: var(--tbe-fs-2xl); line-height: 1.2; color: var(--tbe-accent); font-variant-numeric: lining-nums; }
+.tbe-plan__reading.is-done { border-color: var(--tbe-accent); }
+.tbe-plan__reading h3 { margin: 0; font-size: var(--tbe-fs-l); line-height: 1.35; }
+.tbe-plan__reading p { margin: 0.6rem 0 0; }
+.tbe-plan__reading .tbe-chips { margin: 0.6rem 0; }
+.tbe-plan__reading .tbe-plan__study, .tbe-plan__done { font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
+.tbe-plan__done { margin-top: 0.35rem; }
+.tbe-plan__done[hidden], .tbe-plan__progress[hidden] { display: none; }
+.tbe-plan__progress { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 1.5rem 0 0; font-family: var(--tbe-ui); font-size: var(--tbe-fs-s); }
+.tbe-plan__progress progress { flex: 1 1 100%; width: 100%; height: 0.5rem; accent-color: var(--tbe-accent); }
+.tbe-plan__progress p { flex: 1; margin: 0; }
+
+@media (max-width: 30rem) {
+	.tbe-plan__reading { padding-inline-start: 1.25rem; padding-block-start: 3.25rem; }
+}
+
+@media print {
+	.tbe-save, .tbe-notebook__bar, .tbe-notebook__row, .tbe-notebook__keep, .tbe-plan__progress .tbe-btn { display: none; }
+	.tbe-notebook__item, .tbe-plan__reading { break-inside: avoid; }
+}

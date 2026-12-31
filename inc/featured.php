@@ -87,6 +87,7 @@ function tbe_featured_for( array $request ): array {
 		'narrative'          => 'gospels',
 		'atlas-journey'      => 'atlas',
 		'graph-node'         => 'graph',
+		'plan'               => 'plans',
 		'genealogy-person'   => 'genealogy',
 		'gospel'             => 'gospels',
 		'lexicon-letter'     => 'lexicon',

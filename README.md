@@ -70,6 +70,8 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `inc/atlas.php`, `data/atlas/`, `assets/js/atlas.js`, `assets/css/atlas.css` (0.10.77) | The atlas at `/atlas/` and its journeys |
 | `inc/genealogy.php`, `data/family.json`, `data/genealogies.json` (0.10.77) | The families at `/genealogy/` |
 | `inc/chronology.php`, `data/chronology.json` (0.10.77) | The chronology at `/chronology/` |
+| `inc/plans.php`, `data/plans/plans.json` (0.12.0) | The reading plans at `/reading-plans/` |
+| `inc/notebook.php`, `assets/js/notebook.js`, `assets/css/notebook.css` (0.12.0) | The reader's notebook at `/notebook/`, shared lists at `/notebook/shared/`, and the Save button |
 | `inc/graph.php`, `assets/css/graph.css` (0.10.78) | The knowledge graph at `/graph/` |
 | `inc/api.php` (0.10.78) | The research API under `/wp-json/tbe/v1/` and its handbook at `/research-api/` |
 | `inc/encyclopedia.php`, `data/encyclopedia/` | The Biblical Encyclopedia at `/encyclopedia/` |
@@ -114,7 +116,7 @@ Child theme of **Twenty Twenty-Five** for https://thebible.exposed.
 | `tools/ttf2woff2.js` | Dependency-free lossless TTF to WOFF2 converter |
 
 ## At a glance
-- Version 0.11.2. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
+- Version 0.12.0. WordPress 6.7 or later with Twenty Twenty-Five, PHP 8.4 or later with `dom` and `mbstring`. On older PHP, WordPress will not activate the theme, and an installed copy shows administrators a notice on every admin screen until PHP is upgraded (`tbe_php_notice()` in `functions.php`).
 - Apache 2.2 or 2.4 reads the theme's `.htaccess` and `tools/.htaccess` as they are. On Nginx those files do nothing; add the lines under "Nginx" below to the server block.
 - Multisite works: each site keeps its own settings, and one site writes the shared error pages (see Error pages).
 - The theme makes no call to another site from a visitor's browser. With Web Vitals on, the browser sends its figures to this site only. The server calls the ESV API only for a chapter the bundle lacks, and only with a token.
@@ -449,6 +451,20 @@ An address is `/graph/{type}/{id}/`; the id of a question or study is `subject--
 - `TBE_API_LIMIT` requests a minute from one address, signed in or not, filter `tbe_api_limit`; 0 lifts it. Behind a proxy, WordPress must see the visitor's own address in `REMOTE_ADDR`, or all visitors share one count.
 
 Run `php tools/test_graph.php` after a change to either.
+
+## Reading plans and the notebook (0.12.0)
+
+A plan in `data/plans/plans.json` has an `id`, `title`, `summary`, `question`, `intro`, its `readings` (`title`, `refs`, `look` and, where there is one, `study`) and the `studies` for afterwards. A study is written as `subject/study`, as a subject of the Theological Studies alone, or as `difficulties/{id}`. A reader's ticks are kept by the number of the reading, so add new readings at the end of a plan and do not change an `id`.
+
+The notebook is kept by `assets/js/notebook.js` in the browser's local storage, under `tbe-notebook`: `{v, items: [{p, l, n, c, t}], lists: [{id, n}], plans: {id: [numbers]}}`, where an item has its path, label, note, collections and time. The rules, which `tools/test_notebook.php` holds it to:
+
+- It sends nothing. A shared list is packed (`deflate-raw`, base64url) into the part of the link after the `#`.
+- What comes from storage, a file or a link goes through `clean()` or `cleanItem()`, and is shown with `textContent`.
+- `cleanPath()` keeps only addresses on this site, without `wp-` addresses, and drops the query everywhere but on `/compare/`.
+
+`tbe_notebook_here()` in `inc/notebook.php` says which pages have a Save button and under what name they are saved. The private notes of signed-in editors (`inc/live-notes.php`) are kept on the server and have nothing to do with it.
+
+Run `php tools/test_plans.php` and `php tools/test_notebook.php` after a change.
 
 ## Atlas, genealogies and chronology (0.10.77)
 

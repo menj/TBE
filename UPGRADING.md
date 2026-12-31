@@ -20,6 +20,14 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.12.0
+
+- Open any admin screen once, so that `/reading-plans/` and `/notebook/` answer. If the site already has a WordPress page at either address, rename that page first.
+- Your Privacy page already exists, so the update does not change it. Add a sentence to it: "If you use the notebook, the pages you save, your notes, your collections and your place in the reading plans are kept in your own browser, and are not sent to the site. A link that shares a collection carries the list in the link itself: anyone who has the link can read it."
+- If you saved the footer or the home page in the Site Editor, reset them there to get the new links.
+- To do without the notebook, clear its box under Appearance, TBE Settings, General.
+- Clear any page cache or CDN.
+
 ### To 0.11.2
 
 - Clear any page cache or CDN.
