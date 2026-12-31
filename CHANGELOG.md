@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.2
+
+The Latin of the Epistle to the Laodiceans, 31 December 2026.
+
+### Added
+- J. B. Lightfoot's Latin beside M. R. James's English on `/bible/laodiceans/1/`, one row to a verse under one number, with buttons for both, Latin or English. The credit says where the two differ in numbering (verse 17).
+- An `original` field for a further book (`lang`, `name`, `title`, `url`, `licence`, `note`), which gives any such book the same view.
+- `tools/build_laodiceans.py` reads the Latin from the Project Gutenberg edition.
+
+### Changed
+- The language buttons of the Septuagint and of further books come from one function, `tbe_language_toolbar()`.
+
 ## 0.11.1
 
 Paul’s missing letters, 31 December 2026.

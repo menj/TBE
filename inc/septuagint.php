@@ -197,14 +197,10 @@ function tbe_view_lxx_chapter( array $book, int $chapter ): string {
 		'grc'  => __( 'Greek', 'tbe-child' ),
 		'en'   => __( 'English', 'tbe-child' ),
 	);
-	$out   .= '<div class="tbe-toolbar tbe-parallel" role="group" aria-label="' . esc_attr__( 'Language', 'tbe-child' ) . '">';
-	foreach ( $views as $key => $label ) {
-		$out .= '<button type="button" class="tbe-btn" data-tbe-view-set="' . esc_attr( $key ) . '" aria-pressed="' . ( 'both' === $key ? 'true' : 'false' ) . '">' . esc_html( $label ) . '</button>';
-	}
-	$out  .= '</div>';
-	$class = 'tbe-text tbe-lxx-text' . ( tbe_setting( 'verse_numbers' ) ? '' : ' tbe-hide-numbers' );
-	$out  .= '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr" data-tbe-view="both" data-tbe-view-store="tbe-lxx-view">';
-	$out  .= tbe_render_verses( TBE_Septuagint::verses( $book, $chapter ), array(), array(), $slug, $chapter ) . '</div>';
+	$out   .= tbe_language_toolbar( $views );
+	$class  = 'tbe-text tbe-lxx-text' . ( tbe_setting( 'verse_numbers' ) ? '' : ' tbe-hide-numbers' );
+	$out   .= '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr" data-tbe-view="both" data-tbe-view-store="tbe-lxx-view">';
+	$out   .= tbe_render_verses( TBE_Septuagint::verses( $book, $chapter ), array(), array(), $slug, $chapter ) . '</div>';
 
 	[ $prev, $next ] = TBE_Septuagint::neighbours( $slug, $chapter );
 	$books           = TBE_Septuagint::books();

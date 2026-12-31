@@ -17,6 +17,14 @@
    "url": "https://en.wikipedia.org/wiki/M._R._James"
   }
  },
+ "original": {
+  "lang": "la",
+  "name": "Latin",
+  "title": "J. B. Lightfoot, St. Paul's Epistles to the Colossians and to Philemon",
+  "url": "https://www.gutenberg.org/ebooks/50857",
+  "licence": "Public domain",
+  "note": "Lightfoot printed “et erit vobis pax” at the end of verse 16 and left out verse 17; it is numbered 17 here, as James numbers it. The word in square brackets is his own, for one he thought had dropped out."
+ },
  "chapters": [
   {
    "n": 1,
@@ -24,83 +32,103 @@
    "verses": [
     {
      "n": 1,
-     "t": "Paul, an apostle not of men nor by man, but by Jesus Christ, unto the brethren that are at Laodicea."
+     "t": "Paul, an apostle not of men nor by man, but by Jesus Christ, unto the brethren that are at Laodicea.",
+     "o": "Paulus Apostolus non ab hominibus neque per hominem sed per Ihesum Christum, fratribus qui sunt Laodiciae."
     },
     {
      "n": 2,
-     "t": "Grace be unto you and peace from God the Father and the Lord Jesus Christ."
+     "t": "Grace be unto you and peace from God the Father and the Lord Jesus Christ.",
+     "o": "Gratia vobis et pax a Deo patre et Domino Ihesu Christo."
     },
     {
      "n": 3,
-     "t": "I give thanks unto Christ in all my prayers, that ye continue in him and persevere in his works, looking for the promise at the day of judgement."
+     "t": "I give thanks unto Christ in all my prayers, that ye continue in him and persevere in his works, looking for the promise at the day of judgement.",
+     "o": "Gratias ago Christo per omnem orationem meam, quod permanentes estis in eo et perseverantes in operibus eius, promissum expectantes in diem iudicii."
     },
     {
      "n": 4,
-     "t": "Neither do the vain talkings of some overset you, which creep in, that they may turn you away from the truth of the Gospel which is preached by me."
+     "t": "Neither do the vain talkings of some overset you, which creep in, that they may turn you away from the truth of the Gospel which is preached by me.",
+     "o": "Neque destituant vos quorundam vaniloquia insinuantium, ut vos avertant a veritate evangelii quod a me praedicatur."
     },
     {
      "n": 5,
-     "t": "And now shall God cause that they that are of me shall continue ministering unto the increase of the truth of the Gospel, and accomplishing goodness, and the work of salvation, even eternal life."
+     "t": "And now shall God cause that they that are of me shall continue ministering unto the increase of the truth of the Gospel, and accomplishing goodness, and the work of salvation, even eternal life.",
+     "o": "Et nunc faciet Deus ut qui sunt ex me ad profectum veritatis evangelii deservientes et facientes benignitatem operum quae salutis vitae aeternae."
     },
     {
      "n": 6,
-     "t": "And now are my bonds seen of all men, which I suffer in Christ, wherein I rejoice and am glad."
+     "t": "And now are my bonds seen of all men, which I suffer in Christ, wherein I rejoice and am glad.",
+     "o": "Et nunc palam sunt vincula mea quae patior in Christo; quibus laetor et gaudeo."
     },
     {
      "n": 7,
-     "t": "And unto me this is for everlasting salvation; which also is brought about by your prayers, and the ministry of the Holy Ghost, whether by life or by death."
+     "t": "And unto me this is for everlasting salvation; which also is brought about by your prayers, and the ministry of the Holy Ghost, whether by life or by death.",
+     "o": "Et hoc mihi est ad salutem perpetuam; quod ipsum factum orationibus vestris et administrante Spiritu sancto, sive per vitam sive per mortem."
     },
     {
      "n": 8,
-     "t": "For verily to me life is in Christ, and to die is joy."
+     "t": "For verily to me life is in Christ, and to die is joy.",
+     "o": "Est enim mihi vivere in Christo et mori gaudium."
     },
     {
      "n": 9,
-     "t": "And unto him (or And also) shall he work his mercy in you, that ye may have the same love, and be of one mind."
+     "t": "And unto him (or And also) shall he work his mercy in you, that ye may have the same love, and be of one mind.",
+     "o": "Et id ipsum in vobis faciet misericordia sua, ut eandem dilectionem habeatis et sitis unianimes."
     },
     {
      "n": 10,
-     "t": "Therefore, dearly beloved, as ye have heard in my presence, so hold fast and work in the fear of God, and it shall be unto you for life eternal."
+     "t": "Therefore, dearly beloved, as ye have heard in my presence, so hold fast and work in the fear of God, and it shall be unto you for life eternal.",
+     "o": "Ergo, dilectissimi, ut audistis praesentia mei, ita retinete et facite in timore Dei, et erit vobis vita in aeternum:"
     },
     {
      "n": 11,
-     "t": "For it is God that worketh in you."
+     "t": "For it is God that worketh in you.",
+     "o": "Est enim Deus qui operatur in vos."
     },
     {
      "n": 12,
-     "t": "And do ye without afterthought whatsoever ye do."
+     "t": "And do ye without afterthought whatsoever ye do.",
+     "o": "Et facite sine retractu quaecumque facitis."
     },
     {
      "n": 13,
-     "t": "And for the rest, dearly beloved, rejoice in Christ, and beware of them that are filthy in lucre."
+     "t": "And for the rest, dearly beloved, rejoice in Christ, and beware of them that are filthy in lucre.",
+     "o": "Et quod est [reliquum], dilectissimi, gaudete in Christo; et praecavete sordidos in lucro."
     },
     {
      "n": 14,
-     "t": "Let all your petitions be made openly before God, and be ye steadfast in the mind of Christ."
+     "t": "Let all your petitions be made openly before God, and be ye steadfast in the mind of Christ.",
+     "o": "Omnes sint petitiones vestrae palam apud Deum; et estote firmi in sensu Christi."
     },
     {
      "n": 15,
-     "t": "And what things are sound and true and sober and just and to be loved, do ye."
+     "t": "And what things are sound and true and sober and just and to be loved, do ye.",
+     "o": "Et quae integra et vera et pudica et iusta et amabilia, facite."
     },
     {
      "n": 16,
-     "t": "And what ye have heard and received, keep fast in your heart."
+     "t": "And what ye have heard and received, keep fast in your heart.",
+     "o": "Et quae audistis et accepistis in corde retinete;"
     },
     {
      "n": 17,
-     "t": "And peace shall be unto you."
+     "t": "And peace shall be unto you.",
+     "o": "et erit vobis pax."
     },
     {
      "n": 18,
-     "t": "The saints salute you."
+     "t": "The saints salute you.",
+     "o": "Salutant vos sancti."
     },
     {
      "n": 19,
-     "t": "The grace of the Lord Jesus be with your spirit."
+     "t": "The grace of the Lord Jesus be with your spirit.",
+     "o": "Gratia Domini Ihesu cum spiritu vestro."
     },
     {
      "n": 20,
-     "t": "And cause this epistle to be read unto them of Colossae, and the epistle of the Colossians to be read unto you."
+     "t": "And cause this epistle to be read unto them of Colossae, and the epistle of the Colossians to be read unto you.",
+     "o": "Et facite legi Colosensibus et Colosensium vobis."
     }
    ]
   }

@@ -112,6 +112,17 @@ function tbe_further_credit( array $book ): string {
 	} else {
 		$licence = esc_html( (string) ( $src['licence'] ?? '' ) ) . '.'; // such as "Used by permission"
 	}
+	$orig     = (array) ( $book['original'] ?? array() );
+	$original = ! $orig ? '' : '<p>' . wp_kses_post(
+		sprintf(
+			/* translators: 1: language, such as Latin, 2: link to the edition, 3: licence, 4: notes on the text */
+			__( '%1$s text: %2$s (%3$s). %4$s', 'tbe-child' ),
+			esc_html( (string) $orig['name'] ),
+			'<a href="' . esc_url( (string) $orig['url'] ) . '" rel="noopener">' . esc_html( (string) $orig['title'] ) . '</a>',
+			esc_html( strtolower( (string) $orig['licence'] ) ),
+			esc_html( (string) ( $orig['note'] ?? '' ) )
+		)
+	) . '</p>';
 	return '<aside class="tbe-notice tbe-further__credit"><p>' . wp_kses_post(
 		sprintf(
 			/* translators: 1: who made the translation, 2: link to the source, 3: the licence sentence, 4: notes on the text */
@@ -121,7 +132,7 @@ function tbe_further_credit( array $book ): string {
 			$licence,
 			esc_html( trim( (string) ( $src['church'] ?? '' ) . ' ' . (string) ( $src['note'] ?? '' ) ) )
 		)
-	) . '</p></aside>';
+	) . '</p>' . $original . '</aside>';
 }
 
 /** The short credit under every other chapter: who made the translation and its licence. */
@@ -233,13 +244,32 @@ function tbe_view_further_chapter( array $book, int $chapter ): string {
 	if ( 1 === $chapter && '' !== (string) ( $book['prologue'] ?? '' ) ) {
 		$out .= '<p class="tbe-further__heading">' . esc_html( (string) $book['prologue'] ) . '</p>';
 	}
-	$class = 'tbe-text' . ( tbe_setting( 'verse_numbers' ) ? '' : ' tbe-hide-numbers' );
-	$twin  = tbe_further_parallel( $book, $chapter );
-	$out  .= ( '' !== $twin ? '<div class="tbe-twin">' : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr">';
+	$class  = 'tbe-text' . ( tbe_setting( 'verse_numbers' ) ? '' : ' tbe-hide-numbers' );
+	$twin   = tbe_further_parallel( $book, $chapter );
+	$verses = (array) ( $ch['verses'] ?? array() );
+	$orig   = (array) ( $book['original'] ?? array() );
+	$view   = '';
+	if ( $orig ) {
+		// The original beside the translation, verse by verse, as on the Septuagint's pages (Laodiceans, 0.11.2).
+		$lang   = (string) $orig['lang'];
+		$name   = (string) $orig['name'];
+		$verses = array_map( static fn( $v ) => $v + array( 'ol' => $lang ), $verses );
+		$class .= ' tbe-lxx-text';
+		$view   = ' data-tbe-view="both" data-tbe-view-store="tbe-' . esc_attr( $lang ) . '-view"';
+		$out   .= tbe_language_toolbar(
+			array(
+				/* translators: %s: language, such as Latin */
+				'both' => sprintf( __( '%s and English', 'tbe-child' ), $name ),
+				$lang  => $name,
+				'en'   => __( 'English', 'tbe-child' ),
+			)
+		);
+	}
+	$out .= ( '' !== $twin ? '<div class="tbe-twin">' : '' ) . '<div class="' . esc_attr( $class ) . '" lang="en" dir="ltr"' . $view . '>';
 	if ( '' !== (string) ( $ch['heading'] ?? '' ) ) {
 		$out .= '<p class="tbe-further__heading">' . esc_html( (string) $ch['heading'] ) . '</p>';
 	}
-	$out .= tbe_render_verses( (array) ( $ch['verses'] ?? array() ), array(), array(), $slug, $chapter ) . '</div>';
+	$out .= tbe_render_verses( $verses, array(), array(), $slug, $chapter ) . '</div>';
 	$out .= '' !== $twin ? $twin . '</div>' : '';
 
 	[ $prev, $next ] = TBE_Further::neighbours( $slug, $chapter );

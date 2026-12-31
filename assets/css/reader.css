@@ -450,11 +450,12 @@
 	.tbe-twin .tbe-parallel { margin-block: 0; padding-block-start: 0; border-block-start: 0; padding-inline-start: 1.5rem; border-inline-start: 1px solid color-mix(in srgb, var(--tbe-ink) 20%, transparent); }
 }
 
-/* The Septuagint (0.10.36): Greek and English, Greek only, or English only. Side by side on a wide screen, Greek first. */
+/* The Septuagint (0.10.36): Greek and English, Greek only, or English only. Side by side on a wide screen, Greek first.
+   Laodiceans uses the same view for its Latin (0.11.2). */
 .tbe-lxx__greek { display: block; font-size: 0.85em; color: var(--tbe-muted); }
 .tbe-lxx-text[data-tbe-view="en"] .tbe-orig { display: none; }
-.tbe-lxx-text[data-tbe-view="grc"] .tbe-vt { display: none; }
-.tbe-lxx-text[data-tbe-view="grc"] .tbe-orig { display: inline; margin: 0; padding: 0; border: 0; font-size: 1em; color: var(--tbe-ink); }
+.tbe-lxx-text:is([data-tbe-view="grc"], [data-tbe-view="la"]) .tbe-vt { display: none; }
+.tbe-lxx-text:is([data-tbe-view="grc"], [data-tbe-view="la"]) .tbe-orig { display: inline; margin: 0; padding: 0; border: 0; font-size: 1em; color: var(--tbe-ink); }
 .tbe-lxx-text[data-tbe-view="both"] .tbe-orig { order: -1; margin: 0; font-size: 1em; color: var(--tbe-ink); padding-inline-start: 0; border-inline-start: 0; }
 .tbe-lxx-text[data-tbe-view="both"] .tbe-vt { color: color-mix(in srgb, var(--tbe-ink) 85%, var(--tbe-gold)); }
 @media (max-width: 760px) {
