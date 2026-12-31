@@ -561,7 +561,7 @@ function tbe_render_verses( array $verses, array $starts, array $covered, string
 		}
 		$jewish = isset( $jps[ $n ] ) ? '<span class="tbe-jps' . ( $is_poem ? ' tbe-jps--n' : '' ) . '" lang="en" data-n="' . $n . '">' . esc_html( $jps[ $n ] ) . '</span>' : '';
 		// The original-language text of a translated verse, such as the Greek of 4 Baruch or the Latin of Laodiceans ('ol' is its language).
-		$jewish .= isset( $verse['o'] ) ? '<span class="tbe-orig" lang="' . esc_attr( (string) ( $verse['ol'] ?? 'grc' ) ) . '">' . esc_html( (string) $verse['o'] ) . '</span>' : '';
+		$jewish .= isset( $verse['o'] ) ? '<span class="tbe-orig' . ( $is_poem ? ' tbe-orig--n" data-n="' . $n : '' ) . '" lang="' . esc_attr( (string) ( $verse['ol'] ?? 'grc' ) ) . '">' . esc_html( (string) $verse['o'] ) . '</span>' : '';
 		// The Samaritan Hebrew, for its own view (inc/samaritan.php).
 		$jewish .= $sp[ $n ] ?? '';
 		$shown   = isset( $verse['l'] ) ? esc_html( (string) $verse['l'] ) : (string) $n; // a printed reference, such as Hermas's "3[11]:2"

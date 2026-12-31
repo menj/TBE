@@ -454,8 +454,9 @@
    Laodiceans uses the same view for its Latin (0.11.2). */
 .tbe-lxx__greek { display: block; font-size: 0.85em; color: var(--tbe-muted); }
 .tbe-lxx-text[data-tbe-view="en"] .tbe-orig { display: none; }
-.tbe-lxx-text:is([data-tbe-view="grc"], [data-tbe-view="la"]) .tbe-vt { display: none; }
-.tbe-lxx-text:is([data-tbe-view="grc"], [data-tbe-view="la"]) .tbe-orig { display: inline; margin: 0; padding: 0; border: 0; font-size: 1em; color: var(--tbe-ink); }
+.tbe-lxx-text:not([data-tbe-view="both"], [data-tbe-view="en"]) :is(.tbe-vt, .tbe-pv) { display: none; }
+.tbe-lxx-text:not([data-tbe-view="both"], [data-tbe-view="en"]) .tbe-orig { display: inline; margin: 0; padding: 0; border: 0; font-size: 1em; color: var(--tbe-ink); }
+.tbe-lxx-text:not([data-tbe-view="both"], [data-tbe-view="en"]) .tbe-orig--n::before { content: attr(data-n); font: 700 0.62em/1 var(--tbe-ui); color: var(--tbe-rubric); vertical-align: 0.6em; margin-inline-end: 0.3em; }
 .tbe-lxx-text[data-tbe-view="both"] .tbe-orig { order: -1; margin: 0; font-size: 1em; color: var(--tbe-ink); padding-inline-start: 0; border-inline-start: 0; }
 .tbe-lxx-text[data-tbe-view="both"] .tbe-vt { color: color-mix(in srgb, var(--tbe-ink) 85%, var(--tbe-gold)); }
 @media (max-width: 760px) {
