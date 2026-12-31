@@ -1,7 +1,7 @@
 {
 	"_note": "Writings the Bible and the Qur’an name that are lost, found again or not identified (0.10.72). Read by inc/lost-books.php; checked by tools/test_lost_books.php.",
 	"review": "pending",
-	"updated": "2026-12-25",
+	"updated": "2026-12-31",
 	"books": [
 		{
 			"id": "wars-of-the-lord",
@@ -369,12 +369,16 @@
 			],
 			"quran": "",
 			"summary": "The letter that Paul wrote before the one called First Corinthians.",
-			"text": "Paul says “I wrote to you in my letter not to associate with sexually immoral people”. So First Corinthians is at least the second.",
-			"identified": "Some think that a piece of it survives in 2 Corinthians 6:14 to 7:1, which breaks into its context. Most count it as lost.",
+			"text": "Paul says “I wrote to you in my letter not to associate with sexually immoral people”. So First Corinthians is at least the second. He goes on to correct how they had understood him, and the rule he repeats is not found earlier in the letter we have. John Calvin wrote on this verse in the sixteenth century that the letter no longer exists: “Nor is there any doubt that many others are lost”. He added that God had kept as many as the church needs. John Wesley also held that Paul and the other apostles “wrote many things which are not extant now”.",
+			"identified": "Most count it as lost. Some think that a piece of it survives in 2 Corinthians 6:14 to 7:1, which breaks into its context; Robertson and Plummer noted in 1911 that few had accepted this. An older reading takes the words to mean First Corinthians itself, since a Greek writer could say “I wrote” of the letter in hand. The words “in my letter”, and the correction that follows, count against it.",
 			"confidence": "established",
 			"read": "",
 			"sources": [
-				"fee"
+				"fee",
+				"robertson-plummer",
+				"calvin-corinthians",
+				"wesley-notes",
+				"openislam-letters"
 			]
 		},
 		{
@@ -389,11 +393,13 @@
 			"quran": "",
 			"summary": "A painful letter between the two that we have.",
 			"text": "Paul wrote “out of much affliction and anguish of heart and with many tears”. For a time he was sorry that he had sent it.",
-			"identified": "It may be lost, or it may be 2 Corinthians 10 to 13, whose tone is much harsher than the chapters before. An older view takes it to be First Corinthians.",
+			"identified": "It may be lost, or it may be 2 Corinthians 10 to 13, whose tone is much harsher than the chapters before. An older view takes it to be First Corinthians. If it is a letter of its own, and the earlier letter to Corinth is counted too, Paul wrote to Corinth at least four times, and the Bible has two letters to Corinth.",
 			"confidence": "disputed",
 			"read": "",
 			"sources": [
-				"furnish-corinthians"
+				"furnish-corinthians",
+				"robertson-plummer",
+				"openislam-letters"
 			]
 		},
 		{
@@ -406,13 +412,15 @@
 			],
 			"quran": "",
 			"summary": "A letter that the church at Colossae was told to read.",
-			"text": "Paul asks them to “read the letter from Laodicea”.",
-			"identified": "It may be lost. Marcion knew our Ephesians under the name of Laodiceans, and some think he was right. A short Latin <a href=\"/bible/laodiceans/\">Epistle to the Laodiceans</a> was put together later from phrases of Paul, and stood in many Latin Bibles. A list of the second or a later century, the Muratorian Fragment, already calls a letter to the Laodiceans forged.",
+			"text": "Paul asks them to “read the letter from Laodicea”. The two churches are to exchange letters, so he meant it to be read aloud in Colossae as his letter to them was. No Greek copy of a letter of Paul under this name is known.",
+			"identified": "It may be lost, and then it is a letter that Paul himself told a second church to read. It may also be our Ephesians: Marcion knew that letter under the name of Laodiceans, some old copies leave out “in Ephesus” in its first verse, and it may have gone round several churches. A short Latin <a href=\"/bible/laodiceans/\">Epistle to the Laodiceans</a> was put together later from phrases of Paul. The oldest known copy is in a Latin Bible made about 546 for Victor, bishop of Capua, and it stood in many Latin Bibles after that. A list of the second or a later century, the Muratorian Fragment, already calls a letter to the Laodiceans forged.",
 			"confidence": "disputed",
 			"read": "/bible/laodiceans/",
 			"sources": [
 				"muratorian",
-				"metzger-canon"
+				"metzger-canon",
+				"gregory-canon",
+				"openislam-letters"
 			]
 		},
 		{

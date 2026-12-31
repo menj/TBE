@@ -3219,5 +3219,45 @@
 		"author": "1 Maccabees",
 		"title": "1 Maccabees 1:54 and 4:52",
 		"year": "about 100 BC"
+	},
+	"robertson-plummer": {
+		"kind": "study",
+		"author": "Archibald Robertson and Alfred Plummer",
+		"title": "A Critical and Exegetical Commentary on the First Epistle of St. Paul to the Corinthians",
+		"publisher": "T. & T. Clark",
+		"year": "1911",
+		"url": "https://archive.org/details/criticalexegetic1911robe"
+	},
+	"calvin-corinthians": {
+		"kind": "primary",
+		"author": "John Calvin",
+		"title": "Commentary on 1 Corinthians, on 5:9",
+		"publisher": "Christian Classics Ethereal Library",
+		"year": "1546",
+		"url": "https://ccel.org/ccel/calvin/calcom39/calcom39.xii.iii.html"
+	},
+	"wesley-notes": {
+		"kind": "primary",
+		"author": "John Wesley",
+		"title": "Explanatory Notes upon the New Testament, on 1 Corinthians 5:9",
+		"publisher": "Christian Classics Ethereal Library",
+		"year": "1755",
+		"url": "https://ccel.org/ccel/wesley/notes/notes.i.viii.vi.html"
+	},
+	"gregory-canon": {
+		"kind": "study",
+		"author": "Caspar René Gregory",
+		"title": "Canon and Text of the New Testament",
+		"publisher": "T. & T. Clark",
+		"year": "1907",
+		"url": "https://archive.org/details/cu31924029301541"
+	},
+	"openislam-letters": {
+		"kind": "study",
+		"author": "OpenIslam Editorial Team",
+		"title": "Paul’s Lost Letters to the Corinthians and Laodiceans",
+		"publisher": "OpenIslam",
+		"year": "2026",
+		"url": "https://www.openislam.wiki/posts/pauls-lost-letters-corinthians-laodiceans/"
 	}
 }
