@@ -116,7 +116,7 @@ function tbe_notebook_strings(): array {
 		'deleteAll'   => __( 'Delete everything', 'tbe-child' ),
 		'deleteSure'  => __( 'Delete every saved page, note and collection, and your place in every plan? This cannot be undone.', 'tbe-child' ),
 		'deleted'     => __( 'The notebook is empty.', 'tbe-child' ),
-		'full'        => __( 'The browser would not keep that. Its storage may be full or switched off.', 'tbe-child' ),
+		'full'        => __( 'That was not kept. The notebook, a note in it or the browser’s storage is full, or the storage is switched off.', 'tbe-child' ),
 		'sharedEmpty' => __( 'This link has no list in it, or part of it is missing. Ask for the link again.', 'tbe-child' ),
 		'takeCopy'    => __( 'Keep this list in my notebook', 'tbe-child' ),
 		'taken'       => __( 'The list is in your notebook.', 'tbe-child' ),

@@ -75,6 +75,7 @@ check( ! preg_match( '/\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|EventSou
 check( ! preg_match( '/innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\b|new Function/', $js ), 'the script prints no text as HTML' );
 check( 1 === substr_count( $js, 'localStorage.setItem' ) && str_contains( $js, "KEY = 'tbe-notebook'" ), 'it keeps one thing in the browser' );
 check( str_contains( $js, 'url.origin !== window.location.origin' ) && 2 === substr_count( $js, 'cleanPath( ' ) - 1, 'every address goes through cleanPath()' );
+check( str_contains( $js, 'data.items.length > LIMIT.items' ), 'a change that does not fit is refused, not cut' );
 check( str_contains( $js, 'size > LIMIT.bytes' ), 'a link cannot unpack into something huge' );
 
 // The words.

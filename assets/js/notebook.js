@@ -114,10 +114,16 @@
 		}
 	}
 
-	/** Change the notebook as it stands now, so that two open pages do not undo each other. */
+	/**
+	 * Change the notebook as it stands now, so that two open pages do not undo each other. Answers false, and keeps
+	 * nothing of the change, when it does not fit: load() would cut off what is over the limits without a word.
+	 */
 	function change( edit ) {
 		var data = load();
 		edit( data );
+		if ( data.items.length > LIMIT.items || data.lists.length > LIMIT.lists || data.items.some( function ( item ) { return item.n.length > LIMIT.note; } ) ) {
+			return false;
+		}
 		try {
 			window.localStorage.setItem( KEY, JSON.stringify( data ) );
 			return true;
@@ -369,8 +375,9 @@
 	/* --------------------------------------------------------- the reading plans */
 
 	function plans() {
+		var kept = load().plans;
 		Array.prototype.forEach.call( doc.querySelectorAll( '[data-tbe-plan-count]' ), function ( node ) {
-			var done = ( load().plans[ node.getAttribute( 'data-tbe-plan-count' ) ] || [] ).length;
+			var done = ( kept[ node.getAttribute( 'data-tbe-plan-count' ) ] || [] ).length;
 			node.textContent = done ? ' · ' + fill( t.progress, done, node.getAttribute( 'data-of' ) ) : '';
 		} );
 
@@ -560,9 +567,9 @@
 
 	/** A question with a yes that is named and a cancel. */
 	function ask( question, yes, then ) {
-		var dialog = el( 'dialog', { 'class': 'tbe-notebook__dialog', 'aria-label': yes } );
+		var dialog = el( 'dialog', { 'class': 'tbe-notebook__dialog', 'aria-labelledby': 'tbe-ask' } );
 		var row = el( 'div', { 'class': 'tbe-notebook__row' } );
-		dialog.appendChild( el( 'p', {}, question ) );
+		dialog.appendChild( el( 'p', { id: 'tbe-ask' }, question ) );
 		row.appendChild( button( t.cancel, function () { dialog.close(); } ) );
 		row.appendChild( button( yes, function () {
 			dialog.close();
@@ -667,7 +674,7 @@
 				picked = '';
 				draw();
 				removed( chosen.n, before );
-				pick.focus();
+				status.querySelector( 'button' ).focus();
 			} ) );
 		}
 
@@ -686,7 +693,9 @@
 				node.appendChild( chips );
 			}
 			if ( isOpen ) {
-				node.appendChild( fields( item.p, id, function () {} ) );
+				var box = fields( item.p, id, function () {} );
+				box.id = id;
+				node.appendChild( box );
 			}
 			var edit = button( isOpen ? t.done : t.edit, function () {
 				opened = isOpen ? '' : item.p;
@@ -700,6 +709,9 @@
 			} );
 			edit.setAttribute( 'data-p', item.p );
 			edit.setAttribute( 'aria-expanded', String( isOpen ) );
+			if ( isOpen ) {
+				edit.setAttribute( 'aria-controls', id );
+			}
 			edit.setAttribute( 'aria-label', ( isOpen ? t.done : t.edit ) + ': ' + item.l );
 			row.appendChild( edit );
 			var remove = button( t.remove, function () {
