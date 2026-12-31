@@ -137,6 +137,8 @@ function tbe_seo_route_description( array $request ): string {
 		case 'encyclopedia-entry':
 			$text = TBE_Encyclopedia::description( (string) $request['entry']['slug'] );
 			return tbe_seo_clip( '' !== $text ? $text : $request['entry']['n'] . ': ' . tbe_encyclopedia_sentence( $request['entry'], TBE_Encyclopedia::row( (string) $request['entry']['slug'] ) ) . ' ' . __( 'Every verse, the Hebrew and Greek, and the family.', 'tbe-child' ) );
+		case 'plan':
+			return (string) $request['plan']['summary'];
 		case 'difficulty':
 			return (string) $request['difficulty']['summary'];
 		case 'council':

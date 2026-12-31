@@ -123,6 +123,7 @@ foreach ( array(
 	'inc/routes.php'            => "'^reading-plans/([a-z-]+)/?$'",
 	'inc/reader.php'            => "case 'plan':",
 	'inc/seo.php'               => "'plans'              =>",
+	'inc/seo.php '              => "\$request['plan']['summary']",
 	'inc/schema.php'            => "array( 'plans', 'plan' )",
 	'inc/enqueue.php'           => "array( 'plans', 'plan' )",
 	'inc/site-map.php'          => 'TBE_Plans::url( (string) $id )',
@@ -132,7 +133,7 @@ foreach ( array(
 	'templates/front-page.html' => 'href="/reading-plans/"',
 	'parts/footer.html'         => 'href="/reading-plans/"',
 ) as $file => $needle ) {
-	check( str_contains( (string) file_get_contents( TBE_DIR . '/' . $file ), $needle ), "$file is wired" );
+	check( str_contains( (string) file_get_contents( TBE_DIR . '/' . trim( $file ) ), $needle ), "$file is wired" );
 }
 
 echo $failures ? "$failures failure(s)\n" : 'ok: ' . count( $plans ) . " reading plans, $count readings\n";

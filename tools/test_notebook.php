@@ -117,9 +117,9 @@ check( str_contains( tbe_view_notebook(), 'post_type=tbe_annotation' ), 'an edit
 check( str_contains( tbe_view_notebook_shared(), 'has not checked them' ) && str_contains( tbe_view_notebook_shared(), 'data-tbe-shared-title' ), 'a shared list says who made it' );
 
 // The setting.
-$footer = $read( 'parts/footer.html' );
+$footer = str_replace( 'href="/', 'href="https://thebible.exposed/', $read( 'parts/footer.html' ) ); // As inc/site-links.php leaves it.
 $drop   = $filters['render_block_core/html'];
-check( str_contains( $drop( $footer ), 'href="/notebook/"' ), 'the footer leads to the notebook' );
+check( str_contains( $drop( $footer ), '/notebook/"' ), 'the footer leads to the notebook' );
 $switch = 0;
 check( ! tbe_notebook_on() && ! str_contains( $drop( $footer ), '/notebook/' ) && substr_count( $drop( $footer ), '<li>' ) === substr_count( $footer, '<li>' ) - 1, 'and does not when it is off' );
 

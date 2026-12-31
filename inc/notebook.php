@@ -193,10 +193,10 @@ add_action(
 	20
 );
 
-/** The footer's link to the notebook goes when the notebook is off. */
+/** The footer's link to the notebook goes when the notebook is off. By now inc/site-links.php has made it a full address. */
 add_filter(
 	'render_block_core/html',
 	static function ( string $html ): string {
-		return tbe_notebook_on() ? $html : (string) preg_replace( '#\s*<li><a[^>]* href="/notebook/".*?</li>#s', '', $html );
+		return tbe_notebook_on() ? $html : (string) preg_replace( '#\s*<li><a[^>]* href="[^"]*/notebook/".*?</li>#s', '', $html );
 	}
 );
