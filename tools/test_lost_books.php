@@ -97,7 +97,7 @@ $all    = TBE_Lost::all();
 $labels = tbe_hub_labels();
 $quoted = 0;
 // Quoted, and not the ESV of a passage of the entry: the Greek of Numbers 21:14 and 1 Kings 8:53, and single words.
-$other = array( 'therefore it is said in a book, a war of the lord has set on fire zoob', 'the book of the song', 'song', 'upright', 'prophets', 'what no eye has seen' );
+$other = array( 'therefore it is said in a book, a war of the lord has set on fire zoob', 'the book of the song', 'song', 'upright', 'prophets', 'what no eye has seen', 'nor is there any doubt that many others are lost', 'wrote many things which are not extant now', 'i wrote', 'in ephesus' );
 foreach ( array(
 	'numbers'    => array( 21, 14, 'Therefore it is said in a book, A war of the Lord has set on fire Zoob' ),
 	'3-kingdoms' => array( 8, 53, 'the book of the song' ),

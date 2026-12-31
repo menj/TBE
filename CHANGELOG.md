@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.1
+
+Paul’s missing letters, 31 December 2026.
+
+### Changed
+- The Lost Books page says more on the earlier letter to Corinth, the letter written with tears and the letter from Laodicea: what Calvin and Wesley wrote of lost letters, the other readings of each verse, and the oldest copy of the Latin letter to the Laodiceans.
+
+### Added
+- Five sources in `data/hubs/sources.json`: Calvin and Wesley on 1 Corinthians, Robertson and Plummer (1911), Gregory (1907), and the OpenIslam article that prompted the change.
+
 ## 0.11.0
 
 The proposals of the second design audit.
