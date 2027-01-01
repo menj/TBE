@@ -20,6 +20,10 @@ Never upload WordPress core without `wp-config.php` in place, or the site starts
 
 Only the versions that need something done by hand are listed.
 
+### To 0.12.1
+
+- Clear any page cache or CDN, so the Diatessaron's sections from XXXIII on show their new numbers.
+
 ### To 0.12.0
 
 - Open any admin screen once, so that `/reading-plans/` and `/notebook/` answer. If the site already has a WordPress page at either address, rename that page first.

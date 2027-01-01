@@ -6,12 +6,16 @@ Source: Tatian's Diatessaron, translated from the Arabic by Hope W. Hogg, in The
 on earlychristianwritings.com ("The Diatessaron (translation Roberts-Donaldson)"). Public domain. The owner supplied
 the page; its text is kept in tools/.cache/diatessaron/diatessaron-hogg.txt (git-ignored).
 
-The text is in sections (chapters here; the copy has fifty-four, with no Section XXXIII). The numbers inside it are
-the print's line numbers, not verses, and split sentences, so they are dropped; the page also carries the marker
-"Arabic." or "Arabic," where Hogg's footnote named the Arabic word (the footnotes are not in the copy), a gap marked
-with x's, and words broken at the end of a line ("com- mands"). The script drops the numbers and markers, joins
-broken words, and cuts each section into paragraphs at the print's short lines. Each paragraph is numbered 1, 2, 3
-in its section. Not reworded.
+The text is in sections (chapters here; the print has fifty-five). The numbers inside it are the print's line
+numbers, not verses, and split sentences, so they are dropped; the page also carries the marker "Arabic." or
+"Arabic," where Hogg's footnote named the Arabic word (the footnotes are not in the copy), and words broken at the end
+of a line ("com- mands"). The script drops the numbers and markers, joins broken words, and cuts each section into
+paragraphs at the print's short lines. Each paragraph is numbered 1, 2, 3 in its section. Not reworded.
+
+The copy runs Section XXXIII into Section XXXII: where the heading "SECTION XXXIII." and the section's first four
+printed lines stood it has only a run of x's. The script cuts Section XXXII there and starts Section XXXIII with
+those lines (XXXIII_OPENING), copied from another transcription of the same print
+(https://biblehub.com/library/hogg/the_diatessaron_of_tatian/section_xxxiii_and_when_evening.htm).
 
 Usage:  python3 tools/build_diatessaron.py
 """
@@ -20,6 +24,30 @@ import json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SRC = os.path.join(ROOT, "tools", ".cache", "diatessaron", "diatessaron-hogg.txt")
 OUT = os.path.join(ROOT, "data", "further", "diatessaron.json")
+GAP = "[\u2026]"
+# The first four printed lines of Section XXXIII, which the copy lacks (see above). The copy takes up again with
+# "that fig tree which thou didst curse hath dried up."
+XXXIII_OPENING = (
+    "And when evening came, Jesus went forth outside of the city, he and his disciples. And as they passed in the "
+    "morning, the disciples saw that fig tree withered away from its root. And they passed by, and said, How did "
+    "the fig tree dry up immediately? And Simon remembered, and said unto him, My Master, behold,"
+)
+
+
+def restore_xxxiii(secs):
+    """Cut Section XXXII at the gap that stands for the heading of Section XXXIII, and start XXXIII there."""
+    out = []
+    for numeral, paras in secs:
+        if numeral == "XXXII" and GAP in paras:
+            i = paras.index(GAP)
+            rest = paras[i + 1:]
+            if not rest or not rest[0].startswith("that fig tree which thou didst curse"):
+                raise SystemExit("Section XXXII: the gap is not where Section XXXIII begins")
+            out.append((numeral, paras[:i]))
+            out.append(("XXXIII", [XXXIII_OPENING + " " + rest[0]] + rest[1:]))
+        else:
+            out.append((numeral, paras))
+    return out
 
 
 def roman(s):
@@ -51,7 +79,7 @@ def main():
         t = re.sub(r"\s+", " ", t).strip()
         return t.replace("trou-bled", "troubled")  # a line-end hyphen the check above keeps because the print breaks the word the same way elsewhere
 
-    problems, chapters, total = [], [], 0
+    secs = []
     for num, body, numeral in sections:
         # a paragraph ends at a short line: the print's lines are about 80 characters wide
         paras, cur = [], []
@@ -62,8 +90,12 @@ def main():
                 cur = []
         if cur:
             paras.append(" ".join(cur))
-        verses = [{"n": k + 1, "t": t} for k, t in enumerate(clean(x) for x in paras) if t]
-        if not verses or re.search(r"\d", " ".join(v["t"] for v in verses)):
+        secs.append((numeral, [t for t in (clean(x) for x in paras) if t]))
+
+    problems, chapters, total = [], [], 0
+    for numeral, paras in restore_xxxiii(secs):
+        verses = [{"n": k + 1, "t": t} for k, t in enumerate(paras)]
+        if not verses or re.search(r"\d", " ".join(v["t"] for v in verses)) or GAP in paras:
             problems.append("section %s: digits left or empty" % numeral)
         total += len(verses)
         chapters.append({"n": len(chapters) + 1, "title": "Section %s" % numeral, "heading": "", "verses": verses})
@@ -80,7 +112,7 @@ def main():
             "url": "https://www.earlychristianwritings.com/text/diatessaron.html",
             "credit": "The translation from the Arabic by Hope W. Hogg, in The Ante-Nicene Fathers, vol. 9, ed. Allan Menzies (Edinburgh: T. & T. Clark; New York: Christian Literature Publishing Co., 1896), as transcribed on earlychristianwritings.com",
             "short": "Hope W. Hogg, 1896",
-            "note": "The copy this text is taken from has no Section XXXIII and one gap (marked [\u2026]). The numbers beside each paragraph are counted here; the print's own line numbers are left out, as are Hogg's footnotes, which gave the Arabic words behind some readings.",
+            "note": "The copy this text is taken from runs Section XXXIII into Section XXXII and has a gap where the heading and the first lines of Section XXXIII stood; those lines are supplied from another transcription of Hogg's translation (biblehub.com). The numbers beside each paragraph are counted here; the print's own line numbers are left out, as are Hogg's footnotes, which gave the Arabic words behind some readings.",
             "licence": "Public domain",
             "licence_url": "",
             "translator": {"type": "Person", "name": "Hope W. Hogg", "url": "https://en.wikipedia.org/wiki/Hope_W._Hogg"},

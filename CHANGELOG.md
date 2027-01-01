@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.12.1
+
+Section XXXIII of the Diatessaron, 2 January 2027. Nothing removed; the addresses of the Diatessaron's last twenty-three chapters move up by one.
+
+### Fixed
+- The Diatessaron has all fifty-five of Hogg's sections. The copy the text was built from (0.10.80) does not lack Section XXXIII, as that entry said: it runs it into Section XXXII, and its one gap, marked […], stands where the heading and the first four printed lines of Section XXXIII were. Section XXXII now ends where the print ends it ("that they have been done in God."), and Section XXXIII starts with those four lines ("And when evening came, Jesus went forth outside of the city, he and his disciples" to "My Master, behold,"), copied from another transcription of Hogg's text on biblehub.com. The rest of the section is the copy's, as before. Sections XXXIV to LV and the subscriptions each come one chapter later, so their addresses go up by one (Section XXXIV was chapter 33 and is now chapter 34). No text is left with a gap.
+- `tools/build_diatessaron.py` cuts Section XXXII at the gap and adds the four lines (`XXXIII_OPENING`), and the source note on the book says so.
+- Tests in `tools/test_further.php`.
+
 ## 0.12.0
 
 Reading plans and a notebook for readers, 31 December 2026.
