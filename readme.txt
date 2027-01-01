@@ -4,7 +4,7 @@ Tags: blog, one-column, custom-colors, editor-style, full-site-editing, block-st
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.4
-Stable tag: 0.12.0
+Stable tag: 0.12.1
 Template: twentytwentyfive
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -202,6 +202,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 * Post order: after the ReOrder Posts within Categories plugin by Aurovrata V. and its contributors, GPL.
 
 == Changelog ==
+
+= 0.12.1 =
+* The Diatessaron has all fifty-five of its sections. Section XXXIII, which had run into Section XXXII with its first lines missing, stands on its own and reads in full.
 
 = 0.12.0 =
 * Ten reading plans, at /reading-plans/: 83 short readings, each with one thing to look for.
@@ -549,6 +552,9 @@ TBE is distributed under the GNU General Public License v3 or later. The full te
 The full history is in CHANGELOG.md.
 
 == Upgrade Notice ==
+
+= 0.12.1 =
+Section XXXIII of the Diatessaron. Clear any page cache after uploading.
 
 = 0.12.0 =
 New pages at /reading-plans/ and /notebook/. Open an admin screen once after the update, and add a sentence on the notebook to your Privacy page. The notebook can be switched off on the General tab.
